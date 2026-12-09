@@ -138,12 +138,12 @@
     if (mac) {
       const a = mac.assets[0];
       document.getElementById('mac-btn').href = a.browser_download_url;
-      document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
+      document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
     }
     if (win) {
       const a = win.assets[0];
       document.getElementById('win-zip').href = a.browser_download_url;
-      document.getElementById('win-ver').textContent = `버전 ${win.tag_name.slice(5)} · Windows 10 (2004)·11 · 64비트 · ${Math.round(a.size / 1e6)} MB`;
+      document.getElementById('win-ver').textContent = `버전 ${win.tag_name.slice(5)} Alpha · Windows 10 (2004)·11 · 64비트 · ${Math.round(a.size / 1e6)} MB`;
     }
   } catch {}
 })();
