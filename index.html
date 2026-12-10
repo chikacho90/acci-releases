@@ -426,8 +426,8 @@
         <div class="ver" id="mac-ver">macOS 26 이상 · Apple 실리콘·인텔</div>
         <a class="btn" id="mac-btn" href="#">맥용 내려받기</a>
         <ol>
-          <li>받은 zip을 열면 <b>Acci.app</b>이 나와요.</li>
-          <li><b>응용 프로그램</b> 폴더로 끌어다 놓고 열어요.</li>
+          <li>받은 <b>Acci.dmg</b>를 열어요.</li>
+          <li>창에서 <b>Acci</b>를 <b>응용 프로그램</b> 폴더로 끌어다 놓고, 응용 프로그램 폴더(또는 Spotlight)에서 열어요.</li>
           <li>처음 뜨는 <b>시작 안내</b>에서 단축키와 손쉬운 사용 권한을 정해요.</li>
         </ol>
         <p class="note">Apple 공증을 받은 앱이라 경고 없이 열려요.</p>
@@ -535,7 +535,7 @@
     const pick = re => list.filter(x => re.test(x.tag_name)).reduce((b, x) => (!b || newer(x.tag_name, b.tag_name)) ? x : b, null);
     const mac = pick(/^v\d/), win = pick(/^win-v\d/);
     if (mac) {
-      const a = mac.assets[0];
+      const a = mac.assets.find(x => x.name.endsWith('.dmg')) || mac.assets[0];   // the disk image (0.5.7~), else the zip
       document.getElementById('mac-btn').href = a.browser_download_url;
       document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
     }
