@@ -532,7 +532,7 @@
   if (/Windows/.test(ua)) document.getElementById('cta-main').textContent = '윈도우용 내려받기';
   else if (/Mac/.test(ua)) document.getElementById('cta-main').textContent = '맥용 내려받기';
   try {
-    const r = await fetch('https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=30');
+    const r = await fetch('https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=100');
     if (!r.ok) return;
     const list = (await r.json()).filter(x => !x.draft && !x.prerelease && x.assets.length);
     const num = t => t.replace(/^(win-)?v/, '').split('.').map(Number);
