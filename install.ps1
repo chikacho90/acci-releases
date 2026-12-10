@@ -45,7 +45,7 @@ if (Test-Path $exe) {
   }
 }
 New-Item -ItemType Directory -Force -Path $to | Out-Null
-& robocopy $src $to /MIR /R:3 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
+& robocopy $src $to /MIR /XF unins*.exe unins*.dat /R:3 /W:1 /NFL /NDL /NJH /NJS /NP | Out-Null
 if ($LASTEXITCODE -ge 8) { throw "Copy failed (robocopy $LASTEXITCODE)" }
 Get-ChildItem -Path $to -Recurse -File | Unblock-File -ErrorAction SilentlyContinue
 
