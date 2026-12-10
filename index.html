@@ -223,6 +223,8 @@
   summary { cursor: pointer; font-weight: 600; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
   summary::-webkit-details-marker { display: none; }
   summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 20px; line-height: 1; }
+  details.alt { border: 0; padding: 12px 0 0; }
+  details.alt summary { font-size: 14px; font-weight: 500; color: var(--muted); }
   details[open] summary::after { content: "−"; }
   details p { color: var(--muted); margin: 10px 0 0; font-size: 15px; max-width: 760px; }
 
@@ -435,15 +437,18 @@
       <div class="card">
         <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Windows</h3>
         <div class="ver" id="win-ver">Windows 10 (2004)·11 · 64비트</div>
-        <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
-        <button class="btn" style="margin-top:10px" id="copy">설치 명령 복사</button>
+        <a class="btn" id="win-btn" href="#">윈도우용 내려받기</a>
         <ol>
-          <li>시작 메뉴에서 <b>PowerShell</b>을 열어요. (관리자 권한 필요 없어요)</li>
-          <li>위 명령을 붙여 넣고 Enter. 내려받아 설치하고 바로 켜져요.</li>
-          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살아요.</li>
+          <li>받은 <b>Acci-Setup.exe</b>를 열어요. (관리자 권한 필요 없어요)</li>
+          <li>설치 마법사에서 <b>설치</b>를 누르면 끝. 시작 메뉴에 Acci가 생기고 바로 켜져요.</li>
+          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 업데이트는 스스로 받아요.</li>
         </ol>
-        <a class="btn ghost" id="win-zip" href="#">zip으로 직접 받기</a>
-        <p class="note">zip으로 받으면 아직 서명이 없어 SmartScreen 경고가 떠요(추가 정보 › 실행). 명령으로 깔면 경고 없이 깔리고 업데이트도 스스로 받아요.</p>
+        <p class="note">아직 코드 서명이 없어 처음 열 때 'Windows의 PC 보호' 창이 뜰 수 있어요. <b>추가 정보 › 실행</b>을 누르면 돼요. 지우기는 설정 › 앱에서 Acci.</p>
+        <details class="alt"><summary>PowerShell 명령으로 깔기</summary>
+          <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
+          <button class="btn ghost" style="margin-top:10px" id="copy">설치 명령 복사</button>
+          <p class="note">PowerShell에 붙여 넣고 Enter. 경고 창 없이 같은 자리에 깔려요.</p>
+        </details>
       </div>
     </div>
     <div class="steps">
@@ -540,8 +545,9 @@
       document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
     }
     if (win) {
-      const a = win.assets[0];
-      document.getElementById('win-zip').href = a.browser_download_url;
+      // the setup wizard (0.5.31~), else the zip
+      const a = win.assets.find(x => /^Acci-Setup-.*\.exe$/.test(x.name)) || win.assets.find(x => x.name.endsWith('.zip')) || win.assets[0];
+      document.getElementById('win-btn').href = a.browser_download_url;
       document.getElementById('win-ver').textContent = `버전 ${win.tag_name.slice(5)} Alpha · Windows 10 (2004)·11 · 64비트 · ${Math.round(a.size / 1e6)} MB`;
     }
   } catch {}
