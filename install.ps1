@@ -7,7 +7,7 @@
 $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$feed = 'https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=30'
+$feed = 'https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=100'
 if (-not [Environment]::Is64BitOperatingSystem) { throw 'Acci needs 64-bit Windows 10 (2004) or 11.' }
 
 Write-Host 'Acci: looking for the newest version...'
