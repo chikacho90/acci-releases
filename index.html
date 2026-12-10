@@ -230,6 +230,19 @@
 
   .warn { margin-top: 56px; border: 1px dashed var(--line); border-radius: 14px; padding: 14px 18px; font-size: 14px; color: var(--muted); }
   .warn b { color: var(--fg); }
+
+  /* updates */
+  .ups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 860px) { .ups { grid-template-columns: 1fr; } }
+  .up { min-width: 0; }
+  .up .meta { font-size: 12px; color: var(--muted); font-weight: 600; display: flex; gap: 8px; align-items: center; }
+  .up .meta b { color: var(--fg); background: var(--soft); border-radius: 99px; padding: 1px 8px; font-weight: 700; }
+  .up h3 { margin: 8px 0 6px; font-size: 16.5px; letter-spacing: -.01em; line-height: 1.4; }
+  .up ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+  .up li + li { margin-top: 4px; }
+  .up .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 4px; color: var(--muted); }
+  .more { display: inline-block; margin-top: 18px; font-size: 14.5px; font-weight: 600; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
   footer { color: var(--muted); font-size: 13px; padding: 40px 0 48px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
   footer img { width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
   @media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }
@@ -241,7 +254,7 @@
     <img src="icon.svg" alt="">
     <b>Acci</b><span class="kr">아치</span>
     <span class="pill">Alpha</span>
-    <nav><a href="#story">이야기</a><a href="#ai">AI 연동</a><a href="#screens">화면</a><a href="#features">기능</a><a href="#pet">펫</a><a href="#alpha">알파 안내</a></nav>
+    <nav><a href="#story">이야기</a><a href="#ai">AI 연동</a><a href="#screens">화면</a><a href="#features">기능</a><a href="#pet">펫</a><a href="#updates">업데이트</a><a href="#alpha">알파 안내</a></nav>
     <a class="get" href="#download">내려받기</a>
   </div>
 </header>
@@ -458,6 +471,16 @@
     </div>
   </section>
 
+  <section id="updates" hidden>
+    <div class="sh">
+      <div class="lab">업데이트 내역</div>
+      <h2>자주 새로워져요</h2>
+      <p>새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요. 최근에 달라진 것들이에요.</p>
+    </div>
+    <div class="ups" id="ups"></div>
+    <a class="more" href="changes.html">전체 업데이트 내역 보기 →</a>
+  </section>
+
   <section id="alpha">
     <div class="sh">
       <div class="lab">알파 테스터께</div>
@@ -599,6 +622,17 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 { const h = document.getElementById('perch');
   window.birdHop = () => { if (still) return; h.classList.remove('hop'); void h.offsetWidth; h.classList.add('hop'); };
   h.addEventListener('click', window.birdHop); }
+// 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋
+(function () {
+  const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
+  fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+    const es = d && d.entries || []; if (!es.length) return;
+    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
+    document.getElementById('updates').hidden = false;
+  }).catch(() => {});
+})();
 </script>
 </body>
 </html>
