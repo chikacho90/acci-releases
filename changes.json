@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.107",
+   "date": "2026-12-12",
+   "title": "Shortcuts, brightness and window commands are in English",
+   "items": [
+    "The shortcut conflict window and shortcut names are in English",
+    "The screen brightness, volume, calculator, web search and Ask AI rows are in English",
+    "Window command names, the file search row and startup app hints are in English"
+   ],
+   "ko": {
+    "title": "단축키·밝기·창 관리가 영어로 보여요",
+    "items": [
+     "단축키가 겹칠 때 뜨는 창과 단축키 이름이 영어로 나와요",
+     "화면 밝기, 볼륨, 계산기, 웹 검색, AI에게 묻기 줄이 영어로 보여요",
+     "창 관리 명령 이름과 파일 검색 줄, 시작 앱 안내가 영어로 나와요"
+    ]
+   }
+  },
+  {
    "v": "0.5.106",
    "date": "2026-12-12",
    "title": "알 분양 화면 바탕, Bird names and nest text are in English, The account screen and sign-in window are in English, Windows AI answers are in English",
