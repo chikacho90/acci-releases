@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.106",
-  "name": "Acci 0.5.106",
+  "tag_name": "v0.5.107",
+  "name": "Acci 0.5.107",
   "draft": false,
   "prerelease": false,
-  "body": "윈도우 알 분양·시안 화면의 검은 바탕을 다시 고쳤어 and 4 more\n\n- [윈도우] 알 분양·`woo peek` 같은 시안 화면 뒤가 고르게 어둡게(#202020) 덮이던 것: WinUI 웹뷰 컨트롤이 투명으로 해도 어두운 테마 바탕을 깔고 있었어. 컨트롤 대신 웹뷰를 직접 붙여(`LabWebHost`, 시스템 컴포지션 + CompositionController) 바탕화면이 그대로 보이게 했어.\n- Species, order, family, genus and Red List status show in English (Oriental Magpie, Passeriformes, Corvidae, Pica, LC Least Concern). birds.json stays Korean and is translated only on screen (Mac and Windows).\n- Egg size, color and pattern (Medium egg · Cream with brown speckles) and the growth stage names are in English.\n- The magpie's lines when you pick an egg, the naming window, what's said at hatching, growing and learning, and \"What your bird knows about you\" are in English.\n- In Details, the status (fullness, mood, bond), the line after care and the line when you spin your bird are in English.\n- A Windows test checks that every bird has an English name, order and family.\n- Notes written before the English switch were translated. The Korean stays as the pair shown when the app is in Korean.\n- Settings › Account (what signing in gives you, Continue with Apple or Google, your birds and devices, sign out and delete account) is in English.\n- The window after signing in in the browser is in English, and in Korean when the browser prefers Korean.\n- The launcher's sync-my-bird row and sign-in error messages are in English.\n- The Turn On AI tip row, the checking, Store and weather progress messages, and error messages.\n- The AI's instructions are in English, and it answers in the language you ask in.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.106",
+  "body": "Shortcut conflicts, screen brightness, window commands and system commands are in English now.\n\n- The window that appears when shortcuts clash, and macOS and Windows shortcut names, are in English.\n- The screen brightness row and its result messages, plus the volume, calculator, web search and Ask AI rows, are in English.\n- Window command names, the file search row and Windows startup app hints are in English.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.107",
   "assets": [
    {
-    "name": "Acci-0.5.106.zip",
-    "size": 11660885,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.106/Acci-0.5.106.zip"
+    "name": "Acci-0.5.107.zip",
+    "size": 11668675,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.107/Acci-0.5.107.zip"
    },
    {
-    "name": "Acci-0.5.106.dmg",
-    "size": 12507265,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.106/Acci-0.5.106.dmg"
+    "name": "Acci-0.5.107.dmg",
+    "size": 12514093,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.107/Acci-0.5.107.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.107",
-  "name": "Windows 0.5.107",
+  "tag_name": "win-v0.5.108",
+  "name": "Windows 0.5.108",
   "draft": false,
   "prerelease": false,
-  "body": "Shortcut conflicts, screen brightness, window commands and system commands are in English now.\n\n- The window that appears when shortcuts clash, and macOS and Windows shortcut names, are in English.\n- The screen brightness row and its result messages, plus the volume, calculator, web search and Ask AI rows, are in English.\n- Window command names, the file search row and Windows startup app hints are in English.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.107",
+  "body": "Rankings are in English now and 1 more\n\n- Board names (Longest Together, Most Grown, Most Loved, Egg Roll, Popular Birds, Endangered Birds), rows, scores and messages are in English (Mac and Windows).\n- Korean search words like 순위 and 랭킹 still find them, and English words like ranking growth do too.\n- The Store page, the Get, Install and Upload buttons, and error messages are in English (Mac and Windows).\n- The launcher's tip rows, the What's New card and changelog dates are in English (Mac and Windows).\n- The Acci window's brain menu, listening hints and the launcher AI's instructions are in English. Pick Korean and they look as before.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.108",
   "assets": [
    {
-    "name": "acci-0.5.107-win-x64.zip",
-    "size": 103680333,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.107/acci-0.5.107-win-x64.zip"
+    "name": "acci-0.5.108-win-x64.zip",
+    "size": 103683444,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.108/acci-0.5.108-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.107.exe",
-    "size": 74138397,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.107/Acci-Setup-0.5.107.exe"
+    "name": "Acci-Setup-0.5.108.exe",
+    "size": 74142375,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.108/Acci-Setup-0.5.108.exe"
    }
   ]
  }
