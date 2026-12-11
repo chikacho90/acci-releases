@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.96",
-  "name": "Acci 0.5.96",
+  "tag_name": "v0.5.97",
+  "name": "Acci 0.5.97",
   "draft": false,
   "prerelease": false,
-  "body": "업데이트 확인이 막히지 않게 하고 로그인 버튼 가장자리를 매끈하게 했어\n\n- 업데이트 목록을 소개 페이지(acci.woo.moi/releases.json)에서 읽어. GitHub API는 집 인터넷 하나당 한 시간 60번이라 맥 업데이트 확인이 403으로 막혔음. 페이지가 안 되면 예전처럼 API\n- [윈도우] 로그인 버튼 바탕을 테두리 밑까지 그려 가장자리 지글거림을 없앴어(Apple 버튼은 테두리 없음)\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.96",
+  "body": "윈도우 알 분양·시안 화면이 갑자기 검어지던 진짜 원인을 고쳤어\n\n- [윈도우] 알 분양·시안 화면에서 페이지가 클릭 자리를 알리면 창을 레이어드로 바꿨는데, 그때 투명한 곳이 검게 칠해졌어. 이제 레이어드를 안 쓰고 창이 클릭을 다 받아(분양 중 바탕화면 클릭 통과 없음)\n- [윈도우] 시안 창은 화면보다 1px 낮게(꼭 맞는 창을 전체 화면으로 보는 것 피하기)\n- [윈도우] woo peek·woo lab은 열기 전에 바뀐 시안을 먼저 받아(옛 사본이 열리던 것)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.97",
   "assets": [
    {
-    "name": "Acci-0.5.96.dmg",
-    "size": 12148562,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.96/Acci-0.5.96.dmg"
+    "name": "Acci-0.5.97.zip",
+    "size": 11297692,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.97/Acci-0.5.97.zip"
    },
    {
-    "name": "Acci-0.5.96.zip",
-    "size": 11296548,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.96/Acci-0.5.96.zip"
+    "name": "Acci-0.5.97.dmg",
+    "size": 12149132,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.97/Acci-0.5.97.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.96",
-  "name": "Windows 0.5.96",
+  "tag_name": "win-v0.5.97",
+  "name": "Windows 0.5.97",
   "draft": false,
   "prerelease": false,
-  "body": "업데이트 확인이 막히지 않게 하고 로그인 버튼 가장자리를 매끈하게 했어\n\n- 업데이트 목록을 소개 페이지(acci.woo.moi/releases.json)에서 읽어. GitHub API는 집 인터넷 하나당 한 시간 60번이라 맥 업데이트 확인이 403으로 막혔음. 페이지가 안 되면 예전처럼 API\n- [윈도우] 로그인 버튼 바탕을 테두리 밑까지 그려 가장자리 지글거림을 없앴어(Apple 버튼은 테두리 없음)\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.96",
+  "body": "윈도우 알 분양·시안 화면이 갑자기 검어지던 진짜 원인을 고쳤어\n\n- [윈도우] 알 분양·시안 화면에서 페이지가 클릭 자리를 알리면 창을 레이어드로 바꿨는데, 그때 투명한 곳이 검게 칠해졌어. 이제 레이어드를 안 쓰고 창이 클릭을 다 받아(분양 중 바탕화면 클릭 통과 없음)\n- [윈도우] 시안 창은 화면보다 1px 낮게(꼭 맞는 창을 전체 화면으로 보는 것 피하기)\n- [윈도우] woo peek·woo lab은 열기 전에 바뀐 시안을 먼저 받아(옛 사본이 열리던 것)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.97",
   "assets": [
    {
-    "name": "acci-0.5.96-win-x64.zip",
-    "size": 103384165,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.96/acci-0.5.96-win-x64.zip"
+    "name": "acci-0.5.97-win-x64.zip",
+    "size": 103384207,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.97/acci-0.5.97-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.96.exe",
-    "size": 73927005,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.96/Acci-Setup-0.5.96.exe"
+    "name": "Acci-Setup-0.5.97.exe",
+    "size": 73917378,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.97/Acci-Setup-0.5.97.exe"
    }
   ]
  }
