@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.95",
-  "name": "Acci 0.5.95",
+  "tag_name": "v0.5.96",
+  "name": "Acci 0.5.96",
   "draft": false,
   "prerelease": false,
-  "body": "둥지섬에 날씨와 밤이 생겼어: 사는 도시의 지금 날씨가 섬에 내리고, 밤엔 새들이 자.\n\n- 둥지섬이 이 컴퓨터 시간대 도시의 지금 날씨를 따라가: 흐리면 하늘이 잿빛, 비·눈·안개·번개가 섬 위에 내림\n- 비나 눈이 오면 나는 새 절반이 나무 위나 풀밭으로 피해\n- 밤 9시 반부터 새벽 4시 반까지 새들이 자: 날지 않고 제자리에서 가끔 'z'\n- 머리 숫자 밑에 '서울 · 비 3°' 같은 한 줄\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.95",
+  "body": "업데이트 확인이 막히지 않게 하고 로그인 버튼 가장자리를 매끈하게 했어\n\n- 업데이트 목록을 소개 페이지(acci.woo.moi/releases.json)에서 읽어. GitHub API는 집 인터넷 하나당 한 시간 60번이라 맥 업데이트 확인이 403으로 막혔음. 페이지가 안 되면 예전처럼 API\n- [윈도우] 로그인 버튼 바탕을 테두리 밑까지 그려 가장자리 지글거림을 없앴어(Apple 버튼은 테두리 없음)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.96",
   "assets": [
    {
-    "name": "Acci-0.5.95.dmg",
-    "size": 12148090,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.95/Acci-0.5.95.dmg"
+    "name": "Acci-0.5.96.zip",
+    "size": 11296548,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.96/Acci-0.5.96.zip"
    },
    {
-    "name": "Acci-0.5.95.zip",
-    "size": 11294064,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.95/Acci-0.5.95.zip"
+    "name": "Acci-0.5.96.dmg",
+    "size": 12148562,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.96/Acci-0.5.96.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.95",
-  "name": "Windows 0.5.95",
+  "tag_name": "win-v0.5.96",
+  "name": "Windows 0.5.96",
   "draft": false,
   "prerelease": false,
-  "body": "둥지섬에 날씨와 밤이 생겼어: 사는 도시의 지금 날씨가 섬에 내리고, 밤엔 새들이 자.\n\n- 둥지섬이 이 컴퓨터 시간대 도시의 지금 날씨를 따라가: 흐리면 하늘이 잿빛, 비·눈·안개·번개가 섬 위에 내림\n- 비나 눈이 오면 나는 새 절반이 나무 위나 풀밭으로 피해\n- 밤 9시 반부터 새벽 4시 반까지 새들이 자: 날지 않고 제자리에서 가끔 'z'\n- 머리 숫자 밑에 '서울 · 비 3°' 같은 한 줄\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.95",
+  "body": "업데이트 확인이 막히지 않게 하고 로그인 버튼 가장자리를 매끈하게 했어\n\n- 업데이트 목록을 소개 페이지(acci.woo.moi/releases.json)에서 읽어. GitHub API는 집 인터넷 하나당 한 시간 60번이라 맥 업데이트 확인이 403으로 막혔음. 페이지가 안 되면 예전처럼 API\n- [윈도우] 로그인 버튼 바탕을 테두리 밑까지 그려 가장자리 지글거림을 없앴어(Apple 버튼은 테두리 없음)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.96",
   "assets": [
    {
-    "name": "acci-0.5.95-win-x64.zip",
-    "size": 103383363,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.95/acci-0.5.95-win-x64.zip"
+    "name": "acci-0.5.96-win-x64.zip",
+    "size": 103384165,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.96/acci-0.5.96-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.95.exe",
-    "size": 73929990,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.95/Acci-Setup-0.5.95.exe"
+    "name": "Acci-Setup-0.5.96.exe",
+    "size": 73927005,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.96/Acci-Setup-0.5.96.exe"
    }
   ]
  }
