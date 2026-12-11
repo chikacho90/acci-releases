@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.102",
-  "name": "Windows 0.5.102",
+  "tag_name": "win-v0.5.103",
+  "name": "Windows 0.5.103",
   "draft": false,
   "prerelease": false,
-  "body": "새 설정 칸과 새 오른쪽 클릭 메뉴, 알 덮개 이름을 영어 기본으로 바꿨어 외 4가지\n\n- 맥·윈도우 설정 창 Bird 칸(내 새 카드, 보이기, 사는 곳, 크기)이 영어로 나와.\n- 새를 오른쪽 클릭했을 때 나오는 메뉴와 놀 곳 그리기 안내도 영어야.\n- 알 덮개(지푸라기·담요·깃털·목도리)는 영어 이름으로 보이고, 한국어로 쳐도 찾아져.\n- 알을 가져오는 장면과 알을 고르는 장면 그림의 말풍선·이름표가 영어로 나와.\n- 한국어 그림은 한국어판(acci.woo.moi/ko/)에 그대로 남겨 뒀어.\n- 다리·새 그림·클릭 통과를 시험하던 예시 시안(lab/hello)이라 이제 목록에 안 나와.\n- - 메뉴 막대 아이콘 메뉴(맥)와 알림 영역 아이콘 메뉴(윈도우)도 영어가 기본이야: Open, Show On, Show Bird, Settings…, Check for Updates…, Quit Acci. 단축키를 다른 앱이 쓸 때 안내도 영어로. 한국어는 ACCI_LANG=ko 로 그대로\n- - 런처 틀도 영어가 기본이야: 검색창 안내, 섹션 제목(Results, Suggestions, Commands…), 오른쪽 종류 말, 앱·명령·파일 거르기, ↩·⌘K 메뉴의 동작 이름(Open, Copy Path, Show in Finder…), 왼쪽 아래 Acci 메뉴, 업데이트 줄. 한국어는 ACCI_LANG=ko 로 그대로 (맥·윈도우)\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.102",
+  "body": "새가 하는 말 일부와 둥지섬, 알 굴리기 글을 영어 기본으로 바꿨어 외 1가지\n\n- 돌봄(먹이·씻기·놀기·치우기)을 거절할 때 하는 말, 똥·꼬질꼬질·아픔 말이 영어로 나와(맥·윈도우).\n- 둥지섬 창의 제목과 새 수, 알 굴리기 점수와 안내도 영어야.\n- acci warm 목록(덮어 주기·걷어 내기)도 영어로 바뀌었어.\n- - 날씨 줄도 영어가 기본이야: 하늘(Clear, Overcast…), 최고·최저, 비 올 확률, 곳 이름(Seoul, Tokyo…), '웹에서 보기'까지. 아치에게 넘기는 날씨 데이터도 영어로. 한국어는 ACCI_LANG=ko 로 그대로 (맥·윈도우)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.103",
   "assets": [
    {
-    "name": "acci-0.5.102-win-x64.zip",
-    "size": 103400178,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.102/acci-0.5.102-win-x64.zip"
+    "name": "acci-0.5.103-win-x64.zip",
+    "size": 103404242,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.103/acci-0.5.103-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.102.exe",
-    "size": 73946026,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.102/Acci-Setup-0.5.102.exe"
+    "name": "Acci-Setup-0.5.103.exe",
+    "size": 73950501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.103/Acci-Setup-0.5.103.exe"
    }
   ]
  }
