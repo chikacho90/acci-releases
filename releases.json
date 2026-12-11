@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.107",
-  "name": "Acci 0.5.107",
+  "tag_name": "v0.5.109",
+  "name": "Acci 0.5.109",
   "draft": false,
   "prerelease": false,
-  "body": "Shortcut conflicts, screen brightness, window commands and system commands are in English now.\n\n- The window that appears when shortcuts clash, and macOS and Windows shortcut names, are in English.\n- The screen brightness row and its result messages, plus the volume, calculator, web search and Ask AI rows, are in English.\n- Window command names, the file search row and Windows startup app hints are in English.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.107",
+  "body": "The 0.5.106 entry in What's New is fully in English now and 1 more\n\n- One Windows fix note was still in Korean.\n- The \"Create Extension with AI\" row, its chat messages (check passed, fixing, not passing yet, sent to the Store, couldn't publish) and upload errors are in English (Mac and Windows).\n- The extension check's report and messages are in English too; the AI gets the same words when it fixes a draft.\n- The AI writes a new extension's names, titles and rows in the app's language: English by default, Korean when Acci is in Korean, or whatever language you write in.\n- Your own extensions' loading row, error row, error notification and permission errors are in English, and on Windows their Open and Run buttons too.\n- Pick Korean and everything looks as before; Korean search words like 확장 만들기 still work.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.109",
   "assets": [
    {
-    "name": "Acci-0.5.107.zip",
-    "size": 11668675,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.107/Acci-0.5.107.zip"
+    "name": "Acci-0.5.109.zip",
+    "size": 11686501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.zip"
    },
    {
-    "name": "Acci-0.5.107.dmg",
-    "size": 12514093,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.107/Acci-0.5.107.dmg"
+    "name": "Acci-0.5.109.dmg",
+    "size": 12532885,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.108",
-  "name": "Windows 0.5.108",
+  "tag_name": "win-v0.5.109",
+  "name": "Windows 0.5.109",
   "draft": false,
   "prerelease": false,
-  "body": "Rankings are in English now and 1 more\n\n- Board names (Longest Together, Most Grown, Most Loved, Egg Roll, Popular Birds, Endangered Birds), rows, scores and messages are in English (Mac and Windows).\n- Korean search words like 순위 and 랭킹 still find them, and English words like ranking growth do too.\n- The Store page, the Get, Install and Upload buttons, and error messages are in English (Mac and Windows).\n- The launcher's tip rows, the What's New card and changelog dates are in English (Mac and Windows).\n- The Acci window's brain menu, listening hints and the launcher AI's instructions are in English. Pick Korean and they look as before.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.108",
+  "body": "The 0.5.106 entry in What's New is fully in English now and 1 more\n\n- One Windows fix note was still in Korean.\n- The \"Create Extension with AI\" row, its chat messages (check passed, fixing, not passing yet, sent to the Store, couldn't publish) and upload errors are in English (Mac and Windows).\n- The extension check's report and messages are in English too; the AI gets the same words when it fixes a draft.\n- The AI writes a new extension's names, titles and rows in the app's language: English by default, Korean when Acci is in Korean, or whatever language you write in.\n- Your own extensions' loading row, error row, error notification and permission errors are in English, and on Windows their Open and Run buttons too.\n- Pick Korean and everything looks as before; Korean search words like 확장 만들기 still work.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.109",
   "assets": [
    {
-    "name": "acci-0.5.108-win-x64.zip",
-    "size": 103683444,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.108/acci-0.5.108-win-x64.zip"
+    "name": "acci-0.5.109-win-x64.zip",
+    "size": 103686690,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/acci-0.5.109-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.108.exe",
-    "size": 74142375,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.108/Acci-Setup-0.5.108.exe"
+    "name": "Acci-Setup-0.5.109.exe",
+    "size": 74140965,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/Acci-Setup-0.5.109.exe"
    }
   ]
  }
