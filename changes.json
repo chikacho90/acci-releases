@@ -1,6 +1,52 @@
 {
  "entries": [
   {
+   "v": "0.5.109",
+   "date": "2026-12-12",
+   "title": "Making extensions with AI is in English",
+   "items": [
+    "The Create Extension with AI row, its chat messages and upload errors are in English",
+    "The extension check's report and messages are in English",
+    "New extensions get names and titles in the app's language, English by default",
+    "Your extensions' loading and error rows and permission errors are in English",
+    "Pick Korean and they look as before."
+   ],
+   "ko": {
+    "title": "AI와 확장 만들기가 영어로 보여요",
+    "items": [
+     "AI와 확장 만들기 줄과 대화 안내, 올리기 오류가 영어로 나와요",
+     "확장 검사 결과와 안내가 영어로 나와요",
+     "새 확장의 이름·제목은 앱 언어를 따라요 (기본은 영어)",
+     "내 확장의 불러오는 중·오류 줄과 권한 오류가 영어로 나와요",
+     "한국어로 보면 전과 같아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.108",
+   "date": "2026-12-12",
+   "title": "Rankings are in English, The Store, tips and What's New card are in English",
+   "items": [
+    "Ranking board names, rows, scores and messages are in English.",
+    "Korean search words like 순위 and 랭킹 still work.",
+    "The Store page, the Get, Install and Upload buttons, and error messages are in English",
+    "The launcher's tip rows, the What's New card and changelog dates are in English",
+    "[Mac] The Acci window's brain menu and listening hints are in English",
+    "Pick Korean and they look as before."
+   ],
+   "ko": {
+    "title": "랭킹이 영어로 보여요, 스토어·팁·새 기능 카드가 영어로 보여요",
+    "items": [
+     "랭킹 판 이름, 줄, 점수, 안내가 영어로 나와요.",
+     "순위·랭킹 같은 한국어 검색어도 그대로 돼요.",
+     "스토어 페이지와 받기·설치·올리기 버튼, 오류 안내가 영어로 나와요",
+     "런처의 팁 줄과 새 기능 카드, 변경 기록 날짜가 영어로 보여요",
+     "[맥] 아치 창의 두뇌 메뉴와 듣기 안내가 영어로 나와요",
+     "한국어로 보면 전과 같아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.107",
    "date": "2026-12-12",
    "title": "Shortcuts, brightness and window commands are in English",
@@ -21,9 +67,9 @@
   {
    "v": "0.5.106",
    "date": "2026-12-12",
-   "title": "알 분양 화면 바탕, Bird names and nest text are in English, The account screen and sign-in window are in English, Windows AI answers are in English",
+   "title": "Egg adoption window background, Bird names and nest text are in English, The account screen and sign-in window are in English, Windows AI answers are in English",
    "items": [
-    "[윈도우] 알 분양 화면 뒤가 어둡게 덮이던 것을 고쳤어요.",
+    "[Windows] The egg adoption window no longer has a dark cover behind it.",
     "Species, order and family names and egg descriptions are in English",
     "What's said when you pick an egg, name your bird or open Details is in English",
     "Settings › Account sign-in help, the Apple and Google buttons, and your birds and devices list are in English",
