@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>업데이트 내역 · Acci (아치)</title>
+<title>Updates · Acci</title>
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -39,20 +39,20 @@
 </head>
 <body>
 <header><div class="wrap">
-  <a class="home" href="./"><img src="icon.svg" alt=""><b>Acci</b><span class="kr">아치</span></a>
-  <a class="get" href="./#download">내려받기</a>
+  <a class="home" href="./"><img src="icon.svg" alt=""><b>Acci</b></a>
+  <a class="get" href="./#download">Download</a>
 </div></header>
 <main class="wrap">
-  <h1>업데이트 내역</h1>
-  <p class="lead">버전마다 무엇이 달라졌는지 적어 둬요. 앱은 새 버전이 나오면 알아서 알려 줘요.</p>
-  <div id="list"><p class="empty">불러오는 중…</p></div>
-  <footer><a href="./">← 소개 페이지로</a><a href="#" style="margin-left:auto">맨 위로 ↑</a></footer>
+  <h1>Updates</h1>
+  <p class="lead">What changed in each version. The app tells you when a new one is out. The notes are in Korean for now. <a href="ko/changes.html" lang="ko">한국어</a></p>
+  <div id="list"><p class="empty">Loading…</p></div>
+  <footer><a href="./">← Back to Acci</a><a href="#" style="margin-left:auto">Back to top ↑</a></footer>
 </main>
 <script>
 (function () {
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
-  const day = d => { const [y, m, dd] = d.split('-').map(Number); return y + '년 ' + m + '월 ' + dd + '일'; };
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + (m[1] === '맥' ? 'Mac' : 'Windows') + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const day = d => { const [y, m, dd] = d.split('-').map(Number); return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + dd + ', ' + y; };
   const list = document.getElementById('list');
   fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
     let html = '', last = '';
@@ -60,8 +60,8 @@
       if (e.date !== last) { html += '<div class="day">' + day(e.date) + '</div>'; last = e.date; }
       html += '<div class="v" id="v' + esc(e.v) + '"><div class="meta"><b>' + esc(e.v) + '</b></div><h2>' + esc(e.title) + '</h2>' + (e.items.length ? '<ul>' + e.items.map(item).join('') + '</ul>' : '') + '</div>';
     }
-    list.innerHTML = html || '<p class="empty">아직 내역이 없어요.</p>';
-  }).catch(() => { list.innerHTML = '<p class="empty">내역을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</p>'; });
+    list.innerHTML = html || '<p class="empty">Nothing here yet.</p>';
+  }).catch(() => { list.innerHTML = '<p class="empty">Couldn\'t load the updates. Please try again in a moment.</p>'; });
 })();
 </script>
 </body>
