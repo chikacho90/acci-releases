@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acci (아치) · 알파</title>
-<meta name="description" content="Acci(아치)는 단축키 하나로 찾고, 계산하고, AI에게 묻는 런처예요. 이미 로그인된 Claude Code·Codex를 그대로 써요. 맥과 윈도우 알파 테스트 버전.">
+<title>Acci · Alpha</title>
+<meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. It uses the Claude Code and Codex you are already signed in to. Alpha test for Mac and Windows.">
 <meta name="robots" content="noindex">
+<link rel="alternate" hreflang="ko" href="ko/">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
@@ -41,6 +42,9 @@
   header nav a:hover { color: var(--fg); }
   header .get { margin-left: 18px; background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600; font-size: 14px; border-radius: 99px; padding: 7px 14px; }
   @media (max-width: 760px) { header nav { display: none; } header .get { margin-left: auto; } }
+  header .lang { font-size: 13px; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+  header .lang:hover { color: var(--fg); }
+  @media (max-width: 760px) { header .lang { margin-left: auto; } header .get { margin-left: 0; } }
 
   /* hero */
   .hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; padding: 64px 0 56px; }
@@ -252,38 +256,39 @@
 <header id="top">
   <div class="wrap">
     <img src="icon.svg" alt="">
-    <b>Acci</b><span class="kr">아치</span>
+    <b>Acci</b>
     <span class="pill">Alpha</span>
-    <nav><a href="#story">이야기</a><a href="#ai">AI 연동</a><a href="#screens">화면</a><a href="#features">기능</a><a href="#pet">펫</a><a href="#updates">업데이트</a><a href="#alpha">알파 안내</a></nav>
-    <a class="get" href="#download">내려받기</a>
+    <nav><a href="#story">Story</a><a href="#ai">AI</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#pet">Bird</a><a href="#updates">Updates</a><a href="#alpha">Alpha</a></nav>
+    <a class="lang" href="ko/" lang="ko">한국어</a>
+    <a class="get" href="#download">Download</a>
   </div>
 </header>
 
 <main class="wrap">
   <div class="hero">
     <div>
-      <div class="eyebrow"><i></i>알파 테스트 중 · 맥과 윈도우</div>
-      <h1>부르면 손에<br>내려앉는<br>AI 런처</h1>
-      <p class="lead">단축키 하나로 앱·파일·계산·설정을 찾고, 모르는 건 그 자리에서 AI에게 물어요. 이미 로그인된 Claude Code·Codex가 있으면 따로 가입하지 않아도 바로 붙어요.</p>
+      <div class="eyebrow"><i></i>In alpha · Mac and Windows</div>
+      <h1>The AI launcher<br>that lands<br>on your hand</h1>
+      <p class="lead">One hotkey finds apps, files, math and settings, and anything you don't know goes to AI right there. If you're already signed in to Claude Code or Codex, it connects with no new account.</p>
       <div class="cta">
-        <a class="btn" href="#download" id="cta-main">내려받기</a>
-        <a class="btn ghost" href="#features">무엇을 할 수 있나요</a>
+        <a class="btn" href="#download" id="cta-main">Download</a>
+        <a class="btn ghost" href="#features">What it can do</a>
       </div>
-      <div class="small">무료 · 계정 필요 없음 · AI는 내 구독을 그대로 써요</div>
+      <div class="small">Free · no account needed · AI runs on your own subscription</div>
     </div>
-    <div class="stage" aria-label="Acci 런처 예시 화면">
-      <img class="perch" id="perch" src="magpie.webp" width="360" height="289" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
+    <div class="stage" aria-label="Example of the Acci launcher">
+      <img class="perch" id="perch" src="magpie.webp" width="360" height="289" alt="Acci, a voxel magpie, sitting on the launcher" title="Tap me">
       <div class="launcher">
         <div class="lbar">
           <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5" stroke-linecap="round"/></svg>
-          <span class="q" id="q"><span class="ph">무엇이든 치세요…</span></span><span class="caret"></span>
+          <span class="q" id="q"><span class="ph">Type anything…</span></span><span class="caret"></span>
         </div>
-        <div class="lsec" id="lsec">결과</div>
+        <div class="lsec" id="lsec">Results</div>
         <ul class="rows" id="rows"></ul>
-        <div class="answer" id="answer"><div class="who"><i></i>AI 연동 · Claude</div><div id="ans"></div></div>
+        <div class="answer" id="answer"><div class="who"><i></i>AI · Claude</div><div id="ans"></div></div>
         <div class="lfoot">
           <span class="dot">•••</span><span id="hint">Acci</span>
-          <span class="r"><span>열기 <kbd>↩</kbd></span><span>동작 <kbd>⌘K</kbd></span></span>
+          <span class="r"><span>Open <kbd>↩</kbd></span><span>Actions <kbd>⌘K</kbd></span></span>
         </div>
       </div>
     </div>
@@ -293,119 +298,119 @@
     <div class="pillars">
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></div>
-        <h3>찾고, 바로 실행</h3>
-        <p>앱·파일·시스템 설정을 한글 이름과 초성으로도 찾아요. 계산·환율·사전 뜻은 치는 동안 이미 답이 떠 있어요.</p>
+        <h3>Find it, run it</h3>
+        <p>Finds apps, files and system settings by part of a name, in English or Korean. Math, currency and dictionary answers show up while you type.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
-        <h3>AI 연동</h3>
-        <p>내 컴퓨터의 Claude Code·Codex가 저절로 연결돼요. 런처를 떠나지 않고 AI와 대화하고, 지난 세션도 이어 가요.</p>
+        <h3>AI built in</h3>
+        <p>The Claude Code or Codex on your computer connects by itself. Chat with AI without leaving the launcher, and pick up past sessions.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 14c3-1 5-4 7-8 1 3 3 5 6 5l3 1-4 2c-1 3-4 5-8 5l2-3c-3 0-5-1-6-2z"/></svg></div>
-        <h3>곁에 있는 새</h3>
-        <p>곧 까치 아치가 알을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
+        <h3>A bird by your side</h3>
+        <p>Acci the magpie brings you eggs. Pick one and hatch it, and the bird lives at the edge of your screen and flies over when you open the launcher.</p>
       </div>
     </div>
   </section>
 
   <section id="story">
     <div class="sh">
-      <div class="lab">이야기</div>
-      <h2>새 한 마리의 부모가 되는 런처</h2>
-      <p>Acci는 도구이면서 작은 세계예요. 매일 쓰는 런처 옆에 나만의 새가 살아요.</p>
+      <div class="lab">Story</div>
+      <h2>The launcher that makes you a bird's parent</h2>
+      <p>Acci is a tool and a small world. Your own bird lives beside the launcher you use every day.</p>
     </div>
     <div class="story">
       <div class="beat">
-        <div class="art a1"><img class="scene" src="story-1.webp" width="1200" height="400" alt="잘려 나간 나무 그루터기 위에 참새 한 마리가 앉아 있다" loading="lazy"></div>
-        <div class="n">하나</div>
-        <h3>새들이 살 곳을 잃어 가요</h3>
-        <p>숲과 들이 줄면서 우리 곁의 새들이 하나둘 사라지고 있어요.</p>
+        <div class="art a1"><img class="scene" src="story-1.webp" width="1200" height="400" alt="A sparrow sits on a cut tree stump" loading="lazy"></div>
+        <div class="n">One</div>
+        <h3>Birds are losing their homes</h3>
+        <p>As forests and fields shrink, the birds around us are disappearing one by one.</p>
       </div>
       <div class="beat">
-        <div class="art a2"><img class="scene" src="story-2.webp" width="1200" height="400" alt="집 앞에 알 세 개를 놓고 선 까치" loading="lazy"></div>
-        <div class="n">둘</div>
-        <h3>그래서 생긴 '새 분양법'</h3>
-        <p>누구나 새 한 마리의 부모가 되기로 했어요. 안내자 까치 아치가 집집마다 알을 물어다 줘요.</p>
+        <div class="art a2"><img class="scene" src="story-2.webp" width="1200" height="400" alt="A magpie standing by three eggs at a front door" loading="lazy"></div>
+        <div class="n">Two</div>
+        <h3>So came the Bird Adoption Act</h3>
+        <p>Everyone agreed to become one bird's parent. Acci the magpie, the guide, carries an egg to every home.</p>
       </div>
       <div class="beat">
-        <div class="art a3"><img class="scene" src="story-3.webp" width="1200" height="400" alt="사람 손과 아기 새가 서로를 보며 갸웃한다. 둘 위에 물음표" loading="lazy"></div>
-        <div class="n">셋</div>
-        <h3>처음엔 서로 잘 몰라요</h3>
-        <p>새도 나를, 나도 새를 몰라요. 함께 지낼수록 새가 내 습관을 알아 가고, 할 줄 아는 것도 하나씩 늘어요.</p>
+        <div class="art a3"><img class="scene" src="story-3.webp" width="1200" height="400" alt="A hand and a baby bird tilt their heads at each other, a question mark above them" loading="lazy"></div>
+        <div class="n">Three</div>
+        <h3>At first you don't know each other</h3>
+        <p>The bird doesn't know you, and you don't know the bird. The longer you spend together, the more it learns your habits and the more it can do.</p>
       </div>
     </div>
-    <p class="quote">얼렁뚱땅 새 부모가 된 사람들이 하나씩 새를 지켜 내는 이야기.<span>널리 사람을 이롭게, 널리 지구를 이롭게. 새마다 실제 멸종 위기 등급이 붙어 있어서, 키우다 보면 진짜 새를 조금씩 알게 돼요.</span></p>
+    <p class="quote">A story of accidental bird parents saving birds one at a time.<span>Good for people, good for the planet. Every bird carries its real conservation status, so raising one teaches you a little about real birds.</span></p>
   </section>
 
   <section id="ai">
     <div class="sh">
-      <div class="lab">AI 연동</div>
-      <h2>설치하면 내 AI가 이미 붙어 있어요</h2>
-      <p>Acci는 AI 요금을 따로 받지 않아요. 이 컴퓨터에 로그인된 AI 도구를 찾아 그대로 쓰고, 질문은 Acci 서버를 거치지 않고 그 회사로 바로 가요.</p>
+      <div class="lab">AI</div>
+      <h2>Install it and your AI is already there</h2>
+      <p>Acci charges nothing for AI. It finds the AI tools you're signed in to on this computer and uses them as they are. Your questions go straight to that company, not through Acci's servers.</p>
     </div>
     <div class="ai">
       <div class="card">
-        <h3>처음 켤 때 저절로 연결</h3>
-        <p>Claude Code나 Codex에 로그인돼 있으면 아무것도 안 해도 돼요. 아직이면 '연결' 한 번만 누르면 돼요. 로그인 창이 뜨고, 끝나면 바로 붙어요.</p>
+        <h3>Connects on first launch</h3>
+        <p>If you're signed in to Claude Code or Codex, there's nothing to do. If not, press Connect once. A sign-in window opens, and it connects when you're done.</p>
         <div class="brains">
           <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
           <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
           <span class="brain"><i style="background:#4b8bf4"></i>Gemini</span>
-          <span class="brain"><i style="background:#8d8c94"></i>Ollama (내 컴퓨터 안)</span>
+          <span class="brain"><i style="background:#8d8c94"></i>Ollama (on your computer)</span>
         </div>
       </div>
       <div class="card">
-        <h3>런처 안에서 대화, 세션 이어 가기</h3>
-        <p>아무 질문이나 치고 Enter하면 연결된 AI가 런처 안에서 답해요. 코딩 채팅은 <code>Claude: 새 채팅</code>, 지난 대화는 <code>Claude: 세션</code>에서 골라 그 자리에서 이어 가요. 모델은 <kbd>⌘K</kbd>로 바꿔요.</p>
+        <h3>Chat in the launcher, continue sessions</h3>
+        <p>Type any question and press Enter, and your connected AI answers right in the launcher. Start a coding chat with <code>New Chat</code>, or pick a past one in <code>Sessions</code> and carry on. Switch models with <kbd>⌘K</kbd>.</p>
       </div>
     </div>
   </section>
 
   <section id="features">
     <div class="sh">
-      <div class="lab">기능</div>
-      <h2>자주 하는 일은 한 줄로</h2>
-      <p>영어로 쳐도, 한글로 쳐도 돼요. 기본 입력은 영어라 그대로 치면 돼요.</p>
+      <div class="lab">Features</div>
+      <h2>Everyday things in one line</h2>
+      <p>Commands are in English, and typing in Korean finds them too.</p>
     </div>
     <div class="grid">
-      <div><h4>빠른 실행</h4><p>앱·파일·시스템 설정을 이름 일부나 초성으로. <kbd>↓</kbd>는 추천, <kbd>↑</kbd>는 이전 검색어.</p></div>
-      <div><h4>계산·환율</h4><p><code>12*34</code>, <code>100달러</code>, <code>5만원 엔</code>. Enter로 복사.</p></div>
-      <div><h4>사전</h4><p>낱말 하나를 치면 결과 아래에 뜻이 떠요.</p></div>
-      <div><h4>클립보드 기록 <span class="os">맥</span></h4><p>복사한 글·그림·링크를 다시 꺼내 붙여 넣어요.</p></div>
-      <div><h4>이모지 <span class="os">맥</span></h4><p><code>emoji 하트</code>처럼 한글로 찾아요.</p></div>
-      <div><h4>창 정리</h4><p><kbd>⌃⌥</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>)+방향키로 반·4분의 1·최대화.</p></div>
-      <div><h4>화면 밝기</h4><p><code>brightness 40</code>이면 바깥 모니터까지 한 번에.</p></div>
-      <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 확장을 만들어 바로 설치해요.</p></div>
+      <div><h4>Quick launch</h4><p>Apps, files and system settings by part of a name. <kbd>↓</kbd> for suggestions, <kbd>↑</kbd> for past searches.</p></div>
+      <div><h4>Math and currency</h4><p><code>12*34</code>, <code>100 usd</code>, <code>50000 krw in yen</code>. Enter copies it.</p></div>
+      <div><h4>Dictionary</h4><p>Type a single word and its meaning shows below the results.</p></div>
+      <div><h4>Clipboard history <span class="os">Mac</span></h4><p>Bring back text, pictures and links you copied and paste them again.</p></div>
+      <div><h4>Emoji <span class="os">Mac</span></h4><p>Find one by name, like <code>emoji heart</code>.</p></div>
+      <div><h4>Window layout</h4><p><kbd>⌃⌥</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>Alt</kbd>) + arrow keys for halves, quarters and maximize.</p></div>
+      <div><h4>Screen brightness</h4><p><code>brightness 40</code> sets external monitors too, all at once.</p></div>
+      <div style="grid-column:span 2" class="wide"><h4>Create extensions</h4><p>Type <code>create extension</code> and describe what you want, and AI builds the extension and installs it.</p></div>
     </div>
   </section>
 
   <section id="screens">
     <div class="sh">
-      <div class="lab">화면으로 보기</div>
-      <h2>이렇게 생겼어요</h2>
-      <p>런처 한 칸에서 찾고, 묻고, 새를 만나요. 알 받기 화면은 지금 만드는 중인 모습이에요.</p>
+      <div class="lab">Screens</div>
+      <h2>Here's how it looks</h2>
+      <p>Find, ask and meet your bird in one launcher. The egg screens are still in the works.</p>
     </div>
     <div class="shots">
       <figure class="shot">
-        <div class="scr"><img src="egg-arrive.webp" alt="까치 아치가 알 세 개를 바탕화면 구석에 굴려 놓고 말을 거는 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
-        <figcaption><b>첫 만남: 아치가 알을 물어 와요</b>처음 켜면 아치가 알 셋을 화면 구석에 굴려 놓고 하나만 고르라고 해요.</figcaption>
+        <div class="scr"><img src="egg-arrive.webp" alt="Acci the magpie rolls three eggs into a corner of the desktop and speaks" loading="lazy"><span class="tagwip">In the works</span></div>
+        <figcaption><b>First meeting: Acci brings eggs</b>On first launch, Acci rolls three eggs into a corner of the screen and asks you to pick one.</figcaption>
       </figure>
       <figure class="shot">
-        <div class="scr"><img src="egg-pick.webp" alt="알 위에 마우스를 올리자 '큰 알, 무늬 없는 갈색·크림 알'이라고 뜬 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
-        <figcaption><b>알 고르기</b>알만 보고 아는 건 크기·색·무늬뿐. 고르지 않은 알은 아치가 다른 집으로 물고 가요.</figcaption>
+        <div class="scr"><img src="egg-pick.webp" alt="Hovering over an egg shows: large egg, plain brown and cream" loading="lazy"><span class="tagwip">In the works</span></div>
+        <figcaption><b>Picking an egg</b>All you can tell from an egg is its size, color and pattern. Acci carries the others off to other homes.</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="chat">
-          <div class="me">회의록 요점만 세 줄로 정리해 줘</div>
-          <div class="ai"><div class="who2">AI 연동 · Claude</div><div>1. 출시는 다음 달 둘째 주. 2. 디자인 확정은 금요일까지. 3. 테스터 20명 더 모으기.</div></div>
-          <div class="bar"><span>Claude · 이어 묻기</span><span>⌘K 모델 바꾸기</span></div>
+          <div class="me">Sum up the meeting notes in three lines</div>
+          <div class="ai"><div class="who2">AI · Claude</div><div>1. Launch in the second week of next month. 2. Design locked by Friday. 3. Find 20 more testers.</div></div>
+          <div class="bar"><span>Claude · ask a follow-up</span><span>⌘K switch model</span></div>
         </div></div>
-        <figcaption><b>AI 연동: 런처 안에서 대화</b>내 Claude Code·Codex 로그인을 그대로 써요. 지난 세션도 골라 이어 가요. (예시 화면)</figcaption>
+        <figcaption><b>AI: chat in the launcher</b>Uses your own Claude Code or Codex sign-in. Pick up past sessions too. (Example screen)</figcaption>
       </figure>
       <figure class="shot">
-        <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="magpie.webp" alt="바탕화면 아래를 걷는 새" loading="lazy"></div></div>
-        <figcaption><b>바탕화면의 새</b>일하는 동안 화면 아래를 거닐고, 런처를 부르면 날아와 앉아요. (예시 화면)</figcaption>
+        <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="magpie.webp" alt="A bird walking along the bottom of the desktop" loading="lazy"></div></div>
+        <figcaption><b>A bird on your desktop</b>It strolls along the bottom of the screen while you work and flies over when you call the launcher. (Example screen)</figcaption>
       </figure>
     </div>
   </section>
@@ -413,134 +418,134 @@
   <section id="pet">
     <div class="pet">
       <div class="sh" style="margin-bottom:0">
-        <div class="lab">펫</div>
-        <h2>어떤 새가 깨어날까요</h2>
-        <p>안내자 아치가 물어 온 알에서 누가 나올지는 아무도 몰라요. 까치일 수도, 송골매나 참새일 수도 있어요. 깨어난 새는 런처를 부르면 손에 내려앉듯 날아와 필요한 걸 물어 와요.</p>
+        <div class="lab">Bird</div>
+        <h2>Which bird will hatch?</h2>
+        <p>Nobody knows what will come out of the egg Acci brings. It could be a magpie, a peregrine falcon or a sparrow. Once hatched, it flies to your hand when you call the launcher and fetches what you need.</p>
       </div>
       <ul class="petl">
-        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<em>준비 중</em><br><span>아치가 굴려 놓은 알 셋 중 하나를 골라요. 어떤 새가 나올지는 깨어나 봐야 알아요.</span></div></li>
-        <li>🪶<div>진짜 새처럼 움직여요.<br><span>깃을 고르고, 고개를 갸웃하고, 꼬리를 까딱여요.</span></div></li>
+        <li>🥚<div>Get an egg, hatch it, and grow up together<em>Coming soon</em><br><span>Pick one of the three eggs Acci rolls over. You only find out which bird it is when it hatches.</span></div></li>
+        <li>🪶<div>It moves like a real bird.<br><span>It preens, tilts its head and flicks its tail.</span></div></li>
       </ul>
       <div class="petbox">
-        <span class="egg">새 펫 미리보기</span>
-        <img src="birds.webp" width="1000" height="225" loading="lazy" alt="복셀 새 네 마리: 까치, 송골매, 참새, 펭귄이 고개를 갸웃하며 서 있다">
-        <div class="names"><span>까치</span><span>송골매</span><span>참새</span><span>펭귄</span></div>
+        <span class="egg">Bird preview</span>
+        <img src="birds.webp" width="1000" height="225" loading="lazy" alt="Four voxel birds, a magpie, a peregrine falcon, a sparrow and a penguin, tilting their heads">
+        <div class="names"><span>Magpie</span><span>Peregrine falcon</span><span>Sparrow</span><span>Penguin</span></div>
       </div>
     </div>
   </section>
 
   <section id="download">
     <div class="sh">
-      <div class="lab">내려받기</div>
-      <h2>당신의 새가 기다리고 있어요</h2>
-      <p>받아서 열면 바로 단축키 하나로 불러요. 새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요.</p>
+      <div class="lab">Download</div>
+      <h2>Your bird is waiting</h2>
+      <p>Download it, open it, and call it with one hotkey. The app tells you about new versions, and one Enter installs them.</p>
     </div>
     <div class="dl">
       <div class="card">
         <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>macOS</h3>
-        <div class="ver" id="mac-ver">macOS 26 이상 · Apple 실리콘·인텔</div>
-        <a class="btn" id="mac-btn" href="#">맥용 내려받기</a>
+        <div class="ver" id="mac-ver">macOS 26 or later · Apple silicon and Intel</div>
+        <a class="btn" id="mac-btn" href="#">Download for Mac</a>
         <ol>
-          <li>받은 <b>Acci.dmg</b>를 열어요.</li>
-          <li>창에서 <b>Acci</b>를 <b>응용 프로그램</b> 폴더로 끌어다 놓고, 응용 프로그램 폴더(또는 Spotlight)에서 열어요.</li>
-          <li>처음 뜨는 <b>시작 안내</b>에서 단축키와 손쉬운 사용 권한을 정해요.</li>
+          <li>Open the downloaded <b>Acci.dmg</b>.</li>
+          <li>Drag <b>Acci</b> into the <b>Applications</b> folder, then open it from Applications (or Spotlight).</li>
+          <li>In the <b>welcome guide</b> that opens first, set your hotkey and Accessibility permission.</li>
         </ol>
-        <p class="note">Apple 공증을 받은 앱이라 경고 없이 열려요.</p>
+        <p class="note">The app is notarized by Apple, so it opens without warnings.</p>
       </div>
       <div class="card">
         <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Windows</h3>
-        <div class="ver" id="win-ver">Windows 10 (2004)·11 · 64비트</div>
-        <a class="btn" id="win-btn" href="#">윈도우용 내려받기</a>
+        <div class="ver" id="win-ver">Windows 10 (2004) or 11 · 64-bit</div>
+        <a class="btn" id="win-btn" href="#">Download for Windows</a>
         <ol>
-          <li>받은 <b>Acci-Setup.exe</b>를 열어요. (관리자 권한 필요 없어요)</li>
-          <li>설치 마법사에서 <b>설치</b>를 누르면 끝. 시작 메뉴에 Acci가 생기고 바로 켜져요.</li>
-          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 업데이트는 스스로 받아요.</li>
+          <li>Open the downloaded <b>Acci-Setup.exe</b>. (No admin rights needed.)</li>
+          <li>Press <b>Install</b> in the setup wizard and you're done. Acci appears in the Start menu and starts right away.</li>
+          <li>Open it with <kbd>Alt</kbd>+<kbd>Space</kbd>. It lives in the notification area (tray) and updates itself.</li>
         </ol>
-        <p class="note">아직 코드 서명이 없어 처음 열 때 'Windows의 PC 보호' 창이 뜰 수 있어요. <b>추가 정보 › 실행</b>을 누르면 돼요. 지우기는 설정 › 앱에서 Acci.</p>
-        <details class="alt"><summary>PowerShell 명령으로 깔기</summary>
+        <p class="note">It isn't code-signed yet, so "Windows protected your PC" may show the first time. Press <b>More info › Run anyway</b>. To uninstall, go to Settings › Apps › Acci.</p>
+        <details class="alt"><summary>Install with a PowerShell command</summary>
           <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
-          <button class="btn ghost" style="margin-top:10px" id="copy">설치 명령 복사</button>
-          <p class="note">PowerShell에 붙여 넣고 Enter. 경고 창 없이 같은 자리에 깔려요.</p>
+          <button class="btn ghost" style="margin-top:10px" id="copy">Copy install command</button>
+          <p class="note">Paste it into PowerShell and press Enter. It installs in the same place with no warning window.</p>
         </details>
       </div>
     </div>
     <div class="steps">
-      <div><h4>단축키로 열기</h4><p>맥은 시작 안내에서 고른 키(⌥Space 등), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정 › 일반에서 바꿔요.</p></div>
-      <div><h4>치고, Enter</h4><p>앱 이름, <code>12*34</code>, <code>100달러</code>… 빈 칸에서 <kbd>↓</kbd>를 누르면 해 볼 만한 것들이 나와요.</p></div>
-      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치면 연결된 AI가 답해요. 설명서는 왼쪽 아래 둥근 버튼에 있어요.</p></div>
+      <div><h4>Open with a hotkey</h4><p>On Mac, the key you picked in the welcome guide (like ⌥Space). On Windows, <kbd>Alt</kbd>+<kbd>Space</kbd>. Change it in Settings › General.</p></div>
+      <div><h4>Type, then Enter</h4><p>An app name, <code>12*34</code>, <code>100 usd</code>… Press <kbd>↓</kbd> in the empty box for things to try.</p></div>
+      <div><h4>Ask AI the rest</h4><p>Type any question and your connected AI answers. The manual is behind the round button at the bottom left.</p></div>
     </div>
   </section>
 
   <section id="updates" hidden>
     <div class="sh">
-      <div class="lab">업데이트 내역</div>
-      <h2>자주 새로워져요</h2>
-      <p>새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요. 최근에 달라진 것들이에요.</p>
+      <div class="lab">Updates</div>
+      <h2>It gets new things often</h2>
+      <p>The app tells you about new versions, and one Enter installs them. Here's what changed lately.</p>
     </div>
     <div class="ups" id="ups"></div>
-    <a class="more" href="changes.html">전체 업데이트 내역 보기 →</a>
+    <a class="more" href="changes.html">See all updates →</a>
   </section>
 
   <section id="alpha">
     <div class="sh">
-      <div class="lab">알파 테스터께</div>
-      <h2>먼저 써 주셔서 고마워요</h2>
-      <p>아직 자주 바뀌고 가끔 멈춰요. 쓰다가 걸리는 게 있으면 그 자리에서 알려 주세요. 하나하나 읽고 고쳐요.</p>
+      <div class="lab">For alpha testers</div>
+      <h2>Thanks for trying it early</h2>
+      <p>It still changes often and sometimes stops. If something gets in your way, tell us right there. We read and fix every one.</p>
     </div>
     <div class="alpha">
       <div class="card fb">
-        <h3>피드백은 런처에서 바로</h3>
+        <h3>Send feedback from the launcher</h3>
         <ul>
-          <li>런처에 <code>feedback</code> 또는 <code>피드백</code>을 치고 이어서 적은 뒤 Enter.</li>
-          <li>스크린샷은 <kbd>⌘V</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>V</kbd>)로 붙여요. 4장까지.</li>
-          <li>긴 글은 왼쪽 아래 둥근 버튼 › 피드백 보내기 창에서.</li>
-          <li>앱이 갑자기 꺼졌다면 다음에 켤 때 멈춘 기록을 보낼지 물어요.</li>
+          <li>Type <code>feedback</code> in the launcher, write your note after it and press Enter.</li>
+          <li>Paste screenshots with <kbd>⌘V</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>V</kbd>), up to 4.</li>
+          <li>For longer notes, use the round button at the bottom left › Send Feedback.</li>
+          <li>If the app quit suddenly, it asks next time whether to send the crash log.</li>
         </ul>
       </div>
       <div class="card">
-        <h3>특히 봐 주세요</h3>
+        <h3>Please look closely at</h3>
         <ul>
-          <li><b>AI 연결</b>: 처음 켰을 때 내 AI가 저절로 잡혔나요?</li>
-          <li><b>검색</b>: 찾는 게 첫 줄에 나오나요? 엉뚱한 게 위에 뜨면 알려 주세요.</li>
-          <li><b>단축키</b>: 다른 앱 단축키와 부딪히지 않나요?</li>
-          <li><b>펫</b>: 화면 아래 펫이 귀여운가요, 거슬리나요?</li>
+          <li><b>AI connection</b>: did your AI connect by itself on first launch?</li>
+          <li><b>Search</b>: is what you want on the first line? Tell us when something odd comes first.</li>
+          <li><b>Hotkeys</b>: do they clash with other apps' hotkeys?</li>
+          <li><b>Bird</b>: is the bird at the bottom of the screen cute, or in the way?</li>
         </ul>
       </div>
       <div class="card">
-        <h3>아직 준비 중</h3>
+        <h3>Still coming</h3>
         <ul>
-          <li>Acci 계정·클라우드 싱크(여러 기기에 같은 설정)</li>
-          <li>확장 스토어 공개</li>
-          <li>알 받기·부화·펫 키우기</li>
-          <li>번역·받아쓰기, 스니펫·퀵링크</li>
-          <li>윈도우: 클립보드 기록·이모지, 펫이 날아오기</li>
+          <li>Acci account and cloud sync (same settings on every device)</li>
+          <li>Public extension store</li>
+          <li>Getting an egg, hatching and raising your bird</li>
+          <li>Translation, dictation, snippets and quicklinks</li>
+          <li>Windows: clipboard history, emoji, and the bird flying over</li>
         </ul>
       </div>
       <div class="card">
-        <h3>지우기</h3>
+        <h3>Uninstall</h3>
         <ul>
-          <li><b>맥</b>: 메뉴 막대에서 종료 후 Acci를 휴지통으로. 설정은 <code>~/.config/acci</code>.</li>
-          <li><b>윈도우</b>: 트레이에서 종료 후 <code>%LOCALAPPDATA%\Programs\Acci</code>와 <code>%APPDATA%\acci</code>를 지워요.</li>
+          <li><b>Mac</b>: quit from the menu bar, then move Acci to the Trash. Settings are in <code>~/.config/acci</code>.</li>
+          <li><b>Windows</b>: quit from the tray, then delete <code>%LOCALAPPDATA%\Programs\Acci</code> and <code>%APPDATA%\acci</code>.</li>
         </ul>
       </div>
     </div>
   </section>
 
   <section id="faq">
-    <div class="sh"><div class="lab">자주 묻는 것</div><h2>궁금한 것</h2></div>
-    <details><summary>돈이 드나요?</summary><p>아니요. Acci는 무료예요. AI는 이미 쓰고 있는 Claude·ChatGPT 구독(또는 내 컴퓨터의 Ollama)을 그대로 쓰니 따로 내는 돈이 없어요.</p></details>
-    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, 밝기, 펫은 AI 없이 돼요. AI 연동만 AI 로그인이 필요해요.</p></details>
-    <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백과, 보낼지 물어본 뒤 보낸 멈춤 기록뿐이에요.</p></details>
-    <details><summary>Raycast·Spotlight와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 시작 안내에서 ⌘Space를 Acci로 바꿀 수도 있어요.</p></details>
-    <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 내려받아 바꿔 끼우고 다시 켜져요.</p></details>
+    <div class="sh"><div class="lab">FAQ</div><h2>Questions</h2></div>
+    <details><summary>Does it cost anything?</summary><p>No. Acci is free. AI runs on the Claude or ChatGPT subscription you already have (or Ollama on your computer), so there's nothing extra to pay.</p></details>
+    <details><summary>Can I use it without an AI subscription?</summary><p>Yes. Finding apps and files, math and currency, the clipboard, window layout, brightness and the bird all work without AI. Only the AI features need an AI sign-in.</p></details>
+    <details><summary>Where do my questions and files go?</summary><p>AI questions go straight to that AI company (Anthropic, OpenAI, Google) under your own sign-in. File search stays on this computer. Acci only receives feedback you send and crash logs you agree to send.</p></details>
+    <details><summary>How is it different from Raycast or Spotlight?</summary><p>AI is built in from the start, and it's your own subscription, so there's no extra fee. It works the same on Mac and Windows, and a bird keeps you company. On Mac, the welcome guide can also hand ⌘Space to Acci.</p></details>
+    <details><summary>How do I get updates?</summary><p>The app checks for a new version every 30 minutes and when you open the launcher. When "v… Update ↩" shows at the right of the empty search box, press Enter. It downloads, swaps itself in and restarts.</p></details>
   </section>
 
-  <div class="warn"><b>알파 테스트 중이에요. 이 페이지와 설치 파일은 다른 곳에 공유하지 말아 주세요.</b> 함께할 사람이 있으면 피드백으로 알려 주세요.</div>
+  <div class="warn"><b>This is an alpha test. Please don't share this page or the installers elsewhere.</b> If you know someone who'd like to join, tell us through feedback.</div>
 
   <footer>
-    <span><img src="icon.svg" alt="">Acci 알파</span>
-    <span>아직 자주 바뀌고 가끔 멈춰요. 알려 주시면 빨리 고칠게요.</span>
-    <a href="#top" style="margin-left:auto">맨 위로 ↑</a>
+    <span><img src="icon.svg" alt="">Acci Alpha</span>
+    <span>It still changes often and sometimes stops. Tell us and we'll fix it fast.</span>
+    <a href="#top" style="margin-left:auto">Back to top ↑</a>
   </footer>
 </main>
 
@@ -548,12 +553,12 @@
 // Downloads: newest mac (v…) and windows (win-v…) release of the public repo acci-releases.
 (async () => {
   document.getElementById('copy').onclick = async (e) => {
-    try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = '복사했어요'; }
-    catch { e.target.textContent = '위 명령을 직접 복사해 주세요'; }
+    try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = 'Copied'; }
+    catch { e.target.textContent = 'Please copy the command above'; }
   };
   const ua = navigator.userAgent;
-  if (/Windows/.test(ua)) document.getElementById('cta-main').textContent = '윈도우용 내려받기';
-  else if (/Mac/.test(ua)) document.getElementById('cta-main').textContent = '맥용 내려받기';
+  if (/Windows/.test(ua)) document.getElementById('cta-main').textContent = 'Download for Windows';
+  else if (/Mac/.test(ua)) document.getElementById('cta-main').textContent = 'Download for Mac';
   try {
     const r = await fetch('https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=100');
     if (!r.ok) return;
@@ -565,13 +570,13 @@
     if (mac) {
       const a = mac.assets.find(x => x.name.endsWith('.dmg')) || mac.assets[0];   // the disk image (0.5.7~), else the zip
       document.getElementById('mac-btn').href = a.browser_download_url;
-      document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
+      document.getElementById('mac-ver').textContent = `Version ${mac.tag_name.slice(1)} Alpha · macOS 26 or later · ${Math.round(a.size / 1e6)} MB`;
     }
     if (win) {
       // the setup wizard (0.5.31~), else the zip
       const a = win.assets.find(x => /^Acci-Setup-.*\.exe$/.test(x.name)) || win.assets.find(x => x.name.endsWith('.zip')) || win.assets[0];
       document.getElementById('win-btn').href = a.browser_download_url;
-      document.getElementById('win-ver').textContent = `버전 ${win.tag_name.slice(5)} Alpha · Windows 10 (2004)·11 · 64비트 · ${Math.round(a.size / 1e6)} MB`;
+      document.getElementById('win-ver').textContent = `Version ${win.tag_name.slice(5)} Alpha · Windows 10 (2004) or 11 · 64-bit · ${Math.round(a.size / 1e6)} MB`;
     }
   } catch {}
 })();
@@ -583,18 +588,18 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 (() => {
   const ic = (bg, t) => `<span class="ico" style="background:${bg}">${t}</span>`;
   const S = [
-    { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', '앱'], [ic('#6b6a72', '⚙'), 'Safari 설정', '시스템 설정', '명령'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', '문서', '파일']] },
-    { q: '12*34+5', sec: '계산기', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter로 복사']] },
-    { q: '100달러', sec: '환율', rows: [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '예시 값']] },
-    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), '화면 밝기 40%', '화면 밝기', '명령'], [ic('#e0a020', '☀'), '화면 밝기 (Brightness)', '화면 밝기', '명령']] },
-    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, rows: [[ic('#d97757', '✦'), 'git rebase랑 merge 차이가 뭐야?', 'AI 연동', 'Claude']],
-      ans: '<code>merge</code>는 두 갈래를 합친 기록을 새로 남기고, <code>rebase</code>는 내 커밋을 상대 끝으로 옮겨 한 줄로 만들어요. 함께 쓰는 브랜치는 merge, 혼자 쓰는 브랜치 정리는 rebase가 무난해요.' },
+    { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', 'App'], [ic('#6b6a72', '⚙'), 'Safari Settings', 'System Settings', 'Command'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', 'Documents', 'File']] },
+    { q: '12*34+5', sec: 'Calculator', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter to copy']] },
+    { q: '100 usd', sec: 'Currency', rows: [[ic('#3fa56b', '€'), '<span class="big">about €92</span>', 'USD → EUR', 'Example value']] },
+    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), 'Screen Brightness 40%', 'Screen Brightness', 'Command'], [ic('#e0a020', '☀'), 'Screen Brightness', 'Screen Brightness', 'Command']] },
+    { q: 'what is the difference between git rebase and merge?', ai: true, rows: [[ic('#d97757', '✦'), 'what is the difference between git rebase and merge?', 'AI', 'Claude']],
+      ans: '<code>merge</code> records a new commit that joins the two branches, while <code>rebase</code> moves your commits onto the tip of the other branch so history stays in one line. Merge shared branches, and rebase to tidy a branch only you use.' },
   ];
   const q = document.getElementById('q'), rows = document.getElementById('rows'), sec = document.getElementById('lsec');
   const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint');
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const show = s => {
-    sec.textContent = s.sec || '결과';
+    sec.textContent = s.sec || 'Results';
     rows.innerHTML = s.rows.map((r, i) => `<li class="${i ? '' : 'sel'}">${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('');
     [...rows.children].forEach((li, i) => setTimeout(() => li.classList.add('in'), 40 + i * 60));
   };
@@ -603,10 +608,10 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     for (let n = 0; ; n = (n + 1) % S.length) {
       const s = S[n];
       box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci';
-      q.innerHTML = '<span class="ph">무엇이든 치세요…</span>'; await wait(700);
+      q.innerHTML = '<span class="ph">Type anything…</span>'; await wait(700);
       let t = '';
       for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
-      await wait(160); show(s); hint.textContent = s.ai ? '↩ AI에게 보내기' : (s.sec ? '↩ 복사' : '↩ 열기');
+      await wait(160); show(s); hint.textContent = s.ai ? '↩ Ask AI' : (s.sec ? '↩ Copy' : '↩ Open');
       if (s.ai) {
         await wait(900); box.classList.add('on');
         const words = s.ans.split(/(?=\s)/);
@@ -625,8 +630,8 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋
 (function () {
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
-  const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + (m[1] === '맥' ? 'Mac' : 'Windows') + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const day = d => { const [, m, dd] = d.split('-').map(Number); return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + dd; };
   fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
     document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
