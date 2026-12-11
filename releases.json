@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.109",
   "assets": [
    {
-    "name": "Acci-0.5.109.zip",
-    "size": 11686501,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.zip"
-   },
-   {
     "name": "Acci-0.5.109.dmg",
     "size": 12532885,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.dmg"
+   },
+   {
+    "name": "Acci-0.5.109.zip",
+    "size": 11686501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.109",
-  "name": "Windows 0.5.109",
+  "tag_name": "win-v0.5.110",
+  "name": "Windows 0.5.110",
   "draft": false,
   "prerelease": false,
-  "body": "The 0.5.106 entry in What's New is fully in English now and 1 more\n\n- One Windows fix note was still in Korean.\n- The \"Create Extension with AI\" row, its chat messages (check passed, fixing, not passing yet, sent to the Store, couldn't publish) and upload errors are in English (Mac and Windows).\n- The extension check's report and messages are in English too; the AI gets the same words when it fixes a draft.\n- The AI writes a new extension's names, titles and rows in the app's language: English by default, Korean when Acci is in Korean, or whatever language you write in.\n- Your own extensions' loading row, error row, error notification and permission errors are in English, and on Windows their Open and Run buttons too.\n- Pick Korean and everything looks as before; Korean search words like 확장 만들기 still work.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.109",
+  "body": "The last Korean bits of the launcher are in English now and 1 more\n\n- The calculator, web search and Ask AI rows, and the rows to connect an AI, are in English (Mac).\n- Session and project dates read like \"3 days ago\", and your home folder shows as \"Home Folder\" (Mac).\n- The AI chat's ⌘K menu (Model, Effort, Permissions), its \"Checking\" and no-output notes, and the Files and Apps filters' empty notes are in English (Mac).\n- The Feedback window's image buttons are in English (Mac).\n- The AI's activity line says \"Reading page: …\" while it reads a web page, and a Nest Island window that can't open says so in English (Mac and Windows).\n- Pick Korean and everything looks as before.\n- Acci's lines, key hints, the waiting-egg count and each egg's description on the adoption screen are in English unless the app language is Korean.\n- Egg descriptions on the adoption screen now come from the egg's own colours and markings, the same words the app uses elsewhere (\"Medium egg\", \"Cream with brown blotches\").\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.110",
   "assets": [
    {
-    "name": "acci-0.5.109-win-x64.zip",
-    "size": 103686690,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/acci-0.5.109-win-x64.zip"
+    "name": "acci-0.5.110-win-x64.zip",
+    "size": 103690448,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/acci-0.5.110-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.109.exe",
-    "size": 74140965,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/Acci-Setup-0.5.109.exe"
+    "name": "Acci-Setup-0.5.110.exe",
+    "size": 74149462,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/Acci-Setup-0.5.110.exe"
    }
   ]
  }
