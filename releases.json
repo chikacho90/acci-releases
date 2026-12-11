@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.99",
-  "name": "Acci 0.5.99",
+  "tag_name": "v0.5.100",
+  "name": "Acci 0.5.100",
   "draft": false,
   "prerelease": false,
-  "body": "명령어가 영어로 바뀌었어: 영어가 기본 말이야.\n\n- 런처 명령, acci 명령, 시스템 명령, 창 관리 명령의 이름과 설명이 영어로 나와(맥·윈도우).\n- 한국어로 쳐도 그대로 찾아져: \"설정\", \"종료\", \"먹이\"처럼 치면 같은 명령이 나와.\n- 한국어 화면은 지우지 않고 쌍으로 두었어. ACCI_LANG=ko로 켜면 예전처럼 한국어로 보여.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.99",
+  "body": "새가 단계마다 훨씬 오래 머물러: 사랑앵무면 알부터 성체까지 6주쯤, 과·속·종은 놓쳐도 다음 단계에서 알 수 있어.\n\n- 단계마다 그 단계가 시작된 뒤 함께한 시간과 날을 따로 세: 전엔 알 때부터 쌓인 시간으로 재서 껍질을 벗으면 새끼가 30분 만에 땅딸이가 됐어\n- 단계 길이를 늘림(사랑앵무 부화 24시간·새끼 43시간·땅딸이 53시간·어린 새 120시간, 날로는 그 시간/6일 이상), 알도 품는 기간 하루에 2시간. 종마다 실제 기간 비율은 그대로(참새 3주쯤, 황제펭귄 5달쯤)\n- 이미 자라고 있던 새는 지금 단계 그대로, 그 단계 시간을 업데이트한 때부터 새로 세\n- 과·속·종은 도감에 적힌 단계부터 자세히 보기로 그 부위를 봐야 알아. 그때 안 보면 다음 단계에서도 볼 수 있고, 종을 알면 속·과도 같이 알아서 한 번에 둘셋을 알기도 해(날·시간 표와 30분 간격은 없앰)\n- woo peek: 단계 카드마다 그 단계 시간, 그때부터 보이는 정보와 조건(어느 부위), 내 새면 단계가 된 날·지금 진행·무엇을 어느 단계에 알았는지\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.100",
   "assets": [
    {
-    "name": "Acci-0.5.99.dmg",
-    "size": 12160559,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.99/Acci-0.5.99.dmg"
+    "name": "Acci-0.5.100.zip",
+    "size": 11314814,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.100/Acci-0.5.100.zip"
    },
    {
-    "name": "Acci-0.5.99.zip",
-    "size": 11309757,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.99/Acci-0.5.99.zip"
+    "name": "Acci-0.5.100.dmg",
+    "size": 12163903,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.100/Acci-0.5.100.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.99",
-  "name": "Windows 0.5.99",
+  "tag_name": "win-v0.5.100",
+  "name": "Windows 0.5.100",
   "draft": false,
   "prerelease": false,
-  "body": "명령어가 영어로 바뀌었어: 영어가 기본 말이야.\n\n- 런처 명령, acci 명령, 시스템 명령, 창 관리 명령의 이름과 설명이 영어로 나와(맥·윈도우).\n- 한국어로 쳐도 그대로 찾아져: \"설정\", \"종료\", \"먹이\"처럼 치면 같은 명령이 나와.\n- 한국어 화면은 지우지 않고 쌍으로 두었어. ACCI_LANG=ko로 켜면 예전처럼 한국어로 보여.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.99",
+  "body": "새가 단계마다 훨씬 오래 머물러: 사랑앵무면 알부터 성체까지 6주쯤, 과·속·종은 놓쳐도 다음 단계에서 알 수 있어.\n\n- 단계마다 그 단계가 시작된 뒤 함께한 시간과 날을 따로 세: 전엔 알 때부터 쌓인 시간으로 재서 껍질을 벗으면 새끼가 30분 만에 땅딸이가 됐어\n- 단계 길이를 늘림(사랑앵무 부화 24시간·새끼 43시간·땅딸이 53시간·어린 새 120시간, 날로는 그 시간/6일 이상), 알도 품는 기간 하루에 2시간. 종마다 실제 기간 비율은 그대로(참새 3주쯤, 황제펭귄 5달쯤)\n- 이미 자라고 있던 새는 지금 단계 그대로, 그 단계 시간을 업데이트한 때부터 새로 세\n- 과·속·종은 도감에 적힌 단계부터 자세히 보기로 그 부위를 봐야 알아. 그때 안 보면 다음 단계에서도 볼 수 있고, 종을 알면 속·과도 같이 알아서 한 번에 둘셋을 알기도 해(날·시간 표와 30분 간격은 없앰)\n- woo peek: 단계 카드마다 그 단계 시간, 그때부터 보이는 정보와 조건(어느 부위), 내 새면 단계가 된 날·지금 진행·무엇을 어느 단계에 알았는지\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.100",
   "assets": [
    {
-    "name": "acci-0.5.99-win-x64.zip",
-    "size": 103388916,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.99/acci-0.5.99-win-x64.zip"
+    "name": "acci-0.5.100-win-x64.zip",
+    "size": 103390443,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.100/acci-0.5.100-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.99.exe",
-    "size": 73938642,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.99/Acci-Setup-0.5.99.exe"
+    "name": "Acci-Setup-0.5.100.exe",
+    "size": 73951672,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.100/Acci-Setup-0.5.100.exe"
    }
   ]
  }
