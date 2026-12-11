@@ -44,14 +44,14 @@
 </div></header>
 <main class="wrap">
   <h1>Updates</h1>
-  <p class="lead">What changed in each version. The app tells you when a new one is out. The notes are in Korean for now. <a href="ko/changes.html" lang="ko">한국어</a></p>
+  <p class="lead">What changed in each version. The app tells you when a new one is out. <a href="ko/changes.html" lang="ko">한국어</a></p>
   <div id="list"><p class="empty">Loading…</p></div>
   <footer><a href="./">← Back to Acci</a><a href="#" style="margin-left:auto">Back to top ↑</a></footer>
 </main>
 <script>
 (function () {
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + (m[1] === '맥' ? 'Mac' : 'Windows') + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const item = t => { const m = /^\[(Mac|Windows|맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + (m[1] === '맥' || m[1] === 'Mac' ? 'Mac' : 'Windows') + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
   const day = d => { const [y, m, dd] = d.split('-').map(Number); return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + dd + ', ' + y; };
   const list = document.getElementById('list');
   fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
