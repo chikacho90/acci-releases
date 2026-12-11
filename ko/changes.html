@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업데이트 내역 · Acci (아치)</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #ffffff; --soft: #efede8; --accent: #17161a; --accent-fg: #fafaf9; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f; --accent: #f2f1ee; --accent-fg: #0d0d0f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6;
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif;
+    -webkit-font-smoothing: antialiased; word-break: keep-all; }
+  a { color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 10px; height: 60px; }
+  header img { width: 28px; height: 28px; border-radius: 8px; }
+  header a.home { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+  header .kr { color: var(--muted); font-size: 14px; }
+  header .get { margin-left: auto; background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600; font-size: 14px; border-radius: 99px; padding: 7px 14px; }
+  h1 { font-size: clamp(28px, 4vw, 38px); letter-spacing: -.03em; line-height: 1.2; margin: 56px 0 10px; font-weight: 800; }
+  .lead { color: var(--muted); margin: 0 0 36px; }
+  .day { font-size: 13px; font-weight: 700; color: var(--muted); margin: 36px 0 12px; letter-spacing: .02em; }
+  .v { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin-bottom: 12px; }
+  .v .meta { display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+  .v .meta b { color: var(--fg); background: var(--soft); border-radius: 99px; padding: 1px 8px; font-weight: 700; }
+  .v h2 { font-size: 17px; margin: 8px 0 6px; letter-spacing: -.01em; line-height: 1.4; }
+  .v ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+  .v li + li { margin-top: 4px; }
+  .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 4px; }
+  .empty { color: var(--muted); }
+  footer { color: var(--muted); font-size: 13px; padding: 40px 0 48px; display: flex; gap: 24px; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="home" href="./"><img src="../icon.svg" alt=""><b>Acci</b><span class="kr">아치</span></a>
+  <a class="get" href="./#download">내려받기</a>
+</div></header>
+<main class="wrap">
+  <h1>업데이트 내역</h1>
+  <p class="lead">버전마다 무엇이 달라졌는지 적어 둬요. 앱은 새 버전이 나오면 알아서 알려 줘요.</p>
+  <div id="list"><p class="empty">불러오는 중…</p></div>
+  <footer><a href="./">← 소개 페이지로</a><a href="#" style="margin-left:auto">맨 위로 ↑</a></footer>
+</main>
+<script>
+(function () {
+  const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const day = d => { const [y, m, dd] = d.split('-').map(Number); return y + '년 ' + m + '월 ' + dd + '일'; };
+  const list = document.getElementById('list');
+  fetch('../changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : Promise.reject()).then(d => {
+    let html = '', last = '';
+    for (const e of d.entries) {
+      if (e.date !== last) { html += '<div class="day">' + day(e.date) + '</div>'; last = e.date; }
+      html += '<div class="v" id="v' + esc(e.v) + '"><div class="meta"><b>' + esc(e.v) + '</b></div><h2>' + esc(e.title) + '</h2>' + (e.items.length ? '<ul>' + e.items.map(item).join('') + '</ul>' : '') + '</div>';
+    }
+    list.innerHTML = html || '<p class="empty">아직 내역이 없어요.</p>';
+  }).catch(() => { list.innerHTML = '<p class="empty">내역을 불러오지 못했어요. 잠시 뒤 다시 열어 주세요.</p>'; });
+})();
+</script>
+</body>
+</html>
