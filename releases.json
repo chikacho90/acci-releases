@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.101",
-  "name": "Windows 0.5.101",
+  "tag_name": "win-v0.5.102",
+  "name": "Windows 0.5.102",
   "draft": false,
   "prerelease": false,
-  "body": "설정 창과 확장 이름도 영어로 바뀌었어.\n\n- 확장 이름과 설명이 영어로 나와: File Search, Clipboard History, Window Management, Calculator, Currency, Brightness 같은 식(맥·윈도우).\n- 설정 창의 일반·런처·권한·고급·정보 페이지, 확장 페이지, AI 페이지, 스토어 글이 영어로 바뀌었어.\n- 한국어 이름으로 찾아도 그대로 나와: 설정 창 검색과 런처에서 \"파일 검색\", \"창 관리\"처럼 쳐도 돼.\n- 새·둥지 페이지와 계정 페이지는 다음 차례라 아직 한국어야.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.101",
+  "body": "새 설정 칸과 새 오른쪽 클릭 메뉴, 알 덮개 이름을 영어 기본으로 바꿨어 외 4가지\n\n- 맥·윈도우 설정 창 Bird 칸(내 새 카드, 보이기, 사는 곳, 크기)이 영어로 나와.\n- 새를 오른쪽 클릭했을 때 나오는 메뉴와 놀 곳 그리기 안내도 영어야.\n- 알 덮개(지푸라기·담요·깃털·목도리)는 영어 이름으로 보이고, 한국어로 쳐도 찾아져.\n- 알을 가져오는 장면과 알을 고르는 장면 그림의 말풍선·이름표가 영어로 나와.\n- 한국어 그림은 한국어판(acci.woo.moi/ko/)에 그대로 남겨 뒀어.\n- 다리·새 그림·클릭 통과를 시험하던 예시 시안(lab/hello)이라 이제 목록에 안 나와.\n- - 메뉴 막대 아이콘 메뉴(맥)와 알림 영역 아이콘 메뉴(윈도우)도 영어가 기본이야: Open, Show On, Show Bird, Settings…, Check for Updates…, Quit Acci. 단축키를 다른 앱이 쓸 때 안내도 영어로. 한국어는 ACCI_LANG=ko 로 그대로\n- - 런처 틀도 영어가 기본이야: 검색창 안내, 섹션 제목(Results, Suggestions, Commands…), 오른쪽 종류 말, 앱·명령·파일 거르기, ↩·⌘K 메뉴의 동작 이름(Open, Copy Path, Show in Finder…), 왼쪽 아래 Acci 메뉴, 업데이트 줄. 한국어는 ACCI_LANG=ko 로 그대로 (맥·윈도우)\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.102",
   "assets": [
    {
-    "name": "acci-0.5.101-win-x64.zip",
-    "size": 103396417,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.101/acci-0.5.101-win-x64.zip"
+    "name": "acci-0.5.102-win-x64.zip",
+    "size": 103400178,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.102/acci-0.5.102-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.101.exe",
-    "size": 73949038,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.101/Acci-Setup-0.5.101.exe"
+    "name": "Acci-Setup-0.5.102.exe",
+    "size": 73946026,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.102/Acci-Setup-0.5.102.exe"
    }
   ]
  }
