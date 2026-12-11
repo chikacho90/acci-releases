@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.100",
-  "name": "Acci 0.5.100",
+  "tag_name": "v0.5.101",
+  "name": "Acci 0.5.101",
   "draft": false,
   "prerelease": false,
-  "body": "새가 단계마다 훨씬 오래 머물러: 사랑앵무면 알부터 성체까지 6주쯤, 과·속·종은 놓쳐도 다음 단계에서 알 수 있어.\n\n- 단계마다 그 단계가 시작된 뒤 함께한 시간과 날을 따로 세: 전엔 알 때부터 쌓인 시간으로 재서 껍질을 벗으면 새끼가 30분 만에 땅딸이가 됐어\n- 단계 길이를 늘림(사랑앵무 부화 24시간·새끼 43시간·땅딸이 53시간·어린 새 120시간, 날로는 그 시간/6일 이상), 알도 품는 기간 하루에 2시간. 종마다 실제 기간 비율은 그대로(참새 3주쯤, 황제펭귄 5달쯤)\n- 이미 자라고 있던 새는 지금 단계 그대로, 그 단계 시간을 업데이트한 때부터 새로 세\n- 과·속·종은 도감에 적힌 단계부터 자세히 보기로 그 부위를 봐야 알아. 그때 안 보면 다음 단계에서도 볼 수 있고, 종을 알면 속·과도 같이 알아서 한 번에 둘셋을 알기도 해(날·시간 표와 30분 간격은 없앰)\n- woo peek: 단계 카드마다 그 단계 시간, 그때부터 보이는 정보와 조건(어느 부위), 내 새면 단계가 된 날·지금 진행·무엇을 어느 단계에 알았는지\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.100",
+  "body": "설정 창과 확장 이름도 영어로 바뀌었어.\n\n- 확장 이름과 설명이 영어로 나와: File Search, Clipboard History, Window Management, Calculator, Currency, Brightness 같은 식(맥·윈도우).\n- 설정 창의 일반·런처·권한·고급·정보 페이지, 확장 페이지, AI 페이지, 스토어 글이 영어로 바뀌었어.\n- 한국어 이름으로 찾아도 그대로 나와: 설정 창 검색과 런처에서 \"파일 검색\", \"창 관리\"처럼 쳐도 돼.\n- 새·둥지 페이지와 계정 페이지는 다음 차례라 아직 한국어야.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.101",
   "assets": [
    {
-    "name": "Acci-0.5.100.zip",
-    "size": 11314814,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.100/Acci-0.5.100.zip"
+    "name": "Acci-0.5.101.dmg",
+    "size": 12175029,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.101/Acci-0.5.101.dmg"
    },
    {
-    "name": "Acci-0.5.100.dmg",
-    "size": 12163903,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.100/Acci-0.5.100.dmg"
+    "name": "Acci-0.5.101.zip",
+    "size": 11324344,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.101/Acci-0.5.101.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.100",
-  "name": "Windows 0.5.100",
+  "tag_name": "win-v0.5.101",
+  "name": "Windows 0.5.101",
   "draft": false,
   "prerelease": false,
-  "body": "새가 단계마다 훨씬 오래 머물러: 사랑앵무면 알부터 성체까지 6주쯤, 과·속·종은 놓쳐도 다음 단계에서 알 수 있어.\n\n- 단계마다 그 단계가 시작된 뒤 함께한 시간과 날을 따로 세: 전엔 알 때부터 쌓인 시간으로 재서 껍질을 벗으면 새끼가 30분 만에 땅딸이가 됐어\n- 단계 길이를 늘림(사랑앵무 부화 24시간·새끼 43시간·땅딸이 53시간·어린 새 120시간, 날로는 그 시간/6일 이상), 알도 품는 기간 하루에 2시간. 종마다 실제 기간 비율은 그대로(참새 3주쯤, 황제펭귄 5달쯤)\n- 이미 자라고 있던 새는 지금 단계 그대로, 그 단계 시간을 업데이트한 때부터 새로 세\n- 과·속·종은 도감에 적힌 단계부터 자세히 보기로 그 부위를 봐야 알아. 그때 안 보면 다음 단계에서도 볼 수 있고, 종을 알면 속·과도 같이 알아서 한 번에 둘셋을 알기도 해(날·시간 표와 30분 간격은 없앰)\n- woo peek: 단계 카드마다 그 단계 시간, 그때부터 보이는 정보와 조건(어느 부위), 내 새면 단계가 된 날·지금 진행·무엇을 어느 단계에 알았는지\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.100",
+  "body": "설정 창과 확장 이름도 영어로 바뀌었어.\n\n- 확장 이름과 설명이 영어로 나와: File Search, Clipboard History, Window Management, Calculator, Currency, Brightness 같은 식(맥·윈도우).\n- 설정 창의 일반·런처·권한·고급·정보 페이지, 확장 페이지, AI 페이지, 스토어 글이 영어로 바뀌었어.\n- 한국어 이름으로 찾아도 그대로 나와: 설정 창 검색과 런처에서 \"파일 검색\", \"창 관리\"처럼 쳐도 돼.\n- 새·둥지 페이지와 계정 페이지는 다음 차례라 아직 한국어야.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.101",
   "assets": [
    {
-    "name": "acci-0.5.100-win-x64.zip",
-    "size": 103390443,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.100/acci-0.5.100-win-x64.zip"
+    "name": "acci-0.5.101-win-x64.zip",
+    "size": 103396417,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.101/acci-0.5.101-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.100.exe",
-    "size": 73951672,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.100/Acci-Setup-0.5.100.exe"
+    "name": "Acci-Setup-0.5.101.exe",
+    "size": 73949038,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.101/Acci-Setup-0.5.101.exe"
    }
   ]
  }
