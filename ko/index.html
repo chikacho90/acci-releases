@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acci (아치) · 알파</title>
+<meta name="description" content="Acci(아치)는 단축키 하나로 찾고, 계산하고, AI에게 묻는 런처예요. 이미 로그인된 Claude Code·Codex를 그대로 써요. 맥과 윈도우 알파 테스트 버전.">
+<meta name="robots" content="noindex">
+<link rel="alternate" hreflang="en" href="../">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #ffffff; --soft: #efede8;
+    --accent: #17161a; --accent-fg: #fafaf9; --code: #efede8; --gold: #f2b33d;
+    --lbg: #1c1b20; --lfg: #f2f1ee; --lmut: #8d8c94; --lline: #2d2c33; --lsel: #34333b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f;
+      --accent: #f2f1ee; --accent-fg: #0d0d0f; --code: #1c1b20; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6;
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif;
+    -webkit-font-smoothing: antialiased; word-break: keep-all; }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* header */
+  header { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 86%, transparent);
+    backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid transparent; }
+  header.scrolled { border-bottom-color: var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 10px; height: 64px; }
+  header img { width: 30px; height: 30px; border-radius: 8px; }
+  header b { font-size: 17px; letter-spacing: -.01em; }
+  header .kr { color: var(--muted); font-size: 14px; }
+  .pill { font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 99px; padding: 2px 9px; }
+  header nav { margin-left: auto; display: flex; gap: 22px; font-size: 14px; color: var(--muted); }
+  header nav a { text-decoration: none; }
+  header nav a:hover { color: var(--fg); }
+  header .get { margin-left: 18px; background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600; font-size: 14px; border-radius: 99px; padding: 7px 14px; }
+  @media (max-width: 760px) { header nav { display: none; } header .get { margin-left: auto; } }
+  header .lang { font-size: 13px; color: var(--muted); text-decoration: none; border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+  header .lang:hover { color: var(--fg); }
+  @media (max-width: 760px) { header .lang { margin-left: auto; } header .get { margin-left: 0; } }
+
+  /* hero */
+  .hero { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: center; padding: 64px 0 56px; }
+  @media (max-width: 900px) { .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 40px; } }
+  .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+  .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); display: inline-block; }
+  .hero h1 { font-size: clamp(36px, 5.4vw, 58px); line-height: 1.12; letter-spacing: -.035em; margin: 0 0 20px; font-weight: 800; }
+  .hero p.lead { font-size: 18px; color: var(--muted); max-width: 520px; margin: 0 0 28px; }
+  .cta { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    background: var(--accent); color: var(--accent-fg); text-decoration: none; font-weight: 600;
+    border-radius: 12px; padding: 12px 18px; font-size: 15px; border: 0; cursor: pointer; font-family: inherit; }
+  .btn.ghost { background: transparent; color: var(--fg); border: 1px solid var(--line); font-weight: 500; }
+  .btn svg { width: 16px; height: 16px; }
+  .hero .small { margin-top: 14px; font-size: 13px; color: var(--muted); }
+
+  /* launcher mock */
+  .stage { position: relative; padding-top: 140px; }
+  .perch { position: absolute; top: 0; right: 22px; width: 186px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
+  .perch.hop { animation: hop .7s ease-out; }
+  @keyframes hop { 0%,100% { transform: none; } 35% { transform: translateY(-22px) rotate(-4deg); } 60% { transform: translateY(-6px); } }
+  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 18px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06);
+    font-size: 14px; min-height: 312px; display: flex; flex-direction: column; }
+  .lbar { display: flex; align-items: center; gap: 12px; padding: 18px 20px 16px; border-bottom: 1px solid var(--lline); font-size: 19px; min-height: 62px; }
+  .lbar svg { width: 18px; height: 18px; color: var(--lmut); flex: none; }
+  .lbar .q { white-space: nowrap; overflow: hidden; }
+  .lbar .ph { color: var(--lmut); }
+  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .lsec { font-size: 12px; color: var(--lmut); padding: 12px 20px 4px; }
+  .rows { list-style: none; margin: 0; padding: 0 8px; }
+  .rows li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+  .rows li.in { opacity: 1; transform: none; }
+  .rows li.sel { background: var(--lsel); }
+  .ico { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: #fff; flex: none; }
+  .rows .t { font-weight: 500; }
+  .rows .o { color: var(--lmut); margin-left: 4px; }
+  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; }
+  .rows .big { font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+  .answer { margin: 6px 20px 0; padding: 12px 14px; border-radius: 12px; background: #26252c; color: #d9d8d4; font-size: 13.5px; line-height: 1.6; display: none; }
+  .answer.on { display: block; }
+  .answer .who { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--lmut); margin-bottom: 4px; }
+  .answer .who i { width: 8px; height: 8px; border-radius: 50%; background: #d97757; display: inline-block; }
+  .answer code { background: #34333b; color: #f2f1ee; }
+  .lfoot { margin-top: auto; display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-top: 1px solid var(--lline); color: var(--lmut); font-size: 12px; }
+  .lfoot .dot { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--lline); display: grid; place-items: center; }
+  .lfoot .r { margin-left: auto; display: flex; gap: 12px; }
+  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; }
+
+  /* sections */
+  section { padding: 72px 0 8px; }
+  .sh { max-width: 640px; margin-bottom: 32px; }
+  .sh .lab { font-size: 13px; color: var(--muted); font-weight: 600; letter-spacing: .02em; margin-bottom: 8px; }
+  .sh h2 { font-size: clamp(26px, 3.6vw, 36px); line-height: 1.2; letter-spacing: -.03em; margin: 0 0 12px; font-weight: 800; }
+  .sh p { color: var(--muted); font-size: 16px; margin: 0; }
+
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 860px) { .pillars { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+  .pillars .card h3 { margin: 14px 0 6px; font-size: 18px; letter-spacing: -.01em; }
+  .pillars .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .pillars .chip { display: inline-flex; gap: 6px; flex-wrap: wrap; margin-top: 14px; }
+  .glyph { width: 40px; height: 40px; border-radius: 11px; background: var(--soft); display: grid; place-items: center; }
+  .glyph svg { width: 22px; height: 22px; }
+
+  .ai { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 860px) { .ai { grid-template-columns: 1fr; } }
+  .ai .card h3 { margin: 0 0 6px; font-size: 17px; }
+  .ai .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .brains { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .brain { display: inline-flex; align-items: center; gap: 7px; border: 1px solid var(--line); border-radius: 99px; padding: 5px 12px 5px 8px; font-size: 13.5px; background: var(--bg); }
+  .brain i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+  .track { margin-top: 18px; display: grid; gap: 8px; }
+  .track div { display: grid; grid-template-columns: 70px 1fr 74px; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+  .track b { height: 10px; border-radius: 5px; background: var(--soft); overflow: hidden; display: block; position: relative; }
+  .track b s { position: absolute; inset: 0 auto 0 0; border-radius: 5px; }
+
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  @media (max-width: 860px) { .grid { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } .grid .wide { grid-column: auto !important; } }
+  .grid > div { background: var(--card); padding: 20px 22px; }
+  .grid h4 { margin: 0 0 4px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .grid p { margin: 0; color: var(--muted); font-size: 14px; }
+  .os { font-size: 11px; font-weight: 600; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; }
+
+  .pet { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 48px; align-items: end; }
+  @media (max-width: 760px) { .pet { grid-template-columns: 1fr; } }
+  .petbox { grid-column: 1 / -1; border-radius: 24px; background: linear-gradient(#f6f2fb, #ece6f6); border: 1px solid var(--line); position: relative; overflow: hidden; padding: 28px 4% 34px; margin-top: 12px; }
+  @media (prefers-color-scheme: dark) { .petbox { background: linear-gradient(#232a3d, #2f2a44); } }
+  .petbox img { display: block; width: 100%; height: auto; }
+  .petbox .names { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .petbox .egg { position: absolute; right: 16px; top: 14px; font-size: 12px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; }
+  .petl { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .petl li { display: flex; gap: 10px; font-size: 15px; }
+  .petl li span { color: var(--muted); }
+  .petl li em { font-style: normal; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 6px; margin-left: 6px; white-space: nowrap; }
+
+
+  /* story */
+  .story { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 860px) { .story { grid-template-columns: 1fr; } }
+  .beat { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; position: relative; overflow: hidden; }
+  .beat .n { font-size: 12px; font-weight: 700; color: var(--muted); }
+  .beat h3 { margin: 6px 0 8px; font-size: 18px; letter-spacing: -.01em; }
+  .beat p { margin: 0; color: var(--muted); font-size: 14.5px; }
+  .beat .art { height: 120px; margin: -22px -22px 18px; display: grid; place-items: center; font-size: 13px; color: var(--muted); }
+  .art.a1 { background: linear-gradient(#cfd9ea, #efe7dc); }
+  .art.a2 { background: linear-gradient(#f6f2fb, #ece6f6); }
+  .art.a3 { background: linear-gradient(#fde9cf, #f6dbe4); }
+  @media (prefers-color-scheme: dark) { .art.a1 { background: linear-gradient(#1f2a3d, #2a2632); } .art.a2 { background: linear-gradient(#232a3d, #2f2a44); } .art.a3 { background: linear-gradient(#3a2a2a, #2f2438); } }
+  .art svg { width: 100%; height: 100%; }
+  .art img { height: 100px; width: auto; }
+  .art img.scene { width: 100%; height: 100%; object-fit: contain; }
+  .quote { margin: 28px 0 0; font-size: clamp(18px, 2.4vw, 22px); font-weight: 600; letter-spacing: -.02em; max-width: 760px; }
+  .quote span { color: var(--muted); font-weight: 400; font-size: 15px; display: block; margin-top: 6px; letter-spacing: 0; }
+
+  /* screens */
+  .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 760px) { .shots { grid-template-columns: 1fr; } }
+  .shot { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .shot .scr { aspect-ratio: 1072 / 448; position: relative; overflow: hidden; background: linear-gradient(135deg, #cdd8f0, #e8d8ec 60%, #f4e0d6); }
+  .shot .scr > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .shot figcaption { padding: 14px 18px 16px; font-size: 14px; color: var(--muted); }
+  .shot figcaption b { display: block; color: var(--fg); font-size: 15px; margin-bottom: 2px; }
+  .tagwip { position: absolute; left: 12px; top: 12px; font-size: 11px; background: rgba(255,255,255,.85); color: #444; border-radius: 99px; padding: 2px 8px; }
+  .chat { position: absolute; inset: 9% 9%; background: #1c1b20; color: #e9e8e4; border-radius: 14px; box-shadow: 0 20px 40px -20px rgba(20,18,30,.6); padding: 12px 14px; font-size: 12px; line-height: 1.5; display: flex; flex-direction: column; gap: 8px; }
+  .chat .me { align-self: flex-end; background: #34333b; border-radius: 10px 10px 2px 10px; padding: 6px 10px; max-width: 75%; }
+  .chat .ai { background: #26252c; border-radius: 10px 10px 10px 2px; padding: 8px 10px; max-width: 88%; color: #d4d3cf; }
+  .chat .ai { display: block; }
+  .chat .who2 { color: #8d8c94; font-size: 11px; margin-bottom: 2px; }
+  .chat .bar { margin-top: auto; border-top: 1px solid #2d2c33; padding-top: 8px; color: #8d8c94; display: flex; justify-content: space-between; }
+  .desk { position: absolute; inset: 0; background: linear-gradient(160deg, #a9c3e8, #d9c9ec 55%, #f3d7c8); }
+  .desk .win { position: absolute; left: 7%; top: 12%; width: 54%; height: 56%; background: rgba(255,255,255,.75); border-radius: 10px; box-shadow: 0 12px 30px -16px rgba(30,20,50,.5); }
+  .desk .win::before { content: ""; position: absolute; left: 10px; top: 9px; width: 34px; height: 8px; background: radial-gradient(circle, #ff5f57 3.5px, transparent 4px) 0 0/12px 8px repeat-x; }
+  .desk .win i { position: absolute; left: 8%; right: 8%; height: 7px; border-radius: 4px; background: rgba(40,30,60,.12); }
+  .desk .dock { position: absolute; left: 50%; bottom: 5%; transform: translateX(-50%); width: 46%; height: 12%; background: rgba(255,255,255,.45); border-radius: 12px; backdrop-filter: blur(6px); }
+  .desk .walker { position: absolute; bottom: 4%; height: 34%; width: auto; animation: walk 14s linear infinite; }
+  @keyframes walk { 0% { left: 64%; } 45% { left: 80%; } 50% { left: 80%; } 95% { left: 64%; } 100% { left: 64%; } }
+  @media (prefers-reduced-motion: reduce) { .desk .walker { animation: none; left: 72%; } }
+
+  /* download */
+  .dl { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .dl > .card, .ai > .card, .alpha > .card { min-width: 0; }
+  @media (max-width: 760px) { .dl { grid-template-columns: 1fr; } }
+  .dl .card h3 { margin: 0 0 2px; font-size: 21px; letter-spacing: -.01em; display: flex; align-items: center; gap: 8px; }
+  .dl .card h3 svg { width: 20px; height: 20px; }
+  .dl .ver { color: var(--muted); font-size: 13px; margin-bottom: 18px; min-height: 1.6em; }
+  .dl .btn { width: 100%; }
+  .dl .btn.ghost { margin-top: 8px; font-size: 14px; }
+  .dl ol { padding-left: 20px; margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+  .dl ol li { margin: 5px 0; }
+  .dl ol b { color: var(--fg); font-weight: 600; }
+  pre { background: var(--code); border-radius: 10px; padding: 12px 14px; margin: 0; overflow-x: auto;
+    font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: nowrap; }
+  code { font: 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--code); border-radius: 5px; padding: 1px 6px; }
+  .note { font-size: 13px; color: var(--muted); margin: 14px 0 0; }
+  kbd { font: 12px ui-monospace, Menlo, Consolas, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 5px; padding: 1px 6px; background: var(--card); }
+
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 16px; counter-reset: s; }
+  @media (max-width: 760px) { .steps { grid-template-columns: 1fr; } }
+  .steps div { border-top: 2px solid var(--fg); padding-top: 12px; }
+  .steps div::before { counter-increment: s; content: "0" counter(s); font-size: 12px; font-weight: 700; color: var(--muted); }
+  .steps h4 { margin: 4px 0 4px; font-size: 15px; }
+  .steps p { margin: 0; font-size: 14px; color: var(--muted); }
+
+  .alpha { display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px; }
+  @media (max-width: 860px) { .alpha { grid-template-columns: 1fr; } }
+  .alpha .card h3 { margin: 0 0 10px; font-size: 17px; }
+  .alpha ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
+  .alpha li { margin: 6px 0; }
+  .alpha li b { color: var(--fg); font-weight: 600; }
+  .fb { background: var(--accent); color: var(--accent-fg); border-color: transparent; }
+  .fb p, .fb li { color: color-mix(in srgb, var(--accent-fg) 72%, transparent) !important; }
+  .fb code { background: color-mix(in srgb, var(--accent-fg) 14%, transparent); color: var(--accent-fg); }
+  .fb kbd { background: transparent; color: var(--accent-fg); border-color: color-mix(in srgb, var(--accent-fg) 35%, transparent); }
+
+  details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  details:first-of-type { border-top: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: 600; font-size: 16px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--muted); font-weight: 400; font-size: 20px; line-height: 1; }
+  details.alt { border: 0; padding: 12px 0 0; }
+  details.alt summary { font-size: 14px; font-weight: 500; color: var(--muted); }
+  details[open] summary::after { content: "−"; }
+  details p { color: var(--muted); margin: 10px 0 0; font-size: 15px; max-width: 760px; }
+
+  .warn { margin-top: 56px; border: 1px dashed var(--line); border-radius: 14px; padding: 14px 18px; font-size: 14px; color: var(--muted); }
+  .warn b { color: var(--fg); }
+
+  /* updates */
+  .ups { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 860px) { .ups { grid-template-columns: 1fr; } }
+  .up { min-width: 0; }
+  .up .meta { font-size: 12px; color: var(--muted); font-weight: 600; display: flex; gap: 8px; align-items: center; }
+  .up .meta b { color: var(--fg); background: var(--soft); border-radius: 99px; padding: 1px 8px; font-weight: 700; }
+  .up h3 { margin: 8px 0 6px; font-size: 16.5px; letter-spacing: -.01em; line-height: 1.4; }
+  .up ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+  .up li + li { margin-top: 4px; }
+  .up .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 4px; color: var(--muted); }
+  .more { display: inline-block; margin-top: 18px; font-size: 14.5px; font-weight: 600; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
+  footer { color: var(--muted); font-size: 13px; padding: 40px 0 48px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+  footer img { width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
+  @media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header id="top">
+  <div class="wrap">
+    <img src="../icon.svg" alt="">
+    <b>Acci</b><span class="kr">아치</span>
+    <span class="pill">Alpha</span>
+    <nav><a href="#story">이야기</a><a href="#ai">AI 연동</a><a href="#screens">화면</a><a href="#features">기능</a><a href="#pet">펫</a><a href="#updates">업데이트</a><a href="#alpha">알파 안내</a></nav>
+    <a class="lang" href="../" lang="en">English</a>
+    <a class="get" href="#download">내려받기</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow"><i></i>알파 테스트 중 · 맥과 윈도우</div>
+      <h1>부르면 손에<br>내려앉는<br>AI 런처</h1>
+      <p class="lead">단축키 하나로 앱·파일·계산·설정을 찾고, 모르는 건 그 자리에서 AI에게 물어요. 이미 로그인된 Claude Code·Codex가 있으면 따로 가입하지 않아도 바로 붙어요.</p>
+      <div class="cta">
+        <a class="btn" href="#download" id="cta-main">내려받기</a>
+        <a class="btn ghost" href="#features">무엇을 할 수 있나요</a>
+      </div>
+      <div class="small">무료 · 계정 필요 없음 · AI는 내 구독을 그대로 써요</div>
+    </div>
+    <div class="stage" aria-label="Acci 런처 예시 화면">
+      <img class="perch" id="perch" src="../magpie.webp" width="360" height="289" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
+      <div class="launcher">
+        <div class="lbar">
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5" stroke-linecap="round"/></svg>
+          <span class="q" id="q"><span class="ph">무엇이든 치세요…</span></span><span class="caret"></span>
+        </div>
+        <div class="lsec" id="lsec">결과</div>
+        <ul class="rows" id="rows"></ul>
+        <div class="answer" id="answer"><div class="who"><i></i>AI 연동 · Claude</div><div id="ans"></div></div>
+        <div class="lfoot">
+          <span class="dot">•••</span><span id="hint">Acci</span>
+          <span class="r"><span>열기 <kbd>↩</kbd></span><span>동작 <kbd>⌘K</kbd></span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section style="padding-top:24px">
+    <div class="pillars">
+      <div class="card">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></div>
+        <h3>찾고, 바로 실행</h3>
+        <p>앱·파일·시스템 설정을 한글 이름과 초성으로도 찾아요. 계산·환율·사전 뜻은 치는 동안 이미 답이 떠 있어요.</p>
+      </div>
+      <div class="card">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
+        <h3>AI 연동</h3>
+        <p>내 컴퓨터의 Claude Code·Codex가 저절로 연결돼요. 런처를 떠나지 않고 AI와 대화하고, 지난 세션도 이어 가요.</p>
+      </div>
+      <div class="card">
+        <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 14c3-1 5-4 7-8 1 3 3 5 6 5l3 1-4 2c-1 3-4 5-8 5l2-3c-3 0-5-1-6-2z"/></svg></div>
+        <h3>곁에 있는 새</h3>
+        <p>곧 까치 아치가 알을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="sh">
+      <div class="lab">이야기</div>
+      <h2>새 한 마리의 부모가 되는 런처</h2>
+      <p>Acci는 도구이면서 작은 세계예요. 매일 쓰는 런처 옆에 나만의 새가 살아요.</p>
+    </div>
+    <div class="story">
+      <div class="beat">
+        <div class="art a1"><img class="scene" src="../story-1.webp" width="1200" height="400" alt="잘려 나간 나무 그루터기 위에 참새 한 마리가 앉아 있다" loading="lazy"></div>
+        <div class="n">하나</div>
+        <h3>새들이 살 곳을 잃어 가요</h3>
+        <p>숲과 들이 줄면서 우리 곁의 새들이 하나둘 사라지고 있어요.</p>
+      </div>
+      <div class="beat">
+        <div class="art a2"><img class="scene" src="../story-2.webp" width="1200" height="400" alt="집 앞에 알 세 개를 놓고 선 까치" loading="lazy"></div>
+        <div class="n">둘</div>
+        <h3>그래서 생긴 '새 분양법'</h3>
+        <p>누구나 새 한 마리의 부모가 되기로 했어요. 안내자 까치 아치가 집집마다 알을 물어다 줘요.</p>
+      </div>
+      <div class="beat">
+        <div class="art a3"><img class="scene" src="../story-3.webp" width="1200" height="400" alt="사람 손과 아기 새가 서로를 보며 갸웃한다. 둘 위에 물음표" loading="lazy"></div>
+        <div class="n">셋</div>
+        <h3>처음엔 서로 잘 몰라요</h3>
+        <p>새도 나를, 나도 새를 몰라요. 함께 지낼수록 새가 내 습관을 알아 가고, 할 줄 아는 것도 하나씩 늘어요.</p>
+      </div>
+    </div>
+    <p class="quote">얼렁뚱땅 새 부모가 된 사람들이 하나씩 새를 지켜 내는 이야기.<span>널리 사람을 이롭게, 널리 지구를 이롭게. 새마다 실제 멸종 위기 등급이 붙어 있어서, 키우다 보면 진짜 새를 조금씩 알게 돼요.</span></p>
+  </section>
+
+  <section id="ai">
+    <div class="sh">
+      <div class="lab">AI 연동</div>
+      <h2>설치하면 내 AI가 이미 붙어 있어요</h2>
+      <p>Acci는 AI 요금을 따로 받지 않아요. 이 컴퓨터에 로그인된 AI 도구를 찾아 그대로 쓰고, 질문은 Acci 서버를 거치지 않고 그 회사로 바로 가요.</p>
+    </div>
+    <div class="ai">
+      <div class="card">
+        <h3>처음 켤 때 저절로 연결</h3>
+        <p>Claude Code나 Codex에 로그인돼 있으면 아무것도 안 해도 돼요. 아직이면 '연결' 한 번만 누르면 돼요. 로그인 창이 뜨고, 끝나면 바로 붙어요.</p>
+        <div class="brains">
+          <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
+          <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
+          <span class="brain"><i style="background:#4b8bf4"></i>Gemini</span>
+          <span class="brain"><i style="background:#8d8c94"></i>Ollama (내 컴퓨터 안)</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3>런처 안에서 대화, 세션 이어 가기</h3>
+        <p>아무 질문이나 치고 Enter하면 연결된 AI가 런처 안에서 답해요. 코딩 채팅은 <code>Claude: 새 채팅</code>, 지난 대화는 <code>Claude: 세션</code>에서 골라 그 자리에서 이어 가요. 모델은 <kbd>⌘K</kbd>로 바꿔요.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="sh">
+      <div class="lab">기능</div>
+      <h2>자주 하는 일은 한 줄로</h2>
+      <p>영어로 쳐도, 한글로 쳐도 돼요. 기본 입력은 영어라 그대로 치면 돼요.</p>
+    </div>
+    <div class="grid">
+      <div><h4>빠른 실행</h4><p>앱·파일·시스템 설정을 이름 일부나 초성으로. <kbd>↓</kbd>는 추천, <kbd>↑</kbd>는 이전 검색어.</p></div>
+      <div><h4>계산·환율</h4><p><code>12*34</code>, <code>100달러</code>, <code>5만원 엔</code>. Enter로 복사.</p></div>
+      <div><h4>사전</h4><p>낱말 하나를 치면 결과 아래에 뜻이 떠요.</p></div>
+      <div><h4>클립보드 기록 <span class="os">맥</span></h4><p>복사한 글·그림·링크를 다시 꺼내 붙여 넣어요.</p></div>
+      <div><h4>이모지 <span class="os">맥</span></h4><p><code>emoji 하트</code>처럼 한글로 찾아요.</p></div>
+      <div><h4>창 정리</h4><p><kbd>⌃⌥</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>)+방향키로 반·4분의 1·최대화.</p></div>
+      <div><h4>화면 밝기</h4><p><code>brightness 40</code>이면 바깥 모니터까지 한 번에.</p></div>
+      <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 확장을 만들어 바로 설치해요.</p></div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <div class="sh">
+      <div class="lab">화면으로 보기</div>
+      <h2>이렇게 생겼어요</h2>
+      <p>런처 한 칸에서 찾고, 묻고, 새를 만나요. 알 받기 화면은 지금 만드는 중인 모습이에요.</p>
+    </div>
+    <div class="shots">
+      <figure class="shot">
+        <div class="scr"><img src="../egg-arrive.webp" alt="까치 아치가 알 세 개를 바탕화면 구석에 굴려 놓고 말을 거는 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
+        <figcaption><b>첫 만남: 아치가 알을 물어 와요</b>처음 켜면 아치가 알 셋을 화면 구석에 굴려 놓고 하나만 고르라고 해요.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="scr"><img src="../egg-pick.webp" alt="알 위에 마우스를 올리자 '큰 알, 무늬 없는 갈색·크림 알'이라고 뜬 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
+        <figcaption><b>알 고르기</b>알만 보고 아는 건 크기·색·무늬뿐. 고르지 않은 알은 아치가 다른 집으로 물고 가요.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="scr"><div class="chat">
+          <div class="me">회의록 요점만 세 줄로 정리해 줘</div>
+          <div class="ai"><div class="who2">AI 연동 · Claude</div><div>1. 출시는 다음 달 둘째 주. 2. 디자인 확정은 금요일까지. 3. 테스터 20명 더 모으기.</div></div>
+          <div class="bar"><span>Claude · 이어 묻기</span><span>⌘K 모델 바꾸기</span></div>
+        </div></div>
+        <figcaption><b>AI 연동: 런처 안에서 대화</b>내 Claude Code·Codex 로그인을 그대로 써요. 지난 세션도 골라 이어 가요. (예시 화면)</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="바탕화면 아래를 걷는 새" loading="lazy"></div></div>
+        <figcaption><b>바탕화면의 새</b>일하는 동안 화면 아래를 거닐고, 런처를 부르면 날아와 앉아요. (예시 화면)</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="pet">
+    <div class="pet">
+      <div class="sh" style="margin-bottom:0">
+        <div class="lab">펫</div>
+        <h2>어떤 새가 깨어날까요</h2>
+        <p>안내자 아치가 물어 온 알에서 누가 나올지는 아무도 몰라요. 까치일 수도, 송골매나 참새일 수도 있어요. 깨어난 새는 런처를 부르면 손에 내려앉듯 날아와 필요한 걸 물어 와요.</p>
+      </div>
+      <ul class="petl">
+        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<em>준비 중</em><br><span>아치가 굴려 놓은 알 셋 중 하나를 골라요. 어떤 새가 나올지는 깨어나 봐야 알아요.</span></div></li>
+        <li>🪶<div>진짜 새처럼 움직여요.<br><span>깃을 고르고, 고개를 갸웃하고, 꼬리를 까딱여요.</span></div></li>
+      </ul>
+      <div class="petbox">
+        <span class="egg">새 펫 미리보기</span>
+        <img src="../birds.webp" width="1000" height="225" loading="lazy" alt="복셀 새 네 마리: 까치, 송골매, 참새, 펭귄이 고개를 갸웃하며 서 있다">
+        <div class="names"><span>까치</span><span>송골매</span><span>참새</span><span>펭귄</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="sh">
+      <div class="lab">내려받기</div>
+      <h2>당신의 새가 기다리고 있어요</h2>
+      <p>받아서 열면 바로 단축키 하나로 불러요. 새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요.</p>
+    </div>
+    <div class="dl">
+      <div class="card">
+        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>macOS</h3>
+        <div class="ver" id="mac-ver">macOS 26 이상 · Apple 실리콘·인텔</div>
+        <a class="btn" id="mac-btn" href="#">맥용 내려받기</a>
+        <ol>
+          <li>받은 <b>Acci.dmg</b>를 열어요.</li>
+          <li>창에서 <b>Acci</b>를 <b>응용 프로그램</b> 폴더로 끌어다 놓고, 응용 프로그램 폴더(또는 Spotlight)에서 열어요.</li>
+          <li>처음 뜨는 <b>시작 안내</b>에서 단축키와 손쉬운 사용 권한을 정해요.</li>
+        </ol>
+        <p class="note">Apple 공증을 받은 앱이라 경고 없이 열려요.</p>
+      </div>
+      <div class="card">
+        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Windows</h3>
+        <div class="ver" id="win-ver">Windows 10 (2004)·11 · 64비트</div>
+        <a class="btn" id="win-btn" href="#">윈도우용 내려받기</a>
+        <ol>
+          <li>받은 <b>Acci-Setup.exe</b>를 열어요. (관리자 권한 필요 없어요)</li>
+          <li>설치 마법사에서 <b>설치</b>를 누르면 끝. 시작 메뉴에 Acci가 생기고 바로 켜져요.</li>
+          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 업데이트는 스스로 받아요.</li>
+        </ol>
+        <p class="note">아직 코드 서명이 없어 처음 열 때 'Windows의 PC 보호' 창이 뜰 수 있어요. <b>추가 정보 › 실행</b>을 누르면 돼요. 지우기는 설정 › 앱에서 Acci.</p>
+        <details class="alt"><summary>PowerShell 명령으로 깔기</summary>
+          <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
+          <button class="btn ghost" style="margin-top:10px" id="copy">설치 명령 복사</button>
+          <p class="note">PowerShell에 붙여 넣고 Enter. 경고 창 없이 같은 자리에 깔려요.</p>
+        </details>
+      </div>
+    </div>
+    <div class="steps">
+      <div><h4>단축키로 열기</h4><p>맥은 시작 안내에서 고른 키(⌥Space 등), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정 › 일반에서 바꿔요.</p></div>
+      <div><h4>치고, Enter</h4><p>앱 이름, <code>12*34</code>, <code>100달러</code>… 빈 칸에서 <kbd>↓</kbd>를 누르면 해 볼 만한 것들이 나와요.</p></div>
+      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치면 연결된 AI가 답해요. 설명서는 왼쪽 아래 둥근 버튼에 있어요.</p></div>
+    </div>
+  </section>
+
+  <section id="updates" hidden>
+    <div class="sh">
+      <div class="lab">업데이트 내역</div>
+      <h2>자주 새로워져요</h2>
+      <p>새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요. 최근에 달라진 것들이에요.</p>
+    </div>
+    <div class="ups" id="ups"></div>
+    <a class="more" href="changes.html">전체 업데이트 내역 보기 →</a>
+  </section>
+
+  <section id="alpha">
+    <div class="sh">
+      <div class="lab">알파 테스터께</div>
+      <h2>먼저 써 주셔서 고마워요</h2>
+      <p>아직 자주 바뀌고 가끔 멈춰요. 쓰다가 걸리는 게 있으면 그 자리에서 알려 주세요. 하나하나 읽고 고쳐요.</p>
+    </div>
+    <div class="alpha">
+      <div class="card fb">
+        <h3>피드백은 런처에서 바로</h3>
+        <ul>
+          <li>런처에 <code>feedback</code> 또는 <code>피드백</code>을 치고 이어서 적은 뒤 Enter.</li>
+          <li>스크린샷은 <kbd>⌘V</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>V</kbd>)로 붙여요. 4장까지.</li>
+          <li>긴 글은 왼쪽 아래 둥근 버튼 › 피드백 보내기 창에서.</li>
+          <li>앱이 갑자기 꺼졌다면 다음에 켤 때 멈춘 기록을 보낼지 물어요.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>특히 봐 주세요</h3>
+        <ul>
+          <li><b>AI 연결</b>: 처음 켰을 때 내 AI가 저절로 잡혔나요?</li>
+          <li><b>검색</b>: 찾는 게 첫 줄에 나오나요? 엉뚱한 게 위에 뜨면 알려 주세요.</li>
+          <li><b>단축키</b>: 다른 앱 단축키와 부딪히지 않나요?</li>
+          <li><b>펫</b>: 화면 아래 펫이 귀여운가요, 거슬리나요?</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>아직 준비 중</h3>
+        <ul>
+          <li>Acci 계정·클라우드 싱크(여러 기기에 같은 설정)</li>
+          <li>확장 스토어 공개</li>
+          <li>알 받기·부화·펫 키우기</li>
+          <li>번역·받아쓰기, 스니펫·퀵링크</li>
+          <li>윈도우: 클립보드 기록·이모지, 펫이 날아오기</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>지우기</h3>
+        <ul>
+          <li><b>맥</b>: 메뉴 막대에서 종료 후 Acci를 휴지통으로. 설정은 <code>~/.config/acci</code>.</li>
+          <li><b>윈도우</b>: 트레이에서 종료 후 <code>%LOCALAPPDATA%\Programs\Acci</code>와 <code>%APPDATA%\acci</code>를 지워요.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="sh"><div class="lab">자주 묻는 것</div><h2>궁금한 것</h2></div>
+    <details><summary>돈이 드나요?</summary><p>아니요. Acci는 무료예요. AI는 이미 쓰고 있는 Claude·ChatGPT 구독(또는 내 컴퓨터의 Ollama)을 그대로 쓰니 따로 내는 돈이 없어요.</p></details>
+    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, 밝기, 펫은 AI 없이 돼요. AI 연동만 AI 로그인이 필요해요.</p></details>
+    <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백과, 보낼지 물어본 뒤 보낸 멈춤 기록뿐이에요.</p></details>
+    <details><summary>Raycast·Spotlight와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 시작 안내에서 ⌘Space를 Acci로 바꿀 수도 있어요.</p></details>
+    <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 내려받아 바꿔 끼우고 다시 켜져요.</p></details>
+  </section>
+
+  <div class="warn"><b>알파 테스트 중이에요. 이 페이지와 설치 파일은 다른 곳에 공유하지 말아 주세요.</b> 함께할 사람이 있으면 피드백으로 알려 주세요.</div>
+
+  <footer>
+    <span><img src="../icon.svg" alt="">Acci 알파</span>
+    <span>아직 자주 바뀌고 가끔 멈춰요. 알려 주시면 빨리 고칠게요.</span>
+    <a href="#top" style="margin-left:auto">맨 위로 ↑</a>
+  </footer>
+</main>
+
+<script>
+// Downloads: newest mac (v…) and windows (win-v…) release of the public repo acci-releases.
+(async () => {
+  document.getElementById('copy').onclick = async (e) => {
+    try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = '복사했어요'; }
+    catch { e.target.textContent = '위 명령을 직접 복사해 주세요'; }
+  };
+  const ua = navigator.userAgent;
+  if (/Windows/.test(ua)) document.getElementById('cta-main').textContent = '윈도우용 내려받기';
+  else if (/Mac/.test(ua)) document.getElementById('cta-main').textContent = '맥용 내려받기';
+  try {
+    const r = await fetch('https://api.github.com/repos/chikacho90/acci-releases/releases?per_page=100');
+    if (!r.ok) return;
+    const list = (await r.json()).filter(x => !x.draft && !x.prerelease && x.assets.length);
+    const num = t => t.replace(/^(win-)?v/, '').split('.').map(Number);
+    const newer = (a, b) => { const x = num(a), y = num(b); for (let i = 0; i < 3; i++) if ((x[i]||0) !== (y[i]||0)) return (x[i]||0) > (y[i]||0); return false; };
+    const pick = re => list.filter(x => re.test(x.tag_name)).reduce((b, x) => (!b || newer(x.tag_name, b.tag_name)) ? x : b, null);
+    const mac = pick(/^v\d/), win = pick(/^win-v\d/);
+    if (mac) {
+      const a = mac.assets.find(x => x.name.endsWith('.dmg')) || mac.assets[0];   // the disk image (0.5.7~), else the zip
+      document.getElementById('mac-btn').href = a.browser_download_url;
+      document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
+    }
+    if (win) {
+      // the setup wizard (0.5.31~), else the zip
+      const a = win.assets.find(x => /^Acci-Setup-.*\.exe$/.test(x.name)) || win.assets.find(x => x.name.endsWith('.zip')) || win.assets[0];
+      document.getElementById('win-btn').href = a.browser_download_url;
+      document.getElementById('win-ver').textContent = `버전 ${win.tag_name.slice(5)} Alpha · Windows 10 (2004)·11 · 64비트 · ${Math.round(a.size / 1e6)} MB`;
+    }
+  } catch {}
+})();
+
+addEventListener('scroll', () => document.querySelector('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// The launcher mock: types an example, shows the rows the real launcher shows for it.
+(() => {
+  const ic = (bg, t) => `<span class="ico" style="background:${bg}">${t}</span>`;
+  const S = [
+    { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', '앱'], [ic('#6b6a72', '⚙'), 'Safari 설정', '시스템 설정', '명령'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', '문서', '파일']] },
+    { q: '12*34+5', sec: '계산기', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter로 복사']] },
+    { q: '100달러', sec: '환율', rows: [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '예시 값']] },
+    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), '화면 밝기 40%', '화면 밝기', '명령'], [ic('#e0a020', '☀'), '화면 밝기 (Brightness)', '화면 밝기', '명령']] },
+    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, rows: [[ic('#d97757', '✦'), 'git rebase랑 merge 차이가 뭐야?', 'AI 연동', 'Claude']],
+      ans: '<code>merge</code>는 두 갈래를 합친 기록을 새로 남기고, <code>rebase</code>는 내 커밋을 상대 끝으로 옮겨 한 줄로 만들어요. 함께 쓰는 브랜치는 merge, 혼자 쓰는 브랜치 정리는 rebase가 무난해요.' },
+  ];
+  const q = document.getElementById('q'), rows = document.getElementById('rows'), sec = document.getElementById('lsec');
+  const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint');
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+  const show = s => {
+    sec.textContent = s.sec || '결과';
+    rows.innerHTML = s.rows.map((r, i) => `<li class="${i ? '' : 'sel'}">${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('');
+    [...rows.children].forEach((li, i) => setTimeout(() => li.classList.add('in'), 40 + i * 60));
+  };
+  if (still) { const s = S[4]; q.textContent = s.q; show(s); box.classList.add('on'); ans.innerHTML = s.ans; return; }
+  (async () => {
+    for (let n = 0; ; n = (n + 1) % S.length) {
+      const s = S[n];
+      box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci';
+      q.innerHTML = '<span class="ph">무엇이든 치세요…</span>'; await wait(700);
+      let t = '';
+      for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
+      await wait(160); show(s); hint.textContent = s.ai ? '↩ AI에게 보내기' : (s.sec ? '↩ 복사' : '↩ 열기');
+      if (s.ai) {
+        await wait(900); box.classList.add('on');
+        const words = s.ans.split(/(?=\s)/);
+        for (let i = 1; i <= words.length; i++) { ans.innerHTML = words.slice(0, i).join(''); await wait(55); }
+        await wait(3600);
+      } else await wait(2200);
+      if (window.birdHop) window.birdHop();
+    }
+  })();
+})();
+
+// The magpie on the launcher hops when pressed, and after each example.
+{ const h = document.getElementById('perch');
+  window.birdHop = () => { if (still) return; h.classList.remove('hop'); void h.offsetWidth; h.classList.add('hop'); };
+  h.addEventListener('click', window.birdHop); }
+// 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋
+(function () {
+  const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
+  fetch('../changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+    const es = d && d.entries || []; if (!es.length) return;
+    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
+    document.getElementById('updates').hidden = false;
+  }).catch(() => {});
+})();
+</script>
+</body>
+</html>
