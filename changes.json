@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.129",
+   "date": "2026-12-13",
+   "title": "Dropped birds land like real birds",
+   "items": [
+    "A dropped bird now speeds up as it falls, slows as it spreads its wings against the air, and is slowest right before it lands. Strong fliers brake almost to a stop, while clumsy ones can't slow down enough and land hard or tumble.",
+    "Bird sizes now grow in even steps: Tiny, Small, Medium and Large. Small is smaller than before, and a size you picked earlier moves to the nearest step."
+   ],
+   "ko": {
+    "title": "놓은 새가 진짜 새처럼 내려앉아요",
+    "items": [
+     "놓은 새가 떨어지며 빨라지다가, 날개를 펴 공기를 받으며 느려지고, 땅에 닿기 직전에 가장 느려져요. 잘 나는 새는 거의 멈춰서 앉고, 서툰 새는 속도를 다 못 줄여 쿵 앉거나 넘어져요.",
+     "새 크기가 아주 작게·작게·보통·크게로 고르게 커져요. 작게는 전보다 작아졌고, 전에 고른 크기는 가장 가까운 단계로 바뀌어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.128",
    "date": "2026-12-12",
    "title": "Your bird acts like a real bird",
