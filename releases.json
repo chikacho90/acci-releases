@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.121",
-  "name": "Acci 0.5.121",
+  "tag_name": "v0.5.122",
+  "name": "Acci 0.5.122",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird no longer floats in mid-air.\n\n- The bird only stands where a real bird could: the tops of open windows, the Dock or taskbar, under the menu bar, and the edges of the screen.\n- Drop an egg and it falls straight down; drop a bird and it flaps its wings and lands on the nearest spot.\n- The bird faces straight at you less often and turns to a side or three-quarter view, so you can see its eyes.\n- Right-click the bird: Where to Play now opens to the side, and a new Size menu changes its size.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.121",
+  "body": "Choose whether your bird can hang and cling.\n\n- New option: Hang and Cling to Edges. When it's off (the default), the bird follows gravity and only stands on window tops, the bottom of the screen, the Dock and the taskbar. Turn it on and it can hang from the top of the screen like a bat and cling to the sides. Find it under Where to Play in the bird's right-click menu or in Bird Settings.\n- The care items in the right-click menu now read just Pet and Feed, since your bird's name is right above them. In the launcher they read Pet and then the name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.122",
   "assets": [
    {
-    "name": "Acci-0.5.121.dmg",
-    "size": 12568550,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.dmg"
+    "name": "Acci-0.5.122.zip",
+    "size": 11727880,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.zip"
    },
    {
-    "name": "Acci-0.5.121.zip",
-    "size": 11727385,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.zip"
+    "name": "Acci-0.5.122.dmg",
+    "size": 12569177,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.121",
-  "name": "Windows 0.5.121",
+  "tag_name": "win-v0.5.122",
+  "name": "Windows 0.5.122",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird no longer floats in mid-air.\n\n- The bird only stands where a real bird could: the tops of open windows, the Dock or taskbar, under the menu bar, and the edges of the screen.\n- Drop an egg and it falls straight down; drop a bird and it flaps its wings and lands on the nearest spot.\n- The bird faces straight at you less often and turns to a side or three-quarter view, so you can see its eyes.\n- Right-click the bird: Where to Play now opens to the side, and a new Size menu changes its size.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.121",
+  "body": "Choose whether your bird can hang and cling.\n\n- New option: Hang and Cling to Edges. When it's off (the default), the bird follows gravity and only stands on window tops, the bottom of the screen, the Dock and the taskbar. Turn it on and it can hang from the top of the screen like a bat and cling to the sides. Find it under Where to Play in the bird's right-click menu or in Bird Settings.\n- The care items in the right-click menu now read just Pet and Feed, since your bird's name is right above them. In the launcher they read Pet and then the name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.122",
   "assets": [
    {
-    "name": "acci-0.5.121-win-x64.zip",
-    "size": 103703287,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/acci-0.5.121-win-x64.zip"
+    "name": "acci-0.5.122-win-x64.zip",
+    "size": 103704629,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/acci-0.5.122-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.121.exe",
-    "size": 74145149,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/Acci-Setup-0.5.121.exe"
+    "name": "Acci-Setup-0.5.122.exe",
+    "size": 74198162,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/Acci-Setup-0.5.122.exe"
    }
   ]
  }
