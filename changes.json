@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.124",
+   "date": "2026-12-12",
+   "title": "Dropped birds glide down",
+   "items": [
+    "A bird you drop from up high no longer plops down like an egg. It flaps and glides down, slowing as it comes in, and lands.",
+    "How well it lands depends on the bird. Birds of prey glide in and touch down lightly, most birds land and give one more flap, chicken-like birds flap hard and come down clumsily, and penguins can't fly and drop. Young birds flap hard but can't slow down enough and tumble over when they land, and chicks flutter as they fall."
+   ],
+   "ko": {
+    "title": "놓은 새가 날갯짓하며 내려앉아요",
+    "items": [
+     "높은 데서 놓은 새가 이제 알처럼 툭 떨어지지 않아요. 날갯짓하며 미끄러지듯 내려오다 속도를 줄여 내려앉아요.",
+     "내려앉는 모습은 새마다 달라요. 매·수리는 사뿐히, 대부분의 새는 앉아서 한 번 더 푸드득, 닭 같은 새는 푸더덕 어설프게, 펭귄은 날지 못해 떨어져요. 어린 새는 열심히 날갯짓해도 속도를 다 못 줄여 앉다가 넘어지고, 새끼는 파닥이며 떨어져요."
+    ]
+   }
+  },
+  {
    "v": "0.5.123",
    "date": "2026-12-12",
    "title": "Name your bird when you want to",
