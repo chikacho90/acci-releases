@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.117",
-  "name": "Acci 0.5.117",
+  "tag_name": "v0.5.118",
+  "name": "Acci 0.5.118",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more\n\n- Each stage card in woo peek shows the time to the next stage: in the app (time together and calendar days) and for the real species (days).\n- The preview page is in English by default, and in Korean when the app is in Korean.\n- While weather loads on a Seoul or Tokyo computer, the row now says \"Seoul\" or \"Tokyo\" instead of the Korean name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.117",
+  "body": "Developer tools now act on your real bird.\n\n- The developer extension's test nest is gone: grow, peek, swap and discard all work on the bird you actually have, so it no longer seems to vanish or change species.\n- A swapped species now stays on your account, and a bird adopted after a discard becomes your account's current bird.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.118",
   "assets": [
    {
-    "name": "Acci-0.5.117.dmg",
-    "size": 12559789,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.dmg"
+    "name": "Acci-0.5.118.zip",
+    "size": 11717490,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.zip"
    },
    {
-    "name": "Acci-0.5.117.zip",
-    "size": 11717536,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.zip"
+    "name": "Acci-0.5.118.dmg",
+    "size": 12558745,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.117",
-  "name": "Windows 0.5.117",
+  "tag_name": "win-v0.5.118",
+  "name": "Windows 0.5.118",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more\n\n- Each stage card in woo peek shows the time to the next stage: in the app (time together and calendar days) and for the real species (days).\n- The preview page is in English by default, and in Korean when the app is in Korean.\n- While weather loads on a Seoul or Tokyo computer, the row now says \"Seoul\" or \"Tokyo\" instead of the Korean name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.117",
+  "body": "Developer tools now act on your real bird.\n\n- The developer extension's test nest is gone: grow, peek, swap and discard all work on the bird you actually have, so it no longer seems to vanish or change species.\n- A swapped species now stays on your account, and a bird adopted after a discard becomes your account's current bird.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.118",
   "assets": [
    {
-    "name": "acci-0.5.117-win-x64.zip",
-    "size": 103699651,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/acci-0.5.117-win-x64.zip"
+    "name": "acci-0.5.118-win-x64.zip",
+    "size": 103699226,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/acci-0.5.118-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.117.exe",
-    "size": 74166056,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/Acci-Setup-0.5.117.exe"
+    "name": "Acci-Setup-0.5.118.exe",
+    "size": 74166926,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/Acci-Setup-0.5.118.exe"
    }
   ]
  }
