@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.135",
+   "date": "2026-12-13",
+   "title": "Wake your bird to see it grow",
+   "items": [
+    "When it's time to hatch or grow, the egg cracks and glows, or the bird glows and fidgets, and it waits for you.",
+    "Click, stroke or drag and drop it, and it hatches or grows right there: trembling, light rays, a white flash and shell bits or old feathers flying.",
+    "It keeps waiting through restarts, and while it's hidden or on the nest island."
+   ],
+   "ko": {
+    "title": "새를 깨워 자라는 순간을 봐요",
+    "items": [
+     "깨어나거나 자랄 때가 되면 알에 금이 가고 은은하게 빛나거나, 새가 빛나며 들썩이면서 기다려요.",
+     "누르거나 쓰다듬거나 끌어다 놓으면 그 자리에서 깨어나거나 자라요. 떨림, 빛줄기, 하얀 번쩍임과 함께 껍질 조각이나 묵은 깃털이 흩어져요.",
+     "다시 켜도, 숨겨 두거나 둥지섬에 가 있어도 그대로 기다려요."
+    ]
+   }
+  },
+  {
    "v": "0.5.133",
    "date": "2026-12-13",
    "title": "Bird commands, clearer Closer Look, new beaks, Every species flies its own way",
