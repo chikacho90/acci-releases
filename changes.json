@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.115",
+   "date": "2026-12-12",
+   "title": "The launcher home line fits the field, Birds show their true colours",
+   "items": [
+    "A long home line shrinks to fit instead of being cut off.",
+    "When What's New is waiting, the field shows just that hint.",
+    "The gradient and edge glow on birds are almost gone, so dark birds like the crow no longer look teal."
+   ],
+   "ko": {
+    "title": "런처 홈 줄이 칸에 다 보여요, 새가 제 색으로 보여요",
+    "items": [
+     "긴 홈 줄은 잘리지 않고 글자가 작아져 칸에 맞춰요.",
+     "새 기능이 있으면 홈 줄 대신 새 기능 안내만 보여요.",
+     "새 그림의 그라데이션과 모서리 빛을 거의 없애서, 까마귀 같은 어두운 새가 더는 청록색으로 보이지 않아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.113",
    "date": "2026-12-12",
    "title": "Extension commands come first by their keyword",
