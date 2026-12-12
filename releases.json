@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.115",
-  "name": "Acci 0.5.115",
+  "tag_name": "v0.5.116",
+  "name": "Acci 0.5.116",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher home line no longer gets cut off and 1 more\n\n- A long launcher home line shrinks to fit the search field instead of being cut off.\n- When there's a What's New card waiting, the field shows only the What's New hint, not the home line next to it.\n- Bird models keep their true colours: the height gradient, body colour flow and edge glow are nearly gone, so dark birds like the crow no longer turn teal.\n- Eggs use the same plain shading.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.115",
+  "body": "Developer tools: grow no longer makes your egg vanish and 1 more\n\n- [woo] Entering the test nest (grow, hatch, speed, poop, dirt, sandbox) now always starts from a fresh copy of your current bird. Before, an old leftover test nest could load instead, so the egg looked like it disappeared. Your real bird was never touched; `woo real` brings it back.\n- Acci's lines during egg adoption type out almost twice as fast.\n- When Acci picks up your egg, the empty egg row and its glow fold away and the launcher shrinks right away.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.116",
   "assets": [
    {
-    "name": "Acci-0.5.115.dmg",
-    "size": 12551964,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.115/Acci-0.5.115.dmg"
+    "name": "Acci-0.5.116.zip",
+    "size": 11710564,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.zip"
    },
    {
-    "name": "Acci-0.5.115.zip",
-    "size": 11708718,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.115/Acci-0.5.115.zip"
+    "name": "Acci-0.5.116.dmg",
+    "size": 12552122,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.115",
-  "name": "Windows 0.5.115",
+  "tag_name": "win-v0.5.116",
+  "name": "Windows 0.5.116",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher home line no longer gets cut off and 1 more\n\n- A long launcher home line shrinks to fit the search field instead of being cut off.\n- When there's a What's New card waiting, the field shows only the What's New hint, not the home line next to it.\n- Bird models keep their true colours: the height gradient, body colour flow and edge glow are nearly gone, so dark birds like the crow no longer turn teal.\n- Eggs use the same plain shading.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.115",
+  "body": "Developer tools: grow no longer makes your egg vanish and 1 more\n\n- [woo] Entering the test nest (grow, hatch, speed, poop, dirt, sandbox) now always starts from a fresh copy of your current bird. Before, an old leftover test nest could load instead, so the egg looked like it disappeared. Your real bird was never touched; `woo real` brings it back.\n- Acci's lines during egg adoption type out almost twice as fast.\n- When Acci picks up your egg, the empty egg row and its glow fold away and the launcher shrinks right away.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.116",
   "assets": [
    {
-    "name": "acci-0.5.115-win-x64.zip",
-    "size": 103695896,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/acci-0.5.115-win-x64.zip"
+    "name": "acci-0.5.116-win-x64.zip",
+    "size": 103696914,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/acci-0.5.116-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.115.exe",
-    "size": 74147358,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/Acci-Setup-0.5.115.exe"
+    "name": "Acci-Setup-0.5.116.exe",
+    "size": 74173828,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/Acci-Setup-0.5.116.exe"
    }
   ]
  }
