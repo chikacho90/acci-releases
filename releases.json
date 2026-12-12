@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.122",
-  "name": "Acci 0.5.122",
+  "tag_name": "v0.5.123",
+  "name": "Acci 0.5.123",
   "draft": false,
   "prerelease": false,
-  "body": "Choose whether your bird can hang and cling.\n\n- New option: Hang and Cling to Edges. When it's off (the default), the bird follows gravity and only stands on window tops, the bottom of the screen, the Dock and the taskbar. Turn it on and it can hang from the top of the screen like a bat and cling to the sides. Find it under Where to Play in the bird's right-click menu or in Bird Settings.\n- The care items in the right-click menu now read just Pet and Feed, since your bird's name is right above them. In the launcher they read Pet and then the name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.122",
+  "body": "Name your bird when you want to.\n\n- A naming window no longer pops up after your bird hatches. Right-click the bird and choose Name Bird (or Rename once it has a name), or use the button in Take a Closer Look. Both open Bird Settings, where you can type its name and yours for its name tag.\n- Care items in the right-click menu and the launcher now show just the action, like Pet or Feed, without the bird's name.\n- A new Tiny size, small enough to fit inside the Mac menu bar. Sizes are now Tiny, Small, Medium and Large, in the right-click Size menu and Bird Settings.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.123",
   "assets": [
    {
-    "name": "Acci-0.5.122.dmg",
-    "size": 12569177,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.dmg"
+    "name": "Acci-0.5.123.zip",
+    "size": 11734463,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.123/Acci-0.5.123.zip"
    },
    {
-    "name": "Acci-0.5.122.zip",
-    "size": 11727880,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.zip"
+    "name": "Acci-0.5.123.dmg",
+    "size": 12572438,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.123/Acci-0.5.123.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.122",
-  "name": "Windows 0.5.122",
+  "tag_name": "win-v0.5.123",
+  "name": "Windows 0.5.123",
   "draft": false,
   "prerelease": false,
-  "body": "Choose whether your bird can hang and cling.\n\n- New option: Hang and Cling to Edges. When it's off (the default), the bird follows gravity and only stands on window tops, the bottom of the screen, the Dock and the taskbar. Turn it on and it can hang from the top of the screen like a bat and cling to the sides. Find it under Where to Play in the bird's right-click menu or in Bird Settings.\n- The care items in the right-click menu now read just Pet and Feed, since your bird's name is right above them. In the launcher they read Pet and then the name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.122",
+  "body": "Name your bird when you want to.\n\n- A naming window no longer pops up after your bird hatches. Right-click the bird and choose Name Bird (or Rename once it has a name), or use the button in Take a Closer Look. Both open Bird Settings, where you can type its name and yours for its name tag.\n- Care items in the right-click menu and the launcher now show just the action, like Pet or Feed, without the bird's name.\n- A new Tiny size, small enough to fit inside the Mac menu bar. Sizes are now Tiny, Small, Medium and Large, in the right-click Size menu and Bird Settings.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.123",
   "assets": [
    {
-    "name": "acci-0.5.122-win-x64.zip",
-    "size": 103704629,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/acci-0.5.122-win-x64.zip"
+    "name": "acci-0.5.123-win-x64.zip",
+    "size": 103705638,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/acci-0.5.123-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.122.exe",
-    "size": 74198162,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/Acci-Setup-0.5.122.exe"
+    "name": "Acci-Setup-0.5.123.exe",
+    "size": 74155745,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/Acci-Setup-0.5.123.exe"
    }
   ]
  }
