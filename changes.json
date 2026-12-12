@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.116",
+   "date": "2026-12-12",
+   "title": "Egg adoption moves faster",
+   "items": [
+    "Acci talks almost twice as fast while you adopt an egg.",
+    "Once Acci picks up your egg, the empty row and its glow fold away and the launcher shrinks right away."
+   ],
+   "ko": {
+    "title": "알 분양이 더 빨라졌어요",
+    "items": [
+     "알을 분양받을 때 아치가 거의 두 배 빨리 말해요.",
+     "아치가 내 알을 물어 가면 빈 칸과 빛이 바로 접히고 런처가 줄어들어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.115",
    "date": "2026-12-12",
    "title": "The launcher home line fits the field, Birds show their true colours",
