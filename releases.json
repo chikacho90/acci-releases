@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.120",
-  "name": "Acci 0.5.120",
+  "tag_name": "v0.5.121",
+  "name": "Acci 0.5.121",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat shows English bird names on the English screen and 1 more\n\n- Names match the ones the app already uses, and you can search by English or scientific name.\n- woo discard removes the current bird without bringing new eggs. Type woo egg to adopt again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.120",
+  "body": "Your bird no longer floats in mid-air.\n\n- The bird only stands where a real bird could: the tops of open windows, the Dock or taskbar, under the menu bar, and the edges of the screen.\n- Drop an egg and it falls straight down; drop a bird and it flaps its wings and lands on the nearest spot.\n- The bird faces straight at you less often and turns to a side or three-quarter view, so you can see its eyes.\n- Right-click the bird: Where to Play now opens to the side, and a new Size menu changes its size.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.121",
   "assets": [
    {
-    "name": "Acci-0.5.120.dmg",
-    "size": 12558577,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.dmg"
+    "name": "Acci-0.5.121.zip",
+    "size": 11727385,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.zip"
    },
    {
-    "name": "Acci-0.5.120.zip",
-    "size": 11718930,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.zip"
+    "name": "Acci-0.5.121.dmg",
+    "size": 12568550,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.120",
-  "name": "Windows 0.5.120",
+  "tag_name": "win-v0.5.121",
+  "name": "Windows 0.5.121",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat shows English bird names on the English screen and 1 more\n\n- Names match the ones the app already uses, and you can search by English or scientific name.\n- woo discard removes the current bird without bringing new eggs. Type woo egg to adopt again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.120",
+  "body": "Your bird no longer floats in mid-air.\n\n- The bird only stands where a real bird could: the tops of open windows, the Dock or taskbar, under the menu bar, and the edges of the screen.\n- Drop an egg and it falls straight down; drop a bird and it flaps its wings and lands on the nearest spot.\n- The bird faces straight at you less often and turns to a side or three-quarter view, so you can see its eyes.\n- Right-click the bird: Where to Play now opens to the side, and a new Size menu changes its size.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.121",
   "assets": [
    {
-    "name": "acci-0.5.120-win-x64.zip",
-    "size": 103699893,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/acci-0.5.120-win-x64.zip"
+    "name": "acci-0.5.121-win-x64.zip",
+    "size": 103703287,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/acci-0.5.121-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.120.exe",
-    "size": 74160571,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/Acci-Setup-0.5.120.exe"
+    "name": "Acci-Setup-0.5.121.exe",
+    "size": 74145149,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/Acci-Setup-0.5.121.exe"
    }
   ]
  }
