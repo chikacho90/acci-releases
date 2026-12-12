@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.121",
+   "date": "2026-12-12",
+   "title": "Your bird no longer floats in mid-air",
+   "items": [
+    "The bird only stands where a real bird could: the tops of open windows, the Dock or taskbar, under the menu bar, and the edges of the screen.",
+    "Drop an egg and it falls straight down; drop a bird and it flaps its wings and lands on the nearest spot.",
+    "The bird faces straight at you less often and turns to a side or three-quarter view, so you can see its eyes.",
+    "Right-click the bird: Where to Play now opens to the side, and a new Size menu changes its size."
+   ],
+   "ko": {
+    "title": "새가 더는 공중에 떠 있지 않아요",
+    "items": [
+     "새는 진짜 새가 설 수 있는 곳에만 있어요: 열린 창 윗변, Dock이나 작업 표시줄 위, 메뉴 막대 밑, 화면 가장자리.",
+     "알을 놓으면 그대로 아래로 떨어지고, 새를 놓으면 날갯짓하며 가장 가까운 곳에 내려앉아요.",
+     "새가 정면을 보는 일이 줄었어요. 대각선이나 옆으로 서 있어 눈이 보여요.",
+     "새를 오른쪽 클릭하면 '놀 곳'이 옆으로 펼쳐지고, 새 '크기' 메뉴로 크기를 바꿀 수 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.117",
    "date": "2026-12-12",
    "title": "Weather loading row in English",
