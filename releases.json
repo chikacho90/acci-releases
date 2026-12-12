@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.134",
-  "name": "Acci 0.5.134",
+  "tag_name": "v0.5.135",
+  "name": "Acci 0.5.135",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.134",
+  "body": "Your bird now waits for you before it hatches or grows, and the moment it changes plays out on screen.\n\n- When it's time to hatch or grow, nothing changes by itself: the egg cracks and glows softly, the bird glows and fidgets now and then.\n- Click, stroke, drag and drop it, or care for it from the launcher, and it trembles, light rays spread out, a white silhouette flashes, and the new form pops out with shell bits or old feathers flying.\n- The wait lasts as long as it takes, through restarts, while the bird is hidden or visiting the nest island.\n- Nothing watches your keyboard or mouse for this; the signs are drawn once and the next form is drawn ahead.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.135",
   "assets": [
    {
-    "name": "Acci-0.5.134.dmg",
-    "size": 12678625,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.dmg"
+    "name": "Acci-0.5.135.zip",
+    "size": 11870834,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.zip"
    },
    {
-    "name": "Acci-0.5.134.zip",
-    "size": 11859044,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.zip"
+    "name": "Acci-0.5.135.dmg",
+    "size": 12699118,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.134",
-  "name": "Windows 0.5.134",
+  "tag_name": "win-v0.5.135",
+  "name": "Windows 0.5.135",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.134",
+  "body": "Your bird now waits for you before it hatches or grows, and the moment it changes plays out on screen.\n\n- When it's time to hatch or grow, nothing changes by itself: the egg cracks and glows softly, the bird glows and fidgets now and then.\n- Click, stroke, drag and drop it, or care for it from the launcher, and it trembles, light rays spread out, a white silhouette flashes, and the new form pops out with shell bits or old feathers flying.\n- The wait lasts as long as it takes, through restarts, while the bird is hidden or visiting the nest island.\n- Nothing watches your keyboard or mouse for this; the signs are drawn once and the next form is drawn ahead.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.135",
   "assets": [
    {
-    "name": "acci-0.5.134-win-x64.zip",
-    "size": 103753291,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/acci-0.5.134-win-x64.zip"
+    "name": "acci-0.5.135-win-x64.zip",
+    "size": 103761152,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/acci-0.5.135-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.134.exe",
-    "size": 74204649,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/Acci-Setup-0.5.134.exe"
+    "name": "Acci-Setup-0.5.135.exe",
+    "size": 74208562,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/Acci-Setup-0.5.135.exe"
    }
   ]
  }
