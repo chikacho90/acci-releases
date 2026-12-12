@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.126",
+   "date": "2026-12-12",
+   "title": "Every bird has its own eyes",
+   "items": [
+    "Each species has its own eyes: bulging or flat, glints from none to lots, whites, iris colours, rings and brows. Crows have plain white eyes.",
+    "Birds now make faces: happy, annoyed, sleepy, asleep, surprised and dizzy.",
+    "Closer Look shows the bird smaller and smoother, without jagged edges while it turns."
+   ],
+   "ko": {
+    "title": "새마다 다른 눈",
+    "items": [
+     "종마다 눈이 달라요: 튀어나온 눈과 납작한 눈, 안광이 없거나 조금이거나 많은 눈, 흰자·홍채 색·눈테·눈썹. 까마귀는 그냥 흰 눈이에요.",
+     "새가 표정을 지어요: 좋아할 때, 짜증 날 때, 졸릴 때, 잘 때, 놀랄 때, 어지러울 때.",
+     "자세히 보기에서 새가 더 작고 매끈하게 보여요. 돌릴 때도 지글거리지 않아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.125",
    "date": "2026-12-12",
    "title": "Your bird fetches the update",
