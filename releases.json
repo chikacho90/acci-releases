@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.133",
-  "name": "Acci 0.5.133",
+  "tag_name": "v0.5.134",
+  "name": "Acci 0.5.134",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more\n\n- New commands: name, screen (this screen only), menubar ([Windows] taskbar), cling and size.\n- Closer Look: darker backdrop and dark plates behind the title, notes and hints.\n- Pupils are black instead of bluish.\n- Beaks are closed and gently tapered; parrot beaks tilt down a little, ducks get a wide flat bill. Raptors are unchanged.\n- Eagles, vultures and ravens beat a couple of times, then glide in on outstretched wings and flap only at the end.\n- Hawks, crows, magpies and pigeons flap a few times, glide, and flap again.\n- The kestrel stops in mid-air on the way down and hovers before landing.\n- Sparrows and the azure-winged magpie bound: a few quick beats, wings folded, a short drop, again.\n- Ducks and parrots flap all the way down; chickens, pheasants and peafowl whirr, glide a little and land in a flurry.\n- Each species has its own wingbeat speed, and young birds fly the same way, only clumsier.\n- The care action \"Pet\" is now called \"Stroke\"; typing pet still finds it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.133",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.134",
   "assets": [
    {
-    "name": "Acci-0.5.133.dmg",
-    "size": 12678971,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.dmg"
+    "name": "Acci-0.5.134.zip",
+    "size": 11859044,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.zip"
    },
    {
-    "name": "Acci-0.5.133.zip",
-    "size": 11858243,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.zip"
+    "name": "Acci-0.5.134.dmg",
+    "size": 12678625,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.133",
-  "name": "Windows 0.5.133",
+  "tag_name": "win-v0.5.134",
+  "name": "Windows 0.5.134",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more\n\n- New commands: name, screen (this screen only), menubar ([Windows] taskbar), cling and size.\n- Closer Look: darker backdrop and dark plates behind the title, notes and hints.\n- Pupils are black instead of bluish.\n- Beaks are closed and gently tapered; parrot beaks tilt down a little, ducks get a wide flat bill. Raptors are unchanged.\n- Eagles, vultures and ravens beat a couple of times, then glide in on outstretched wings and flap only at the end.\n- Hawks, crows, magpies and pigeons flap a few times, glide, and flap again.\n- The kestrel stops in mid-air on the way down and hovers before landing.\n- Sparrows and the azure-winged magpie bound: a few quick beats, wings folded, a short drop, again.\n- Ducks and parrots flap all the way down; chickens, pheasants and peafowl whirr, glide a little and land in a flurry.\n- Each species has its own wingbeat speed, and young birds fly the same way, only clumsier.\n- The care action \"Pet\" is now called \"Stroke\"; typing pet still finds it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.133",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.134",
   "assets": [
    {
-    "name": "acci-0.5.133-win-x64.zip",
-    "size": 103753073,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/acci-0.5.133-win-x64.zip"
+    "name": "acci-0.5.134-win-x64.zip",
+    "size": 103753291,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/acci-0.5.134-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.133.exe",
-    "size": 74206226,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/Acci-Setup-0.5.133.exe"
+    "name": "Acci-Setup-0.5.134.exe",
+    "size": 74204649,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/Acci-Setup-0.5.134.exe"
    }
   ]
  }
