@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.130",
-  "name": "Acci 0.5.130",
+  "tag_name": "v0.5.131",
+  "name": "Acci 0.5.131",
   "draft": false,
   "prerelease": false,
-  "body": "- Birds no longer walk at one steady pace: each walk is slow, normal, brisk or a quick scurry and 2 more\n\n- Walking style now depends on the species: sparrows and magpies hop, pigeons and chickens bob their heads, ducks, penguins and parrots waddle, crows stride.\n- Birds sometimes stop halfway, look around or peck, then carry on.\n- When you press Update, the bird flies off the right edge of the screen and comes back in from the right.\n- It returns with something random in its beak (a sock, a hat, a twig, a caterpillar, a soda can, a rubber duck and more), drops it in front of its feet, scratches dirt over it, pats it down and looks around to make sure nobody saw.\n- Searching \"bird\" in the Windows launcher lists Pet, Feed, Wash and the rest without your bird's name in front, the same as on Mac.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.130",
+  "body": "Dropped birds now fly down with real wingbeats and glides.\n\n- Each downstroke lifts the bird a little, so its speed rises and falls with the beats instead of following a smooth curve.\n- Good fliers flap a few times, then glide with wings held out, and flap again only when they speed up. Hawks and eagles glide in and give a last beat or two.\n- Chickens and chicks flap nonstop and clumsily.\n- Near the ground the bird brakes evenly, beats faster and lifts its head, then levels out as it touches down.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.131",
   "assets": [
    {
-    "name": "Acci-0.5.130.dmg",
-    "size": 12645304,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.dmg"
+    "name": "Acci-0.5.131.zip",
+    "size": 11826463,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.zip"
    },
    {
-    "name": "Acci-0.5.130.zip",
-    "size": 11822378,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.zip"
+    "name": "Acci-0.5.131.dmg",
+    "size": 12650269,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.130",
-  "name": "Windows 0.5.130",
+  "tag_name": "win-v0.5.131",
+  "name": "Windows 0.5.131",
   "draft": false,
   "prerelease": false,
-  "body": "- Birds no longer walk at one steady pace: each walk is slow, normal, brisk or a quick scurry and 2 more\n\n- Walking style now depends on the species: sparrows and magpies hop, pigeons and chickens bob their heads, ducks, penguins and parrots waddle, crows stride.\n- Birds sometimes stop halfway, look around or peck, then carry on.\n- When you press Update, the bird flies off the right edge of the screen and comes back in from the right.\n- It returns with something random in its beak (a sock, a hat, a twig, a caterpillar, a soda can, a rubber duck and more), drops it in front of its feet, scratches dirt over it, pats it down and looks around to make sure nobody saw.\n- Searching \"bird\" in the Windows launcher lists Pet, Feed, Wash and the rest without your bird's name in front, the same as on Mac.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.130",
+  "body": "Dropped birds now fly down with real wingbeats and glides.\n\n- Each downstroke lifts the bird a little, so its speed rises and falls with the beats instead of following a smooth curve.\n- Good fliers flap a few times, then glide with wings held out, and flap again only when they speed up. Hawks and eagles glide in and give a last beat or two.\n- Chickens and chicks flap nonstop and clumsily.\n- Near the ground the bird brakes evenly, beats faster and lifts its head, then levels out as it touches down.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.131",
   "assets": [
    {
-    "name": "acci-0.5.130-win-x64.zip",
-    "size": 103741275,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/acci-0.5.130-win-x64.zip"
+    "name": "acci-0.5.131-win-x64.zip",
+    "size": 103743464,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/acci-0.5.131-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.130.exe",
-    "size": 74183180,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/Acci-Setup-0.5.130.exe"
+    "name": "Acci-Setup-0.5.131.exe",
+    "size": 74211551,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/Acci-Setup-0.5.131.exe"
    }
   ]
  }
