@@ -1,20 +1,6 @@
 {
  "entries": [
   {
-   "v": "0.5.113",
-   "date": "2026-12-12",
-   "title": "Extension commands come first by their keyword",
-   "items": [
-    "Type a command's full keyword and it's the top result, no extension name needed."
-   ],
-   "ko": {
-    "title": "확장 명령을 키워드만으로 먼저 찾아요",
-    "items": [
-     "명령 키워드를 다 치면 확장 이름 없이도 맨 위에 나와요."
-    ]
-   }
-  },
-  {
    "v": "0.5.112",
    "date": "2026-12-12",
    "title": "Tap your bird on Nest Island",
