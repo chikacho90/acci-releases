@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.116",
-  "name": "Acci 0.5.116",
+  "tag_name": "v0.5.117",
+  "name": "Acci 0.5.117",
   "draft": false,
   "prerelease": false,
-  "body": "Developer tools: grow no longer makes your egg vanish and 1 more\n\n- [woo] Entering the test nest (grow, hatch, speed, poop, dirt, sandbox) now always starts from a fresh copy of your current bird. Before, an old leftover test nest could load instead, so the egg looked like it disappeared. Your real bird was never touched; `woo real` brings it back.\n- Acci's lines during egg adoption type out almost twice as fast.\n- When Acci picks up your egg, the empty egg row and its glow fold away and the launcher shrinks right away.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.116",
+  "body": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more\n\n- Each stage card in woo peek shows the time to the next stage: in the app (time together and calendar days) and for the real species (days).\n- The preview page is in English by default, and in Korean when the app is in Korean.\n- While weather loads on a Seoul or Tokyo computer, the row now says \"Seoul\" or \"Tokyo\" instead of the Korean name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.117",
   "assets": [
    {
-    "name": "Acci-0.5.116.dmg",
-    "size": 12552122,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.dmg"
+    "name": "Acci-0.5.117.zip",
+    "size": 11717536,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.zip"
    },
    {
-    "name": "Acci-0.5.116.zip",
-    "size": 11710564,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.zip"
+    "name": "Acci-0.5.117.dmg",
+    "size": 12559789,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.116",
-  "name": "Windows 0.5.116",
+  "tag_name": "win-v0.5.117",
+  "name": "Windows 0.5.117",
   "draft": false,
   "prerelease": false,
-  "body": "Developer tools: grow no longer makes your egg vanish and 1 more\n\n- [woo] Entering the test nest (grow, hatch, speed, poop, dirt, sandbox) now always starts from a fresh copy of your current bird. Before, an old leftover test nest could load instead, so the egg looked like it disappeared. Your real bird was never touched; `woo real` brings it back.\n- Acci's lines during egg adoption type out almost twice as fast.\n- When Acci picks up your egg, the empty egg row and its glow fold away and the launcher shrinks right away.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.116",
+  "body": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more\n\n- Each stage card in woo peek shows the time to the next stage: in the app (time together and calendar days) and for the real species (days).\n- The preview page is in English by default, and in Korean when the app is in Korean.\n- While weather loads on a Seoul or Tokyo computer, the row now says \"Seoul\" or \"Tokyo\" instead of the Korean name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.117",
   "assets": [
    {
-    "name": "acci-0.5.116-win-x64.zip",
-    "size": 103696914,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/acci-0.5.116-win-x64.zip"
+    "name": "acci-0.5.117-win-x64.zip",
+    "size": 103699651,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/acci-0.5.117-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.116.exe",
-    "size": 74173828,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/Acci-Setup-0.5.116.exe"
+    "name": "Acci-Setup-0.5.117.exe",
+    "size": 74166056,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/Acci-Setup-0.5.117.exe"
    }
   ]
  }
