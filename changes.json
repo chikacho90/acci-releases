@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.131",
+   "date": "2026-12-13",
+   "title": "Wingbeats and glides when a bird comes down",
+   "items": [
+    "Each downstroke lifts the bird a little, so its speed rises and falls with the beats instead of following a smooth curve.",
+    "Good fliers flap a few times, then glide with wings held out, and flap again only when they speed up. Hawks and eagles glide in and give a last beat or two.",
+    "Chickens and chicks flap nonstop and clumsily.",
+    "Near the ground the bird brakes evenly, beats faster and lifts its head, then levels out as it touches down."
+   ],
+   "ko": {
+    "title": "내려올 때 날갯짓과 활공",
+    "items": [
+     "날개를 내려칠 때마다 몸이 조금 들려서, 속도가 매끈한 곡선이 아니라 날갯짓에 맞춰 출렁여요.",
+     "잘 나는 새는 몇 번 치고 날개를 편 채 활공하다가, 빨라지면 다시 쳐요. 매와 수리는 미끄러져 들어와 마지막에 한두 번만 쳐요.",
+     "닭과 새끼는 쉴 새 없이 허둥지둥 날개를 쳐요.",
+     "땅 가까이에선 고르게 속도를 줄이며 날개를 빠르게 치고 머리를 들었다가, 닿으며 몸을 바로 해요."
+    ]
+   }
+  },
+  {
    "v": "0.5.130",
    "date": "2026-12-13",
    "title": "Livelier walking, Your bird buries a souvenir after each update, Care commands show only the action",
