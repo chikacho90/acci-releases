@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.123",
+   "date": "2026-12-12",
+   "title": "Name your bird when you want to",
+   "items": [
+    "A naming window no longer pops up after your bird hatches. Right-click the bird and choose Name Bird (or Rename once it has a name), or use the button in Take a Closer Look. Both open Bird Settings, where you can type its name and yours for its name tag.",
+    "Care items in the right-click menu and the launcher now show just the action, like Pet or Feed, without the bird's name.",
+    "A new Tiny size, small enough to fit inside the Mac menu bar. Sizes are now Tiny, Small, Medium and Large, in the right-click Size menu and Bird Settings."
+   ],
+   "ko": {
+    "title": "새 이름은 원할 때 지어요",
+    "items": [
+     "새가 깨어난 뒤 이름 짓기 창이 저절로 뜨지 않아요. 새를 오른쪽 클릭해 '이름 짓기'(이름이 있으면 '이름 바꾸기')를 누르거나, 자세히 보기의 버튼을 누르면 Bird 설정이 열리고 거기서 새 이름과 이름표에 새길 주인 이름을 적어요.",
+     "오른쪽 클릭 메뉴와 런처의 돌봄 항목은 '쓰다듬기'·'먹이 주기'처럼 동작만 보여요.",
+     "'아주 작게' 크기가 생겼어요. 맥 메뉴 막대 안에 들어갈 만큼 작아요. 크기는 아주 작게·작게·보통·크게, 오른쪽 클릭 '크기'와 Bird 설정에서 골라요."
+    ]
+   }
+  },
+  {
    "v": "0.5.122",
    "date": "2026-12-12",
    "title": "Choose whether your bird can hang and cling",
