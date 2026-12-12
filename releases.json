@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.131",
-  "name": "Acci 0.5.131",
+  "tag_name": "v0.5.132",
+  "name": "Acci 0.5.132",
   "draft": false,
   "prerelease": false,
-  "body": "Dropped birds now fly down with real wingbeats and glides.\n\n- Each downstroke lifts the bird a little, so its speed rises and falls with the beats instead of following a smooth curve.\n- Good fliers flap a few times, then glide with wings held out, and flap again only when they speed up. Hawks and eagles glide in and give a last beat or two.\n- Chickens and chicks flap nonstop and clumsily.\n- Near the ground the bird brakes evenly, beats faster and lifts its head, then levels out as it touches down.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.131",
+  "body": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.\n\n- [Mac] The bird's poses are now drawn in the background. Before, drawing all of them (about 140 pictures) blocked the app for 0.5 to 0.8 seconds each time the bird grew, changed species, changed size or style, synced from your account, or flew to a screen with a different scale, so the launcher, clicks and the bird all stopped for that time.\n- [Mac] Saved bird pictures are no longer all thrown away at once when the store fills up, so the bird is not drawn again from scratch.\n- [Mac] When the app is blocked for 0.75 seconds or more, it writes one line to ~/Library/Logs/Acci/stalls.log, so a freeze can be traced next time.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.132",
   "assets": [
    {
-    "name": "Acci-0.5.131.dmg",
-    "size": 12650269,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.dmg"
+    "name": "Acci-0.5.132.zip",
+    "size": 11837578,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.zip"
    },
    {
-    "name": "Acci-0.5.131.zip",
-    "size": 11826463,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.zip"
+    "name": "Acci-0.5.132.dmg",
+    "size": 12663117,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.131",
-  "name": "Windows 0.5.131",
+  "tag_name": "win-v0.5.132",
+  "name": "Windows 0.5.132",
   "draft": false,
   "prerelease": false,
-  "body": "Dropped birds now fly down with real wingbeats and glides.\n\n- Each downstroke lifts the bird a little, so its speed rises and falls with the beats instead of following a smooth curve.\n- Good fliers flap a few times, then glide with wings held out, and flap again only when they speed up. Hawks and eagles glide in and give a last beat or two.\n- Chickens and chicks flap nonstop and clumsily.\n- Near the ground the bird brakes evenly, beats faster and lifts its head, then levels out as it touches down.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.131",
+  "body": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.\n\n- [Mac] The bird's poses are now drawn in the background. Before, drawing all of them (about 140 pictures) blocked the app for 0.5 to 0.8 seconds each time the bird grew, changed species, changed size or style, synced from your account, or flew to a screen with a different scale, so the launcher, clicks and the bird all stopped for that time.\n- [Mac] Saved bird pictures are no longer all thrown away at once when the store fills up, so the bird is not drawn again from scratch.\n- [Mac] When the app is blocked for 0.75 seconds or more, it writes one line to ~/Library/Logs/Acci/stalls.log, so a freeze can be traced next time.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.132",
   "assets": [
    {
-    "name": "acci-0.5.131-win-x64.zip",
-    "size": 103743464,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/acci-0.5.131-win-x64.zip"
+    "name": "acci-0.5.132-win-x64.zip",
+    "size": 103744190,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/acci-0.5.132-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.131.exe",
-    "size": 74211551,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/Acci-Setup-0.5.131.exe"
+    "name": "Acci-Setup-0.5.132.exe",
+    "size": 74184048,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/Acci-Setup-0.5.132.exe"
    }
   ]
  }
