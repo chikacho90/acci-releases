@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "v": "0.5.117",
+   "date": "2026-12-12",
+   "title": "Weather loading row in English",
+   "items": [
+    "While weather loads on a Seoul or Tokyo computer, the row now shows the city name in English."
+   ],
+   "ko": {
+    "title": "날씨 불러오는 줄도 영어 이름",
+    "items": [
+     "서울·도쿄 시간대 컴퓨터에서 날씨를 불러오는 동안, 영어 설정이면 도시 이름도 영어로 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.116",
    "date": "2026-12-12",
    "title": "Egg adoption moves faster",
