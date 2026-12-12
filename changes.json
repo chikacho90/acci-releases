@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.127",
+   "date": "2026-12-12",
+   "title": "Your bird goes to Nest Island while it's open",
+   "items": [
+    "Open Nest Island and the bird on your desktop flies off the screen, so it's only on the island.",
+    "Close it and your bird flies back to where it was."
+   ],
+   "ko": {
+    "title": "둥지섬을 열면 새가 섬으로 가요",
+    "items": [
+     "둥지섬을 열면 바탕화면의 새가 화면 밖으로 날아가 섬에만 있어요.",
+     "둥지섬을 닫으면 새가 날아와 원래 자리에 앉아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.126",
    "date": "2026-12-12",
    "title": "Every bird has its own eyes",
