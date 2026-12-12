@@ -1,6 +1,30 @@
 {
  "entries": [
   {
+   "v": "0.5.130",
+   "date": "2026-12-13",
+   "title": "Livelier walking, Your bird buries a souvenir after each update, Care commands show only the action",
+   "items": [
+    "Birds no longer walk at one steady pace: each walk is slow, normal, brisk or a quick scurry.",
+    "Walking style now depends on the species: sparrows and magpies hop, pigeons and chickens bob their heads, ducks, penguins and parrots waddle, crows stride.",
+    "Birds sometimes stop halfway, look around or peck, then carry on.",
+    "Press Update and the bird flies off to the right, then flies back in from the right.",
+    "It brings back something random in its beak, like a sock, a hat, a twig or a caterpillar, and secretly buries it where it lands.",
+    "Searching \"bird\" in the Windows launcher lists Pet, Feed, Wash and the rest without your bird's name in front, the same as on Mac."
+   ],
+   "ko": {
+    "title": "더 다양한 걸음, 업데이트하면 새가 기념품을 묻어요, 돌봄 명령에 동작만",
+    "items": [
+     "새가 늘 같은 빠르기로 걷지 않아요. 걸을 때마다 느릿느릿, 보통, 바지런히, 쫑쫑 내달리기 중 하나로 걸어요.",
+     "종마다 걷는 모습이 달라요. 참새와 까치는 콩콩 뛰고, 비둘기와 닭은 고개를 까딱이고, 오리·펭귄·앵무는 뒤뚱거리고, 까마귀는 성큼성큼 걸어요.",
+     "가다가 중간에 멈춰 두리번거리거나 바닥을 쪼고 다시 가요.",
+     "업데이트를 누르면 새가 오른쪽으로 날아갔다가 오른쪽에서 다시 날아 들어와요.",
+     "양말, 모자, 나뭇가지, 애벌레 같은 엉뚱한 걸 부리에 물고 와서 내려앉은 자리에 몰래 묻어요.",
+     "윈도우 런처에서 \"bird\"를 찾으면 쓰다듬기, 먹이 주기, 씻기기 같은 돌봄 명령이 새 이름 없이 나와요. 맥과 같아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.129",
    "date": "2026-12-13",
    "title": "Dropped birds land like real birds",
