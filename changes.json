@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.122",
+   "date": "2026-12-12",
+   "title": "Choose whether your bird can hang and cling",
+   "items": [
+    "New option: Hang and Cling to Edges. When it's off (the default), the bird follows gravity and only stands on window tops, the bottom of the screen, the Dock and the taskbar. Turn it on and it can hang from the top of the screen like a bat and cling to the sides. Find it under Where to Play in the bird's right-click menu or in Bird Settings.",
+    "The care items in the right-click menu now read just Pet and Feed, since your bird's name is right above them. In the launcher they read Pet and then the name."
+   ],
+   "ko": {
+    "title": "새가 매달리고 옆에 붙을지 고를 수 있어요",
+    "items": [
+     "새 설정 '거꾸로 매달리고 옆에 붙기'. 끄면(기본) 새는 중력대로 창 윗변·화면 바닥·Dock·작업 표시줄 위에만 서요. 켜면 화면 위에 박쥐처럼 매달리고 양옆에 옆으로 붙어요. 새 오른쪽 클릭 '놀 곳'이나 Bird 설정에서 바꿀 수 있어요.",
+     "오른쪽 클릭 메뉴의 돌봄 항목은 이름이 바로 위에 있으니 '쓰다듬기'·'먹이 주기'처럼 동작만 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.121",
    "date": "2026-12-12",
    "title": "Your bird no longer floats in mid-air",
