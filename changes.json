@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.125",
+   "date": "2026-12-12",
+   "title": "Your bird fetches the update",
+   "items": [
+    "Press Update and the bird flies off the side of the screen to get the new version, instead of freezing in mid-air while only the launcher closes.",
+    "Acci restarts on the new version, and the bird flies back in carrying it and lands in its spot. An egg or a chick that can't fly yet fades out and comes back."
+   ],
+   "ko": {
+    "title": "새가 업데이트를 물어 와요",
+    "items": [
+     "업데이트를 누르면 새가 공중에 멈춘 채 런처만 닫히는 대신, 화면 밖으로 날아가 새 버전을 가지러 가요.",
+     "Acci가 새 버전으로 다시 켜지면 새가 그걸 물고 화면 옆에서 날아 들어와 제자리에 앉아요. 아직 못 나는 알·새끼는 살짝 사라졌다 다시 나타나요."
+    ]
+   }
+  },
+  {
    "v": "0.5.124",
    "date": "2026-12-12",
    "title": "Dropped birds glide down",
