@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.125",
-  "name": "Acci 0.5.125",
+  "tag_name": "v0.5.126",
+  "name": "Acci 0.5.126",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird flies off to fetch each update\n\n- When you press Update, the bird leaves the launcher right away and flies off the side of the screen to get the new version, instead of freezing in mid-air while only the launcher closed.\n- Acci restarts on the new version, and the bird flies back in from the side carrying it and lands in its spot.\n- An egg or a chick that can't fly yet just fades out and comes back. If the update fails, the bird comes back empty-handed.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.125",
+  "body": "Every bird now has its own eyes and makes faces.\n\n- Each species has its own eyes: some bulge out, some sit flat, glints range from none to lots, and some have whites, a coloured iris, a ring or a brow. Crows have plain white eyes.\n- Birds show faces: happy, annoyed, sleepy, asleep, surprised and dizzy.\n- Closer Look shows the bird smaller and smoother, without the jagged edges while it turns.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.126",
   "assets": [
    {
-    "name": "Acci-0.5.125.dmg",
-    "size": 12582920,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.125/Acci-0.5.125.dmg"
+    "name": "Acci-0.5.126.zip",
+    "size": 11766701,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.zip"
    },
    {
-    "name": "Acci-0.5.125.zip",
-    "size": 11749880,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.125/Acci-0.5.125.zip"
+    "name": "Acci-0.5.126.dmg",
+    "size": 12610459,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.125",
-  "name": "Windows 0.5.125",
+  "tag_name": "win-v0.5.126",
+  "name": "Windows 0.5.126",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird flies off to fetch each update\n\n- When you press Update, the bird leaves the launcher right away and flies off the side of the screen to get the new version, instead of freezing in mid-air while only the launcher closed.\n- Acci restarts on the new version, and the bird flies back in from the side carrying it and lands in its spot.\n- An egg or a chick that can't fly yet just fades out and comes back. If the update fails, the bird comes back empty-handed.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.125",
+  "body": "Every bird now has its own eyes and makes faces.\n\n- Each species has its own eyes: some bulge out, some sit flat, glints range from none to lots, and some have whites, a coloured iris, a ring or a brow. Crows have plain white eyes.\n- Birds show faces: happy, annoyed, sleepy, asleep, surprised and dizzy.\n- Closer Look shows the bird smaller and smoother, without the jagged edges while it turns.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.126",
   "assets": [
    {
-    "name": "acci-0.5.125-win-x64.zip",
-    "size": 103712278,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/acci-0.5.125-win-x64.zip"
+    "name": "acci-0.5.126-win-x64.zip",
+    "size": 103717006,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.126/acci-0.5.126-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.125.exe",
-    "size": 74170255,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/Acci-Setup-0.5.125.exe"
+    "name": "Acci-Setup-0.5.126.exe",
+    "size": 74170816,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.126/Acci-Setup-0.5.126.exe"
    }
   ]
  }
