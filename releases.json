@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.119",
-  "name": "Acci 0.5.119",
+  "tag_name": "v0.5.120",
+  "name": "Acci 0.5.120",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat now lists each stage on its own row, so times and facts no longer squeeze into narrow cards.\n- Each row shows the time to the next stage in the app and for the real bird, then what you can learn in that stage.\n- In English the order, family, genus and species show their scientific names.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.119",
+  "body": "The bird preview cheat shows English bird names on the English screen and 1 more\n\n- Names match the ones the app already uses, and you can search by English or scientific name.\n- woo discard removes the current bird without bringing new eggs. Type woo egg to adopt again.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.120",
   "assets": [
    {
-    "name": "Acci-0.5.119.dmg",
-    "size": 12558581,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.dmg"
+    "name": "Acci-0.5.120.zip",
+    "size": 11718930,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.zip"
    },
    {
-    "name": "Acci-0.5.119.zip",
-    "size": 11718534,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.zip"
+    "name": "Acci-0.5.120.dmg",
+    "size": 12558577,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.119",
-  "name": "Windows 0.5.119",
+  "tag_name": "win-v0.5.120",
+  "name": "Windows 0.5.120",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat now lists each stage on its own row, so times and facts no longer squeeze into narrow cards.\n- Each row shows the time to the next stage in the app and for the real bird, then what you can learn in that stage.\n- In English the order, family, genus and species show their scientific names.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.119",
+  "body": "The bird preview cheat shows English bird names on the English screen and 1 more\n\n- Names match the ones the app already uses, and you can search by English or scientific name.\n- woo discard removes the current bird without bringing new eggs. Type woo egg to adopt again.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.120",
   "assets": [
    {
-    "name": "acci-0.5.119-win-x64.zip",
-    "size": 103699588,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/acci-0.5.119-win-x64.zip"
+    "name": "acci-0.5.120-win-x64.zip",
+    "size": 103699893,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/acci-0.5.120-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.119.exe",
-    "size": 74152751,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/Acci-Setup-0.5.119.exe"
+    "name": "Acci-Setup-0.5.120.exe",
+    "size": 74160571,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/Acci-Setup-0.5.120.exe"
    }
   ]
  }
