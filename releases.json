@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.126",
-  "name": "Acci 0.5.126",
+  "tag_name": "v0.5.127",
+  "name": "Acci 0.5.127",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird now has its own eyes and makes faces.\n\n- Each species has its own eyes: some bulge out, some sit flat, glints range from none to lots, and some have whites, a coloured iris, a ring or a brow. Crows have plain white eyes.\n- Birds show faces: happy, annoyed, sleepy, asleep, surprised and dizzy.\n- Closer Look shows the bird smaller and smoother, without the jagged edges while it turns.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.126",
+  "body": "Your bird goes to Nest Island while it's open\n\n- When you open Nest Island, the bird on your desktop flies off the side of the screen (an egg or a chick quietly fades away), and its droppings go with it, so it's only on the island.\n- When you close Nest Island, it flies back in and lands where it was.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.127",
   "assets": [
    {
-    "name": "Acci-0.5.126.dmg",
-    "size": 12610459,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.dmg"
+    "name": "Acci-0.5.127.zip",
+    "size": 11768258,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.zip"
    },
    {
-    "name": "Acci-0.5.126.zip",
-    "size": 11766701,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.zip"
+    "name": "Acci-0.5.127.dmg",
+    "size": 12610925,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.dmg"
    }
   ]
  },
