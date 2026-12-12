@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.127",
-  "name": "Acci 0.5.127",
+  "tag_name": "v0.5.128",
+  "name": "Acci 0.5.128",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird goes to Nest Island while it's open\n\n- When you open Nest Island, the bird on your desktop flies off the side of the screen (an egg or a chick quietly fades away), and its droppings go with it, so it's only on the island.\n- When you close Nest Island, it flies back in and lands where it was.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.127",
+  "body": "Your bird now acts like a real bird: it pecks, preens, stretches, chatters, dozes off at its own bedtime and eats seed by seed.\n\n- Grown birds do many more things on the desktop: pecking the ground, preening, stretching, shaking out their feathers, scratching, tilting their head, singing, chattering with the beak opening and closing, sneezing, a sudden dash, and now and then a tumble.\n- Each kind of bird has its own habits: pigeons bow and coo, chickens scratch the ground, peafowl fan their tail, sparrows take dust baths, ducks wag their tail, crows hide things, parrots dance and chatter, kakapo boom, raptors bob their head, vultures sun their wings and penguins call or hop.\n- Birds get sleepy at their real bedtime (day birds at night, kakapo by day). They doze off first, then fall asleep with little z's. Wake one during its sleepy hours and it stays groggy for a while, yawns, and soon dozes off again. Poke a sleeping bird and it wakes with a start.\n- Feeding looks real now: seeds drop in front of the bird and it eats them one by one, each kind in its own way (parrots nibble, raptors tear, ducks dabble, penguins gulp).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.128",
   "assets": [
    {
-    "name": "Acci-0.5.127.dmg",
-    "size": 12610925,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.dmg"
+    "name": "Acci-0.5.128.zip",
+    "size": 11802286,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.zip"
    },
    {
-    "name": "Acci-0.5.127.zip",
-    "size": 11768258,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.zip"
+    "name": "Acci-0.5.128.dmg",
+    "size": 12628515,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.127",
-  "name": "Windows 0.5.127",
+  "tag_name": "win-v0.5.128",
+  "name": "Windows 0.5.128",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird goes to Nest Island while it's open\n\n- When you open Nest Island, the bird on your desktop flies off the side of the screen (an egg or a chick quietly fades away), and its droppings go with it, so it's only on the island.\n- When you close Nest Island, it flies back in and lands where it was.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.127",
+  "body": "Your bird now acts like a real bird: it pecks, preens, stretches, chatters, dozes off at its own bedtime and eats seed by seed.\n\n- Grown birds do many more things on the desktop: pecking the ground, preening, stretching, shaking out their feathers, scratching, tilting their head, singing, chattering with the beak opening and closing, sneezing, a sudden dash, and now and then a tumble.\n- Each kind of bird has its own habits: pigeons bow and coo, chickens scratch the ground, peafowl fan their tail, sparrows take dust baths, ducks wag their tail, crows hide things, parrots dance and chatter, kakapo boom, raptors bob their head, vultures sun their wings and penguins call or hop.\n- Birds get sleepy at their real bedtime (day birds at night, kakapo by day). They doze off first, then fall asleep with little z's. Wake one during its sleepy hours and it stays groggy for a while, yawns, and soon dozes off again. Poke a sleeping bird and it wakes with a start.\n- Feeding looks real now: seeds drop in front of the bird and it eats them one by one, each kind in its own way (parrots nibble, raptors tear, ducks dabble, penguins gulp).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.128",
   "assets": [
    {
-    "name": "acci-0.5.127-win-x64.zip",
-    "size": 103717554,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/acci-0.5.127-win-x64.zip"
+    "name": "acci-0.5.128-win-x64.zip",
+    "size": 103731478,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/acci-0.5.128-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.127.exe",
-    "size": 74178053,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/Acci-Setup-0.5.127.exe"
+    "name": "Acci-Setup-0.5.128.exe",
+    "size": 74191858,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/Acci-Setup-0.5.128.exe"
    }
   ]
  }
