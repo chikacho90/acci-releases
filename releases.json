@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.113",
-  "name": "Acci 0.5.113",
+  "tag_name": "v0.5.114",
+  "name": "Acci 0.5.114",
   "draft": false,
   "prerelease": false,
-  "body": "Typing an extension command's keyword alone puts it first\n\n- An extension command now comes up as the top result when you type its full keyword, without the extension's name first (Mac and Windows).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.113",
+  "body": "런처에서 Bird 명령들도 둥지 알 아이콘으로 나와\n\n- 런처 검색의 Bird 명령(숨기기·쓰다듬기·밥 주기·씻기기·놀기·알 받기·둥지섬·Bird 설정 등)이 설정 창과 같은 둥지 알 아이콘으로 보여 (맥·윈도우).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.114",
   "assets": [
    {
-    "name": "Acci-0.5.113.dmg",
-    "size": 12547735,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.dmg"
+    "name": "Acci-0.5.114.zip",
+    "size": 11705689,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.zip"
    },
    {
-    "name": "Acci-0.5.113.zip",
-    "size": 11705027,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.zip"
+    "name": "Acci-0.5.114.dmg",
+    "size": 12548575,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.113",
-  "name": "Windows 0.5.113",
+  "tag_name": "win-v0.5.114",
+  "name": "Windows 0.5.114",
   "draft": false,
   "prerelease": false,
-  "body": "Typing an extension command's keyword alone puts it first\n\n- An extension command now comes up as the top result when you type its full keyword, without the extension's name first (Mac and Windows).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.113",
+  "body": "런처에서 Bird 명령들도 둥지 알 아이콘으로 나와\n\n- 런처 검색의 Bird 명령(숨기기·쓰다듬기·밥 주기·씻기기·놀기·알 받기·둥지섬·Bird 설정 등)이 설정 창과 같은 둥지 알 아이콘으로 보여 (맥·윈도우).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.114",
   "assets": [
    {
-    "name": "acci-0.5.113-win-x64.zip",
-    "size": 103694357,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/acci-0.5.113-win-x64.zip"
+    "name": "acci-0.5.114-win-x64.zip",
+    "size": 103694829,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/acci-0.5.114-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.113.exe",
-    "size": 74168454,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/Acci-Setup-0.5.113.exe"
+    "name": "Acci-Setup-0.5.114.exe",
+    "size": 74169893,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/Acci-Setup-0.5.114.exe"
    }
   ]
  }
