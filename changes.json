@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.112",
+   "date": "2026-12-12",
+   "title": "Tap your bird on Nest Island",
+   "items": [
+    "Tap a bird or an egg and it answers with a wobble or a hop and hearts.",
+    "Tap your own bird or egg, or Find my bird, and the camera comes close to it."
+   ],
+   "ko": {
+    "title": "둥지섬에서 내 새를 눌러 봐요",
+    "items": [
+     "새나 알을 누르면 알은 흔들리고 새는 콩콩 뛰며 하트가 떠올라요.",
+     "내 새나 알을 누르거나 '내 새 찾기'를 누르면 카메라가 가까이 다가가요."
+    ]
+   }
+  },
+  {
    "v": "0.5.110",
    "date": "2026-12-12",
    "title": "The rest of the launcher is in English, Egg adoption is in English",
