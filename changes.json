@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.128",
+   "date": "2026-12-12",
+   "title": "Your bird acts like a real bird",
+   "items": [
+    "Grown birds peck, preen, stretch, shake, chatter with their beak, sneeze, dash and tumble",
+    "Each kind has its own habits, from a pigeon's bow to a kakapo's boom",
+    "Birds doze off at their real bedtime; wake one then and it soon dozes again",
+    "Seeds drop in front of your bird and it eats them one by one, in its own way"
+   ],
+   "ko": {
+    "title": "새가 진짜 새처럼 행동해요",
+    "items": [
+     "다 큰 새가 땅을 쪼고, 깃을 고르고, 기지개 켜고, 몸을 털고, 부리를 벌려 재잘거리고, 재채기하고, 후다닥 뛰고, 가끔 꼬꾸라져요",
+     "종마다 버릇이 있어요: 비둘기는 꾸벅 인사, 카카포는 몸을 부풀려 붐",
+     "새는 진짜 잘 시간에 졸다 잠들어요. 그때 깨우면 잠깐 깼다가 금방 다시 졸아요",
+     "모이가 새 앞에 톡톡 떨어지고, 새가 자기 방식대로 하나씩 쪼아 먹어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.127",
    "date": "2026-12-12",
    "title": "Your bird goes to Nest Island while it's open",
