@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.132",
-  "name": "Acci 0.5.132",
+  "tag_name": "v0.5.133",
+  "name": "Acci 0.5.133",
   "draft": false,
   "prerelease": false,
-  "body": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.\n\n- [Mac] The bird's poses are now drawn in the background. Before, drawing all of them (about 140 pictures) blocked the app for 0.5 to 0.8 seconds each time the bird grew, changed species, changed size or style, synced from your account, or flew to a screen with a different scale, so the launcher, clicks and the bird all stopped for that time.\n- [Mac] Saved bird pictures are no longer all thrown away at once when the store fills up, so the bird is not drawn again from scratch.\n- [Mac] When the app is blocked for 0.75 seconds or more, it writes one line to ~/Library/Logs/Acci/stalls.log, so a freeze can be traced next time.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.132",
+  "body": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more\n\n- New commands: name, screen (this screen only), menubar ([Windows] taskbar), cling and size.\n- Closer Look: darker backdrop and dark plates behind the title, notes and hints.\n- Pupils are black instead of bluish.\n- Beaks are closed and gently tapered; parrot beaks tilt down a little, ducks get a wide flat bill. Raptors are unchanged.\n- Eagles, vultures and ravens beat a couple of times, then glide in on outstretched wings and flap only at the end.\n- Hawks, crows, magpies and pigeons flap a few times, glide, and flap again.\n- The kestrel stops in mid-air on the way down and hovers before landing.\n- Sparrows and the azure-winged magpie bound: a few quick beats, wings folded, a short drop, again.\n- Ducks and parrots flap all the way down; chickens, pheasants and peafowl whirr, glide a little and land in a flurry.\n- Each species has its own wingbeat speed, and young birds fly the same way, only clumsier.\n- The care action \"Pet\" is now called \"Stroke\"; typing pet still finds it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.133",
   "assets": [
    {
-    "name": "Acci-0.5.132.dmg",
-    "size": 12663117,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.dmg"
+    "name": "Acci-0.5.133.zip",
+    "size": 11858243,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.zip"
    },
    {
-    "name": "Acci-0.5.132.zip",
-    "size": 11837578,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.zip"
+    "name": "Acci-0.5.133.dmg",
+    "size": 12678971,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.132",
-  "name": "Windows 0.5.132",
+  "tag_name": "win-v0.5.133",
+  "name": "Windows 0.5.133",
   "draft": false,
   "prerelease": false,
-  "body": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.\n\n- [Mac] The bird's poses are now drawn in the background. Before, drawing all of them (about 140 pictures) blocked the app for 0.5 to 0.8 seconds each time the bird grew, changed species, changed size or style, synced from your account, or flew to a screen with a different scale, so the launcher, clicks and the bird all stopped for that time.\n- [Mac] Saved bird pictures are no longer all thrown away at once when the store fills up, so the bird is not drawn again from scratch.\n- [Mac] When the app is blocked for 0.75 seconds or more, it writes one line to ~/Library/Logs/Acci/stalls.log, so a freeze can be traced next time.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.132",
+  "body": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more\n\n- New commands: name, screen (this screen only), menubar ([Windows] taskbar), cling and size.\n- Closer Look: darker backdrop and dark plates behind the title, notes and hints.\n- Pupils are black instead of bluish.\n- Beaks are closed and gently tapered; parrot beaks tilt down a little, ducks get a wide flat bill. Raptors are unchanged.\n- Eagles, vultures and ravens beat a couple of times, then glide in on outstretched wings and flap only at the end.\n- Hawks, crows, magpies and pigeons flap a few times, glide, and flap again.\n- The kestrel stops in mid-air on the way down and hovers before landing.\n- Sparrows and the azure-winged magpie bound: a few quick beats, wings folded, a short drop, again.\n- Ducks and parrots flap all the way down; chickens, pheasants and peafowl whirr, glide a little and land in a flurry.\n- Each species has its own wingbeat speed, and young birds fly the same way, only clumsier.\n- The care action \"Pet\" is now called \"Stroke\"; typing pet still finds it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.133",
   "assets": [
    {
-    "name": "acci-0.5.132-win-x64.zip",
-    "size": 103744190,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/acci-0.5.132-win-x64.zip"
+    "name": "acci-0.5.133-win-x64.zip",
+    "size": 103753073,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/acci-0.5.133-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.132.exe",
-    "size": 74184048,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/Acci-Setup-0.5.132.exe"
+    "name": "Acci-Setup-0.5.133.exe",
+    "size": 74206226,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/Acci-Setup-0.5.133.exe"
    }
   ]
  }
