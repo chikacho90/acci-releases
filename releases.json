@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.112",
   "assets": [
    {
-    "name": "Acci-0.5.112.zip",
-    "size": 11697015,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.112/Acci-0.5.112.zip"
-   },
-   {
     "name": "Acci-0.5.112.dmg",
     "size": 12541471,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.112/Acci-0.5.112.dmg"
+   },
+   {
+    "name": "Acci-0.5.112.zip",
+    "size": 11697015,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.112/Acci-0.5.112.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.112",
-  "name": "Windows 0.5.112",
+  "tag_name": "win-v0.5.113",
+  "name": "Windows 0.5.113",
   "draft": false,
   "prerelease": false,
-  "body": "On Nest Island, tap your bird or egg to bring the camera close.\n\n- Tap any bird or egg on Nest Island: eggs wobble, birds hop twice, and hearts float up.\n- Tapping your own bird or egg (or Find my bird/egg) brings the camera close, so it fills about a sixth of the window, even a tiny egg.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.112",
+  "body": "Typing an extension command's keyword alone puts it first\n\n- An extension command now comes up as the top result when you type its full keyword, without the extension's name first (Mac and Windows).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.113",
   "assets": [
    {
-    "name": "acci-0.5.112-win-x64.zip",
-    "size": 103692319,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.112/acci-0.5.112-win-x64.zip"
+    "name": "acci-0.5.113-win-x64.zip",
+    "size": 103694357,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/acci-0.5.113-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.112.exe",
-    "size": 74152877,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.112/Acci-Setup-0.5.112.exe"
+    "name": "Acci-Setup-0.5.113.exe",
+    "size": 74168454,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/Acci-Setup-0.5.113.exe"
    }
   ]
  }
