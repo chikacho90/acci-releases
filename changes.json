@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "v": "0.5.144",
+   "date": "2026-12-13",
+   "title": "Updates go straight to the newest version",
+   "items": [
+    "When several updates have piled up, one update now takes you to the newest, instead of an older one followed by another update right away."
+   ],
+   "ko": {
+    "title": "업데이트가 바로 가장 새 버전으로 가요",
+    "items": [
+     "업데이트가 여러 개 밀려 있어도 한 번에 가장 새 버전으로 가요. 예전 버전을 깔고 곧바로 또 업데이트가 뜨지 않아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.143",
    "date": "2026-12-13",
    "title": "Crests go up and down",
