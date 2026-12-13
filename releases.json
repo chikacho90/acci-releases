@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.142",
-  "name": "Acci 0.5.142",
+  "tag_name": "v0.5.143",
+  "name": "Acci 0.5.143",
   "draft": false,
   "prerelease": false,
-  "body": "Each bird species now has habits of its own, not just its family's.\n\n- Most species have their own habit: magpies chatter with a cocked tail, crows drop nuts to crack them, ravens tumble, cockatoos dance, cockatiels whistle, mallards up-end, roosters crow, owls cough up pellets, gulls paddle their feet, and many more.\n- Ducks, waders, gulls, hawks and owls sometimes rest on one leg; ducks, waders and gulls also sleep on one leg.\n- The toucan sleeps curled up under its tail, the hummingbird goes still with its head back on deep nights, owls turn their heads far round, and the swan puffs its wings up.\n- Some species eat their own way: the hummingbird sips while hovering a little, the flamingo filters upside down, the heron stabs, the toucan tosses, the kiwi and hoopoe probe, mergansers dive their heads in, and the swallow snaps.\n- The kakapo walks over to your cursor when it is near, sometimes slips while trying to climb, gives a loud skraak, and parachutes down slowly with its wings out when dropped.\n- The snowy owl is now awake during the day, like the real one.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.142",
+  "body": "Crested birds now raise and lower their crests.\n\n- The cockatoo, cockatiel and hoopoe raise their crests when excited or calling, and lay them down when dozing or asleep.\n- The eagle owl pricks up its ear tufts when alert, the Philippine eagle fans its crest, and the rockhopper penguin raises its yellow plumes while shaking its head.\n- New habits that show the crest off: the cockatoo's crest-up screech, the hoopoe's fanning bow, the eagle owl's alert look, the Philippine eagle's call and the rockhopper's head shake.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.143",
   "assets": [
    {
-    "name": "Acci-0.5.142.dmg",
-    "size": 12766808,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.dmg"
+    "name": "Acci-0.5.143.zip",
+    "size": 11951829,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.143/Acci-0.5.143.zip"
    },
    {
-    "name": "Acci-0.5.142.zip",
-    "size": 11946284,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.zip"
+    "name": "Acci-0.5.143.dmg",
+    "size": 12772125,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.143/Acci-0.5.143.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.142",
-  "name": "Windows 0.5.142",
+  "tag_name": "win-v0.5.143",
+  "name": "Windows 0.5.143",
   "draft": false,
   "prerelease": false,
-  "body": "Each bird species now has habits of its own, not just its family's.\n\n- Most species have their own habit: magpies chatter with a cocked tail, crows drop nuts to crack them, ravens tumble, cockatoos dance, cockatiels whistle, mallards up-end, roosters crow, owls cough up pellets, gulls paddle their feet, and many more.\n- Ducks, waders, gulls, hawks and owls sometimes rest on one leg; ducks, waders and gulls also sleep on one leg.\n- The toucan sleeps curled up under its tail, the hummingbird goes still with its head back on deep nights, owls turn their heads far round, and the swan puffs its wings up.\n- Some species eat their own way: the hummingbird sips while hovering a little, the flamingo filters upside down, the heron stabs, the toucan tosses, the kiwi and hoopoe probe, mergansers dive their heads in, and the swallow snaps.\n- The kakapo walks over to your cursor when it is near, sometimes slips while trying to climb, gives a loud skraak, and parachutes down slowly with its wings out when dropped.\n- The snowy owl is now awake during the day, like the real one.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.142",
+  "body": "Crested birds now raise and lower their crests.\n\n- The cockatoo, cockatiel and hoopoe raise their crests when excited or calling, and lay them down when dozing or asleep.\n- The eagle owl pricks up its ear tufts when alert, the Philippine eagle fans its crest, and the rockhopper penguin raises its yellow plumes while shaking its head.\n- New habits that show the crest off: the cockatoo's crest-up screech, the hoopoe's fanning bow, the eagle owl's alert look, the Philippine eagle's call and the rockhopper's head shake.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.143",
   "assets": [
    {
-    "name": "acci-0.5.142-win-x64.zip",
-    "size": 103812522,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/acci-0.5.142-win-x64.zip"
+    "name": "acci-0.5.143-win-x64.zip",
+    "size": 103814974,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/acci-0.5.143-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.142.exe",
-    "size": 74247381,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/Acci-Setup-0.5.142.exe"
+    "name": "Acci-Setup-0.5.143.exe",
+    "size": 74244871,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/Acci-Setup-0.5.143.exe"
    }
   ]
  }
