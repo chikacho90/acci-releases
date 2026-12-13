@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.138",
+   "date": "2026-12-13",
+   "title": "20 new birds can hatch",
+   "items": [
+    "Owls, cranes, herons, flamingos, swans, puffins, gulls, toucans, hummingbirds, the kiwi and more: 69 kinds of bird in all.",
+    "Each new bird has its own eyes, beak, flight, walk, sleeping hours and habits.",
+    "They join the nest island too: gulls and puffins swim, owls sit on the tree tops."
+   ],
+   "ko": {
+    "title": "새 20종이 알에서 나와요",
+    "items": [
+     "올빼미·두루미·왜가리·홍학·고니·퍼핀·갈매기·투칸·벌새·키위 등, 모두 69종이에요.",
+     "새로 온 새마다 눈·부리·나는 모습·걸음·자는 시간·버릇이 달라요.",
+     "둥지섬에도 와요: 갈매기·퍼핀은 헤엄치고 올빼미는 나무 꼭대기에 앉아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.137",
    "date": "2026-12-13",
    "title": "Real bird droppings, The bird sleeps less while you work",
