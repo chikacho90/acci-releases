@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.137",
+   "date": "2026-12-13",
+   "title": "Real bird droppings, The bird sleeps less while you work",
+   "items": [
+    "The bird's poop now looks like real bird droppings: a flat white splat with a small dark lump in the middle, in three slightly different shapes.",
+    "It falls into a deep sleep only after about 10 minutes without keyboard or mouse use, and wakes with a stretch when you're back.",
+    "While you work it takes a short nap about once an hour, for a minute or two.",
+    "When you wake it on purpose, it stays awake for a while instead of dozing right off again."
+   ],
+   "ko": {
+    "title": "진짜 새똥 모양, 컴퓨터를 쓰는 동안엔 새가 덜 자요",
+    "items": [
+     "새똥이 진짜 새똥처럼 바뀌었어요: 납작하게 퍼진 흰 얼룩 가운데 작은 짙은 덩어리, 모양은 세 가지.",
+     "키보드·마우스를 10분쯤 안 쓰면 깊이 자고, 돌아오면 기지개 켜며 일어나요.",
+     "쓰는 동안엔 한 시간에 한 번쯤 1~2분만 꾸벅 낮잠을 자요.",
+     "일부러 깨우면 한동안 다시 졸지 않아요(낮 25분, 밤 10분)."
+    ]
+   }
+  },
+  {
    "v": "0.5.136",
    "date": "2026-12-13",
    "title": "Poop cleanup",
