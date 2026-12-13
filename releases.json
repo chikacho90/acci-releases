@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.147",
-  "name": "Acci 0.5.147",
+  "tag_name": "v0.5.148",
+  "name": "Acci 0.5.148",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.147",
+  "body": "Acci Games: one window for every game, with a home, rooms and rankings.\n\n- Type `games` or `game center` to open Acci Games. The home lists the games you can get and the ones you have, with your best score.\n- Get First Flight from the home (it opens once your bird is young). A game opens as a room in the same window; ‹ Home brings you back.\n- The Ranking tab in the home shows every bird board and minigame board, with your bird's place.\n- Remove a game from the home or Settings › Games. Your bird's best score stays.\n- Games take no space until you get them, and the extension store stays for extensions.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.148",
   "assets": [
    {
-    "name": "Acci-0.5.147.dmg",
-    "size": 12823032,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.dmg"
+    "name": "Acci-0.5.148.zip",
+    "size": 12065747,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.zip"
    },
    {
-    "name": "Acci-0.5.147.zip",
-    "size": 12002633,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.zip"
+    "name": "Acci-0.5.148.dmg",
+    "size": 12884160,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.147",
-  "name": "Windows 0.5.147",
+  "tag_name": "win-v0.5.148",
+  "name": "Windows 0.5.148",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.147",
+  "body": "Acci Games: one window for every game, with a home, rooms and rankings.\n\n- Type `games` or `game center` to open Acci Games. The home lists the games you can get and the ones you have, with your best score.\n- Get First Flight from the home (it opens once your bird is young). A game opens as a room in the same window; ‹ Home brings you back.\n- The Ranking tab in the home shows every bird board and minigame board, with your bird's place.\n- Remove a game from the home or Settings › Games. Your bird's best score stays.\n- Games take no space until you get them, and the extension store stays for extensions.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.148",
   "assets": [
    {
-    "name": "acci-0.5.147-win-x64.zip",
-    "size": 103834828,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/acci-0.5.147-win-x64.zip"
+    "name": "acci-0.5.148-win-x64.zip",
+    "size": 103874223,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/acci-0.5.148-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.147.exe",
-    "size": 74279974,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/Acci-Setup-0.5.147.exe"
+    "name": "Acci-Setup-0.5.148.exe",
+    "size": 74280769,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/Acci-Setup-0.5.148.exe"
    }
   ]
  }
