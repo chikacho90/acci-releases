@@ -568,7 +568,7 @@
     const pick = re => list.filter(x => re.test(x.tag_name)).reduce((b, x) => (!b || newer(x.tag_name, b.tag_name)) ? x : b, null);
     const mac = pick(/^v\d/), win = pick(/^win-v\d/);
     if (mac) {
-      const a = mac.assets.find(x => x.name.endsWith('.dmg')) || mac.assets[0];   // the disk image (0.5.7~), else the zip
+      const a = mac.assets.find(x => /^Acci-[0-9.]+\.dmg$/.test(x.name)) || mac.assets[0];   // the disk image (0.5.7~), not Acci Dev's, else the zip
       document.getElementById('mac-btn').href = a.browser_download_url;
       document.getElementById('mac-ver').textContent = `버전 ${mac.tag_name.slice(1)} Alpha · macOS 26 이상 · ${Math.round(a.size / 1e6)} MB`;
     }
