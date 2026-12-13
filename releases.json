@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.144",
-  "name": "Acci 0.5.144",
+  "tag_name": "v0.5.145",
+  "name": "Acci 0.5.145",
   "draft": false,
   "prerelease": false,
-  "body": "Updating now always takes you to the newest version, even when several came out while you waited.\n\n- [Windows] A version already downloaded no longer stops update checks: a newer release replaces it, so pressing Enter no longer installs an older version and then offers another update right away.\n- Pressing Enter on the update looks once more for the newest release while the bird flies off, and installs that one.\n- Update checks no longer read a copy of the release list that can be up to 10 minutes old.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.144",
+  "body": "Groundwork for games that you install separately\n\n- Acci can now run a game that you install on its own, in its own window, so the launcher stays light for people who don't play.\n- No games are offered yet; this is the frame the first ones will use.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.145",
   "assets": [
    {
-    "name": "Acci-0.5.144.dmg",
-    "size": 12774297,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.dmg"
+    "name": "Acci-0.5.145.dmg",
+    "size": 12815657,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.dmg"
    },
    {
-    "name": "Acci-0.5.144.zip",
-    "size": 11953486,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.zip"
+    "name": "Acci-0.5.145.zip",
+    "size": 11993840,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.144",
-  "name": "Windows 0.5.144",
+  "tag_name": "win-v0.5.145",
+  "name": "Windows 0.5.145",
   "draft": false,
   "prerelease": false,
-  "body": "Updating now always takes you to the newest version, even when several came out while you waited.\n\n- [Windows] A version already downloaded no longer stops update checks: a newer release replaces it, so pressing Enter no longer installs an older version and then offers another update right away.\n- Pressing Enter on the update looks once more for the newest release while the bird flies off, and installs that one.\n- Update checks no longer read a copy of the release list that can be up to 10 minutes old.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.144",
+  "body": "Groundwork for games that you install separately\n\n- Acci can now run a game that you install on its own, in its own window, so the launcher stays light for people who don't play.\n- No games are offered yet; this is the frame the first ones will use.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.145",
   "assets": [
    {
-    "name": "acci-0.5.144-win-x64.zip",
-    "size": 103816650,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/acci-0.5.144-win-x64.zip"
+    "name": "acci-0.5.145-win-x64.zip",
+    "size": 103831261,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/acci-0.5.145-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.144.exe",
-    "size": 74246845,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/Acci-Setup-0.5.144.exe"
+    "name": "Acci-Setup-0.5.145.exe",
+    "size": 74252617,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/Acci-Setup-0.5.145.exe"
    }
   ]
  }
