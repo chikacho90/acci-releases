@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.143",
+   "date": "2026-12-13",
+   "title": "Crests go up and down",
+   "items": [
+    "The cockatoo, cockatiel and hoopoe raise their crests when excited or calling, and lay them down to sleep.",
+    "The eagle owl pricks up its ear tufts, the Philippine eagle fans its crest and the rockhopper penguin raises its yellow plumes."
+   ],
+   "ko": {
+    "title": "볏을 세웠다 눕혀요",
+    "items": [
+     "큰유황앵무·왕관앵무·후투티는 신나거나 울 때 볏을 세우고, 잘 때는 눕혀요.",
+     "수리부엉이는 귀깃을 쫑긋 세우고, 필리핀수리는 갈기를 펴고, 바위뛰기펭귄은 노란 깃을 곤두세워요."
+    ]
+   }
+  },
+  {
    "v": "0.5.142",
    "date": "2026-12-13",
    "title": "Every species has its own habits",
