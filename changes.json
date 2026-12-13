@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.136",
+   "date": "2026-12-13",
+   "title": "Poop cleanup",
+   "items": [
+    "Right-click the bird for Clean Up Poop, or type \"clean up\" or \"poop\" in the launcher: every poop on the desktop goes at once. Clicking one poop still cleans only that one.",
+    "[Windows] Clean Up Poop is now in the bird's right-click menu and the launcher.",
+    "Birds poop at a more natural pace: chicks and small birds more often, big birds less, and soon after a meal.",
+    "Poop keeps coming while you're away from the computer (more slowly), so you may find a few when you come back. Up to 8 can pile up."
+   ],
+   "ko": {
+    "title": "똥 치우기",
+    "items": [
+     "새를 오른쪽 클릭해 '똥 치우기'를 누르거나 런처에 '똥'이나 '치우기'를 치면 바탕화면의 똥을 한 번에 다 치워요. 똥 하나를 누르면 그것만 치워져요.",
+     "[Windows] 새 오른쪽 클릭 메뉴와 런처에 '똥 치우기'가 생겼어요.",
+     "똥 싸는 간격이 더 자연스러워요. 새끼와 작은 새는 자주, 큰 새는 드물게, 먹고 나면 곧 싸요.",
+     "컴퓨터를 비운 동안에도 천천히 싸서, 돌아오면 몇 개 쌓여 있을 수 있어요. 8개까지 쌓여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.135",
    "date": "2026-12-13",
    "title": "Wake your bird to see it grow",
