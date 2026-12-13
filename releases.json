@@ -8,14 +8,14 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.140",
   "assets": [
    {
-    "name": "Acci-0.5.140.zip",
-    "size": 11926662,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip"
-   },
-   {
     "name": "Acci-0.5.140.dmg",
     "size": 12751421,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.dmg"
+   },
+   {
+    "name": "Acci-0.5.140.zip",
+    "size": 11926662,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip"
    }
   ]
  },
