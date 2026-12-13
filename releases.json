@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.137",
-  "name": "Acci 0.5.137",
+  "tag_name": "v0.5.138",
+  "name": "Acci 0.5.138",
   "draft": false,
   "prerelease": false,
-  "body": "The bird's poop now looks like real bird droppings and 1 more\n\n- A flat white splat with a small dark lump in the middle, in three slightly different shapes, instead of a coiled pile.\n- It falls into a deep sleep only after about 10 minutes without keyboard or mouse use, and wakes with a stretch when you're back.\n- While you work it takes a short nap about once an hour, for a minute or two.\n- When you click or wake it on purpose, it stays awake for a while (25 minutes by day, 10 at night) instead of dozing off again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.137",
+  "body": "20 new kinds of bird can hatch from your egg, from owls and cranes to hummingbirds and the kiwi.\n\n- New birds: kingfisher, hoopoe, great spotted woodpecker, eagle-owl, snowy owl, red-crowned crane, grey heron, flamingo, whooper swan, Japanese tit, bulbul, barn swallow, oriole, white-eye, toucan, puffin, hummingbird, sulphur-crested cockatoo, kiwi and black-tailed gull (69 in all).\n- Each one has its own eyes, beak, way of flying and landing, walk, sleeping hours and habits: owls turn their heads and stay up at night, herons stand still and strike, woodpeckers drum, hummingbirds buzz.\n- They live on the nest island too: gulls and puffins swim, owls and kingfishers sit on the tree tops.\n- Rare birds stay rare: how likely each bird is still follows its Red List grade.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.138",
   "assets": [
    {
-    "name": "Acci-0.5.137.dmg",
-    "size": 12705749,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.137/Acci-0.5.137.dmg"
+    "name": "Acci-0.5.138.zip",
+    "size": 11921301,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.zip"
    },
    {
-    "name": "Acci-0.5.137.zip",
-    "size": 11882947,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.137/Acci-0.5.137.zip"
+    "name": "Acci-0.5.138.dmg",
+    "size": 12749023,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.137",
-  "name": "Windows 0.5.137",
+  "tag_name": "win-v0.5.138",
+  "name": "Windows 0.5.138",
   "draft": false,
   "prerelease": false,
-  "body": "The bird's poop now looks like real bird droppings and 1 more\n\n- A flat white splat with a small dark lump in the middle, in three slightly different shapes, instead of a coiled pile.\n- It falls into a deep sleep only after about 10 minutes without keyboard or mouse use, and wakes with a stretch when you're back.\n- While you work it takes a short nap about once an hour, for a minute or two.\n- When you click or wake it on purpose, it stays awake for a while (25 minutes by day, 10 at night) instead of dozing off again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.137",
+  "body": "20 new kinds of bird can hatch from your egg, from owls and cranes to hummingbirds and the kiwi.\n\n- New birds: kingfisher, hoopoe, great spotted woodpecker, eagle-owl, snowy owl, red-crowned crane, grey heron, flamingo, whooper swan, Japanese tit, bulbul, barn swallow, oriole, white-eye, toucan, puffin, hummingbird, sulphur-crested cockatoo, kiwi and black-tailed gull (69 in all).\n- Each one has its own eyes, beak, way of flying and landing, walk, sleeping hours and habits: owls turn their heads and stay up at night, herons stand still and strike, woodpeckers drum, hummingbirds buzz.\n- They live on the nest island too: gulls and puffins swim, owls and kingfishers sit on the tree tops.\n- Rare birds stay rare: how likely each bird is still follows its Red List grade.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.138",
   "assets": [
    {
-    "name": "acci-0.5.137-win-x64.zip",
-    "size": 103765149,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.137/acci-0.5.137-win-x64.zip"
+    "name": "acci-0.5.138-win-x64.zip",
+    "size": 103800539,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/acci-0.5.138-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.137.exe",
-    "size": 74207225,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.137/Acci-Setup-0.5.137.exe"
+    "name": "Acci-Setup-0.5.138.exe",
+    "size": 74245068,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/Acci-Setup-0.5.138.exe"
    }
   ]
  }
