@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.141",
+   "date": "2026-12-13",
+   "title": "A smaller, tidier bird dropping",
+   "items": [
+    "Poop is now a small white drop with a green streak on top, in three shapes.",
+    "It follows the pet's size setting and grows only half as fast, so it stays small at Medium and Large."
+   ],
+   "ko": {
+    "title": "더 작고 새다운 새똥이에요",
+    "items": [
+     "똥이 위에 초록 줄이 지나가는 작은 흰 방울로 바뀌었어요. 모양은 세 가지예요.",
+     "새 크기 설정을 따르되 절반만 커져서 보통·크게에서도 작게 남아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.138",
    "date": "2026-12-13",
    "title": "20 new birds can hatch",
