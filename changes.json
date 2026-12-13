@@ -1,6 +1,28 @@
 {
  "entries": [
   {
+   "v": "0.5.142",
+   "date": "2026-12-13",
+   "title": "Every species has its own habits",
+   "items": [
+    "Most species do something of their own: crows crack nuts, cockatoos dance, mallards up-end, owls cough up pellets, and more.",
+    "Ducks, waders and gulls rest and sleep on one leg; the toucan curls up under its tail; owls turn their heads far round.",
+    "Some species eat their own way, like the flamingo filtering and the heron stabbing.",
+    "The kakapo comes over to your cursor, slips while climbing and parachutes down when dropped.",
+    "The snowy owl is awake by day."
+   ],
+   "ko": {
+    "title": "새마다 고유한 버릇이 생겼어요",
+    "items": [
+     "대부분의 종이 자기만의 버릇을 해요: 까마귀는 열매를 떨어뜨려 깨고, 큰유황앵무는 춤추고, 청둥오리는 물구나무서고, 올빼미는 펠릿을 뱉어요.",
+     "오리·섭금류·갈매기는 한 발로 쉬고 자요. 투칸은 꽁지를 덮고 동그랗게 자고, 올빼미는 고개를 뒤로 돌려요.",
+     "홍학은 거꾸로 걸러 먹고 왜가리는 번개같이 찌르는 등, 먹는 법도 종마다 달라요.",
+     "카카포는 커서 쪽으로 다가오고, 기어오르다 미끄러지고, 떨어뜨리면 날개를 펴 천천히 내려와요.",
+     "흰올빼미는 낮에도 깨어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.141",
    "date": "2026-12-13",
    "title": "A smaller, tidier bird dropping",
