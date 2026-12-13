@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.139",
-  "name": "Acci 0.5.139",
+  "tag_name": "v0.5.140",
+  "name": "Acci 0.5.140",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat draws the eggs in its bird list at full sharpness instead of stretching tiny pictures.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.139",
+  "body": "Developer: woo ungrow takes the bird back one stage.\n\n- Developer tools: `woo ungrow` takes the real bird back one stage and stops at the egg. Account sync keeps the stage that was taken back.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.140",
   "assets": [
    {
-    "name": "Acci-0.5.139.dmg",
-    "size": 12748377,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.dmg"
+    "name": "Acci-0.5.140.zip",
+    "size": 11926662,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip"
    },
    {
-    "name": "Acci-0.5.139.zip",
-    "size": 11922019,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.zip"
+    "name": "Acci-0.5.140.dmg",
+    "size": 12751421,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.139",
-  "name": "Windows 0.5.139",
+  "tag_name": "win-v0.5.140",
+  "name": "Windows 0.5.140",
   "draft": false,
   "prerelease": false,
-  "body": "The bird preview cheat draws the eggs in its bird list at full sharpness instead of stretching tiny pictures.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.139",
+  "body": "Developer: woo ungrow takes the bird back one stage.\n\n- Developer tools: `woo ungrow` takes the real bird back one stage and stops at the egg. Account sync keeps the stage that was taken back.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.140",
   "assets": [
    {
-    "name": "acci-0.5.139-win-x64.zip",
-    "size": 103800782,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/acci-0.5.139-win-x64.zip"
+    "name": "acci-0.5.140-win-x64.zip",
+    "size": 103802970,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/acci-0.5.140-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.139.exe",
-    "size": 74240080,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/Acci-Setup-0.5.139.exe"
+    "name": "Acci-Setup-0.5.140.exe",
+    "size": 74237980,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/Acci-Setup-0.5.140.exe"
    }
   ]
  }
