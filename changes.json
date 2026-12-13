@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.152",
+   "date": "2026-12-14",
+   "title": "Tab switches the launcher to AI mode",
+   "items": [
+    "Type anything and press Tab to ask your AI right away, no need to search for 'ai' first",
+    "Press Tab again before sending to go back to search with the same words",
+    "[Mac] The Apps · Commands · Files filters are now on Shift-Tab"
+   ],
+   "ko": {
+    "title": "Tab으로 런처를 AI 모드로 바꿔요",
+    "items": [
+     "아무거나 치고 Tab을 누르면 바로 AI에게 물을 수 있어요. 'ai'를 먼저 찾지 않아도 돼요",
+     "보내기 전에 Tab을 한 번 더 누르면 같은 글을 들고 검색으로 돌아와요",
+     "[맥] 앱 · 명령 · 파일 필터는 이제 Shift-Tab이에요"
+    ]
+   }
+  },
+  {
    "v": "0.5.151",
    "date": "2026-12-14",
    "title": "Minigame rankings moved to the Games home",
