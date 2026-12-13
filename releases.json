@@ -1,41 +1,61 @@
 [
  {
-  "tag_name": "v0.5.148",
-  "name": "Acci 0.5.148",
+  "tag_name": "v0.5.150",
+  "name": "Acci 0.5.150",
   "draft": false,
   "prerelease": false,
-  "body": "Acci Games: one window for every game, with a home, rooms and rankings.\n\n- Type `games` or `game center` to open Acci Games. The home lists the games you can get and the ones you have, with your best score.\n- Get First Flight from the home (it opens once your bird is young). A game opens as a room in the same window; ‹ Home brings you back.\n- The Ranking tab in the home shows every bird board and minigame board, with your bird's place.\n- Remove a game from the home or Settings › Games. Your bird's best score stays.\n- Games take no space until you get them, and the extension store stays for extensions.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.148",
+  "body": "Acci Dev for Windows ships with the release\n\n- [Windows] Acci Dev's setup and update files are now included in each release.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.150",
   "assets": [
    {
-    "name": "Acci-0.5.148.dmg",
-    "size": 12884160,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.dmg"
+    "name": "Acci-0.5.150.zip",
+    "size": 12077844,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/Acci-0.5.150.zip"
    },
    {
-    "name": "Acci-0.5.148.zip",
-    "size": 12065747,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.zip"
+    "name": "Acci-0.5.150.dmg",
+    "size": 12895175,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/Acci-0.5.150.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.150.dmg",
+    "size": 12952672,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/AcciDev-0.5.150.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.150.zip",
+    "size": 12073153,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/AcciDev-0.5.150.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.149",
-  "name": "Windows 0.5.149",
+  "tag_name": "win-v0.5.150",
+  "name": "Windows 0.5.150",
   "draft": false,
   "prerelease": false,
-  "body": "Acci Dev, a separate test copy that runs beside Acci\n\n- Each release now also ships Acci Dev (AcciDev-<version>.dmg, AcciDev-Setup-<version>.exe) with its own name, data, hotkey and DEV mark. Acci itself is unchanged.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.149",
+  "body": "Acci Dev for Windows ships with the release\n\n- [Windows] Acci Dev's setup and update files are now included in each release.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.150",
   "assets": [
    {
-    "name": "acci-0.5.149-win-x64.zip",
-    "size": 103876996,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/acci-0.5.149-win-x64.zip"
+    "name": "acci-0.5.150-win-x64.zip",
+    "size": 103877278,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/acci-0.5.150-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.149.exe",
-    "size": 74298732,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/Acci-Setup-0.5.149.exe"
+    "name": "acci-dev-0.5.150-win-x64.zip",
+    "size": 103892052,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/acci-dev-0.5.150-win-x64.zip"
+   },
+   {
+    "name": "Acci-Setup-0.5.150.exe",
+    "size": 74272771,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/Acci-Setup-0.5.150.exe"
+   },
+   {
+    "name": "AcciDev-Setup-0.5.150.exe",
+    "size": 74363317,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/AcciDev-Setup-0.5.150.exe"
    }
   ]
  }
