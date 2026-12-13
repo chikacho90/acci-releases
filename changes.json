@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.148",
+   "date": "2026-12-14",
+   "title": "Acci Games: one window for every game",
+   "items": [
+    "Type games or game center to open the Acci Games home: get games, play them and see the rankings.",
+    "First Flight is there for young birds and older. A game opens as a room, and ‹ Home brings you back.",
+    "Remove a game from the home or Settings › Games. Your bird's best score stays."
+   ],
+   "ko": {
+    "title": "Acci 게임: 게임을 한 창에서",
+    "items": [
+     "games나 게임 센터를 치면 Acci 게임 홈이 열려요. 게임을 받고, 하고, 랭킹을 봐요.",
+     "어린 새부터 First Flight를 할 수 있어요. 게임은 방처럼 열리고 ‹ 홈으로 나와요.",
+     "게임은 홈이나 설정 › Games에서 지워요. 내 새의 최고 기록은 남아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.144",
    "date": "2026-12-13",
    "title": "Updates go straight to the newest version",
