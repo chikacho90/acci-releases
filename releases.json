@@ -1,61 +1,61 @@
 [
  {
-  "tag_name": "v0.5.151",
-  "name": "Acci 0.5.151",
+  "tag_name": "v0.5.152",
+  "name": "Acci 0.5.152",
   "draft": false,
   "prerelease": false,
-  "body": "Minigame rankings now live only in the Games home.\n\n- Typing `ranking` in the launcher shows the bird boards: longest together, most grown, most loved, popular and endangered birds.\n- Egg Roll and First Flight scores are on the Ranking tab of the Games home (`games`).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.151",
+  "body": "Press Tab in the launcher to switch to AI mode\n\n- Type anything and press Tab: your words move into the ask field of your answering AI. Enter sends, Tab (or Esc) before sending takes you back to search with the same words.\n- A small Search · Ask AI switch on the right of the field shows which mode you are in, and in AI mode the icon on the left is that AI's.\n- [Mac] The Apps · Commands · Files filters on the first screen moved to Shift-Tab.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.152",
   "assets": [
    {
-    "name": "Acci-0.5.151.dmg",
-    "size": 12894479,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/Acci-0.5.151.dmg"
+    "name": "Acci-0.5.152.zip",
+    "size": 12086797,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.zip"
    },
    {
-    "name": "Acci-0.5.151.zip",
-    "size": 12077481,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/Acci-0.5.151.zip"
+    "name": "Acci-0.5.152.dmg",
+    "size": 12904643,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.dmg"
    },
    {
-    "name": "AcciDev-0.5.151.dmg",
-    "size": 12949656,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/AcciDev-0.5.151.dmg"
+    "name": "AcciDev-0.5.152.dmg",
+    "size": 12961913,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.dmg"
    },
    {
-    "name": "AcciDev-0.5.151.zip",
-    "size": 12072642,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/AcciDev-0.5.151.zip"
+    "name": "AcciDev-0.5.152.zip",
+    "size": 12081827,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.151",
-  "name": "Windows 0.5.151",
+  "tag_name": "win-v0.5.152",
+  "name": "Windows 0.5.152",
   "draft": false,
   "prerelease": false,
-  "body": "Minigame rankings now live only in the Games home.\n\n- Typing `ranking` in the launcher shows the bird boards: longest together, most grown, most loved, popular and endangered birds.\n- Egg Roll and First Flight scores are on the Ranking tab of the Games home (`games`).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.151",
+  "body": "Press Tab in the launcher to switch to AI mode\n\n- Type anything and press Tab: your words move into the ask field of your answering AI. Enter sends, Tab (or Esc) before sending takes you back to search with the same words.\n- A small Search · Ask AI switch on the right of the field shows which mode you are in, and in AI mode the icon on the left is that AI's.\n- [Mac] The Apps · Commands · Files filters on the first screen moved to Shift-Tab.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.152",
   "assets": [
    {
-    "name": "acci-0.5.151-win-x64.zip",
-    "size": 103877674,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/acci-0.5.151-win-x64.zip"
+    "name": "acci-0.5.152-win-x64.zip",
+    "size": 103879780,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/acci-0.5.152-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.151-win-x64.zip",
-    "size": 103892448,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/acci-dev-0.5.151-win-x64.zip"
+    "name": "acci-dev-0.5.152-win-x64.zip",
+    "size": 103894554,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/acci-dev-0.5.152-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.151.exe",
-    "size": 74286574,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/Acci-Setup-0.5.151.exe"
+    "name": "Acci-Setup-0.5.152.exe",
+    "size": 74295300,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/Acci-Setup-0.5.152.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.151.exe",
-    "size": 74361124,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/AcciDev-Setup-0.5.151.exe"
+    "name": "AcciDev-Setup-0.5.152.exe",
+    "size": 74366454,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/AcciDev-Setup-0.5.152.exe"
    }
   ]
  }
