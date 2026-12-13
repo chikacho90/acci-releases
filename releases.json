@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.141",
-  "name": "Acci 0.5.141",
+  "tag_name": "v0.5.142",
+  "name": "Acci 0.5.142",
   "draft": false,
   "prerelease": false,
-  "body": "Bird poop is smaller and looks more like a real dropping.\n\n- Poop is now a small white drop with a green streak on top, in three shapes.\n- It follows the pet's size setting and grows only half as fast, so it stays small at Medium and Large.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.141",
+  "body": "Each bird species now has habits of its own, not just its family's.\n\n- Most species have their own habit: magpies chatter with a cocked tail, crows drop nuts to crack them, ravens tumble, cockatoos dance, cockatiels whistle, mallards up-end, roosters crow, owls cough up pellets, gulls paddle their feet, and many more.\n- Ducks, waders, gulls, hawks and owls sometimes rest on one leg; ducks, waders and gulls also sleep on one leg.\n- The toucan sleeps curled up under its tail, the hummingbird goes still with its head back on deep nights, owls turn their heads far round, and the swan puffs its wings up.\n- Some species eat their own way: the hummingbird sips while hovering a little, the flamingo filters upside down, the heron stabs, the toucan tosses, the kiwi and hoopoe probe, mergansers dive their heads in, and the swallow snaps.\n- The kakapo walks over to your cursor when it is near, sometimes slips while trying to climb, gives a loud skraak, and parachutes down slowly with its wings out when dropped.\n- The snowy owl is now awake during the day, like the real one.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.142",
   "assets": [
    {
-    "name": "Acci-0.5.141.dmg",
-    "size": 12751443,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.141/Acci-0.5.141.dmg"
+    "name": "Acci-0.5.142.zip",
+    "size": 11946284,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.zip"
    },
    {
-    "name": "Acci-0.5.141.zip",
-    "size": 11927598,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.141/Acci-0.5.141.zip"
+    "name": "Acci-0.5.142.dmg",
+    "size": 12766808,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.141",
-  "name": "Windows 0.5.141",
+  "tag_name": "win-v0.5.142",
+  "name": "Windows 0.5.142",
   "draft": false,
   "prerelease": false,
-  "body": "Bird poop is smaller and looks more like a real dropping.\n\n- Poop is now a small white drop with a green streak on top, in three shapes.\n- It follows the pet's size setting and grows only half as fast, so it stays small at Medium and Large.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.141",
+  "body": "Each bird species now has habits of its own, not just its family's.\n\n- Most species have their own habit: magpies chatter with a cocked tail, crows drop nuts to crack them, ravens tumble, cockatoos dance, cockatiels whistle, mallards up-end, roosters crow, owls cough up pellets, gulls paddle their feet, and many more.\n- Ducks, waders, gulls, hawks and owls sometimes rest on one leg; ducks, waders and gulls also sleep on one leg.\n- The toucan sleeps curled up under its tail, the hummingbird goes still with its head back on deep nights, owls turn their heads far round, and the swan puffs its wings up.\n- Some species eat their own way: the hummingbird sips while hovering a little, the flamingo filters upside down, the heron stabs, the toucan tosses, the kiwi and hoopoe probe, mergansers dive their heads in, and the swallow snaps.\n- The kakapo walks over to your cursor when it is near, sometimes slips while trying to climb, gives a loud skraak, and parachutes down slowly with its wings out when dropped.\n- The snowy owl is now awake during the day, like the real one.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.142",
   "assets": [
    {
-    "name": "acci-0.5.141-win-x64.zip",
-    "size": 103803677,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/acci-0.5.141-win-x64.zip"
+    "name": "acci-0.5.142-win-x64.zip",
+    "size": 103812522,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/acci-0.5.142-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.141.exe",
-    "size": 74220857,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/Acci-Setup-0.5.141.exe"
+    "name": "Acci-Setup-0.5.142.exe",
+    "size": 74247381,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/Acci-Setup-0.5.142.exe"
    }
   ]
  }
