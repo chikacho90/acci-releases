@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.146",
-  "name": "Acci 0.5.146",
+  "tag_name": "v0.5.147",
+  "name": "Acci 0.5.147",
   "draft": false,
   "prerelease": false,
-  "body": "Groundwork for the first bird game\n\n- Games can now read how your bird flies (wing strength, beat, flying style), the same way the desktop bird flies.\n- The ranking has a board for First Flight, ready for when the game arrives.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.146",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.147",
   "assets": [
    {
-    "name": "Acci-0.5.146.dmg",
-    "size": 12822565,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.dmg"
+    "name": "Acci-0.5.147.zip",
+    "size": 12002633,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.zip"
    },
    {
-    "name": "Acci-0.5.146.zip",
-    "size": 12001432,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.zip"
+    "name": "Acci-0.5.147.dmg",
+    "size": 12823032,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.146",
-  "name": "Windows 0.5.146",
+  "tag_name": "win-v0.5.147",
+  "name": "Windows 0.5.147",
   "draft": false,
   "prerelease": false,
-  "body": "Groundwork for the first bird game\n\n- Games can now read how your bird flies (wing strength, beat, flying style), the same way the desktop bird flies.\n- The ranking has a board for First Flight, ready for when the game arrives.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.146",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.147",
   "assets": [
    {
-    "name": "acci-0.5.146-win-x64.zip",
-    "size": 103834265,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/acci-0.5.146-win-x64.zip"
+    "name": "acci-0.5.147-win-x64.zip",
+    "size": 103834828,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/acci-0.5.147-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.146.exe",
-    "size": 74282880,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/Acci-Setup-0.5.146.exe"
+    "name": "Acci-Setup-0.5.147.exe",
+    "size": 74279974,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/Acci-Setup-0.5.147.exe"
    }
   ]
  }
