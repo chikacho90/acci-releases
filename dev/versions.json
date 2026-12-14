@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.199",
+   "date": "2026-12-14T21:46:08Z",
+   "note": "Picking a bird after signing in is now one clear, final choice that's the same on every device.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.199/acci-dev-0.5.199-win-x64.zip",
+    "AcciDev-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.199/AcciDev-Setup-0.5.199.exe",
+    "AcciDev-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.dmg",
+    "AcciDev-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.zip"
+   }
+  },
+  {
    "v": "0.5.198",
    "date": "2026-12-14T17:52:51Z",
    "note": "Acci Dev birds now join the Nest Island and the ranking.",
@@ -1411,23 +1428,6 @@
     "Acci-0.5.118.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.zip",
     "acci-0.5.118-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/acci-0.5.118-win-x64.zip",
     "Acci-Setup-0.5.118.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/Acci-Setup-0.5.118.exe"
-   }
-  },
-  {
-   "v": "0.5.117",
-   "date": "2026-12-12T07:15:40Z",
-   "note": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.117.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.dmg",
-    "Acci-0.5.117.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.zip",
-    "acci-0.5.117-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/acci-0.5.117-win-x64.zip",
-    "Acci-Setup-0.5.117.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/Acci-Setup-0.5.117.exe"
    }
   }
  ]
