@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.152",
-  "name": "Acci 0.5.152",
+  "tag_name": "v0.5.153",
+  "name": "Acci 0.5.153",
   "draft": false,
   "prerelease": false,
-  "body": "Press Tab in the launcher to switch to AI mode\n\n- Type anything and press Tab: your words move into the ask field of your answering AI. Enter sends, Tab (or Esc) before sending takes you back to search with the same words.\n- A small Search · Ask AI switch on the right of the field shows which mode you are in, and in AI mode the icon on the left is that AI's.\n- [Mac] The Apps · Commands · Files filters on the first screen moved to Shift-Tab.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.152",
+  "body": "Acci now follows your system language, keeps command names in English, and opens the launcher in the input you pick and 1 more\n\n- Sentences, descriptions and help follow your system language by default; Settings › General › Language can still pick English or 한국어.\n- Command, extension and settings page names stay in English, and typing their Korean names still finds them.\n- Typos from the wrong keyboard layout are found too: typing \"tjfwjd\" finds 설정 (Settings), and \"ㄴㄷㅅ샤ㅜㅎㄴ\" finds Settings.\n- New Settings › Launcher › Typing: open the launcher always in English (default), in your current input, or always in another language you have, like Korean. Fixing it to Korean also shows command and extension names in Korean.\n- AI mode starts in your system language by default, so you can type a question right away; you can change it in the same place.\n- Extensions: names in English with Korean words in a new \"ko\" block, and the extension maker follows this rule.\n- When new birds are added, the chance of each egg is worked out from its grade, so a rarer grade never comes up more often than a commoner one.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.153",
   "assets": [
    {
-    "name": "Acci-0.5.152.dmg",
-    "size": 12904643,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.dmg"
+    "name": "Acci-0.5.153.zip",
+    "size": 12138916,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/Acci-0.5.153.zip"
    },
    {
-    "name": "Acci-0.5.152.zip",
-    "size": 12086797,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.zip"
+    "name": "Acci-0.5.153.dmg",
+    "size": 12965513,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/Acci-0.5.153.dmg"
    },
    {
-    "name": "AcciDev-0.5.152.dmg",
-    "size": 12961913,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.dmg"
+    "name": "AcciDev-0.5.153.dmg",
+    "size": 13001343,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/AcciDev-0.5.153.dmg"
    },
    {
-    "name": "AcciDev-0.5.152.zip",
-    "size": 12081827,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.zip"
+    "name": "AcciDev-0.5.153.zip",
+    "size": 12133811,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/AcciDev-0.5.153.zip"
    }
   ]
  },
