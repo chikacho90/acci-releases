@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.174",
-  "name": "Acci Dev 0.5.174",
+  "tag_name": "v0.5.175",
+  "name": "Acci Dev 0.5.175",
   "draft": false,
   "prerelease": false,
-  "body": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more\n\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- While the welcome tour is open, Acci shows in the Dock and in ⌘Tab (on Windows, in the taskbar and Alt+Tab), so you can switch away and come back. It goes back to the menu bar when the tour ends.\n- [Mac] The welcome tour is a window the size of its card, with its own shadow, so a window screenshot (⌘⇧4, then Space) captures just the tour.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.174",
+  "body": "Eggs and birds stay sharp at any size\n\n- The egg on the first screen no longer looks smeared: it was drawn small and stretched to fill its spot.\n- Every place that shows an egg or a bird (first screen, egg adoption, game home, games, account picture, mini game, nest island) now draws it at the exact pixels it is shown at, on any screen scale.\n- Games can ask for a bird picture by its shown size (`birdImage({ height })`); the older `size` still works.\n- A build check now fails if a page asks for a small bird picture to stretch, or if an egg comes out the wrong size or with holes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.175",
   "assets": [
    {
-    "name": "AcciDev-0.5.174.dmg",
-    "size": 13471893,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.dmg"
+    "name": "AcciDev-0.5.175.zip",
+    "size": 12631771,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.zip"
    },
    {
-    "name": "AcciDev-0.5.174.zip",
-    "size": 12618070,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.zip"
+    "name": "AcciDev-0.5.175.dmg",
+    "size": 13489631,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.174",
-  "name": "Acci Dev Windows 0.5.174",
+  "tag_name": "win-v0.5.175",
+  "name": "Acci Dev Windows 0.5.175",
   "draft": false,
   "prerelease": false,
-  "body": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more\n\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- While the welcome tour is open, Acci shows in the Dock and in ⌘Tab (on Windows, in the taskbar and Alt+Tab), so you can switch away and come back. It goes back to the menu bar when the tour ends.\n- [Mac] The welcome tour is a window the size of its card, with its own shadow, so a window screenshot (⌘⇧4, then Space) captures just the tour.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.174",
+  "body": "Eggs and birds stay sharp at any size\n\n- The egg on the first screen no longer looks smeared: it was drawn small and stretched to fill its spot.\n- Every place that shows an egg or a bird (first screen, egg adoption, game home, games, account picture, mini game, nest island) now draws it at the exact pixels it is shown at, on any screen scale.\n- Games can ask for a bird picture by its shown size (`birdImage({ height })`); the older `size` still works.\n- A build check now fails if a page asks for a small bird picture to stretch, or if an egg comes out the wrong size or with holes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.175",
   "assets": [
    {
-    "name": "acci-dev-0.5.174-win-x64.zip",
-    "size": 104183071,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/acci-dev-0.5.174-win-x64.zip"
+    "name": "acci-dev-0.5.175-win-x64.zip",
+    "size": 104187462,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/acci-dev-0.5.175-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.174.exe",
-    "size": 74601446,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/AcciDev-Setup-0.5.174.exe"
+    "name": "AcciDev-Setup-0.5.175.exe",
+    "size": 74593529,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/AcciDev-Setup-0.5.175.exe"
    }
   ]
  }
