@@ -63,7 +63,7 @@
 
   /* launcher mock */
   .stage { position: relative; padding-top: 140px; }
-  .perch { position: absolute; top: 0; right: 22px; width: 224px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
+  .perch { position: absolute; top: 0; right: 22px; width: 186px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
   .perch.hop { animation: hop .7s ease-out; }
   @keyframes hop { 0%,100% { transform: none; } 35% { transform: translateY(-22px) rotate(-4deg); } 60% { transform: translateY(-6px); } }
   .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 18px; overflow: hidden;
@@ -71,10 +71,6 @@
     font-size: 14px; min-height: 312px; display: flex; flex-direction: column; }
   .lbar { display: flex; align-items: center; gap: 12px; padding: 18px 20px 16px; border-bottom: 1px solid var(--lline); font-size: 19px; min-height: 62px; }
   .lbar svg { width: 18px; height: 18px; color: var(--lmut); flex: none; }
-  .lbar .logo { position: relative; width: 22px; height: 22px; flex: none; }
-  .lbar .logo img { width: 22px; height: 22px; display: block; }
-  .lbar .logo b { position: absolute; right: -10px; bottom: -6px; font-size: 9px; line-height: 13px; font-weight: 700; background: #d97757; color: #fff; border-radius: 5px; padding: 0 3px; opacity: 0; transform: scale(.5); transition: opacity .2s, transform .2s; }
-  .lbar.ai .logo b { opacity: 1; transform: none; }
   .lbar .q { white-space: nowrap; overflow: hidden; }
   .lbar .ph { color: var(--lmut); }
   .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; }
@@ -140,7 +136,7 @@
   .petbox { grid-column: 1 / -1; border-radius: 24px; background: linear-gradient(#f6f2fb, #ece6f6); border: 1px solid var(--line); position: relative; overflow: hidden; padding: 28px 4% 34px; margin-top: 12px; }
   @media (prefers-color-scheme: dark) { .petbox { background: linear-gradient(#232a3d, #2f2a44); } }
   .petbox img { display: block; width: 100%; height: auto; }
-  .petbox .names { display: grid; grid-template-columns: repeat(6, 1fr); text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
+  .petbox .names { display: grid; grid-template-columns: repeat(4, 1fr); text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
   .petbox .egg { position: absolute; right: 16px; top: 14px; font-size: 12px; color: var(--muted); background: var(--card); border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; }
   .petl { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
   .petl li { display: flex; gap: 10px; font-size: 15px; }
@@ -181,17 +177,6 @@
   .chat .ai { display: block; }
   .chat .who2 { color: #8d8c94; font-size: 11px; margin-bottom: 2px; }
   .chat .bar { margin-top: auto; border-top: 1px solid #2d2c33; padding-top: 8px; color: #8d8c94; display: flex; justify-content: space-between; }
-  .adopt .box { position: absolute; left: 14%; right: 14%; bottom: 9%; height: 50%; background: #1c1b20; border-radius: 14px; box-shadow: 0 20px 40px -20px rgba(20,18,30,.6); }
-  .adopt .eggs { position: absolute; left: 7%; bottom: 14%; width: 86%; height: auto; }
-  .adopt .guide { position: absolute; left: 17%; bottom: 58%; height: 34%; width: auto; transform: scaleX(-1); }
-  .adopt .name { position: absolute; left: 50%; bottom: 63%; transform: translateX(-50%); background: #1c1b20; color: #e9e8e4; font-size: 11px; border-radius: 8px; padding: 4px 9px; white-space: nowrap; text-align: center; line-height: 1.35; }
-  .adopt .name span { display: block; color: #8d8c94; font-size: 10px; }
-  .pmenu { position: absolute; left: 42%; top: 8%; width: 46%; background: rgba(248,247,245,.97); color: #1d1c21; border-radius: 9px; box-shadow: 0 14px 30px -12px rgba(30,20,50,.45); padding: 5px; font-size: 11px; line-height: 1.25; }
-  .pmenu div { padding: 3px 9px; border-radius: 5px; }
-  .pmenu div.on { background: #2f7cf6; color: #fff; }
-  .pmenu hr { border: 0; border-top: 1px solid rgba(0,0,0,.1); margin: 4px 6px; }
-  @media (max-width: 760px) { .pmenu { font-size: 9px; padding: 3px; } .pmenu div { padding: 1px 7px; } .pmenu hr { margin: 2px 5px; } }
-  .menuscr .walker { left: 18% !important; animation: none !important; transform: scaleX(-1); }
   .desk { position: absolute; inset: 0; background: linear-gradient(160deg, #a9c3e8, #d9c9ec 55%, #f3d7c8); }
   .desk .win { position: absolute; left: 7%; top: 12%; width: 54%; height: 56%; background: rgba(255,255,255,.75); border-radius: 10px; box-shadow: 0 12px 30px -16px rgba(30,20,50,.5); }
   .desk .win::before { content: ""; position: absolute; left: 10px; top: 9px; width: 34px; height: 8px; background: radial-gradient(circle, #ff5f57 3.5px, transparent 4px) 0 0/12px 8px repeat-x; }
@@ -292,10 +277,10 @@
       <div class="small">무료 · 계정 필요 없음 · AI는 내 구독을 그대로 써요</div>
     </div>
     <div class="stage" aria-label="Acci 런처 예시 화면">
-      <img class="perch" id="perch" src="../magpie.webp" width="460" height="332" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
+      <img class="perch" id="perch" src="../magpie.webp" width="360" height="289" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
       <div class="launcher">
         <div class="lbar">
-          <span class="logo"><img src="../icon.svg" alt=""><b>AI</b></span>
+          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5" stroke-linecap="round"/></svg>
           <span class="q" id="q"><span class="ph">무엇이든 치세요…</span></span><span class="caret"></span>
         </div>
         <div class="lsec" id="lsec">결과</div>
@@ -314,17 +299,17 @@
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></div>
         <h3>찾고, 바로 실행</h3>
-        <p>앱·파일·시스템 설정을 한글 이름과 초성으로도, 한영 키를 안 바꾸고 쳐도 찾아요. 계산·환율·사전 뜻은 치는 동안 이미 답이 떠 있어요.</p>
+        <p>앱·파일·시스템 설정을 한글 이름과 초성으로도 찾아요. 계산·환율·사전 뜻은 치는 동안 이미 답이 떠 있어요.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
         <h3>AI 연동</h3>
-        <p>내 컴퓨터의 Claude Code·Codex가 저절로 연결돼요. 탭 키 하나로 런처 안에서 AI에게 묻고, 지난 대화도 언제든 이어 가요.</p>
+        <p>내 컴퓨터의 Claude Code·Codex가 저절로 연결돼요. 런처를 떠나지 않고 AI와 대화하고, 지난 세션도 이어 가요.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 14c3-1 5-4 7-8 1 3 3 5 6 5l3 1-4 2c-1 3-4 5-8 5l2-3c-3 0-5-1-6-2z"/></svg></div>
         <h3>곁에 있는 새</h3>
-        <p>까치 아치가 알을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
+        <p>곧 까치 아치가 알을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
       </div>
     </div>
   </section>
@@ -371,13 +356,13 @@
         <div class="brains">
           <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
           <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
-          <span class="brain"><i style="background:#4b8bf4"></i>Gemini <span class="os">맥</span></span>
-          <span class="brain"><i style="background:#8d8c94"></i>Ollama (내 컴퓨터 안) <span class="os">맥</span></span>
+          <span class="brain"><i style="background:#4b8bf4"></i>Gemini</span>
+          <span class="brain"><i style="background:#8d8c94"></i>Ollama (내 컴퓨터 안)</span>
         </div>
       </div>
       <div class="card">
-        <h3>탭으로 묻고, 지난 대화 이어 가기</h3>
-        <p>아무거나 치고 <kbd>Tab</kbd>을 누르면 연결된 AI가 런처 안에서 답해요. 빈 칸에서 <kbd>↓</kbd>를 누르면 지난 대화를 골라 이어 가요. 모델과 생각 깊이는 <kbd>⌘K</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>K</kbd>)로 바꾸고, 기본값은 설정 › AI에서 정해요.</p>
+        <h3>런처 안에서 대화, 세션 이어 가기</h3>
+        <p>아무 질문이나 치고 Enter하면 연결된 AI가 런처 안에서 답해요. 코딩 채팅은 <code>Claude: 새 채팅</code>, 지난 대화는 <code>Claude: 세션</code>에서 골라 그 자리에서 이어 가요. 모델은 <kbd>⌘K</kbd>로 바꿔요.</p>
       </div>
     </div>
   </section>
@@ -386,7 +371,7 @@
     <div class="sh">
       <div class="lab">기능</div>
       <h2>자주 하는 일은 한 줄로</h2>
-      <p>명령 이름은 영어지만 한글로 쳐도 찾아요. 설명 글은 시스템 언어를 따라요.</p>
+      <p>영어로 쳐도, 한글로 쳐도 돼요. 기본 입력은 영어라 그대로 치면 돼요.</p>
     </div>
     <div class="grid">
       <div><h4>빠른 실행</h4><p>앱·파일·시스템 설정을 이름 일부나 초성으로. <kbd>↓</kbd>는 추천, <kbd>↑</kbd>는 이전 검색어.</p></div>
@@ -394,11 +379,9 @@
       <div><h4>사전</h4><p>낱말 하나를 치면 결과 아래에 뜻이 떠요.</p></div>
       <div><h4>클립보드 기록 <span class="os">맥</span></h4><p>복사한 글·그림·링크를 다시 꺼내 붙여 넣어요.</p></div>
       <div><h4>이모지 <span class="os">맥</span></h4><p><code>emoji 하트</code>처럼 한글로 찾아요.</p></div>
-      <div><h4>창 정리</h4><p>맥은 <kbd>⌃⌥</kbd>+방향키로 반·4분의 1·최대화. 윈도우는 <kbd>Win</kbd>+방향키로 반·최대화.</p></div>
-      <div><h4>System Actions</h4><p>볼륨·음소거·잠자기·화면 잠금·다크 모드·휴지통 비우기 등. <code>brightness 40</code>이면 모든 화면 밝기를 한 번에. <code>system</code>을 치면 다 보여요.</p></div>
-      <div><h4>스토어</h4><p><code>store</code>를 치면 런처 안에서 날씨 같은 확장을 받고 지워요.</p></div>
-      <div><h4>게임</h4><p><code>games</code>를 치면 Acci Games 창이 열려요. 첫 비행, 랭킹 등. 알일 때는 <code>dash</code>로 데굴데굴 달리기.</p></div>
-      <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 필요한 걸 묻고, 만들고, 검사해서 바로 설치해요. "스토어에 올려 줘"라고 하면 공개돼요.</p></div>
+      <div><h4>창 정리</h4><p><kbd>⌃⌥</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>Alt</kbd>)+방향키로 반·4분의 1·최대화.</p></div>
+      <div><h4>화면 밝기</h4><p><code>brightness 40</code>이면 바깥 모니터까지 한 번에.</p></div>
+      <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 확장을 만들어 바로 설치해요.</p></div>
     </div>
   </section>
 
@@ -406,28 +389,28 @@
     <div class="sh">
       <div class="lab">화면으로 보기</div>
       <h2>이렇게 생겼어요</h2>
-      <p>런처 한 칸에서 찾고, 묻고, 새를 만나요. 예시 화면의 새와 알은 앱에서 쓰는 그림 그대로예요.</p>
+      <p>런처 한 칸에서 찾고, 묻고, 새를 만나요. 알 받기 화면은 지금 만드는 중인 모습이에요.</p>
     </div>
     <div class="shots">
       <figure class="shot">
-        <div class="scr adopt"><img class="guide" src="../magpie.webp" alt="런처 위에 앉은 까치 아치" loading="lazy"><div class="box"><img class="eggs" src="../eggs.webp" width="780" height="203" alt="런처 안에서 분양을 기다리는 알 세 개" loading="lazy"></div><div class="name">우윳빛 주근깨 알<span>한 손에 꼭 맞아</span></div></div>
-        <figcaption><b>첫 만남: 알 고르기</b>아치가 알 더미에서 알 셋을 골라 런처 위로 내려앉아요. 알마다 색과 무늬로 붙인 이름이 있고, 어떤 새인지는 깨어나야 알아요. (예시 화면)</figcaption>
+        <div class="scr"><img src="egg-arrive.webp" alt="까치 아치가 알 세 개를 바탕화면 구석에 굴려 놓고 말을 거는 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
+        <figcaption><b>첫 만남: 아치가 알을 물어 와요</b>처음 켜면 아치가 알 셋을 화면 구석에 굴려 놓고 하나만 고르라고 해요.</figcaption>
+      </figure>
+      <figure class="shot">
+        <div class="scr"><img src="egg-pick.webp" alt="알 위에 마우스를 올리자 '큰 알, 무늬 없는 갈색·크림 알'이라고 뜬 화면" loading="lazy"><span class="tagwip">만드는 중</span></div>
+        <figcaption><b>알 고르기</b>알만 보고 아는 건 크기·색·무늬뿐. 고르지 않은 알은 아치가 다른 집으로 물고 가요.</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="chat">
           <div class="me">회의록 요점만 세 줄로 정리해 줘</div>
           <div class="ai"><div class="who2">AI 연동 · Claude</div><div>1. 출시는 다음 달 둘째 주. 2. 디자인 확정은 금요일까지. 3. 테스터 20명 더 모으기.</div></div>
-          <div class="bar"><span>Opus 5.5 · 이어 묻기</span><span>⌘K 모델</span></div>
+          <div class="bar"><span>Claude · 이어 묻기</span><span>⌘K 모델 바꾸기</span></div>
         </div></div>
-        <figcaption><b>AI 연동: 탭으로 묻기</b>내 Claude Code·Codex 로그인을 그대로 써요. 빈 칸에서 ↓를 누르면 지난 대화를 골라 이어 가요. (예시 화면)</figcaption>
+        <figcaption><b>AI 연동: 런처 안에서 대화</b>내 Claude Code·Codex 로그인을 그대로 써요. 지난 세션도 골라 이어 가요. (예시 화면)</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="바탕화면 아래를 걷는 새" loading="lazy"></div></div>
-        <figcaption><b>바탕화면의 새</b>일하는 동안 화면 아래와 창 위를 거닐고, 런처를 부르면 날아와 앉아요. (예시 화면)</figcaption>
-      </figure>
-      <figure class="shot">
-        <div class="scr"><div class="desk menuscr"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="" loading="lazy"><div class="pmenu"><div>자세히 보기…</div><div>이름 바꾸기…</div><hr><div class="on">내 새 조작하기</div><div>커서 따라오기</div><hr><div>보이기</div><div>둥지섬</div></div></div></div>
-        <figcaption><b>오른쪽 클릭 메뉴에 다 있어요</b>새를 오른쪽 클릭하면 자세히 보기, 이름 바꾸기, 내 새 조작하기, 커서 따라오기, 둥지섬 보기를 바로 할 수 있어요. (예시 화면)</figcaption>
+        <figcaption><b>바탕화면의 새</b>일하는 동안 화면 아래를 거닐고, 런처를 부르면 날아와 앉아요. (예시 화면)</figcaption>
       </figure>
     </div>
   </section>
@@ -437,17 +420,16 @@
       <div class="sh" style="margin-bottom:0">
         <div class="lab">펫</div>
         <h2>어떤 새가 깨어날까요</h2>
-        <p>안내자 아치가 물어 온 알에서 누가 나올지는 아무도 몰라요. 까치나 참새일 수도, 퍼핀이나 카카포일 수도 있어요. 모두 69종이에요. 깨어난 새는 런처를 부르면 손에 내려앉듯 날아오고, 업데이트도 물어 와요.</p>
+        <p>안내자 아치가 물어 온 알에서 누가 나올지는 아무도 몰라요. 까치일 수도, 송골매나 참새일 수도 있어요. 깨어난 새는 런처를 부르면 손에 내려앉듯 날아와 필요한 걸 물어 와요.</p>
       </div>
       <ul class="petl">
-        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<br><span>아치가 가져온 알 셋 중 하나를 골라 품어요. 어떤 새가 나올지는 깨어나 봐야 알고, 그다음엔 아기 새에서 어른 새까지 자라요.</span></div></li>
-        <li>🪶<div>진짜 새처럼 움직여요.<br><span>깃을 고르고, 고개를 갸웃하고, 꼬리를 까딱이고, 창 위나 Dock·작업 표시줄에 내려앉아요.</span></div></li>
-        <li>🏝️<div>둥지섬과 랭킹<br><span>모두의 새가 3D 둥지섬에 모이고, 게임마다 랭킹이 있어요. 로그인하면 어느 맥·PC에서든 같은 새가 와요.</span></div></li>
+        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<em>준비 중</em><br><span>아치가 굴려 놓은 알 셋 중 하나를 골라요. 어떤 새가 나올지는 깨어나 봐야 알아요.</span></div></li>
+        <li>🪶<div>진짜 새처럼 움직여요.<br><span>깃을 고르고, 고개를 갸웃하고, 꼬리를 까딱여요.</span></div></li>
       </ul>
       <div class="petbox">
-        <span class="egg">69종 중 여섯</span>
-        <img src="../birds.webp" width="2000" height="247" loading="lazy" alt="앱 속 모습 그대로의 복셀 새 여섯 마리: 까치, 송골매, 참새, 대서양퍼핀, 카카포, 토코투칸">
-        <div class="names"><span>까치</span><span>송골매</span><span>참새</span><span>대서양퍼핀</span><span>카카포</span><span>토코투칸</span></div>
+        <span class="egg">새 펫 미리보기</span>
+        <img src="../birds.webp" width="1000" height="225" loading="lazy" alt="복셀 새 네 마리: 까치, 송골매, 참새, 펭귄이 고개를 갸웃하며 서 있다">
+        <div class="names"><span>까치</span><span>송골매</span><span>참새</span><span>펭귄</span></div>
       </div>
     </div>
   </section>
@@ -477,7 +459,7 @@
         <ol>
           <li>받은 <b>Acci-Setup.exe</b>를 열어요. (관리자 권한 필요 없어요)</li>
           <li>설치 마법사에서 <b>설치</b>를 누르면 끝. 시작 메뉴에 Acci가 생기고 바로 켜져요.</li>
-          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 새 버전이 나오면 알려 줘요.</li>
+          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 업데이트는 스스로 받아요.</li>
         </ol>
         <p class="note">아직 코드 서명이 없어 처음 열 때 'Windows의 PC 보호' 창이 뜰 수 있어요. <b>추가 정보 › 실행</b>을 누르면 돼요. 지우기는 설정 › 앱에서 Acci.</p>
         <details class="alt"><summary>PowerShell 명령으로 깔기</summary>
@@ -490,7 +472,7 @@
     <div class="steps">
       <div><h4>단축키로 열기</h4><p>맥은 시작 안내에서 고른 키(⌥Space 등), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정 › 일반에서 바꿔요.</p></div>
       <div><h4>치고, Enter</h4><p>앱 이름, <code>12*34</code>, <code>100달러</code>… 빈 칸에서 <kbd>↓</kbd>를 누르면 해 볼 만한 것들이 나와요.</p></div>
-      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치고 <kbd>Tab</kbd>을 누르면 연결된 AI가 답해요. 설명서는 왼쪽 아래 둥근 버튼에 있어요.</p></div>
+      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치면 연결된 AI가 답해요. 설명서는 왼쪽 아래 둥근 버튼에 있어요.</p></div>
     </div>
   </section>
 
@@ -532,9 +514,11 @@
       <div class="card">
         <h3>아직 준비 중</h3>
         <ul>
-          <li>여러 기기에 같은 설정</li>
+          <li>Acci 계정·클라우드 싱크(여러 기기에 같은 설정)</li>
+          <li>확장 스토어 공개</li>
+          <li>알 받기·부화·펫 키우기</li>
           <li>번역·받아쓰기, 스니펫·퀵링크</li>
-          <li>윈도우: 클립보드 기록·이모지</li>
+          <li>윈도우: 클립보드 기록·이모지, 펫이 날아오기</li>
         </ul>
       </div>
       <div class="card">
@@ -550,10 +534,10 @@
   <section id="faq">
     <div class="sh"><div class="lab">자주 묻는 것</div><h2>궁금한 것</h2></div>
     <details><summary>돈이 드나요?</summary><p>아니요. Acci는 무료예요. AI는 이미 쓰고 있는 Claude·ChatGPT 구독(또는 내 컴퓨터의 Ollama)을 그대로 쓰니 따로 내는 돈이 없어요.</p></details>
-    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, System Actions, 게임, 펫은 AI 없이 돼요. AI 연동만 AI 로그인이 필요해요.</p></details>
-    <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백, 보낼지 물어본 뒤 보낸 멈춤 기록, 하루 한 번 익명으로 세는 사용자 수뿐이에요. 로그인하면 새 기록이 계정에 저장돼요(<a href="privacy.html">개인정보 처리방침</a>).</p></details>
+    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, 밝기, 펫은 AI 없이 돼요. AI 연동만 AI 로그인이 필요해요.</p></details>
+    <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백과, 보낼지 물어본 뒤 보낸 멈춤 기록뿐이에요.</p></details>
     <details><summary>Raycast·Spotlight와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 시작 안내에서 ⌘Space를 Acci로 바꿀 수도 있어요.</p></details>
-    <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 새가 날아가 새 버전을 물어 오고, Acci가 새 버전으로 다시 켜지면 그걸 들고 돌아와요.</p></details>
+    <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 내려받아 바꿔 끼우고 다시 켜져요.</p></details>
   </section>
 
   <div class="warn"><b>알파 테스트 중이에요. 이 페이지와 설치 파일은 다른 곳에 공유하지 말아 주세요.</b> 함께할 사람이 있으면 피드백으로 알려 주세요.</div>
@@ -607,28 +591,27 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', '앱'], [ic('#6b6a72', '⚙'), 'Safari 설정', '시스템 설정', '명령'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', '문서', '파일']] },
     { q: '12*34+5', sec: '계산기', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter로 복사']] },
     { q: '100달러', sec: '환율', rows: [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '예시 값']] },
-    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), '밝기 40%', 'System Actions', '명령'], [ic('#e0a020', '☀'), 'Set Brightness', 'System Actions', '명령']] },
-    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, sec: 'AI에게 묻기', rows: [],
+    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), '화면 밝기 40%', '화면 밝기', '명령'], [ic('#e0a020', '☀'), '화면 밝기 (Brightness)', '화면 밝기', '명령']] },
+    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, rows: [[ic('#d97757', '✦'), 'git rebase랑 merge 차이가 뭐야?', 'AI 연동', 'Claude']],
       ans: '<code>merge</code>는 두 갈래를 합친 기록을 새로 남기고, <code>rebase</code>는 내 커밋을 상대 끝으로 옮겨 한 줄로 만들어요. 함께 쓰는 브랜치는 merge, 혼자 쓰는 브랜치 정리는 rebase가 무난해요.' },
   ];
   const q = document.getElementById('q'), rows = document.getElementById('rows'), sec = document.getElementById('lsec');
-  const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint'), bar = document.querySelector('.lbar');
+  const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint');
   const wait = ms => new Promise(r => setTimeout(r, ms));
   const show = s => {
     sec.textContent = s.sec || '결과';
     rows.innerHTML = s.rows.map((r, i) => `<li class="${i ? '' : 'sel'}">${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('');
     [...rows.children].forEach((li, i) => setTimeout(() => li.classList.add('in'), 40 + i * 60));
   };
-  if (still) { const s = S[4]; q.textContent = s.q; bar.classList.add('ai'); show(s); box.classList.add('on'); ans.innerHTML = s.ans; return; }
+  if (still) { const s = S[4]; q.textContent = s.q; show(s); box.classList.add('on'); ans.innerHTML = s.ans; return; }
   (async () => {
     for (let n = 0; ; n = (n + 1) % S.length) {
       const s = S[n];
-      box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci'; bar.classList.remove('ai');
+      box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci';
       q.innerHTML = '<span class="ph">무엇이든 치세요…</span>'; await wait(700);
       let t = '';
       for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
-      if (s.ai) { hint.textContent = '⇥ AI에게 묻기'; await wait(700); bar.classList.add('ai'); }
-      await wait(160); show(s); hint.textContent = s.ai ? '↩ 보내기' : (s.sec ? '↩ 복사' : '↩ 열기');
+      await wait(160); show(s); hint.textContent = s.ai ? '↩ AI에게 보내기' : (s.sec ? '↩ 복사' : '↩ 열기');
       if (s.ai) {
         await wait(900); box.classList.add('on');
         const words = s.ans.split(/(?=\s)/);
@@ -647,7 +630,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋
 (function () {
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-  const item = t => { const m = /^\[(맥|윈도우|Mac|Windows)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + ({ Mac: '맥', Windows: '윈도우' }[m[1]] || m[1]) + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
+  const item = t => { const m = /^\[(맥|윈도우)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + m[1] + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
   const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
   fetch('../changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
