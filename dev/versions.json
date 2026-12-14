@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.202",
-   "date": "2026-12-14T22:32:53Z",
-   "note": "Extensions are safer to run: no code from text, a time limit, and network only to listed hosts.",
+   "v": "0.5.203",
+   "date": "2026-12-14T22:45:11Z",
+   "note": "Extensions you make with AI are now projects you can come back to.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,8 +11,25 @@
     "win": true
    },
    "files": {
+    "acci-dev-0.5.203-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/acci-dev-0.5.203-win-x64.zip",
+    "AcciDev-Setup-0.5.203.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/AcciDev-Setup-0.5.203.exe"
+   }
+  },
+  {
+   "v": "0.5.202",
+   "date": "2026-12-14T22:32:53Z",
+   "note": "Extensions are safer to run: no code from text, a time limit, and network only to listed hosts.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
     "acci-dev-0.5.202-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/acci-dev-0.5.202-win-x64.zip",
-    "AcciDev-Setup-0.5.202.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/AcciDev-Setup-0.5.202.exe"
+    "AcciDev-Setup-0.5.202.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/AcciDev-Setup-0.5.202.exe",
+    "AcciDev-0.5.202.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.202/AcciDev-0.5.202.dmg",
+    "AcciDev-0.5.202.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.202/AcciDev-0.5.202.zip"
    }
   },
   {
@@ -1411,23 +1428,6 @@
     "Acci-0.5.122.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.zip",
     "acci-0.5.122-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/acci-0.5.122-win-x64.zip",
     "Acci-Setup-0.5.122.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/Acci-Setup-0.5.122.exe"
-   }
-  },
-  {
-   "v": "0.5.121",
-   "date": "2026-12-12T12:49:47Z",
-   "note": "Your bird no longer floats in mid-air.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.121.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.dmg",
-    "Acci-0.5.121.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.zip",
-    "acci-0.5.121-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/acci-0.5.121-win-x64.zip",
-    "Acci-Setup-0.5.121.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/Acci-Setup-0.5.121.exe"
    }
   }
  ]
