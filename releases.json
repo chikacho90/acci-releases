@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.167",
-  "name": "Acci 0.5.167",
+  "tag_name": "v0.5.168",
+  "name": "Acci 0.5.168",
   "draft": false,
   "prerelease": false,
-  "body": "Control mode is calmer and smoother.\n\n- The key hint over your bird shows only for a few seconds when control mode starts, then a small dot stays to show the mode is on.\n- Mashing the arrow keys and Space no longer makes your egg jump around or flicker: a jump pressed mid-roll waits for the roll to finish.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.167",
+  "body": "The gray label beside a search result now follows one rule.\n\n- A command shows the extension it belongs to (Play Games · Games), and a built-in extension's own row shows Acci (Games · Acci), the way Raycast does.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.168",
   "assets": [
    {
-    "name": "Acci-0.5.167.dmg",
-    "size": 13158381,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.dmg"
+    "name": "Acci-0.5.168.zip",
+    "size": 12357546,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/Acci-0.5.168.zip"
    },
    {
-    "name": "Acci-0.5.167.zip",
-    "size": 12356141,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.zip"
+    "name": "Acci-0.5.168.dmg",
+    "size": 13158924,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/Acci-0.5.168.dmg"
    },
    {
-    "name": "AcciDev-0.5.167.dmg",
-    "size": 13219095,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.dmg"
+    "name": "AcciDev-0.5.168.dmg",
+    "size": 13220031,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/AcciDev-0.5.168.dmg"
    },
    {
-    "name": "AcciDev-0.5.167.zip",
-    "size": 12348702,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.zip"
+    "name": "AcciDev-0.5.168.zip",
+    "size": 12349970,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/AcciDev-0.5.168.zip"
    }
   ]
  },
