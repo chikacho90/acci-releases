@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.194",
-  "name": "Acci Dev 0.5.194",
+  "tag_name": "v0.5.195",
+  "name": "Acci Dev 0.5.195",
   "draft": false,
   "prerelease": false,
-  "body": "Egg Dash starts again when you call it by name.\n\n- Typing Egg Dash (or dash) and pressing Enter, or picking it from the bird's menu, gets the mini-game and starts it right away, instead of opening the store. Since 0.5.172 it counted as not installed for people who had played before.\n- The game takes the keyboard back if another window had it, so Space jumps from the first press.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.194",
+  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.195",
   "assets": [
    {
-    "name": "AcciDev-0.5.194.dmg",
-    "size": 13669306,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.dmg"
+    "name": "AcciDev-0.5.195.zip",
+    "size": 12848322,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.zip"
    },
    {
-    "name": "AcciDev-0.5.194.zip",
-    "size": 12822179,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.zip"
+    "name": "AcciDev-0.5.195.dmg",
+    "size": 13702309,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.194",
-  "name": "Acci Dev Windows 0.5.194",
+  "tag_name": "win-v0.5.195",
+  "name": "Acci Dev Windows 0.5.195",
   "draft": false,
   "prerelease": false,
-  "body": "Egg Dash starts again when you call it by name.\n\n- Typing Egg Dash (or dash) and pressing Enter, or picking it from the bird's menu, gets the mini-game and starts it right away, instead of opening the store. Since 0.5.172 it counted as not installed for people who had played before.\n- The game takes the keyboard back if another window had it, so Space jumps from the first press.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.194",
+  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.195",
   "assets": [
    {
-    "name": "acci-dev-0.5.194-win-x64.zip",
-    "size": 104289312,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.194/acci-dev-0.5.194-win-x64.zip"
+    "name": "acci-dev-0.5.195-win-x64.zip",
+    "size": 104294463,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/acci-dev-0.5.195-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.194.exe",
-    "size": 74682347,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.194/AcciDev-Setup-0.5.194.exe"
+    "name": "AcciDev-Setup-0.5.195.exe",
+    "size": 74708755,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/AcciDev-Setup-0.5.195.exe"
    }
   ]
  }
