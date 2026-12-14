@@ -30,32 +30,32 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.160",
-  "name": "Windows 0.5.160",
+  "tag_name": "win-v0.5.161",
+  "name": "Windows 0.5.161",
   "draft": false,
   "prerelease": false,
-  "body": "Acci Dev's DEV tag sits on the logo\n\n- Acci Dev's launcher keeps the same logo width as Acci, with a small DEV tag over the logo.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.160",
+  "body": "Redrawn sign-in icons in Settings › Account\n\n- The three \"When You Sign In\" rows now have proper drawn icons like the extension icons: two devices sharing one bird, a bird saved in the cloud, and one bird on the ranking podium.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.161",
   "assets": [
    {
-    "name": "acci-0.5.160-win-x64.zip",
-    "size": 103910506,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-0.5.160-win-x64.zip"
+    "name": "acci-0.5.161-win-x64.zip",
+    "size": 103968874,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/acci-0.5.161-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.160-win-x64.zip",
-    "size": 103925280,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-dev-0.5.160-win-x64.zip"
+    "name": "acci-dev-0.5.161-win-x64.zip",
+    "size": 103983648,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/acci-dev-0.5.161-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.160.exe",
-    "size": 74310807,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/Acci-Setup-0.5.160.exe"
+    "name": "Acci-Setup-0.5.161.exe",
+    "size": 74383462,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/Acci-Setup-0.5.161.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.160.exe",
-    "size": 74360180,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/AcciDev-Setup-0.5.160.exe"
+    "name": "AcciDev-Setup-0.5.161.exe",
+    "size": 74436981,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/AcciDev-Setup-0.5.161.exe"
    }
   ]
  }
