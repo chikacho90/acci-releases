@@ -1,0 +1,42 @@
+[
+ {
+  "tag_name": "v0.5.171",
+  "name": "Acci Dev 0.5.171",
+  "draft": false,
+  "prerelease": false,
+  "body": "A short welcome when you first open Acci.\n\n- On a new install, Acci walks you through a few steps: sign in (optional), try your launcher key, grant all permissions on one screen, see the main features, pick recommended extensions and adopt your first egg.\n- Press Esc at any time to skip it. It shows only once.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.171",
+  "assets": [
+   {
+    "name": "AcciDev-0.5.171.zip",
+    "size": 12457911,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.zip"
+   },
+   {
+    "name": "AcciDev-0.5.171.dmg",
+    "size": 13324616,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.dmg"
+   }
+  ]
+ },
+ {
+  "tag_name": "win-v0.5.172",
+  "name": "Acci Dev Windows 0.5.172",
+  "draft": false,
+  "prerelease": false,
+  "body": "Your bird is now your account picture until you choose a photo and 7 more\n\n- It shows your egg while it's an egg and changes as your bird grows. A photo you choose always comes first, and Use My Bird goes back to the bird.\n- The Korean download page shows recent updates in Korean, and a Korean browser opens the Korean page first.\n- The example launcher, egg picker, AI chat and bird menu look like the current app, and the text about turning on AI, the ⌘Space hotkey, tips, games and the store is up to date.\n- The release number step runs on GitHub's Linux server instead of waiting behind Mac builds.\n- New eggs: Western Barn Owl, Northern Cardinal, European Robin, Common Cuckoo, Common Ostrich, Great White Pelican, Resplendent Quetzal, Great Hornbill, Shoebill, Wandering Albatross and Black-faced Spoonbill.\n- Each has its own egg, chick and grown look, real hatch and growing times, and its own way of flying, walking, eating and sleeping: the barn owl is up at night, the ostrich can't fly and runs in First Flight, the albatross glides and lands clumsily, the hornbill tosses its food and catches it.\n- New habits too: the cuckoo bows as it calls, the cardinal raises its crest, the shoebill stares and clatters its bill, the pelican stretches its pouch, the albatross dances.\n- Rare ones stay rare: the quetzal, hornbill, albatross, shoebill and spoonbill come from eggs as seldom as other threatened birds.\n- `store` lists extensions and games together. Tab filters All, Extensions, Games or Installed, and `games` opens the Games tab straight away.\n- Each game shows a picture, its name, whether it opens in the Acci game window or is a mini-game played in the launcher, and a short line.\n- Select a game to see play-scene pictures, its description, your best score and its own ranking, with Get, Play, Update and Remove.\n- Egg Dash is now a mini-game you get from the store. Once you have a game, type its name to play it. The Play Games command is gone.\n- The game window is only for playing now. Its ‹ Games button takes you back to the launcher's Games tab.\n- Fixes the Windows Dev release step that stopped the first Dev release.\n- [Mac] Open Acci from Spotlight, Finder, Launchpad or Dock and the launcher shows right away, whether Acci was off or already running. On a first launch the welcome tour shows instead.\n- [Mac] Acci started at login or after an update stays quietly in the menu bar.\n- [Windows] On a first launch only the welcome tour shows, not the launcher behind it. Opening Acci again during the tour brings the tour to the front.\n- Four stages: Meadow, then Rocky field (about 15 s in), Woods (about 40 s) and The long road (about 70 s). Each new stage shows its name for a moment.\n- New patterns as you go: two stones in a row, a puddle then a stone, low branches you roll under, a puddle under a branch that needs a small hop, and three stones in a row.\n- Stones grow taller, puddles wider and the rest between obstacles shorter, and the top speed is higher. Every field can still be cleared.\n- The Egg Dash ranking starts fresh with the new difficulty.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.172",
+  "assets": [
+   {
+    "name": "acci-dev-0.5.172-win-x64.zip",
+    "size": 104158464,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/acci-dev-0.5.172-win-x64.zip"
+   },
+   {
+    "name": "AcciDev-Setup-0.5.172.exe",
+    "size": 74587015,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/AcciDev-Setup-0.5.172.exe"
+   }
+  ]
+ }
+]
