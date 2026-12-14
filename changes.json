@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "v": "0.5.168",
+   "date": "2026-12-14",
+   "title": "Clearer labels in search",
+   "items": [
+    "A command shows the extension it belongs to (Play Games · Games), and a built-in extension's own row shows Acci (Games · Acci)."
+   ],
+   "ko": {
+    "title": "검색 결과 옆 분류가 한 기준으로",
+    "items": [
+     "명령 옆에는 그 명령이 속한 확장 이름이(게임하기 · Games), 기본 확장 자체 줄에는 Acci가 붙어요(Games · Acci)."
+    ]
+   }
+  },
+  {
    "v": "0.5.167",
    "date": "2026-12-14",
    "title": "Smoother control mode",
