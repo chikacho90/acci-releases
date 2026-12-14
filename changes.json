@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.162",
+   "date": "2026-12-14",
+   "title": "Eggs on the adoption screen have names now, Steer your bird, or let it follow your cursor",
+   "items": [
+    "Each egg is named by its color and markings, like \"Milky freckled egg\", with how it feels in your hand underneath.",
+    "Run control to move your bird or egg with ← → and jump or fly with Space. Esc or clicking elsewhere stops it.",
+    "Run follow and your bird follows your cursor and plays with it. Shake the cursor and it runs away. Run it again to stop.",
+    "[Mac] A small key hint shows above your bird while control mode is on."
+   ],
+   "ko": {
+    "title": "분양할 알에 이름이 생겼어요, 내 새를 조작하거나 커서를 따라오게 할 수 있어요",
+    "items": [
+     "알마다 '우윳빛 주근깨 알'처럼 색과 무늬로 부르고, 밑에 손에 쥐었을 때 느낌을 보여 줘요.",
+     "control을 실행하면 ← →로 새나 알을 움직이고 스페이스로 뛰거나 날 수 있어요. esc를 누르거나 다른 곳을 누르면 끝나요.",
+     "follow를 실행하면 새가 커서를 따라다니며 장난쳐요. 커서를 마구 흔들면 놀라 달아나요. 다시 실행하면 꺼져요.",
+     "[맥] 조작 모드 동안 새 위에 작은 키 안내가 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.161",
    "date": "2026-12-14",
    "title": "New icons in Settings › Account",
