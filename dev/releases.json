@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.179",
-  "name": "Acci Dev Windows 0.5.179",
+  "tag_name": "win-v0.5.181",
+  "name": "Acci Dev Windows 0.5.181",
   "draft": false,
   "prerelease": false,
-  "body": "Egg Dash is now a journey: your egg rolls out into a wild world\n\n- The run passes through four lands, each with its own sky and ground: a sunny meadow, a rocky field at dusk, dark woods at night and storm cliffs in the rain.\n- Press Space or ↑ again in the air for a double jump.\n- New things in the way: low thorn bushes, tall rocks that need a double jump, and gaps in the ground.\n- Big birds (crows, gulls, hawks) swoop at your egg. Jump over the low ones and stay down under the high ones. A \"!\" warns you before one arrives.\n- Each new land shows its name and what to watch for.\n- The Egg Dash leaderboard starts fresh for the new world.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.179",
+  "body": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more\n\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- [Mac] Setup opens in a real 1280×760 window with the close and minimize buttons, instead of a floating card. Closing it skips setup.\n- [Mac] [Windows] The first page opens with the egg in the middle, then it rises and the welcome text fades in. Sign in with Apple or Google right there (real Apple logo and Google's four-color G), or press Get Started.\n- [Mac] [Windows] Permissions are one list: Open at Login as a switch, and Accessibility, Files and Folders and App Control with Grant Access buttons. Icons look like System Settings'. Continue waits until Accessibility is granted.\n- [Mac] [Windows] The hotkey page says \"Try it now\" and shows your keys (⌘Space on Mac, Alt+Space on Windows). Hover the keys to see \"Record New Hotkey\", click them and a popover listens for the new keys; held keys show as you press. Esc or Enter closes it.\n- [Mac] If Spotlight uses the same keys, the page offers Replace Spotlight. If the other Acci (Acci or Acci Dev) uses them, it says so.\n- [Mac] [Windows] The last button, Open Acci, finishes setup and opens the launcher (or Choose My Bird when you have no bird yet).\n- [Mac] [Windows] ← and → go to the previous and next step. A thin white progress bar runs along the bottom edge of the window.\n- [Mac] [Windows] The \"three things to know\" and recommended extensions steps are gone; type store in the launcher for extensions.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.181",
   "assets": [
    {
-    "name": "acci-dev-0.5.179-win-x64.zip",
-    "size": 104232031,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/acci-dev-0.5.179-win-x64.zip"
+    "name": "acci-dev-0.5.181-win-x64.zip",
+    "size": 104238317,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.181/acci-dev-0.5.181-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.179.exe",
-    "size": 74640770,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/AcciDev-Setup-0.5.179.exe"
+    "name": "AcciDev-Setup-0.5.181.exe",
+    "size": 74637162,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.181/AcciDev-Setup-0.5.181.exe"
    }
   ]
  }
