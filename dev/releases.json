@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.187",
-  "name": "Acci Dev 0.5.187",
+  "tag_name": "v0.5.188",
+  "name": "Acci Dev 0.5.188",
   "draft": false,
   "prerelease": false,
-  "body": "Store, Game Store, Extensions and Games are now commands you open with Enter.\n\n- Typing `store` or `games` now shows commands first; press Enter to open them.\n- The store has two parts, Extension Store and Game Store, and Tab switches between them. The All filter is gone.\n- Extensions shows the extensions you have, and Games shows the games you got.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.187",
+  "body": "The sign-in page shows the current magpie.\n\n- The magpie on the browser sign-in result page now matches the bird in the app (same model, beak and eyes as the download site).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.188",
   "assets": [
    {
-    "name": "AcciDev-0.5.187.dmg",
-    "size": 13566240,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.dmg"
+    "name": "AcciDev-0.5.188.zip",
+    "size": 12714270,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.zip"
    },
    {
-    "name": "AcciDev-0.5.187.zip",
-    "size": 12713875,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.zip"
+    "name": "AcciDev-0.5.188.dmg",
+    "size": 13566119,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.188",
-  "name": "Acci Dev Windows 0.5.188",
+  "tag_name": "win-v0.5.189",
+  "name": "Acci Dev Windows 0.5.189",
   "draft": false,
   "prerelease": false,
-  "body": "The sign-in page shows the current magpie.\n\n- The magpie on the browser sign-in result page now matches the bird in the app (same model, beak and eyes as the download site).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.188",
+  "body": "Windows: signing in no longer spins forever after the browser says you're in.\n\n- [Windows] Settings › Account now switches to your account as soon as the browser sign-in finishes. Before, it could stay on \"Signing in with Google…\" until you reopened Settings.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.189",
   "assets": [
    {
-    "name": "acci-dev-0.5.188-win-x64.zip",
-    "size": 104251908,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/acci-dev-0.5.188-win-x64.zip"
+    "name": "acci-dev-0.5.189-win-x64.zip",
+    "size": 104252502,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/acci-dev-0.5.189-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.188.exe",
-    "size": 74659885,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/AcciDev-Setup-0.5.188.exe"
+    "name": "AcciDev-Setup-0.5.189.exe",
+    "size": 74654761,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/AcciDev-Setup-0.5.189.exe"
    }
   ]
  }
