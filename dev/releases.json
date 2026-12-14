@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.176",
-  "name": "Acci Dev 0.5.176",
+  "tag_name": "v0.5.177",
+  "name": "Acci Dev 0.5.177",
   "draft": false,
   "prerelease": false,
-  "body": "Tips is a real extension now, with its own icon on every tip.\n\n- Every tip row shows the Tips extension's icon, with Tips as its extension name.\n- New command Show Tips lists every tip left.\n- If you haven't adopted a bird yet, \"Adopt a Bird\" always shows with the tips under ↓.\n- ⌘K on a tip (Ctrl+K on Windows) has Don't Show This Tip Again and Don't Show Tips Anymore. Hidden tips come back with Show Hidden Tips Again in `tips`.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.176",
+  "body": "PR merges run on the Windows runner, so they no longer wait behind other Mac builds.\n\n- Internal: faster Acci Dev releases.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.177",
   "assets": [
    {
-    "name": "AcciDev-0.5.176.dmg",
-    "size": 13522925,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.dmg"
+    "name": "AcciDev-0.5.177.zip",
+    "size": 12665651,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.zip"
    },
    {
-    "name": "AcciDev-0.5.176.zip",
-    "size": 12664813,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.zip"
+    "name": "AcciDev-0.5.177.dmg",
+    "size": 13523998,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.dmg"
    }
   ]
  },
