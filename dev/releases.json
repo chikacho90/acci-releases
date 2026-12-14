@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.186",
-  "name": "Acci Dev 0.5.186",
+  "tag_name": "v0.5.187",
+  "name": "Acci Dev 0.5.187",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher no longer stays open without a cursor.\n\n- [Mac] When Acci and Acci Dev are both running on the same launcher keys, only Acci Dev opens. Before, both opened at once and fought over the keyboard, so one sat on screen with no cursor.\n- [Mac] Typing while the search field has lost the cursor (after clicking a row, the glass, or selected answer text) now goes into the field.\n- [Mac] The launcher takes the cursor back after its page changes, and closes instead of floating when it never got the keyboard.\n- [Windows] When Windows refuses to bring the launcher to the front, it asks once more; if still refused it closes instead of sitting on screen while keys go to the app behind.\n- [Windows] Clicking a row, a button or the glass no longer leaves the search box without the cursor.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.186",
+  "body": "Store, Game Store, Extensions and Games are now commands you open with Enter.\n\n- Typing `store` or `games` now shows commands first; press Enter to open them.\n- The store has two parts, Extension Store and Game Store, and Tab switches between them. The All filter is gone.\n- Extensions shows the extensions you have, and Games shows the games you got.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.187",
   "assets": [
    {
-    "name": "AcciDev-0.5.186.dmg",
-    "size": 13565167,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.dmg"
+    "name": "AcciDev-0.5.187.zip",
+    "size": 12713875,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.zip"
    },
    {
-    "name": "AcciDev-0.5.186.zip",
-    "size": 12712560,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.zip"
+    "name": "AcciDev-0.5.187.dmg",
+    "size": 13566240,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.dmg"
    }
   ]
  },
