@@ -1,22 +1,6 @@
 {
  "entries": [
   {
-   "v": "0.5.170",
-   "date": "2026-12-14",
-   "title": "Search matches only what you see",
-   "items": [
-    "A command comes up only for words in its name, the gray extension name beside it, or an alias you set.",
-    "Hidden extra words are gone: roll no longer finds Egg Dash, flock no longer finds Island."
-   ],
-   "ko": {
-    "title": "보이는 말로만 찾아요",
-    "items": [
-     "명령은 이름, 옆의 회색 확장 이름, 내가 정한 별칭으로만 찾아져요.",
-     "숨은 검색어를 없앴어요. roll로 Egg Dash가, flock으로 Island가 나오지 않아요."
-    ]
-   }
-  },
-  {
    "v": "0.5.169",
    "date": "2026-12-14",
    "title": "No more text around your bird, First hints in the launcher, One pill at a time in the launcher, Your bird shows in your account right after sign-in, Cleaner icons on the What's New card, Move Nest Island and games anywhere, A nicer sign-in page, Your name and picture in Settings › Account, The extension store opens in the launcher",
