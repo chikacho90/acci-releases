@@ -1,62 +1,62 @@
 [
  {
-  "tag_name": "v0.5.195",
-  "name": "Acci 0.5.195",
+  "tag_name": "v0.5.199",
+  "name": "Acci 0.5.199",
   "draft": false,
   "prerelease": false,
-  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.195",
+  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.199",
   "assets": [
    {
-    "name": "Acci-0.5.195.dmg",
-    "size": 13635276,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.dmg"
+    "name": "Acci-0.5.199.zip",
+    "size": 12863793,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.zip"
    },
    {
-    "name": "Acci-0.5.195.zip",
-    "size": 12861047,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.zip"
+    "name": "Acci-0.5.199.dmg",
+    "size": 13636584,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.dmg"
    },
    {
-    "name": "AcciDev-0.5.195.dmg",
-    "size": 13702309,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/AcciDev-0.5.195.dmg"
+    "name": "AcciDev-0.5.199.dmg",
+    "size": 13699546,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.dmg"
    },
    {
-    "name": "AcciDev-0.5.195.zip",
-    "size": 12848322,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/AcciDev-0.5.195.zip"
+    "name": "AcciDev-0.5.199.zip",
+    "size": 12850509,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.zip"
    }
   ],
   "pulled": []
  },
  {
-  "tag_name": "win-v0.5.195",
-  "name": "Windows 0.5.195",
+  "tag_name": "win-v0.5.199",
+  "name": "Windows 0.5.199",
   "draft": false,
   "prerelease": false,
-  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.195",
+  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.199",
   "assets": [
    {
-    "name": "acci-0.5.195-win-x64.zip",
-    "size": 104279689,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-0.5.195-win-x64.zip"
+    "name": "acci-0.5.199-win-x64.zip",
+    "size": 104282870,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-0.5.199-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.195-win-x64.zip",
-    "size": 104294463,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-dev-0.5.195-win-x64.zip"
+    "name": "acci-dev-0.5.199-win-x64.zip",
+    "size": 104297644,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-dev-0.5.199-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.195.exe",
-    "size": 74611225,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/Acci-Setup-0.5.195.exe"
+    "name": "Acci-Setup-0.5.199.exe",
+    "size": 74625310,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/Acci-Setup-0.5.199.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.195.exe",
-    "size": 74708755,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/AcciDev-Setup-0.5.195.exe"
+    "name": "AcciDev-Setup-0.5.199.exe",
+    "size": 74683340,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/AcciDev-Setup-0.5.199.exe"
    }
   ],
   "pulled": []
