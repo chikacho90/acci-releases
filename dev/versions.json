@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.198",
+   "date": "2026-12-14T17:52:51Z",
+   "note": "Acci Dev birds now join the Nest Island and the ranking.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.198-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.198/acci-dev-0.5.198-win-x64.zip",
+    "AcciDev-Setup-0.5.198.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.198/AcciDev-Setup-0.5.198.exe",
+    "AcciDev-0.5.198.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.198/AcciDev-0.5.198.dmg",
+    "AcciDev-0.5.198.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.198/AcciDev-0.5.198.zip"
+   }
+  },
+  {
    "v": "0.5.197",
    "date": "2026-12-14T17:47:49Z",
    "note": "Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).",
@@ -1411,23 +1428,6 @@
     "Acci-0.5.117.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.zip",
     "acci-0.5.117-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/acci-0.5.117-win-x64.zip",
     "Acci-Setup-0.5.117.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/Acci-Setup-0.5.117.exe"
-   }
-  },
-  {
-   "v": "0.5.116",
-   "date": "2026-12-12T07:04:31Z",
-   "note": "Developer tools: grow no longer makes your egg vanish and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.116.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.dmg",
-    "Acci-0.5.116.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.zip",
-    "acci-0.5.116-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/acci-0.5.116-win-x64.zip",
-    "Acci-Setup-0.5.116.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/Acci-Setup-0.5.116.exe"
    }
   }
  ]
