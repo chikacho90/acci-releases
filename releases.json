@@ -8,14 +8,14 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.195",
   "assets": [
    {
-    "name": "Acci-0.5.195.zip",
-    "size": 12861047,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.zip"
-   },
-   {
     "name": "Acci-0.5.195.dmg",
     "size": 13635276,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.dmg"
+   },
+   {
+    "name": "Acci-0.5.195.zip",
+    "size": 12861047,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.zip"
    },
    {
     "name": "AcciDev-0.5.195.dmg",
@@ -27,36 +27,38 @@
     "size": 12848322,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/AcciDev-0.5.195.zip"
    }
-  ]
+  ],
+  "pulled": []
  },
  {
-  "tag_name": "win-v0.5.194",
-  "name": "Windows 0.5.194",
+  "tag_name": "win-v0.5.195",
+  "name": "Windows 0.5.195",
   "draft": false,
   "prerelease": false,
-  "body": "A short welcome when you first open Acci and 20 more\n\n- On a new install, Acci walks you through a few steps: sign in (optional), try your launcher key, grant all permissions on one screen, see the main features, pick recommended extensions and adopt your first egg.\n- Press Esc at any time to skip it. It shows only once.\n- It shows your egg while it's an egg and changes as your bird grows. A photo you choose always comes first, and Use My Bird goes back to the bird.\n- The Korean download page shows recent updates in Korean, and a Korean browser opens the Korean page first.\n- The example launcher, egg picker, AI chat and bird menu look like the current app, and the text about turning on AI, the ⌘Space hotkey, tips, games and the store is up to date.\n- The release number step runs on GitHub's Linux server instead of waiting behind Mac builds.\n- New eggs: Western Barn Owl, Northern Cardinal, European Robin, Common Cuckoo, Common Ostrich, Great White Pelican, Resplendent Quetzal, Great Hornbill, Shoebill, Wandering Albatross and Black-faced Spoonbill.\n- Each has its own egg, chick and grown look, real hatch and growing times, and its own way of flying, walking, eating and sleeping: the barn owl is up at night, the ostrich can't fly and runs in First Flight, the albatross glides and lands clumsily, the hornbill tosses its food and catches it.\n- New habits too: the cuckoo bows as it calls, the cardinal raises its crest, the shoebill stares and clatters its bill, the pelican stretches its pouch, the albatross dances.\n- Rare ones stay rare: the quetzal, hornbill, albatross, shoebill and spoonbill come from eggs as seldom as other threatened birds.\n- `store` lists extensions and games together. Tab filters All, Extensions, Games or Installed, and `games` opens the Games tab straight away.\n- Each game shows a picture, its name, whether it opens in the Acci game window or is a mini-game played in the launcher, and a short line.\n- Select a game to see play-scene pictures, its description, your best score and its own ranking, with Get, Play, Update and Remove.\n- Egg Dash is now a mini-game you get from the store. Once you have a game, type its name to play it. The Play Games command is gone.\n- The game window is only for playing now. Its ‹ Games button takes you back to the launcher's Games tab.\n- Fixes the Windows Dev release step that stopped the first Dev release.\n- [Mac] Open Acci from Spotlight, Finder, Launchpad or Dock and the launcher shows right away, whether Acci was off or already running. On a first launch the welcome tour shows instead.\n- [Mac] Acci started at login or after an update stays quietly in the menu bar.\n- [Windows] On a first launch only the welcome tour shows, not the launcher behind it. Opening Acci again during the tour brings the tour to the front.\n- Four stages: Meadow, then Rocky field (about 15 s in), Woods (about 40 s) and The long road (about 70 s). Each new stage shows its name for a moment.\n- New patterns as you go: two stones in a row, a puddle then a stone, low branches you roll under, a puddle under a branch that needs a small hop, and three stones in a row.\n- Stones grow taller, puddles wider and the rest between obstacles shorter, and the top speed is higher. Every field can still be cleared.\n- The Egg Dash ranking starts fresh with the new difficulty.\n- Type an amount or a currency in the search field: `100 usd`, `eur to krw`, `50000 jpy in usd`, `rates`. Codes, names and symbols all work, in English or Korean.\n- [Windows] Currency conversion is new on Windows.\n- The Dollar Rates extension is gone from the store, since the Calculator already does it.\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- While the welcome tour is open, Acci shows in the Dock and in ⌘Tab (on Windows, in the taskbar and Alt+Tab), so you can switch away and come back. It goes back to the menu bar when the tour ends.\n- [Mac] The welcome tour is a window the size of its card, with its own shadow, so a window screenshot (⌘⇧4, then Space) captures just the tour.\n- The egg on the first screen no longer looks smeared: it was drawn small and stretched to fill its spot.\n- Every place that shows an egg or a bird (first screen, egg adoption, game home, games, account picture, mini game, nest island) now draws it at the exact pixels it is shown at, on any screen scale.\n- Games can ask for a bird picture by its shown size (`birdImage({ height })`); the older `size` still works.\n- A build check now fails if a page asks for a small bird picture to stretch, or if an egg comes out the wrong size or with holes.\n- Every tip row shows the Tips extension's icon, with Tips as its extension name.\n- New command Show Tips lists every tip left.\n- If you haven't adopted a bird yet, \"Adopt a Bird\" always shows with the tips under ↓.\n- ⌘K on a tip (Ctrl+K on Windows) has Don't Show This Tip Again and Don't Show Tips Anymore. Hidden tips come back with Show Hidden Tips Again in `tips`.\n- Internal: faster Acci Dev releases.\n- [Mac] Acci Dev shows the Acci mark with a small orange D badge in the menu bar, in place of the mark with a wide \"DEV\" label beside it.\n- The run passes through four lands, each with its own sky and ground: a sunny meadow, a rocky field at dusk, dark woods at night and storm cliffs in the rain.\n- Press Space or ↑ again in the air for a double jump.\n- New things in the way: low thorn bushes, tall rocks that need a double jump, and gaps in the ground.\n- Big birds (crows, gulls, hawks) swoop at your egg. Jump over the low ones and stay down under the high ones. A \"!\" warns you before one arrives.\n- Each new land shows its name and what to watch for.\n- The Egg Dash leaderboard starts fresh for the new world.\n- A release built from an older commit no longer copies its older page files over the newer ones.\n- Update titles made from several changes stay short.\n- Removed the \"N eggs waiting for a home\" line above the egg pile on the adoption screen. The number was made up and not tied to anything real.\n- [Mac] Setup opens in a real 1280×760 window with the close and minimize buttons, instead of a floating card. Closing it skips setup.\n- [Mac] [Windows] The first page opens with the egg in the middle, then it rises and the welcome text fades in. Sign in with Apple or Google right there (real Apple logo and Google's four-color G), or press Get Started.\n- [Mac] [Windows] Permissions are one list: Open at Login as a switch, and Accessibility, Files and Folders and App Control with Grant Access buttons. Icons look like System Settings'. Continue waits until Accessibility is granted.\n- [Mac] [Windows] The hotkey page says \"Try it now\" and shows your keys (⌘Space on Mac, Alt+Space on Windows). Hover the keys to see \"Record New Hotkey\", click them and a popover listens for the new keys; held keys show as you press. Esc or Enter closes it.\n- [Mac] If Spotlight uses the same keys, the page offers Replace Spotlight. If the other Acci (Acci or Acci Dev) uses them, it says so.\n- [Mac] [Windows] The last button, Open Acci, finishes setup and opens the launcher (or Choose My Bird when you have no bird yet).\n- [Mac] [Windows] ← and → go to the previous and next step. A thin white progress bar runs along the bottom edge of the window.\n- [Mac] [Windows] The \"three things to know\" and recommended extensions steps are gone; type store in the launcher for extensions.\n- [Mac] When Acci starts, any Acci installer disk (dmg) still open on the desktop is ejected. Leftover ones from earlier installs go away too.\n- Acci Dev looks for a new version every minute, and again when you open the launcher.\n- [Mac] When Acci and Acci Dev are both running on the same launcher keys, only Acci Dev opens. Before, both opened at once and fought over the keyboard, so one sat on screen with no cursor.\n- [Mac] Typing while the search field has lost the cursor (after clicking a row, the glass, or selected answer text) now goes into the field.\n- [Mac] The launcher takes the cursor back after its page changes, and closes instead of floating when it never got the keyboard.\n- [Windows] When Windows refuses to bring the launcher to the front, it asks once more; if still refused it closes instead of sitting on screen while keys go to the app behind.\n- [Windows] Clicking a row, a button or the glass no longer leaves the search box without the cursor.\n- Typing `store` or `games` now shows commands first; press Enter to open them.\n- The store has two parts, Extension Store and Game Store, and Tab switches between them. The All filter is gone.\n- Extensions shows the extensions you have, and Games shows the games you got.\n- The magpie on the browser sign-in result page now matches the bird in the app (same model, beak and eyes as the download site).\n- [Windows] Settings › Account now switches to your account as soon as the browser sign-in finishes. Before, it could stay on \"Signing in with Google…\" until you reopened Settings.\n- If a release is pulled because it broke something, Acci on that version updates back to the last good one.\n- Developer tools can release a tested build or roll back from inside the app.\n- Typing a formula or an amount of money shows a Calculator card: what you typed on the left, the answer on the right, and for money the currency names and when the rates are from.\n- Currency rows no longer show as separate ₩ ¥ € rows under a \"Currency\" section; they are part of the Calculator.\n- [Mac] ⌘K on the card copies the amount in other common currencies.\n- Type `define` and a word or idea (`define serendipity`, `define 윤슬`) and the launcher shows a dictionary card on top: the word, how it sounds and its main meanings. Enter opens the full entry.\n- If no dictionary has it, the top row asks your AI what it means instead, with a short dictionary-like answer.\n- New `Define Word` command in the Dictionary extension fills in `define ` for you.\n- [Mac] Meanings come from the macOS Dictionary, Korean dictionaries first for Korean words. ⌘K on the card can also ask AI.\n- [Windows] Meanings come from free online dictionaries (Free Dictionary, Wiktionary), looked up only after `define`.\n- `woo birds` (in Bird, developer accounts only) lists every bird the account server knows: its look now, stage, day, name, owner, and the account's sign-in and devices; birds not signed in show what Nest Island knows. Enter opens one bird, and Enter on a line copies it.\n- Settings › Account comes to the front as soon as the browser sign-in is done, even if you closed Settings or moved to another page while waiting.\n- The page is drawn again right then, so it never stays on \"Signing in…\".\n- Typing Egg Dash (or dash) and pressing Enter, or picking it from the bird's menu, gets the mini-game and starts it right away, instead of opening the store. Since 0.5.172 it counted as not installed for people who had played before.\n- The game takes the keyboard back if another window had it, so Space jumps from the first press.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.194",
+  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.195",
   "assets": [
    {
-    "name": "acci-0.5.194-win-x64.zip",
-    "size": 104274538,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/acci-0.5.194-win-x64.zip"
+    "name": "acci-0.5.195-win-x64.zip",
+    "size": 104279689,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-0.5.195-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.194-win-x64.zip",
-    "size": 104289312,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/acci-dev-0.5.194-win-x64.zip"
+    "name": "acci-dev-0.5.195-win-x64.zip",
+    "size": 104294463,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-dev-0.5.195-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.194.exe",
-    "size": 74610242,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/Acci-Setup-0.5.194.exe"
+    "name": "Acci-Setup-0.5.195.exe",
+    "size": 74611225,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/Acci-Setup-0.5.195.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.194.exe",
-    "size": 74682347,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/AcciDev-Setup-0.5.194.exe"
+    "name": "AcciDev-Setup-0.5.195.exe",
+    "size": 74708755,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/AcciDev-Setup-0.5.195.exe"
    }
-  ]
+  ],
+  "pulled": []
  }
 ]
