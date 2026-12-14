@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.173",
-  "name": "Acci Dev 0.5.173",
+  "tag_name": "v0.5.174",
+  "name": "Acci Dev 0.5.174",
   "draft": false,
   "prerelease": false,
-  "body": "Currency conversion is part of the Calculator now, for any currency.\n\n- Type an amount or a currency in the search field: `100 usd`, `eur to krw`, `50000 jpy in usd`, `rates`. Codes, names and symbols all work, in English or Korean.\n- [Windows] Currency conversion is new on Windows.\n- The Dollar Rates extension is gone from the store, since the Calculator already does it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.173",
+  "body": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more\n\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- While the welcome tour is open, Acci shows in the Dock and in ⌘Tab (on Windows, in the taskbar and Alt+Tab), so you can switch away and come back. It goes back to the menu bar when the tour ends.\n- [Mac] The welcome tour is a window the size of its card, with its own shadow, so a window screenshot (⌘⇧4, then Space) captures just the tour.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.174",
   "assets": [
    {
-    "name": "AcciDev-0.5.173.dmg",
-    "size": 13469747,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.dmg"
+    "name": "AcciDev-0.5.174.zip",
+    "size": 12618070,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.zip"
    },
    {
-    "name": "AcciDev-0.5.173.zip",
-    "size": 12615655,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.zip"
+    "name": "AcciDev-0.5.174.dmg",
+    "size": 13471893,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.dmg"
    }
   ]
  },
