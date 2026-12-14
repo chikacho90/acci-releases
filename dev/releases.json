@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.199",
-  "name": "Acci Dev 0.5.199",
+  "tag_name": "v0.5.200",
+  "name": "Acci Dev 0.5.200",
   "draft": false,
   "prerelease": false,
-  "body": "Picking a bird after signing in is now one clear, final choice that's the same on every device.\n\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.199",
+  "body": "Extensions can't start programs any more.\n\n- An extension's open (a row's `open`, `acci.open`) opens links (https, http, mailto), files and folders. A program, script or installer is never run: its folder opens instead. On Windows, a bare program name or another link type did run before.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.200",
   "assets": [
    {
-    "name": "AcciDev-0.5.199.dmg",
-    "size": 13699546,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.dmg"
+    "name": "AcciDev-0.5.200.zip",
+    "size": 12852417,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.zip"
    },
    {
-    "name": "AcciDev-0.5.199.zip",
-    "size": 12850509,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.zip"
+    "name": "AcciDev-0.5.200.dmg",
+    "size": 13701901,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.dmg"
    }
   ]
  },
