@@ -1,61 +1,61 @@
 [
  {
-  "tag_name": "v0.5.159",
-  "name": "Acci 0.5.159",
+  "tag_name": "v0.5.160",
+  "name": "Acci 0.5.160",
   "draft": false,
   "prerelease": false,
-  "body": "Your AI mode chats now stay in Acci, and you can pick them up again.\n\n- In AI mode, press ↓ on an empty field to see past AI chats. Enter opens one to keep asking, Esc goes back to the list.\n- A new chat (Tab on an empty field) uses the model and effort set in Settings › AI.\n- ⌘K (Windows Ctrl+K) picks the model for this chat from one list of every Claude and Codex model, plus the effort.\n- The tag at the top right shows the model and effort, not just the AI.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.159",
+  "body": "Acci Dev's DEV tag sits on the logo\n\n- Acci Dev's launcher keeps the same logo width as Acci, with a small DEV tag over the logo.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.160",
   "assets": [
    {
-    "name": "Acci-0.5.159.dmg",
-    "size": 13007132,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/Acci-0.5.159.dmg"
+    "name": "Acci-0.5.160.zip",
+    "size": 12200896,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/Acci-0.5.160.zip"
    },
    {
-    "name": "Acci-0.5.159.zip",
-    "size": 12199962,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/Acci-0.5.159.zip"
+    "name": "Acci-0.5.160.dmg",
+    "size": 13007610,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/Acci-0.5.160.dmg"
    },
    {
-    "name": "AcciDev-0.5.159.dmg",
-    "size": 13067034,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/AcciDev-0.5.159.dmg"
+    "name": "AcciDev-0.5.160.dmg",
+    "size": 13070018,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/AcciDev-0.5.160.dmg"
    },
    {
-    "name": "AcciDev-0.5.159.zip",
-    "size": 12194038,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/AcciDev-0.5.159.zip"
+    "name": "AcciDev-0.5.160.zip",
+    "size": 12194839,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/AcciDev-0.5.160.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.159",
-  "name": "Windows 0.5.159",
+  "tag_name": "win-v0.5.160",
+  "name": "Windows 0.5.160",
   "draft": false,
   "prerelease": false,
-  "body": "Your AI mode chats now stay in Acci, and you can pick them up again.\n\n- In AI mode, press ↓ on an empty field to see past AI chats. Enter opens one to keep asking, Esc goes back to the list.\n- A new chat (Tab on an empty field) uses the model and effort set in Settings › AI.\n- ⌘K (Windows Ctrl+K) picks the model for this chat from one list of every Claude and Codex model, plus the effort.\n- The tag at the top right shows the model and effort, not just the AI.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.159",
+  "body": "Acci Dev's DEV tag sits on the logo\n\n- Acci Dev's launcher keeps the same logo width as Acci, with a small DEV tag over the logo.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.160",
   "assets": [
    {
-    "name": "acci-0.5.159-win-x64.zip",
-    "size": 103910244,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/acci-0.5.159-win-x64.zip"
+    "name": "acci-0.5.160-win-x64.zip",
+    "size": 103910506,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-0.5.160-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.159-win-x64.zip",
-    "size": 103925018,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/acci-dev-0.5.159-win-x64.zip"
+    "name": "acci-dev-0.5.160-win-x64.zip",
+    "size": 103925280,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-dev-0.5.160-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.159.exe",
-    "size": 74305666,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/Acci-Setup-0.5.159.exe"
+    "name": "Acci-Setup-0.5.160.exe",
+    "size": 74310807,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/Acci-Setup-0.5.160.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.159.exe",
-    "size": 74383430,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/AcciDev-Setup-0.5.159.exe"
+    "name": "AcciDev-Setup-0.5.160.exe",
+    "size": 74360180,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/AcciDev-Setup-0.5.160.exe"
    }
   ]
  }
