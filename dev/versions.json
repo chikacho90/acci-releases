@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.195",
+   "date": "2026-12-14T14:06:07Z",
+   "note": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.195-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/acci-dev-0.5.195-win-x64.zip",
+    "AcciDev-Setup-0.5.195.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/AcciDev-Setup-0.5.195.exe",
+    "AcciDev-0.5.195.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.dmg",
+    "AcciDev-0.5.195.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.zip"
+   }
+  },
+  {
    "v": "0.5.194",
    "date": "2026-12-14T13:29:48Z",
    "note": "A short welcome when you first open Acci and 20 more",
@@ -1407,23 +1424,6 @@
     "Acci-0.5.114.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.zip",
     "acci-0.5.114-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/acci-0.5.114-win-x64.zip",
     "Acci-Setup-0.5.114.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/Acci-Setup-0.5.114.exe"
-   }
-  },
-  {
-   "v": "0.5.113",
-   "date": "2026-12-12T05:13:28Z",
-   "note": "Typing an extension command's keyword alone puts it first",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.113.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.dmg",
-    "Acci-0.5.113.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.zip",
-    "acci-0.5.113-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/acci-0.5.113-win-x64.zip",
-    "Acci-Setup-0.5.113.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/Acci-Setup-0.5.113.exe"
    }
   }
  ]
