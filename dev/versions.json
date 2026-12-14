@@ -1,6 +1,40 @@
 {
  "versions": [
   {
+   "v": "0.5.192",
+   "date": "2026-12-14T13:11:13Z",
+   "note": "Developer tools: a list of every user's bird.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.192-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.192/acci-dev-0.5.192-win-x64.zip",
+    "AcciDev-Setup-0.5.192.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.192/AcciDev-Setup-0.5.192.exe",
+    "AcciDev-0.5.192.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.dmg",
+    "AcciDev-0.5.192.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.zip"
+   }
+  },
+  {
+   "v": "0.5.191",
+   "date": "2026-12-14T13:01:59Z",
+   "note": "Type define and a word to see its meaning right in the launcher",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.191-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/acci-dev-0.5.191-win-x64.zip",
+    "AcciDev-Setup-0.5.191.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/AcciDev-Setup-0.5.191.exe",
+    "AcciDev-0.5.191.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.dmg",
+    "AcciDev-0.5.191.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.zip"
+   }
+  },
+  {
    "v": "0.5.190",
    "date": "2026-12-14T12:49:12Z",
    "note": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more",
@@ -1386,40 +1420,6 @@
     "Acci-0.5.111.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.111/Acci-0.5.111.zip",
     "acci-0.5.111-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.111/acci-0.5.111-win-x64.zip",
     "Acci-Setup-0.5.111.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.111/Acci-Setup-0.5.111.exe"
-   }
-  },
-  {
-   "v": "0.5.110",
-   "date": "2026-12-11T22:40:55Z",
-   "note": "The last Korean bits of the launcher are in English now and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.110.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.110/Acci-0.5.110.dmg",
-    "Acci-0.5.110.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.110/Acci-0.5.110.zip",
-    "acci-0.5.110-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/acci-0.5.110-win-x64.zip",
-    "Acci-Setup-0.5.110.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/Acci-Setup-0.5.110.exe"
-   }
-  },
-  {
-   "v": "0.5.109",
-   "date": "2026-12-11T22:38:18Z",
-   "note": "The 0.5.106 entry in What's New is fully in English now and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.109.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.dmg",
-    "Acci-0.5.109.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.zip",
-    "acci-0.5.109-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/acci-0.5.109-win-x64.zip",
-    "Acci-Setup-0.5.109.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/Acci-Setup-0.5.109.exe"
    }
   }
  ]
