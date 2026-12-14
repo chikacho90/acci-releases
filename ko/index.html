@@ -61,57 +61,77 @@
   .btn svg { width: 16px; height: 16px; }
   .hero .small { margin-top: 14px; font-size: 13px; color: var(--muted); }
 
-  /* launcher mock: the Mac launcher as it is now (main.swift RootView): gray mark, one chip, a home line when empty, inline rows, the status bar */
-  .stage { position: relative; padding-top: 140px; min-height: 430px; }
-  .perch { position: absolute; top: 0; right: 22px; width: 224px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
+  /* launcher mock: the Mac launcher at its own size (main.swift RootView: 680 wide, corner 28, field 24pt light, 28pt row icons,
+     420pt list, status bar), drawn at 680 and zoomed to the column, with the real A mark and extension icons */
+  .stage { position: relative; padding-top: 118px; }
+  .perch { position: absolute; top: 0; right: 6%; width: 200px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
   .perch.hop { animation: hop .7s ease-out; }
   @keyframes hop { 0%,100% { transform: none; } 35% { transform: translateY(-22px) rotate(-4deg); } 60% { transform: translateY(-6px); } }
-  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 24px; overflow: hidden;
-    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06); font-size: 14px; }
-  .lbar { display: flex; align-items: center; gap: 12px; padding: 0 16px 0 20px; height: 64px; font-size: 21px; font-weight: 300; letter-spacing: -.01em; }
-  .launcher.open .lbar { border-bottom: 1px solid var(--lline); }
-  .mark { position: relative; width: 22px; height: 22px; flex: none; color: var(--lmut); transition: color .2s; }
-  .mark i { position: absolute; inset: 0; background: currentColor; -webkit-mask: url(../mark.svg) center / contain no-repeat; mask: url(../mark.svg) center / contain no-repeat; }
-  .mark b { position: absolute; right: -13px; top: -8px; font-size: 8.5px; line-height: 12px; font-weight: 800; letter-spacing: 0; color: #fff; border-radius: 99px; padding: 0 4px;
-    background: linear-gradient(135deg, #9e73ff, #5c63f2); box-shadow: 0 0 0 1px var(--lbg); opacity: 0; transform: scale(.4); transform-origin: 0 100%; transition: opacity .2s, transform .2s; }
-  .lbar.aion .mark { color: var(--lfg); }
-  .lbar.aion .mark b { opacity: 1; transform: none; }
-  .lbar .q { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .lbar .ph { color: var(--lmut); }
-  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; flex: none; }
+  .lwrap { width: 100%; }
+  .launcher { width: 680px; position: relative; color: #f3f2ef; border-radius: 28px; overflow: hidden;
+    background: rgba(38, 37, 42, .94); -webkit-backdrop-filter: blur(30px) saturate(1.4); backdrop-filter: blur(30px) saturate(1.4);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.09), 0 1px 0 rgba(255,255,255,.08) inset, 0 40px 80px -30px rgba(0,0,0,.7);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Apple SD Gothic Neo", "Pretendard", system-ui, sans-serif; font-size: 15px; letter-spacing: 0; }
+  .lbar { display: flex; align-items: center; gap: 12px; padding: 16px 22px; min-height: 68px; box-sizing: border-box; }
+  .lbar .lead { position: relative; width: 30px; height: 30px; flex: none; display: grid; place-items: center; }
+  .lbar .mark { width: 22px; height: 22px; background: rgba(235,235,245,.6); -webkit-mask: var(--mark) center / contain no-repeat; mask: var(--mark) center / contain no-repeat; transition: background .2s; }
+  .lbar .badge { position: absolute; left: 18px; top: -3px; font-size: 8.5px; line-height: 12px; font-weight: 800; color: #fff; border-radius: 99px; padding: 0 3.5px;
+    background: linear-gradient(135deg, #9e73ff, #5c63f2); box-shadow: 0 0 0 1.5px rgba(38,37,42,1); opacity: 0; transform: scale(.4); transform-origin: 0 100%; transition: opacity .2s, transform .2s; }
+  .lbar .aico { position: absolute; inset: 0; opacity: 0; transition: opacity .2s; }
+  .lbar .aico img { width: 30px; height: 30px; display: block; }
+  .lbar .aico i { position: absolute; right: -3px; bottom: -3px; width: 15px; height: 15px; border-radius: 5px; background: #fff center / 13px no-repeat; box-shadow: 0 0 0 1.5px rgba(38,37,42,1); }
+  .lbar.ai .mark, .lbar.ai .badge { opacity: 0; }
+  .lbar.ai .aico { opacity: 1; }
+  .lbar.hint .badge { opacity: 1; transform: none; }
+  .lbar.hint .mark { background: #f3f2ef; }
+  .lbar .q { font-size: 24px; font-weight: 300; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; letter-spacing: -.01em; }
+  .lbar .ph { color: rgba(235,235,245,.38); }
+  .caret { display: inline-block; width: 2.5px; height: 28px; border-radius: 2px; background: #f3f2ef; margin-left: 1px; flex: none; animation: blink 1.1s steps(1) infinite; }
   @keyframes blink { 50% { opacity: 0; } }
-  .lchip { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; letter-spacing: 0; background: rgba(255,255,255,.08); border-radius: 99px; padding: 4px 10px 4px 8px; white-space: nowrap; transition: opacity .2s; }
-  .lchip svg { width: 13px; height: 13px; }
-  .lchip s { text-decoration: none; color: var(--lmut); font-size: 11px; font-weight: 600; }
+  .lchip { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 15px; font-weight: 500; background: rgba(255,255,255,.10); border-radius: 9px; padding: 4px 9px 4px 7px; white-space: nowrap; transition: opacity .2s; }
+  .lchip svg { width: 17px; height: 17px; color: #c9a4ff; }
   .lchip.off { opacity: 0; }
-  .lbody { display: none; }
-  .launcher.open .lbody { display: block; }
-  .lsec { font-size: 11px; font-weight: 600; color: var(--lmut); padding: 10px 20px 3px; }
-  .rows { list-style: none; margin: 0; padding: 0 8px; }
-  .rows li { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+  .lbody { height: 0; overflow: hidden; transition: height .28s cubic-bezier(.2,.8,.2,1); }
+  .launcher.open .lbody { height: 452px; }
+  .llist { height: 420px; border-top: 1px solid rgba(255,255,255,.07); box-sizing: border-box; padding: 10px; overflow: hidden; }
+  .lsec { font-size: 11px; font-weight: 600; color: rgba(235,235,245,.5); padding: 10px 14px 2px; }
+  .lsec:first-child { padding-top: 4px; }
+  .rows { list-style: none; margin: 0; padding: 0; }
+  .rows li { display: flex; align-items: center; gap: 12px; padding: 9px 14px; border-radius: 14px; opacity: 0; transform: translateY(4px); transition: opacity .22s, transform .22s, background .15s; }
   .rows li.in { opacity: 1; transform: none; }
-  .rows li.sel { background: var(--lsel); }
-  .ico { width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff; flex: none; }
-  .rows .t { font-weight: 500; white-space: nowrap; }
-  .rows .o { color: var(--lmut); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; white-space: nowrap; padding-left: 8px; }
-  .rows .big { font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
-  .chatv { display: none; flex-direction: column; gap: 8px; padding: 12px 18px 4px; font-size: 13.5px; line-height: 1.6; }
-  .launcher.chatting .chatv { display: flex; }
-  .launcher.chatting .res { display: none; }
-  .chatv .me { align-self: flex-end; background: #34333b; border-radius: 12px 12px 3px 12px; padding: 5px 11px; max-width: 82%; }
-  .chatv .me:empty { display: none; }
-  .chatv .said { color: #d9d8d4; min-height: 6.6em; }
-  .chatv .who { font-size: 11.5px; color: var(--lmut); margin-bottom: 2px; }
-  .chatv code { background: #34333b; color: #f2f1ee; }
-  .lfoot { display: flex; align-items: center; gap: 14px; margin-top: 8px; padding: 7px 14px 7px 10px; border-top: 1px solid var(--lline); background: rgba(255,255,255,.03); color: var(--lmut); font-size: 11.5px; }
-  .lfoot .menu { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; }
-  .lfoot .menu svg { width: 14px; height: 14px; }
+  .rows li.sel { background: rgba(255,255,255,.10); }
+  .rows img { width: 28px; height: 28px; flex: none; display: block; }
+  .rows .t { font-size: 15px; white-space: nowrap; }
+  .rows .t.big { font-size: 22px; font-weight: 500; letter-spacing: -.01em; }
+  .rows .o { font-size: 14px; color: rgba(235,235,245,.5); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; margin-left: -3px; }
+  .rows .k { margin-left: auto; font-size: 13px; color: rgba(235,235,245,.5); white-space: nowrap; padding-left: 10px; }
+  .ccard { position: relative; display: flex; height: 132px; border-radius: 14px; background: rgba(255,255,255,.10); opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+  .ccard.in { opacity: 1; transform: none; }
+  .ccard .side { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; min-width: 0; }
+  .ccard .v { font-size: 30px; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; padding: 0 18px; }
+  .ccard .n { font-size: 12px; font-weight: 500; color: rgba(235,235,245,.6); background: rgba(255,255,255,.10); border-radius: 6px; padding: 3px 9px; white-space: nowrap; }
+  .ccard .mid { width: 1px; display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .ccard .mid i { flex: 1; width: 1px; background: rgba(255,255,255,.12); }
+  .ccard .mid svg { width: 17px; height: 17px; color: rgba(235,235,245,.6); flex: none; }
+  .ccard .mid span { font-size: 11.5px; color: rgba(235,235,245,.55); white-space: nowrap; }
+  .chatv { display: none; height: 420px; box-sizing: border-box; padding: 16px 22px; border-top: 1px solid rgba(255,255,255,.07); font-size: 14px; line-height: 1.62; overflow: hidden; }
+  .launcher.chatting .chatv { display: block; }
+  .launcher.chatting .llist { display: none; }
+  .chatv .me { font-size: 14px; font-weight: 500; color: rgba(235,235,245,.6); margin-bottom: 10px; }
+  .chatv p { margin: 0 0 8px; color: #e9e8e4; }
+  .chatv pre { margin: 4px 0 10px; background: rgba(0,0,0,.28); border: 1px solid rgba(255,255,255,.07); border-radius: 10px; padding: 9px 12px; font: 12.5px/1.5 ui-monospace, "SF Mono", Menlo, monospace; color: #f3f2ef; white-space: pre-wrap; }
+  .chatv code { font: 12.5px ui-monospace, "SF Mono", Menlo, monospace; background: rgba(255,255,255,.08); border-radius: 5px; padding: 1px 5px; }
+  .lfoot { display: flex; align-items: center; gap: 14px; height: 32px; box-sizing: border-box; padding: 0 18px 0 10px; border-top: 1px solid rgba(255,255,255,.07); background: rgba(255,255,255,.04); color: rgba(235,235,245,.55); font-size: 11px; }
+  .lfoot .menu { width: 24px; height: 24px; border-radius: 50%; background: rgba(255,255,255,.07); display: grid; place-items: center; flex: none; }
+  .lfoot .menu svg { width: 12px; height: 12px; }
   .lfoot .r { margin-left: auto; display: flex; gap: 14px; white-space: nowrap; }
-  .lfoot .r span { transition: color .2s; }
-  .lfoot .r span.hot { color: var(--lfg); }
-  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; margin-left: 4px; }
-  @media (max-width: 560px) { .lfoot .r span.x { display: none; } }
+  .lfoot .r span { display: inline-flex; align-items: center; gap: 5px; transition: color .2s; }
+  .lfoot .r span.hot { color: #f3f2ef; }
+  .lfoot .r b { font-size: 10px; font-weight: 600; background: rgba(255,255,255,.10); border-radius: 4px; padding: 1px 5px; color: inherit; }
+  .stage .note { margin-top: 12px; font-size: 12px; color: var(--muted); text-align: right; min-height: 26px; }
+  .kp { float: left; display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--fg, #f2f1ee); opacity: 0; transform: translateY(3px); transition: opacity .2s, transform .2s; }
+  .kp.on { opacity: 1; transform: none; }
+  .kp b { font: 600 13px -apple-system, system-ui, sans-serif; min-width: 30px; text-align: center; border: 1px solid rgba(255,255,255,.28); border-bottom-width: 2px; border-radius: 7px; padding: 2px 8px; }
 
   /* sections */
   section { padding: 72px 0 8px; }
@@ -196,8 +216,8 @@
   .chat .who2 { color: #8d8c94; font-size: 11px; margin-bottom: 2px; }
   .chat .bar { margin-top: auto; border-top: 1px solid #2d2c33; padding-top: 8px; color: #8d8c94; display: flex; justify-content: space-between; }
   .adopt { background: linear-gradient(160deg, #a9c3e8, #d9c9ec 55%, #f3d7c8); }
-  .adopt .eggs { position: absolute; left: 8%; bottom: 7%; width: 58%; height: auto; }
-  .adopt .guide { position: absolute; right: 5%; bottom: 6%; height: 40%; width: auto; }
+  .shot .adopt .eggs { position: absolute; left: 8%; bottom: 7%; width: 58%; height: auto; }
+  .shot .adopt .guide { position: absolute; right: 5%; bottom: 6%; height: 40%; width: auto; }
   .adopt .tag { position: absolute; left: 19%; bottom: 44%; transform: translateX(-50%) rotate(-2deg); background: #fffaf0; color: #29242f; font-size: 11px; line-height: 1.35; border-radius: 6px; padding: 5px 9px; box-shadow: 0 2px 6px rgba(0,0,0,.15); white-space: nowrap; }
   .adopt .tag b { display: block; font-size: 12px; }
   .adopt .tag span { color: #67606b; }
@@ -314,18 +334,21 @@
     </div>
     <div class="stage" aria-label="Acci 런처 예시 화면">
       <img class="perch" id="perch" src="../magpie.webp" width="460" height="332" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
-      <div class="launcher" id="launcher">
-        <div class="lbar" id="lbar">
-          <span class="mark"><i></i><b>AI</b></span>
-          <span class="q" id="q"><span class="ph">오늘은 무엇을 해 볼까요?</span></span><span class="caret"></span>
-          <span class="lchip" id="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.8 4.9 4.9 1.8-4.9 1.8L10 16.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/><path d="M18 13l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg><span id="chipv">새 기능</span><s>↩</s></span>
-        </div>
-        <div class="lbody">
-          <div class="res" id="res"></div>
-          <div class="chatv"><div class="me" id="me"></div><div class="said"><div class="who">Claude</div><div id="ans"></div></div></div>
-          <div class="lfoot"><span class="menu" title="Acci 메뉴 · 피드백 · 설명서 · 변경 기록"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span><span class="r" id="keys"></span></div>
+      <div class="lwrap" id="lwrap">
+        <div class="launcher" id="launcher" style="--mark:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAsCAYAAAAehFoBAAABmUlEQVR42u3Yv0rDUBTH8W+jLcVWEScRF90cxDeR0uIkiPYd4ks4iLj7AHkEoYNTcfEPOImDIA7iJIpSq8TlCqGa5jS59yaBe+BOJTe/fDjcnAZcuSp3TRnYswbMASHwXdQHnwZ2gT4wVGG/gHOgawgmddA94E6FjFtnwEIZgkZXH6jm1cOLwAdwoVpgDfASrlkGXlTw3GsduBUoPwGNovTzEvAoCO0X6bTYKptyBbgqm3JHEPgZaDplp+yUnbJ+5cqEATxgBZiP+f0TuAdeI/tfAhsJ++4DB7q1toEHgdgAOAFm1XXtPN5+OxOMkdEZ2FPK1zZ7uaEEwhSrnYeynzJsCBxFetmKchbdEDiM7GVFOYtuCGyOnEhGlbPqnv5zbBpVTqv7DhwDMzHnvhFlqW4XWB1ZtYS9jShLdG8E/5StzBhS3U5RZgyTutqVbehqVbahq01ZqtvSOFS1spwYEt3AwJAfpFGW6AZA3UDguiD0H2V/zDDe09wG49qjp+4Zq/z7rm/GfLt9U59TbVY15mQYqjyuXJW6fgB9QwJVn19jagAAAABJRU5ErkJggg==)">
+          <div class="lbar" id="lbar">
+            <span class="lead"><span class="mark"></span><b class="badge">AI</b><span class="aico"><img src="data:image/webp;base64,UklGRpYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCB4AwAAsBIAnQEqOAA4AD49GIpEIiGhFwklVCADxLIAXwTG/wDm+sZeA/Gvm1+ppC7xLlX8PdRrxDf1H3hn7Jb4B+zPWgeg15VnsZftf6NjRVt9bPC9Q+iZ1gBs1+09FRmlcbKMnghAhx7mAd25D1I4H2xrUmw5EKa/au1FFnOYnIYXiurcif6V9mSrZm4UkqAp7OtpYWGJ34cB+Hq0Ow75XLAA/v3Mg5GXosY+nXNS/jOOIBvapfPDbjXeT9pjJIGJfnWSVc/LxvfXA0PV7iXz32ozD/wnNyLrL26u4h2SPLVZYwN+G1I+99H3K/YjF3fnpv6/adfNoF0Mj6c++LLychTfcRya33rqe93/cA1ydxNcbNpzQN1ff+lc7+pO/vnHFfjx5QlCHalu8i8Sc0/6SuAwyJxJ7t7QKnqPhvJug+DfrbClaIIHwppyi02uUZBaPWNRCW/YAvxAc3tX3ZiU/oUa+gc3jbjGcDNkX076WPBHYBcO+WK3FFV0LeOXcllHcPmebab2wU0q6q/jv1B8UyUnPrDjFd2PD9ZaT0kP6IXzGsR1gZ5Nob2PGJIqMuXf7xT72dt+CuF4thFwCancWq709D/FPckZIx2wdmoIoxLFCClK33jcNUA97s+Nc5zxFZhs6h3FH5AmrjhkCjlsw4R4GDeKTrX9wiekanfqfub8sVkGJy2TihZubrbUw942A5WGZ0TROkgdsnMuGTlhm+PX93sQjGoLU/puFhh5O7HE4XqeeQ3jCvthMjmUt9p45CBw3oDHxxcNDbAe4Jqwu7zy6urO4kIN8ve1gd7/uiYeERVAd1yMhx6/E1Ku7P/9VNwI+7EwqU4+OaXd/3OYiu7Ldp+URv34EovwmJ8+ceul3kAoBPa6/EhyOHP+92/c2nn5/2j0IuzbYX/8sMFfomR47A/l6Ddh5B0iv3yjNlbTAYsZVGL3zd7SHJpzovHK7zWEKD6mPbyRNF6juB16AcCcqIDfj6az4lhJtXH63v/PQps7RBlGf+tK/2apPGfnoy6go/yu3tAyEZdLGphIK+GF/D/ReyVl6mJn2Y1/vJl9gjKtTAVCVuF4TGCuCG8AqP2W5XC6Nz3rX+/yxbZ+hAjDmriH0YMRTCtulkTSr6nEPDXoVkOJ/4ONUxd+s369Zi3G/zFADv1D4wLfgh3T/B3fv/yof8auAAAA" alt=""><i style="background-image:url(data:image/webp;base64,UklGRsQCAABXRUJQVlA4WAoAAAAQAAAAHwAAHwAAQUxQSHgAAAABcBvbVuO8md8AFLSuK9uivM9WPaz/wAsFqaKImAAITHOeAn8O07k2EAiKD6O/CwiynRriBOWewQ5URlcOtqdjQsfuHnwKH+4rE6/8+1xSLbfgU/hw6+lSOHb2S42nHAwKpfo4XrkXEFQfRv+UEAhMcxhjjIfaQABWUDggJgIAAJANAJ0BKiAAIAA+MRaJQyIhIRQFVCADBLYATpl2evPHfxg5AzYnvdVANsBuOd4v3iXygKBNyYp4A2AL2H0YDUj+glncea/+R7gH8m/oH+N/Nbux+ir+wBZRvR12PbQw9vKZnbCH6t1vOK7ACyyzULfPGtFYgAD440oFaRbjLp/bAhnCfhyY6UBIYtot0myevTlUv/Fmh/4njfVJFWuzwX3c/X4L6amD+lmA+bqXBcozCaI+hk8l4JvV0vRHK2EM8cFvAWrf/VAxynJ7utIOY8S16ulX//4U1ArD+A48KXboen6uw9HzEntbcmx3FyJNH4ufD8XFrmFyHbJsn7NkwvB4l8EuTUqq9Rl89/uTcC18fr8L95G9PVH/8xTWw9Df5zNc5j/2vKyeldBT/+r9ucKOOPyxj9/3/4uuf2Zpb9xc9LNBNLhAYwk0UUDZ55W2CTLC+t9m/m15+2RYcUbw/vAMUlIvgp/38P1zrBggoSnnnuyxvQPu0LOOMt0aEB9WLDLhCf2gdJcv4BDgJlRz4Nf/DTXtZlfTXjCFHY2uXTVt7lk1sT3YrMSd5E/o7r5pCIjHmGGmT7Cx/0Stn4nWVbAXbfZ1VtokfcL3NPDBuJH//p5nBan4AoMfc7R2EPd9fhIV/0Ybat7QXHZVgf+h0UdL389skqhmLbMWFNpFr4jXX08t0JsvSL7acURH14+G/jbfRuDTWJGYAFta4dQ42fl0nqmIAAA=)"></i></span></span>
+            <span class="q" id="q"><span class="ph">오늘은 무엇을 해 볼까요?</span></span><span class="caret"></span>
+            <span class="lchip" id="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.8 4.9 4.9 1.8-4.9 1.8L10 16.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/><path d="M18 13l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg><span id="chipv">새 기능</span></span>
+          </div>
+          <div class="lbody">
+            <div class="llist" id="res"></div>
+            <div class="chatv" id="chat"><div class="me" id="me"></div><div id="ans"></div></div>
+            <div class="lfoot"><span class="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span><span class="r" id="keys"></span></div>
+          </div>
         </div>
       </div>
+      <div class="note"><span class="kp" id="kp"></span>실제 맥 런처 비율 그대로예요. 숫자와 답은 예시예요.</div>
     </div>
   </div>
 
@@ -621,49 +644,61 @@
 addEventListener('scroll', () => document.querySelector('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// The launcher mock, as the Mac launcher is now: the empty bar shows a home line and one chip, typing opens inline rows
-// (title, gray owner, type on the right) under section names and the status bar; Tab turns it into AI mode.
+// The launcher mock, drawn at the Mac launcher's own size (680 wide) and zoomed to fit: the empty bar shows a home line and
+// one chip; typing opens the fixed-height list (section, 28pt icon, title, gray owner, type on the right) and the status bar;
+// Tab on a question turns it into AI mode, where the answer streams in.
 (() => {
-  const T = { home: ['오늘은 무엇을 해 볼까요?', '앱을 열거나, 무엇이든 물어봐요', '12*3+4처럼 치면 바로 계산해요'], aiph: 'Claude에게 물어보기', ask: 'AI에게 묻기', act: '동작', send: '전송', model: '모델·노력', search: '검색', past: '지난 대화' };
-  const ic = (bg, t) => `<span class="ico" style="background:${bg}">${t}</span>`;
-  const S = [
-    { q: 'saf', enter: '열기', secs: [['결과', [[ic('#2f7cf6', '◎'), 'Safari', '', '앱']]], ['파일 및 폴더', [[ic('#8d8c94', '¶'), 'safety-checklist.pdf', '~/Documents', '파일']]]] },
-    { q: '12*34+5', enter: '결과 복사', secs: [['계산기', [[ic('#f2b33d', '='), '<span class="big">413</span>', '계산 결과 · Enter로 복사', '계산기']]]] },
-    { q: '100달러', enter: '결과 복사', secs: [['환율', [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '환율']]]] },
-    { q: 'brightness 40', enter: '밝기 맞추기', secs: [['결과', [[ic('#e0a020', '☀'), '화면 밝기 40%', '시스템 동작', '명령']]]] },
-    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, enter: '묻기', secs: [['더 찾아보기', [[ic('#7b6cf6', '✦'), 'Claude에게 묻기', '', 'AI']]]],
-      ans: '<code>merge</code>는 두 갈래를 합친 기록을 새로 남기고, <code>rebase</code>는 내 커밋을 상대 끝으로 옮겨 한 줄로 만들어요. 함께 쓰는 브랜치는 merge, 혼자 쓰는 브랜치 정리는 rebase가 무난해요.' },
-  ];
+  const T = {"home": ["오늘은 무엇을 해 볼까요?", "앱을 열거나, 무엇이든 물어봐요", "100달러처럼 치면 계산기가 바로 바꿔 줘요"], "aiph": "Claude에게 물어보기", "ask": "AI에게 묻기", "act": "동작", "send": "전송", "model": "모델·노력", "search": "검색", "past": "지난 대화", "kTab": "Tab: AI 모드", "kEnter": "Enter: 보내기", "answering": "응답 중", "stop": "중단", "copy": "응답 복사", "newchat": "새 채팅", "scenes": [{"q": "100달러", "enter": "결과 복사", "card": {"sec": "계산기", "l": "$100", "ll": "미국 달러", "r": "₩132,679", "rl": "대한민국 원", "note": "오늘 20:00 기준"}}, {"q": "왼쪽", "enter": "실행", "walk": 1, "secs": [["결과", [["windows", "왼쪽 절반", "창 관리", "명령"], ["windows", "왼쪽 1/3", "창 관리", "명령"], ["windows", "왼쪽 위 1/4", "창 관리", "명령"], ["windows", "왼쪽 아래 1/4", "창 관리", "명령"]]]]}, {"q": "맥에서 3000번 포트 쓰는 프로그램 끄는 법", "ai": 1, "ans": ["<p>터미널에서 3000번 포트를 쓰는 프로세스를 찾아 끄면 돼요.</p>", "<pre>lsof -ti :3000 | xargs kill</pre>", "<p>안 꺼지면 <code>kill -9</code>로 강제로 끌 수 있어요. 끄기 전에 무엇인지 보려면 <code>lsof -i :3000</code>을 먼저 쳐 보세요.</p>"]}, {"q": "게임", "enter": "열기", "walk": 2, "secs": [["결과", [["games", "첫 날갯짓", "게임", "게임 창"], ["games", "데굴데굴 달리기", "게임", "미니게임"], ["ranking", "순위 보기", "랭킹", "명령"], ["store", "받을 수 있는 게임", "스토어", "명령"]]]]}, {"q": "클립", "enter": "열기", "secs": [["결과", [["clipboard", "클립보드 히스토리 검색", "클립보드 기록", "명령"], ["clipboard", "클립보드", "클립보드 기록", "명령"]]]]}, {"q": "serendipity", "enter": "사전에서 보기", "secs": [["사전", [["dict", "serendipity", "뜻밖의 행운, 우연히 좋은 것을 찾아내는 일", "사전"]]]]}, {"q": "내 새", "enter": "열기", "walk": 1, "secs": [["결과", [["pet", "내 새", "새", "명령"], ["pet", "둥지섬 보기", "새", "명령"], ["pet", "둥지섬에 내 새 보이기", "새", "명령"]]]]}]};
+  const I = {"ai": "data:image/webp;base64,UklGRpYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCB4AwAAsBIAnQEqOAA4AD49GIpEIiGhFwklVCADxLIAXwTG/wDm+sZeA/Gvm1+ppC7xLlX8PdRrxDf1H3hn7Jb4B+zPWgeg15VnsZftf6NjRVt9bPC9Q+iZ1gBs1+09FRmlcbKMnghAhx7mAd25D1I4H2xrUmw5EKa/au1FFnOYnIYXiurcif6V9mSrZm4UkqAp7OtpYWGJ34cB+Hq0Ow75XLAA/v3Mg5GXosY+nXNS/jOOIBvapfPDbjXeT9pjJIGJfnWSVc/LxvfXA0PV7iXz32ozD/wnNyLrL26u4h2SPLVZYwN+G1I+99H3K/YjF3fnpv6/adfNoF0Mj6c++LLychTfcRya33rqe93/cA1ydxNcbNpzQN1ff+lc7+pO/vnHFfjx5QlCHalu8i8Sc0/6SuAwyJxJ7t7QKnqPhvJug+DfrbClaIIHwppyi02uUZBaPWNRCW/YAvxAc3tX3ZiU/oUa+gc3jbjGcDNkX076WPBHYBcO+WK3FFV0LeOXcllHcPmebab2wU0q6q/jv1B8UyUnPrDjFd2PD9ZaT0kP6IXzGsR1gZ5Nob2PGJIqMuXf7xT72dt+CuF4thFwCancWq709D/FPckZIx2wdmoIoxLFCClK33jcNUA97s+Nc5zxFZhs6h3FH5AmrjhkCjlsw4R4GDeKTrX9wiekanfqfub8sVkGJy2TihZubrbUw942A5WGZ0TROkgdsnMuGTlhm+PX93sQjGoLU/puFhh5O7HE4XqeeQ3jCvthMjmUt9p45CBw3oDHxxcNDbAe4Jqwu7zy6urO4kIN8ve1gd7/uiYeERVAd1yMhx6/E1Ku7P/9VNwI+7EwqU4+OaXd/3OYiu7Ldp+URv34EovwmJ8+ceul3kAoBPa6/EhyOHP+92/c2nn5/2j0IuzbYX/8sMFfomR47A/l6Ddh5B0iv3yjNlbTAYsZVGL3zd7SHJpzovHK7zWEKD6mPbyRNF6juB16AcCcqIDfj6az4lhJtXH63v/PQps7RBlGf+tK/2apPGfnoy6go/yu3tAyEZdLGphIK+GF/D/ReyVl6mJn2Y1/vJl9gjKtTAVCVuF4TGCuCG8AqP2W5XC6Nz3rX+/yxbZ+hAjDmriH0YMRTCtulkTSr6nEPDXoVkOJ/4ONUxd+s369Zi3G/zFADv1D4wLfgh3T/B3fv/yof8auAAAA", "games": "data:image/webp;base64,UklGRj4FAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPMAAAABgBzbdtvm4dMJNSjtNWomrp3dV64iuwVl7USVIHP1gf+cA7D2TERMAAAI4IdXi8r4x1YtroYeEHwucGcTJjs5dZBPCrTuyRgsBQuRvG+hACDolNTIZKOy7EAgrr6mMmnluu5E5JnKxJXPIjiiMnnlIfzSYnrRlr7PyAwj+zcWcgh2vaTlYFxWzLSyXIz/jlou9pLLy5yWg3F+ZSGHYJddxhwiu35hMb1oc49DanrKfYg8UlNTPkohrlZS01KWNScQtFfUmE5UrtoQAAUat6QFS8GCkbcNFPgowPGIyY6OAcHn4rDXO59t7K9sMzvv7cEJAAAAVlA4ICQEAACQFwCdASo4ADgAPj0ai0MiIaEVCzaIIAPEtgBccNd/M+cQwL1r8dudz4B778x6dTrCyQ+pPb9+YD9jfVv/xX7Ae6/yK+s29Cv9M/Td9j/9tf2k9rq7/fBMNxVfcQGmhxyf7f+Neunn6em/YG/kX9Q/2/Xx8iVBe2S+vWgi7UNQ6ypfnBbIw/7XVnTBRXUFVOZ2kw5jA46p3ufqRwJYTCszNtR1I4DG9W7Iu3i9h0Pa+QCCOgfkc1vOe5VEv1OeSFMQfx288gD+/spq38H4gOKqPiF1uR6FNtdD0/Grco1IZzxxW4sNl74SZYoZ8Pz8NsJwO95PU+f5oAtA7xQ7IC9HW4+2wXVyGCAvm1Y8JsBQPUosmmE4wAzr3KCAAtoeWAOn6+P54t5P9yvXqOrbpsWKkRFenhf97UZd3Ext0STet4+ZttCpd4/saGpHIZTNtlebsWv74jsY5BWJ147i0B6kmCvvDC/WK9V0LM9IgkXrBC6XUKEqB1WRuH6EyzfpeW58pojLUtRPNTWr8aIdrI9SJ9Z9HsSNmsO1TFZ5NG5Lc0nuHPI8gmLwKKMDLrR860sXehVxMARWnlU1yzodwvSYmnG5g7L8mleKRyYwjmubSKWohdbRJ4vkTe143O0WlFZ/uv9b/eqKpP57PKsU8NDESMSWYRW5ellsfN4ynDWt3MyN6ypdcphhQ8vXVhrfiLpKAQb9oqGR87YaL2lwZw2kyt/9RGk/UCINCeQH/vM6PpdhRcA79FzkQ9RYRtP6NN4hK5cz17zNUQy+tMSxaTU9YJebPTmqMD0hOCS0fjR7x4sgJtg+hmaf9rfif/D5ZMBfL5PqWfg/e0HH2sJv++54KbxJ6VP/JPVC/UcgKnkX+cFgaxZZNdv8ARb1WEJIuZSlCUEcomdFyFo1Kf08HWt7Z3JJ6p8zRHok/m425qMWHMSs68vsa0XPv/qD9i1GRgbiSfPiO+EOKcAGfQV+SIVUOreXu5pKpXHdxYmtV6JWB6M/6zc3l3f7QA222Yptdcm+AL4vTvY+nYsTixRgbIZ4zBgt9jGOhNjC/2fJ+U3xfauPZJSCvlbbTFHmz0A/UTpZ3EK/kwr+uEFo5VyyVaW57SsizkeCnMrIiNR2e6eGW0Nowbm3rmAPt3Iu8rX+grdcFMlFm1/P6U0a/nCPXoOAwSg90/098pGWKMABkQ7ds3KPY+Xcd6JnO44mLJM6w7PwVibv1I4LT1KBSc9Y+fU7og5RBOrctraP8BC5jKXvRF64g6VY15BMStz6jQ8CwvbUU4cz07TOz/InOmRLy7lkzYn4pa9kEA+uSSDSQU808kimwxfIJiHRsCGs4Gd5ruADugpTnYU3vo8unIMkCRZb6MOqx1X90LDOISuPffC5n3Z/HY0HmwkSfkROUBUXfSHuhIAA", "ranking": "data:image/webp;base64,UklGRuYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCDIAwAAEBYAnQEqOAA4AD49GIpDoiGhFwpNxCADxLYAX0DQvyvnlLw9V/JDmfOPe9+T/8237L7bvgbzHPM5eoD9rvRr9UHlAdYB6AH6zemP/t/cu/bj9h/aQ//7SBmk8aTbTmd/2k9gr9ROsP6LpGOyPETcBIiYMmiyZAfl0P+HsTMf3dUz5fcYLD/JsB/6h2+ZZjbwBy8UutRxagTrufg0nAKj55CG6H5tWszv92jqhtui3Yoo1hXbDtfeGgAA/v5C8iP/otQdOP0onG08N8haw9n5Chh1qXYJjHCbJto9m0dAXvcf132P8R5RZVpNLYFnUDLeTpFe9JsTzBhhXHs8/a+FBe7nrXRchBHTMMq7UQk0xrzi2/Y5K0KuP8UlZjOHX3nPgjiHurfSSbLqYFJU6uJomn42sGbFYiZWsBZcf8JEPNgc35bh/z2TmN5k+NxBK5SzV7SqBLxcEm95QW0LggvWfKE298iCxAZcwXZNFhO6KLg4My2i4zmj4oQylOy0H/FudX1ODQea7gQWRtJv/gttz5+RvRHUMzyypMQPJJtKyOK/x5NgXdYzZ11tmYLC17vOLFNhSnzbMmD3bReq3tOyOftXuBePmd2e5xjZ3YAFNZ2XUC4ybXeE2wd9AJZziTgWHR7YmkQ91mwo2Z4477L8OcJ9HKapzy4jf5tIoiuZtkVf12j8knF5OUVdRlOP5yT9vXJCSPEUjnUcia+7lLC5HFsBYyS6csMfSdupPagwUfqK1D3hOVBuiydbz11iqvimdZBziQ/t+4MSqexw5H/7cefe9iOSOoGOrGBg1rCHJzu1/7piIcA31vQh8g5Pm2AydiJ//fERPOS9mJkgwN35xs5mpZYwmEmimfcFBti8aFBMydhuMDVvnzW3U5wjGSYaZ8aoGCW/LNSWQU/Qq8xhorm4G0PC9E/ZoZOse0BKNEcnuISfiEiw93H7T7RqsdGmY0yRL9Me4GdAMUa/Kcf9NVWHvAxvHT+r/SuQZNtKe+b9nI+eEJy/1+3EEEg98UDy1YYbnu1uyp07+8oov+a4850wnRmfBA3PEf4sueDIifioXtMyQ5qwVZBsuQD/kMjHJ0qWmqQ0eSUp99j+Jzx13s5307Izt9Z5/TOPd+2vFzt1SAf/SlMpnYssXinlBO8FlJcwWvdEtHvfGiYZIbtxfzTck9+9+Jx/s5dAV6ZO6VbJAqZojK1I8RL9dfyIumf6SjlhB8u3hmJVcARzptgQYScMzNtiyVeOchp4dF8YFksX3nhsj6HNUc0luoHGPH1yBPFiFQYAAAA=", "store": "data:image/webp;base64,UklGRhoFAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCD8AwAAUBUAnQEqOAA4AD45FolDIiEhGPuO2CADhLYAU6bG6y8P/rn5Ofjd8ttZ/un3z39s1vVnOo8wDoAeYD9hvRP/WD3J+gB/Veon9AD9dvTK9kT9xvSVvA/wo7ou9tL45P3REms74B+mZeLuJzklgb/2sX1hYs8tEJdfyMXlUCA5WILlSY/ddbhOAutointzh3EdlieEqca9qjuK0I1sSgSOQGTNaRueaGkzCrG7PTcRWGfyMSAA/v6ZHrTUj4PT9cvp8rZ+J6fugHlT6ETT1ap+/9KrElG46Xni+PYpH1Lp5uMf19dZyDf2t0iJc0Wnc9xMQYHu3cB762VIVKHx+qOLJaLSxnPc7/fQuP/SUbqY90IFobYdBEvLr7LyVUiaLWT/j8UeDjKWIz/0dRIj75tycNUXy4j/6cjYhBgw1ZxBx9K4o6w9ueDh6lQcTNXPtUNYd6tBmfp9mKu5pKtJPosOB/AnHbVo/1LUQhwMsbMSJIqmMmukES9W39X4GfbQg3ApNKIY83NeiSP6kkhQqSwPueaPy5HTuVFr8AKogSvAStiT+bA7GRMN5ZlJl5mv9t4MH/qFr3zu53Mh9SbHVD83Ewsp8K/wJ5+9B2r4/w1EQOkPyAmMWfJK30kegdHSDkPP98CVAnOFjkR/sC26wi6Rmcv1pBlA23TwKsQo1MfEsXYZIqfWZO1Sgwho62EdO+5wVzYo0yBGKFDftcYH6vnOeHwvWkaU74AGLfUe5VyIO0gj2eouc6lVdRVaxRpRtv8Y/QiOr30/ydplX55wH5iTHq40rPitP3so4ChwgkwNCK4SVAz8/xRCjkm5TYFPem4YsGO2A8N+esOU6HQWaqugzER/lFZVWLwr8myZ6RYeZf/nopJIm0TH/p/H9AVBb03BXAn+RTp4ehPJFnupSEvnHnLMh0Z/EP7Nx+vR3FNG0lB/VEL7YW/6MnelkJmxsD39FrkMxrkeTgmaL0nKevHQpSRn6px7frO2p2kNCYOZHCAjMzHay2WBE/knFG21c8Hn+UKlJ8V8Zora+TOzWPpg5TurnjK9QQWe1MkfCEFKuKlDKy0YgCnTwDDNztDfvo0a60TRsXyc9ZyZ+I8sMls5v9K/RIX1TkwbviXOt6CTOob/732IM8JwabF76/h705aC3zdMXZ+0VyXSLv2Wesn7wYwsuNMX/MUjPaZ9TzxYDB8/ylJJJAjTDC1u2RV4jSNAElOWi2A0YccnlgzH04xYbPAAYd8QZFmMeZDzf2QPhcS1jOAdIuDVB6LKuPtErkM/BhdMSStA/vt5bjtURclHqCXmEgBgCBtFC7/jefA22ee8YFvov/dX4Vu9MyUmhNK6Am+nOsFcWViLIAAA", "pet": "data:image/webp;base64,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", "windows": "data:image/webp;base64,UklGRsQEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCCmAwAAEBYAnQEqOAA4AD4tEoVCoaEN/vwMAWJaAC2+4UID7Z8oHWh9KeAOWSMl1T/lPuZ7VfiW/oBvAP0o/WD3hP8B1AH7GdZn6FH6O+mt7KP7Zftj7NbyS8Ovll/PHsE/x7+if7LrjeSqPuBsENry8tvzKsm71o+r21ZQxDzu5hFvjyPvXNLYRs7b0Imid62gBbU7siPzh1qRSp0IsQgxhlCdHWmWfZnnS37eA+QYASzKbh/LUuxKIB3QkwAA/v3PgICiBrTqq9EEo06wJ9Ew3B6ykTCC/H1MsSSC5+gbJhmDFcDQd9+/SxcaAf9r4G0Zt/++kE0OySqT/+Z5i4IrfpWqtcEYpHJC+CtGx/a+7545eOSwofH2A8ADyp7m9Xu/a4yQQP67CcWOEXFpnDnUpwyIoUBw6Pu9LPbbgH/CCaxuLalqiP5ZvNfTSKvQuy6EQb3Xrr772lu/tihsaFlGJ+tu8laUP43fVYO7YQ5wI0M30h79f1sl8d+PQhfyJNcg7jlqHIk6r1mhCJCrgWz/K3Zmb6XUE9em+F2aP97X2LDW2D3Dq3rzI2IpeA7qQmL5VenrPKqbAFSHiUlczCeXiDLLnmbuVx5DQEcuiKpg3/nn2MS/msJ6wHB0U7+qILcYhr245ItvFX3IXdJfl+fTHam9ylqJB7XTatLxYvhgrYRn3xUJB+RfSKFAAdj7ohbytnEIx3av5maf831RY455HkP5lGjmP9s2ce14mhVG2FB7ixKdyYRbeRcK+z50fsIAFmIfgaPYDuI3tcxy/CtoWTxmoaq2rb95Dsz8LZT0GcjFzNZUAFsL8vn4XkL/KZ2JfxzPzg8Tecq0JdPpIfSx6oLX+bHIr3eVsOLS7eRRXNUwJdxDPpykhUXQpC/1fyhiF7axBmVGXUF0oiTmouUmXHAJKeemDEoJV0r5h4AnwHB81VNKp+oRPwVFfXsonqa4aildU50/zcwdzzXijKy5uOKcUm0ZDb+EYkTBAJct8I6D1Y/76HRA//SYRNQkCpCuB/6/pqN+3ClQm5ZUk1xWn0XPLnDN8Yb2EX5K335O6+7U7bveeMlB/seZXzwK/+u1j5bFKoXedvoeSczuZVV12DJTxF2H7YlySYTrVvNT45hVJrfM9aZ2CWXlMqHUtvHXH+YOWrt5CrRMA9vL3TO3JuOibvIMUr8W5BOiC+UZQpBb45h455keOY8rTnpXqvS1vxvGLPo1nd+3opfDF52hFNmeIncBY4AAAA==", "dict": "data:image/webp;base64,UklGRtwEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC+AwAA8BIAnQEqOAA4AD4xFIdCoiEMBQMAEAGCWIAtSFBVd4bfdtmJyFJu9wD9cvVf/QDpAOs89AD9ZvTM9kn9w/2O9no3CDT3efdoseh/9z7gn8l/ov/H4FUjX/dQIWA1ekBM+EyqpxvynHg5NR1IT7/IPG3W+UgEhu4+xJbdre9rLoBmURI1/04yNgDcvL6BchEvl/ZQH9t6bYj0mkbv2p+5wAD+/wf/YzH6x5qJ33p+ifh7mm4Lgw2akeDM8uyC9ucDpxbEAGeKXdW5QHdb/0+F+HAu5NB2EXtoroiS+yf76gc3Zty/4NT55M27JgbsSjz35ALsud1BOXmXH2NibZPF9+U+E7fXiuk752LslGIJbhfjpUcJZPH5Uamv22ca/zqC2i961PDi7eQZ6t/8uH4/3RxvO0Hadtctf90xY/xH0OU8fYG6KKMgx3v8snzmt68fJc8+hrexV0Pd5gC5HLGyjnbdk+Pqb/imrJL35PVAqRMANHv5RUYv20k/LexGaKyc91K42S7oWCsBLY57s66SWGi08gWnYqRfa3Bqb3Pf+f63/DiGBL9PtBiH9FWQuJtdrcfpj/8hwPVFaTh9SXVfmXIw1WoYWYZlx8OJfaoUCgmX2bK/hiMtVD9Eehjw/qS2PGr/xF9d+YIae66e/pn/XKRu2FSllShIAO8HPzoUoqOmmuD/4qYoMW23Z83JSTaeHQPpvxUxPez2MCFeq6jSQb4x87eYWA3SnrzdYAdp/qnzsol25s7zuN+zh+YpaVYdN4uIA/5jgJrns80wFpzHhzSw787kjTqbWDv7Gx+74zFyk812/3j/4Yx3YA9gJ3qGH3a/4R1BoMuN3XdSCGdDXQeA8cE/euNz4pYNB5jdwRGfrq3ElCa/AD4zSoDv+mzeL//1gWzv8swqfjwt64hp7m5KjLEPbEBB5hrO5vrx6XrcjPdm/8Y3Tle8TYFyEbFlD7m01eSXDpxrAFGRPqoq5YEQdCyWTv0awD4739ugMAMAM/VAuPjKnEy/OO2ifJUM/NBBhIXgNOLs8TDQBbqyA+JUPQfke9ar+8Yl0VeqbOXkIPXyz+vXb+A/mvkmaKoE8oRZxmgzT1OLPlB2PPg0Q/PApAy8cAuFL1deAnilOHJDCEvkwpipE6fBfyvQLT4QU6VTlmrYlDvFwADXZzZB4gRiTxEKgalzR6UHz3btpTEL9HojR36nVxPjLd2tbOJ3qDH92Ly+EExmMRDzhtIogeprAff/JvdZ3XAUALWih8f2JJeUKuwQqFZ44gAAAA==", "clipboard": "data:image/webp;base64,UklGRtYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC4AwAA8BMAnQEqOAA4AD4tEIZCoaEOfsaqDAFiWgAsR+ARMevfhX7NFhfsfDcGG6zsZnqM28HmP/Vn9Zvdo6QD9netT9DPyo/21+Ev9svSuNwZx9DP+88/8v3Ct0gH3BaN9rXQ4356m+pBY9OJYTvEkDAjllxN/bsdJYAZC4KEbIf81goCplKxP53riHLG7+gTfk78eaFIU0+eEQlNDfSgHOBh8UNoVq7rptsAAP7+DmvhnyWf4QXxafdaXQBo1hjrex++C3ZRyxasEGMaWVO/G9X49ppu/6Vez7X/aKi87RxO99CIwWf/1GbxRqP241jaO6qI+JZu4oAa8YNqLOFCLSvf98uuvqD/VsC9B9iQoSh1/T3Fg74ux5107mv8WA/IWrUNH/n6iL/TniRo1rC06QQeOeloT3AblU0m5DBW8C2wHJHA/bYv21Nd9ENCDHdEWoIEvQzo0KiRc7sKzyJ68Tq5gwyjB0pQN+jhohjD7deYRb99jb+zVJBeHtf7GCgsf/ptzhkn44q9BXZh5p13N4OVnM9qhKJbVk6ngpnaFU+NsbonAWa/EDZEVacK+MXPvfRZtqzQvGS2JRi/uwRtGdd/jDLVIU8pFdosTTmj5iFwP0dzy3YHnF+JT+PfCP/YiXFcFIumfMNPPC5ldVF2nIfqNEh3tTQIUCcV55P+VO/gW6WiTRYyHn9sMKf8/FKLNYfNrSqI0tGlM2fvxV4R/6xsTl573AP1Ofsg07oWSyAr/uGrs9r1X4YxPECrHjUQO1PnYJ5I3NE+lz3Pvg8GX2TljcXZD4RFF1zfo+AwVIYD6mJk5CEBem4+g+WQtogcM7YBKt0T23IkJqhkZLOZ8Zl/A+8Kp2ve3aa7DvL8QQ364DQ9v6nnj++nKNMRO8Rd2T9bQcg80GEjcav+CsVSqHkZNYKdtNUsFkBH+PKkcj1/ymIKsxomhpTyBFzL72l90Nwizs18mlgVqC4dD5a+NKDClAzkRp77vTaMvb1vw4m4x2PSfkeZqjC6BFESEGrczqRR3wnJvjdTOJfAgnjaNAylDDBvUIni+jcerUlv8Jjm6Nu00OK0VUCe6lQzvegbT85qpyRAzslxbyP4t5xfOiAkpxTp6jtyRnGnpfgJ7y0CbpcYjAOE8P95Mv2DO7WeNOLMRcOyw4TOJb5oQvVY2mHsoX771kS4oBOXkeeBHUdyVydd0iBJUkMJR++uhDBK7BdKL3ABswUeZDO82QKIIc8j8fJXwoTVruFnT5w0t/9Du/n/yof5ccAAAA=="};
   const $ = id => document.getElementById(id);
-  const L = $('launcher'), bar = $('lbar'), q = $('q'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip');
+  const W = $('lwrap'), L = $('launcher'), bar = $('lbar'), q = $('q'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip');
+  const fit = () => { L.style.zoom = Math.min(1, W.clientWidth / 680); };
+  fit(); addEventListener('resize', fit);
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  const hints = list => { keys.innerHTML = list.map(([l, k, c]) => `<span${c ? ` class="${c}"` : ''}>${l}<kbd>${k}</kbd></span>`).join(''); };
+  const hints = list => { keys.innerHTML = list.map(([l, k, c]) => `<span${c ? ` class="${c}"` : ''}>${l}<b>${k}</b></span>`).join(''); };
+  const card = c => `<div class="ccard"><div class="side"><span class="v">${c.l}</span>${c.ll ? `<span class="n">${c.ll}</span>` : ''}</div>` +
+    `<div class="mid"><i></i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>${c.note ? `<span>${c.note}</span>` : ''}<i></i></div>` +
+    `<div class="side"><span class="v">${c.r}</span>${c.rl ? `<span class="n">${c.rl}</span>` : ''}</div></div>`;
   const show = s => {
-    res.innerHTML = s.secs.map(([h, rs]) => `<div class="lsec">${h}</div><ul class="rows">` + rs.map(r => `<li>${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('') + '</ul>').join('');
+    if (s.card) {
+      res.innerHTML = `<div class="lsec">${s.card.sec}</div>` + card(s.card);
+      const c = res.querySelector('.ccard'); setTimeout(() => c.classList.add('in'), 30);
+      hints([[s.enter, '↩'], [T.ask, '⇥'], [T.act, '⌘K']]); L.classList.add('open');
+      return [];
+    }
+    res.innerHTML = s.secs.map(([h, rs]) => `<div class="lsec">${h}</div><ul class="rows">` + rs.map(r =>
+      `<li><img src="${I[r[0]]}" alt=""><span class="t${r[4] ? ' big' : ''}">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('') + '</ul>').join('');
     const li = [...res.querySelectorAll('li')]; li[0].classList.add('sel');
-    li.forEach((x, i) => setTimeout(() => x.classList.add('in'), 40 + i * 60));
-    hints([[s.enter, '↩'], [T.ask, '⇥', 'x'], [T.act, '⌘K', 'x']]); L.classList.add('open');
+    li.forEach((x, i) => setTimeout(() => x.classList.add('in'), 30 + i * 55));
+    hints([[s.enter, '↩'], [T.ask, '⇥'], [T.act, '⌘K']]); L.classList.add('open');
+    return li;
   };
-  const aiMode = s => { bar.classList.add('aion'); L.classList.add('chatting'); hints([[T.send, '↩', 'hot'], [T.model, '⌘K', 'x'], [T.search, '⇥', 'x'], [T.past, '↓']]); };
-  const empty = (n) => { L.className = 'launcher'; bar.className = 'lbar'; chip.classList.remove('off'); me.textContent = ''; ans.innerHTML = ''; q.innerHTML = `<span class="ph">${T.home[n % T.home.length]}</span>`; };
-  if (still) { const s = S[S.length - 1]; show(s); aiMode(s); chip.classList.add('off'); me.textContent = s.q; ans.innerHTML = s.ans; q.innerHTML = `<span class="ph">${T.aiph}</span>`; return; }
+  const kp = $('kp');
+  const press = async (k, label) => { kp.innerHTML = `<b>${k}</b>${label}`; kp.classList.add('on'); await wait(1000); kp.classList.remove('on'); };
+  const aiDone = [[T.send, '↩'], [T.model, '⌘K'], [T.copy, '⌘⇧C'], [T.newchat, 'esc']];
+  const empty = n => { L.className = 'launcher'; bar.className = 'lbar'; chip.classList.remove('off'); me.textContent = ''; ans.innerHTML = ''; q.innerHTML = `<span class="ph">${T.home[n % T.home.length]}</span>`; };
+  const S = T.scenes;
+  if (still) { const s = S.find(x => x.ai); bar.className = 'lbar ai'; chip.classList.add('off'); L.classList.add('open', 'chatting'); me.textContent = s.q; ans.innerHTML = s.ans.join(''); q.innerHTML = `<span class="ph">${T.aiph}</span>`; hints(aiDone); return; }
   (async () => {
     for (let n = 0; ; n = (n + 1) % S.length) {
       const s = S[n];
       empty(n); await wait(1500);
       chip.classList.add('off');
-      let t = '';
-      for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
-      await wait(160); show(s);
-      if (s.ai) {
-        await wait(900); keys.children[1].classList.add('hot'); await wait(700);
-        aiMode(s); await wait(800);
-        me.textContent = s.q; q.innerHTML = `<span class="ph">${T.aiph}</span>`; await wait(500);
-        const words = s.ans.split(/(?=\s)/);
-        for (let i = 1; i <= words.length; i++) { ans.innerHTML = words.slice(0, i).join(''); await wait(55); }
-        await wait(3600);
-      } else await wait(2400);
-      if (window.birdHop) window.birdHop();
+      if (s.ai) {   // the real flow: ⇥ on the empty field opens AI mode with the model already set, then type and ↩
+        await press('⇥', T.kTab); bar.className = 'lbar ai'; q.innerHTML = `<span class="ph">${T.aiph}</span>`; await wait(700);
+        let t = ''; for (const ch of s.q) { t += ch; q.textContent = t; await wait(40); }
+        await wait(350); await press('↩', T.kEnter);
+        q.innerHTML = `<span class="ph">${T.aiph}</span>`; me.textContent = s.q; L.classList.add('open', 'chatting');
+        hints([[T.answering, '↩'], [T.model, '⌘K'], [T.stop, 'esc']]); await wait(700);
+        for (let i = 1; i <= s.ans.length; i++) { ans.innerHTML = s.ans.slice(0, i).join(''); await wait(i === 1 ? 300 : 450); }
+        hints(aiDone); await wait(4200);
+      } else {
+        let t = ''; for (const ch of s.q) { t += ch; q.textContent = t; await wait(85); }
+        await wait(180); const li = show(s);
+        if (s.walk) for (let i = 1; i < Math.min(li.length, s.walk + 1); i++) { await wait(650); li[i - 1].classList.remove('sel'); li[i].classList.add('sel'); }
+        await wait(2400);
+      }
+      if (window.birdHop && n % 2) window.birdHop();
     }
   })();
 })();
