@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.200",
-  "name": "Acci Dev Windows 0.5.200",
+  "tag_name": "win-v0.5.202",
+  "name": "Acci Dev Windows 0.5.202",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can't start programs any more.\n\n- An extension's open (a row's `open`, `acci.open`) opens links (https, http, mailto), files and folders. A program, script or installer is never run: its folder opens instead. On Windows, a bare program name or another link type did run before.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.200",
+  "body": "Extensions are safer to run: no code from text, a time limit, and network only to listed hosts.\n\n- eval, Function and the other ways to turn text into code are switched off inside the extension engine on Mac and Windows, so tricks that slip past the check no longer work.\n- [Mac] A call that runs longer than 15 seconds is stopped, as on Windows, so a stuck extension no longer freezes the others.\n- acci.json gets \"hosts\": with the network permission, acci.fetch reaches only the listed hosts and follows redirects only to them. The extension maker writes the list, and the check asks for it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.202",
   "assets": [
    {
-    "name": "acci-dev-0.5.200-win-x64.zip",
-    "size": 104298633,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.200/acci-dev-0.5.200-win-x64.zip"
+    "name": "acci-dev-0.5.202-win-x64.zip",
+    "size": 104302927,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/acci-dev-0.5.202-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.200.exe",
-    "size": 74675869,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.200/AcciDev-Setup-0.5.200.exe"
+    "name": "AcciDev-Setup-0.5.202.exe",
+    "size": 74670378,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/AcciDev-Setup-0.5.202.exe"
    }
   ]
  }
