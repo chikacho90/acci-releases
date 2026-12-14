@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.157",
+   "date": "2026-12-14",
+   "title": "Search or Ask AI, on the logo",
+   "items": [
+    "The Acci logo alone means Search. With a small AI badge it means Ask AI. Tab or a click on the logo switches.",
+    "The Search / Ask AI switch on the right is gone, so the field keeps its room."
+   ],
+   "ko": {
+    "title": "검색과 AI 모드를 로고로 구분해요",
+    "items": [
+     "Acci 로고만 있으면 검색, 로고 위에 작은 AI 배지가 있으면 AI 모드예요. Tab이나 로고를 눌러 바꿔요.",
+     "검색칸 오른쪽의 검색·AI 스위치는 없앴어요. 그만큼 칸이 넓어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.156",
    "date": "2026-12-14",
    "title": "Poops no longer pile up on one spot",
