@@ -1,20 +1,6 @@
 {
  "entries": [
   {
-   "v": "0.5.164",
-   "date": "2026-12-14",
-   "title": "Extension settings come first",
-   "items": [
-    "On each extension's page in Acci Settings, its own settings now come first and its commands list is at the bottom."
-   ],
-   "ko": {
-    "title": "확장 설정이 먼저 나와요",
-    "items": [
-     "Acci 설정의 확장 페이지에서 그 확장의 설정이 먼저 나오고, 명령 목록은 맨 아래로 갔어요."
-    ]
-   }
-  },
-  {
    "v": "0.5.163",
    "date": "2026-12-14",
    "title": "Protect your egg from bully birds, Extensions show up by name, Default models for AI, with full model names, Egg Dash minigame",
