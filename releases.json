@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.156",
-  "name": "Acci 0.5.156",
+  "tag_name": "v0.5.157",
+  "name": "Acci 0.5.157",
   "draft": false,
   "prerelease": false,
-  "body": "Poops no longer pile up on one spot.\n\n- When your bird stayed in one place, new poops landed exactly on top of old ones, so cleaning one showed another underneath. Now each new poop lands a little to the side.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.156",
+  "body": "The launcher shows Search or Ask AI on its logo instead of a switch on the right.\n\n- The Acci logo alone means Search. The same logo with a small AI badge means Ask AI. Tab or a click on the logo switches.\n- The Search / Ask AI switch on the right of the field is gone, so the field keeps its room. The AI that answers still shows on the right.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.157",
   "assets": [
    {
-    "name": "Acci-0.5.156.dmg",
-    "size": 12968065,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.dmg"
+    "name": "Acci-0.5.157.zip",
+    "size": 12166627,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.zip"
    },
    {
-    "name": "Acci-0.5.156.zip",
-    "size": 12166438,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.zip"
+    "name": "Acci-0.5.157.dmg",
+    "size": 12970067,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.dmg"
    },
    {
-    "name": "AcciDev-0.5.156.dmg",
-    "size": 13031860,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.dmg"
+    "name": "AcciDev-0.5.157.dmg",
+    "size": 13030703,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.dmg"
    },
    {
-    "name": "AcciDev-0.5.156.zip",
-    "size": 12160917,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.zip"
+    "name": "AcciDev-0.5.157.zip",
+    "size": 12160969,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.zip"
    }
   ]
  },
