@@ -1,6 +1,58 @@
 {
  "entries": [
   {
+   "v": "0.5.169",
+   "date": "2026-12-14",
+   "title": "No more text around your bird, First hints in the launcher, One pill at a time in the launcher, Your bird shows in your account right after sign-in, Cleaner icons on the What's New card, Move Nest Island and games anywhere, A nicer sign-in page, Your name and picture in Settings › Account, The extension store opens in the launcher",
+   "items": [
+    "Hints and explanations like \"the egg feels a little warmer\" no longer pop up next to your egg or bird.",
+    "Commands you run yourself, like status, still answer.",
+    "The empty launcher shows one hint at a time: ↓ for suggestions and tips, then Tab to connect an AI, then ↓ to adopt a bird",
+    "In AI mode with no AI connected, Enter opens Settings › AI",
+    "Each hint goes away once you've done it, and Remind Me Later or Don't Show Again under its tip hides it",
+    "When an update is out, the empty search bar shows only the update pill. Press Enter to install.",
+    "Otherwise, unseen What's New gets the pill, and Enter opens it. It stays until you've read it.",
+    "Settings › Account › My Bird used to say there were no birds until you restarted Acci, even though your bird was already uploaded. It now updates after every sync.",
+    "The Try It, Next Update and Close rows show plain line icons instead of colored tiles",
+    "[Mac] Drag Nest Island by its top edge, to another display or into tiling",
+    "[Mac] Acci's window commands now move Acci's own windows too",
+    "Nest Island and games open where you left them",
+    "After signing in, your browser shows Acci's own page with the magpie and the account you used.",
+    "[Windows] The settings window comes back to the front once you're signed in.",
+    "Click your name to change it. It follows your account to every Mac and PC.",
+    "Click the picture to choose a photo or go back to the default picture.",
+    "Type store in the launcher and every extension is listed right away with a short description, installed ones first.",
+    "Tab filters by installed, Acci official or community extensions.",
+    "Enter on an extension shows its details, where you can get, open, update or remove it.",
+    "The Store page is no longer in Settings."
+   ],
+   "ko": {
+    "title": "새 주변 설명 글이 사라졌어요, 런처 첫 사용 안내, 런처 알약이 한 번에 하나만 보여요, 로그인하면 내 새가 계정에 바로 보여요, 새 기능 카드 아이콘이 깔끔해졌어요, 둥지섬·게임 창을 어디로든 옮겨요, 로그인 화면이 깔끔해졌어요, 설정 › 계정에서 이름과 사진 바꾸기, 확장 스토어가 런처 안에서 열려요",
+    "items": [
+     "'알이 조금 따뜻해진 것 같아' 같은 힌트와 설명이 알이나 새 옆에 더 이상 뜨지 않아요.",
+     "상태 보기처럼 직접 부른 명령은 그대로 답해요.",
+     "빈 런처에 안내가 하나씩 나와요: ↓로 추천과 팁, 다음은 Tab으로 AI 연결, 다음은 ↓로 새 분양",
+     "연결된 AI가 없는 AI 모드에서 Enter를 누르면 설정 › AI가 열려요",
+     "해 보면 안내가 사라지고, 팁 밑의 다음에 하기나 다시 보지 않기로 숨길 수 있어요",
+     "업데이트가 있으면 빈 검색창에 업데이트 알약만 보여요. Enter로 설치해요.",
+     "업데이트가 없을 땐 아직 안 본 새 기능 알약이 보이고, Enter로 바로 열려요. 볼 때까지 남아 있어요.",
+     "새는 이미 계정에 올라갔는데 설정 › 계정 › 내 새가 다시 켤 때까지 '아직 계정에 새가 없어요'로 나오던 걸 고쳤어요. 이제 맞출 때마다 목록이 새로 바뀌어요.",
+     "써 보기·다음 소식·닫기 줄이 색 칸 대신 회색 선 아이콘으로 보여요",
+     "[맥] 둥지섬 창 위쪽을 끌어 다른 화면이나 타일로 옮겨요",
+     "[맥] Acci 창 관리 명령이 Acci 자기 창도 옮겨요",
+     "둥지섬·게임 창이 닫은 자리 그대로 열려요",
+     "로그인하고 나면 브라우저에 까치와 로그인한 계정이 보이는 Acci 화면이 떠요.",
+     "[윈도우] 로그인이 끝나면 설정창이 다시 앞으로 와요.",
+     "이름을 누르면 바꿀 수 있어요. 계정에 저장돼서 어느 Mac·PC에서나 같게 보여요.",
+     "사진을 누르면 사진을 고르거나 기본 그림으로 돌릴 수 있어요.",
+     "런처에 store를 치면 모든 확장이 짧은 설명과 함께 바로 나와요. 설치한 것이 먼저예요.",
+     "Tab을 누르면 설치됨, Acci 공식, 모두의 확장으로 걸러 봐요.",
+     "확장에서 Enter를 누르면 자세히 보기가 열려요. 거기서 받기, 열기, 업데이트, 지우기를 해요.",
+     "설정의 스토어 페이지는 없어졌어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.168",
    "date": "2026-12-14",
    "title": "Clearer labels in search",
