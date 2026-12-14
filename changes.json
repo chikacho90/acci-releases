@@ -1,6 +1,28 @@
 {
  "entries": [
   {
+   "v": "0.5.159",
+   "date": "2026-12-14",
+   "title": "Pick up past AI chats",
+   "items": [
+    "In AI mode, press ↓ on an empty field to see your past AI chats. Enter keeps asking in one, Esc goes back to the list.",
+    "A new chat uses the model and effort set in Settings › AI.",
+    "[Mac] ⌘K picks this chat's model from one list of every Claude and Codex model, plus the effort.",
+    "[Windows] Ctrl+K picks this chat's model from one list of every Claude and Codex model, plus the effort.",
+    "The tag at the top right now shows the model and effort."
+   ],
+   "ko": {
+    "title": "지난 AI 대화 이어서 묻기",
+    "items": [
+     "AI 모드 빈 칸에서 ↓를 누르면 지난 AI 대화가 나와요. Enter로 이어서 묻고, Esc는 목록으로 돌아가요.",
+     "새 채팅은 설정 › AI의 모델·노력으로 시작해요.",
+     "[맥] ⌘K로 이 대화의 모델을 Claude·Codex 모델 한 목록에서 고르고, 노력도 바꿔요.",
+     "[윈도우] Ctrl+K로 이 대화의 모델을 Claude·Codex 모델 한 목록에서 고르고, 노력도 바꿔요.",
+     "오른쪽 위 꼬리표에 모델과 노력까지 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.158",
    "date": "2026-12-14",
    "title": "Win + arrows arrange windows",
