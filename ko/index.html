@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Acci (아치) · 알파</title>
-<meta name="description" content="Acci(아치)는 단축키 하나로 찾고, 계산하고, AI에게 묻는 런처예요. 이미 로그인된 Claude Code·Codex를 켜기만 하면 그대로 써요. 맥과 윈도우 알파 테스트 버전.">
+<meta name="description" content="Acci(아치)는 단축키 하나로 찾고, 계산하고, AI에게 묻는 런처예요. 이미 로그인된 Claude Code·Codex를 그대로 써요. 맥과 윈도우 알파 테스트 버전.">
 <meta name="robots" content="noindex">
 <link rel="alternate" hreflang="en" href="../">
 <meta name="color-scheme" content="light dark">
@@ -61,57 +61,43 @@
   .btn svg { width: 16px; height: 16px; }
   .hero .small { margin-top: 14px; font-size: 13px; color: var(--muted); }
 
-  /* launcher mock: the Mac launcher as it is now (main.swift RootView): gray mark, one chip, a home line when empty, inline rows, the status bar */
-  .stage { position: relative; padding-top: 140px; min-height: 430px; }
+  /* launcher mock */
+  .stage { position: relative; padding-top: 140px; }
   .perch { position: absolute; top: 0; right: 22px; width: 224px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
   .perch.hop { animation: hop .7s ease-out; }
   @keyframes hop { 0%,100% { transform: none; } 35% { transform: translateY(-22px) rotate(-4deg); } 60% { transform: translateY(-6px); } }
-  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 24px; overflow: hidden;
-    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06); font-size: 14px; }
-  .lbar { display: flex; align-items: center; gap: 12px; padding: 0 16px 0 20px; height: 64px; font-size: 21px; font-weight: 300; letter-spacing: -.01em; }
-  .launcher.open .lbar { border-bottom: 1px solid var(--lline); }
-  .mark { position: relative; width: 22px; height: 22px; flex: none; color: var(--lmut); transition: color .2s; }
-  .mark i { position: absolute; inset: 0; background: currentColor; -webkit-mask: url(../mark.svg) center / contain no-repeat; mask: url(../mark.svg) center / contain no-repeat; }
-  .mark b { position: absolute; right: -13px; top: -8px; font-size: 8.5px; line-height: 12px; font-weight: 800; letter-spacing: 0; color: #fff; border-radius: 99px; padding: 0 4px;
-    background: linear-gradient(135deg, #9e73ff, #5c63f2); box-shadow: 0 0 0 1px var(--lbg); opacity: 0; transform: scale(.4); transform-origin: 0 100%; transition: opacity .2s, transform .2s; }
-  .lbar.aion .mark { color: var(--lfg); }
-  .lbar.aion .mark b { opacity: 1; transform: none; }
-  .lbar .q { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 18px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06);
+    font-size: 14px; min-height: 312px; display: flex; flex-direction: column; }
+  .lbar { display: flex; align-items: center; gap: 12px; padding: 18px 20px 16px; border-bottom: 1px solid var(--lline); font-size: 19px; min-height: 62px; }
+  .lbar svg { width: 18px; height: 18px; color: var(--lmut); flex: none; }
+  .lbar .logo { position: relative; width: 22px; height: 22px; flex: none; }
+  .lbar .logo img { width: 22px; height: 22px; display: block; }
+  .lbar .logo b { position: absolute; right: -10px; bottom: -6px; font-size: 9px; line-height: 13px; font-weight: 700; background: #d97757; color: #fff; border-radius: 5px; padding: 0 3px; opacity: 0; transform: scale(.5); transition: opacity .2s, transform .2s; }
+  .lbar.ai .logo b { opacity: 1; transform: none; }
+  .lbar .q { white-space: nowrap; overflow: hidden; }
   .lbar .ph { color: var(--lmut); }
-  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; flex: none; }
+  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; }
   @keyframes blink { 50% { opacity: 0; } }
-  .lchip { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; letter-spacing: 0; background: rgba(255,255,255,.08); border-radius: 99px; padding: 4px 10px 4px 8px; white-space: nowrap; transition: opacity .2s; }
-  .lchip svg { width: 13px; height: 13px; }
-  .lchip s { text-decoration: none; color: var(--lmut); font-size: 11px; font-weight: 600; }
-  .lchip.off { opacity: 0; }
-  .lbody { display: none; }
-  .launcher.open .lbody { display: block; }
-  .lsec { font-size: 11px; font-weight: 600; color: var(--lmut); padding: 10px 20px 3px; }
+  .lsec { font-size: 12px; color: var(--lmut); padding: 12px 20px 4px; }
   .rows { list-style: none; margin: 0; padding: 0 8px; }
-  .rows li { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+  .rows li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
   .rows li.in { opacity: 1; transform: none; }
   .rows li.sel { background: var(--lsel); }
-  .ico { width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff; flex: none; }
-  .rows .t { font-weight: 500; white-space: nowrap; }
-  .rows .o { color: var(--lmut); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; white-space: nowrap; padding-left: 8px; }
-  .rows .big { font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
-  .chatv { display: none; flex-direction: column; gap: 8px; padding: 12px 18px 4px; font-size: 13.5px; line-height: 1.6; }
-  .launcher.chatting .chatv { display: flex; }
-  .launcher.chatting .res { display: none; }
-  .chatv .me { align-self: flex-end; background: #34333b; border-radius: 12px 12px 3px 12px; padding: 5px 11px; max-width: 82%; }
-  .chatv .me:empty { display: none; }
-  .chatv .said { color: #d9d8d4; min-height: 6.6em; }
-  .chatv .who { font-size: 11.5px; color: var(--lmut); margin-bottom: 2px; }
-  .chatv code { background: #34333b; color: #f2f1ee; }
-  .lfoot { display: flex; align-items: center; gap: 14px; margin-top: 8px; padding: 7px 14px 7px 10px; border-top: 1px solid var(--lline); background: rgba(255,255,255,.03); color: var(--lmut); font-size: 11.5px; }
-  .lfoot .menu { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; }
-  .lfoot .menu svg { width: 14px; height: 14px; }
-  .lfoot .r { margin-left: auto; display: flex; gap: 14px; white-space: nowrap; }
-  .lfoot .r span { transition: color .2s; }
-  .lfoot .r span.hot { color: var(--lfg); }
-  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; margin-left: 4px; }
-  @media (max-width: 560px) { .lfoot .r span.x { display: none; } }
+  .ico { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: #fff; flex: none; }
+  .rows .t { font-weight: 500; }
+  .rows .o { color: var(--lmut); margin-left: 4px; }
+  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; }
+  .rows .big { font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+  .answer { margin: 6px 20px 0; padding: 12px 14px; border-radius: 12px; background: #26252c; color: #d9d8d4; font-size: 13.5px; line-height: 1.6; display: none; }
+  .answer.on { display: block; }
+  .answer .who { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--lmut); margin-bottom: 4px; }
+  .answer .who i { width: 8px; height: 8px; border-radius: 50%; background: #d97757; display: inline-block; }
+  .answer code { background: #34333b; color: #f2f1ee; }
+  .lfoot { margin-top: auto; display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-top: 1px solid var(--lline); color: var(--lmut); font-size: 12px; }
+  .lfoot .dot { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--lline); display: grid; place-items: center; }
+  .lfoot .r { margin-left: auto; display: flex; gap: 12px; }
+  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; }
 
   /* sections */
   section { padding: 72px 0 8px; }
@@ -195,18 +181,11 @@
   .chat .ai { display: block; }
   .chat .who2 { color: #8d8c94; font-size: 11px; margin-bottom: 2px; }
   .chat .bar { margin-top: auto; border-top: 1px solid #2d2c33; padding-top: 8px; color: #8d8c94; display: flex; justify-content: space-between; }
-  .adopt { background: linear-gradient(160deg, #a9c3e8, #d9c9ec 55%, #f3d7c8); }
-  .adopt .eggs { position: absolute; left: 8%; bottom: 7%; width: 58%; height: auto; }
-  .adopt .guide { position: absolute; right: 5%; bottom: 6%; height: 40%; width: auto; }
-  .adopt .tag { position: absolute; left: 19%; bottom: 44%; transform: translateX(-50%) rotate(-2deg); background: #fffaf0; color: #29242f; font-size: 11px; line-height: 1.35; border-radius: 6px; padding: 5px 9px; box-shadow: 0 2px 6px rgba(0,0,0,.15); white-space: nowrap; }
-  .adopt .tag b { display: block; font-size: 12px; }
-  .adopt .tag span { color: #67606b; }
-  .adopt .say { position: absolute; left: 6%; top: 11%; color: #1f1c26; font-weight: 600; font-size: 15px; letter-spacing: -.02em; text-shadow: 0 1px 7px rgba(255,255,255,.9); white-space: nowrap; }
-  .adopt .say small { display: flex; align-items: center; gap: 10px; margin-top: 7px; font-size: 11px; font-weight: 400; letter-spacing: 0; color: rgba(31,28,38,.62); }
-  .adopt .say small i { width: 5px; height: 5px; border-radius: 50%; background: #1f1c26; opacity: .28; display: inline-block; margin-right: -6px; }
-  .adopt .say small i.on { opacity: 1; }
-  .adopt .say kbd { font-size: 10px; padding: 0 4px; background: transparent; border: 1px solid rgba(31,28,38,.4); border-radius: 4px; margin-right: 4px; }
-  @media (max-width: 760px) { .adopt .say { font-size: 12px; } .adopt .tag { font-size: 9.5px; padding: 3px 7px; } .adopt .tag b { font-size: 10px; } }
+  .adopt .box { position: absolute; left: 14%; right: 14%; bottom: 9%; height: 50%; background: #1c1b20; border-radius: 14px; box-shadow: 0 20px 40px -20px rgba(20,18,30,.6); }
+  .adopt .eggs { position: absolute; left: 7%; bottom: 14%; width: 86%; height: auto; }
+  .adopt .guide { position: absolute; left: 17%; bottom: 58%; height: 34%; width: auto; transform: scaleX(-1); }
+  .adopt .name { position: absolute; left: 50%; bottom: 63%; transform: translateX(-50%); background: #1c1b20; color: #e9e8e4; font-size: 11px; border-radius: 8px; padding: 4px 9px; white-space: nowrap; text-align: center; line-height: 1.35; }
+  .adopt .name span { display: block; color: #8d8c94; font-size: 10px; }
   .pmenu { position: absolute; left: 42%; top: 8%; width: 46%; background: rgba(248,247,245,.97); color: #1d1c21; border-radius: 9px; box-shadow: 0 14px 30px -12px rgba(30,20,50,.45); padding: 5px; font-size: 11px; line-height: 1.25; }
   .pmenu div { padding: 3px 9px; border-radius: 5px; }
   .pmenu div.on { background: #2f7cf6; color: #fff; }
@@ -295,7 +274,7 @@
     <b>Acci</b><span class="kr">아치</span>
     <span class="pill">Alpha</span>
     <nav><a href="#story">이야기</a><a href="#ai">AI 연동</a><a href="#screens">화면</a><a href="#features">기능</a><a href="#pet">펫</a><a href="#updates">업데이트</a><a href="#alpha">알파 안내</a></nav>
-    <a class="lang" href="../" lang="en" onclick="try{localStorage.setItem('acci-lang','en')}catch(e){}">English</a>
+    <a class="lang" href="../" lang="en">English</a>
     <a class="get" href="#download">내려받기</a>
   </div>
 </header>
@@ -305,7 +284,7 @@
     <div>
       <div class="eyebrow"><i></i>알파 테스트 중 · 맥과 윈도우</div>
       <h1>부르면 손에<br>내려앉는<br>AI 런처</h1>
-      <p class="lead">단축키 하나로 앱·파일·계산·설정을 찾고, 모르는 건 그 자리에서 AI에게 물어요. 이미 로그인된 Claude Code·Codex가 있으면 따로 가입하지 않고 켜기만 하면 돼요.</p>
+      <p class="lead">단축키 하나로 앱·파일·계산·설정을 찾고, 모르는 건 그 자리에서 AI에게 물어요. 이미 로그인된 Claude Code·Codex가 있으면 따로 가입하지 않아도 바로 붙어요.</p>
       <div class="cta">
         <a class="btn" href="#download" id="cta-main">내려받기</a>
         <a class="btn ghost" href="#features">무엇을 할 수 있나요</a>
@@ -314,16 +293,17 @@
     </div>
     <div class="stage" aria-label="Acci 런처 예시 화면">
       <img class="perch" id="perch" src="../magpie.webp" width="460" height="332" alt="런처 위에 앉은 복셀 까치 아치" title="눌러 보세요">
-      <div class="launcher" id="launcher">
-        <div class="lbar" id="lbar">
-          <span class="mark"><i></i><b>AI</b></span>
-          <span class="q" id="q"><span class="ph">오늘은 무엇을 해 볼까요?</span></span><span class="caret"></span>
-          <span class="lchip" id="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.8 4.9 4.9 1.8-4.9 1.8L10 16.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/><path d="M18 13l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg><span id="chipv">새 기능</span><s>↩</s></span>
+      <div class="launcher">
+        <div class="lbar">
+          <span class="logo"><img src="../icon.svg" alt=""><b>AI</b></span>
+          <span class="q" id="q"><span class="ph">무엇이든 치세요…</span></span><span class="caret"></span>
         </div>
-        <div class="lbody">
-          <div class="res" id="res"></div>
-          <div class="chatv"><div class="me" id="me"></div><div class="said"><div class="who">Claude</div><div id="ans"></div></div></div>
-          <div class="lfoot"><span class="menu" title="Acci 메뉴 · 피드백 · 설명서 · 변경 기록"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span><span class="r" id="keys"></span></div>
+        <div class="lsec" id="lsec">결과</div>
+        <ul class="rows" id="rows"></ul>
+        <div class="answer" id="answer"><div class="who"><i></i>AI 연동 · Claude</div><div id="ans"></div></div>
+        <div class="lfoot">
+          <span class="dot">•••</span><span id="hint">Acci</span>
+          <span class="r"><span>열기 <kbd>↩</kbd></span><span>동작 <kbd>⌘K</kbd></span></span>
         </div>
       </div>
     </div>
@@ -339,12 +319,12 @@
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
         <h3>AI 연동</h3>
-        <p>내 컴퓨터에 로그인된 Claude Code·Codex를 켜기 한 번으로 써요. 탭 키 하나로 런처 안에서 AI에게 묻고, 지난 대화도 언제든 이어 가요.</p>
+        <p>내 컴퓨터의 Claude Code·Codex가 저절로 연결돼요. 탭 키 하나로 런처 안에서 AI에게 묻고, 지난 대화도 언제든 이어 가요.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 14c3-1 5-4 7-8 1 3 3 5 6 5l3 1-4 2c-1 3-4 5-8 5l2-3c-3 0-5-1-6-2z"/></svg></div>
         <h3>곁에 있는 새</h3>
-        <p>원할 때 까치 아치를 부르면 알 셋을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
+        <p>까치 아치가 알을 물어 와요. 하나를 골라 부화시키면, 그 새가 화면 한쪽에 살면서 런처를 열면 날아와 앉아요.</p>
       </div>
     </div>
   </section>
@@ -381,13 +361,13 @@
   <section id="ai">
     <div class="sh">
       <div class="lab">AI 연동</div>
-      <h2>내 AI를 켜기 한 번으로</h2>
+      <h2>설치하면 내 AI가 이미 붙어 있어요</h2>
       <p>Acci는 AI 요금을 따로 받지 않아요. 이 컴퓨터에 로그인된 AI 도구를 찾아 그대로 쓰고, 질문은 Acci 서버를 거치지 않고 그 회사로 바로 가요.</p>
     </div>
     <div class="ai">
       <div class="card">
-        <h3>켜기 한 번이면 연결</h3>
-        <p>쓸 AI는 직접 골라 켜요. Claude Code나 Codex에 로그인돼 있으면 빈 칸에서 <kbd>↓</kbd>를 눌러 나오는 AI 켜기 팁이나 설정 › AI에서 켜기만 누르면 바로 써요. 로그인 전이면 같은 자리에서 로그인 창이 뜨고, 끝나면 켜져요.</p>
+        <h3>처음 켤 때 저절로 연결</h3>
+        <p>Claude Code나 Codex에 로그인돼 있으면 아무것도 안 해도 돼요. 아직이면 '연결' 한 번만 누르면 돼요. 로그인 창이 뜨고, 끝나면 바로 붙어요.</p>
         <div class="brains">
           <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
           <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
@@ -416,9 +396,8 @@
       <div><h4>이모지 <span class="os">맥</span></h4><p><code>emoji 하트</code>처럼 한글로 찾아요.</p></div>
       <div><h4>창 정리</h4><p>맥은 <kbd>⌃⌥</kbd>+방향키로 반·4분의 1·최대화. 윈도우는 <kbd>Win</kbd>+방향키로 반·최대화.</p></div>
       <div><h4>System Actions</h4><p>볼륨·음소거·잠자기·화면 잠금·다크 모드·휴지통 비우기 등. <code>brightness 40</code>이면 모든 화면 밝기를 한 번에. <code>system</code>을 치면 다 보여요.</p></div>
-      <div><h4>스토어</h4><p><code>store</code>를 치면 런처 안에 확장이 쭉 나와요. 날씨 같은 확장을 받고 지워요.</p></div>
-      <div><h4>게임</h4><p><code>games</code>를 치면 게임 창이 열려요. 홈에서 게임을 받고, 내 새와 하고, 순위를 봐요. 게임에 들어가면 방이 열리고 ‹ 홈으로 돌아와요.</p></div>
-      <div><h4>미니게임</h4><p>런처 창 안에서 바로 하는 짧은 게임이에요. 알일 때는 <code>dash</code>로 데굴데굴 달리기.</p></div>
+      <div><h4>스토어</h4><p><code>store</code>를 치면 런처 안에서 날씨 같은 확장을 받고 지워요.</p></div>
+      <div><h4>게임</h4><p><code>games</code>를 치면 Acci Games 창이 열려요. 첫 비행, 랭킹 등. 알일 때는 <code>dash</code>로 데굴데굴 달리기.</p></div>
       <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 필요한 걸 묻고, 만들고, 검사해서 바로 설치해요. "스토어에 올려 줘"라고 하면 공개돼요.</p></div>
     </div>
   </section>
@@ -431,24 +410,24 @@
     </div>
     <div class="shots">
       <figure class="shot">
-        <div class="scr adopt"><img class="eggs" src="../eggs.webp" width="780" height="203" alt="바탕화면 구석에 나란히 놓인 알 세 개" loading="lazy"><img class="guide" src="../magpie.webp" alt="알 쪽을 보고 선 까치 아치" loading="lazy"><div class="tag"><b>보통 알</b><span>푸른 바탕에 갈색 얼룩</span></div><div class="say">알 셋 중에 하나만 골라 줘.<small><i class="on"></i><i></i><i></i><span><kbd>↩</kbd>다음</span><span><kbd>esc</kbd>나중에</span></small></div></div>
-        <figcaption><b>첫 만남: 알 고르기</b>원할 때 팁에서 '새 한 마리 분양받기'를 누르면, 아치가 알 셋을 물어 와 바탕화면 구석에 내려놓아요. 알에 마우스를 올리면 크기와 무늬가 보이고, 어떤 새인지는 깨어나야 알아요. (예시 화면)</figcaption>
+        <div class="scr adopt"><img class="guide" src="../magpie.webp" alt="런처 위에 앉은 까치 아치" loading="lazy"><div class="box"><img class="eggs" src="../eggs.webp" width="780" height="203" alt="런처 안에서 분양을 기다리는 알 세 개" loading="lazy"></div><div class="name">우윳빛 주근깨 알<span>한 손에 꼭 맞아</span></div></div>
+        <figcaption><b>첫 만남: 알 고르기</b>아치가 알 더미에서 알 셋을 골라 런처 위로 내려앉아요. 알마다 색과 무늬로 붙인 이름이 있고, 어떤 새인지는 깨어나야 알아요. (예시 화면)</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="chat">
           <div class="me">회의록 요점만 세 줄로 정리해 줘</div>
-          <div class="ai"><div class="who2">Claude</div><div>1. 출시는 다음 달 둘째 주. 2. 디자인 확정은 금요일까지. 3. 테스터 20명 더 모으기.</div></div>
-          <div class="bar"><span>Claude · 이어 묻기</span><span>모델·노력 ⌘K</span></div>
+          <div class="ai"><div class="who2">AI 연동 · Claude</div><div>1. 출시는 다음 달 둘째 주. 2. 디자인 확정은 금요일까지. 3. 테스터 20명 더 모으기.</div></div>
+          <div class="bar"><span>Opus 5.5 · 이어 묻기</span><span>⌘K 모델</span></div>
         </div></div>
-        <figcaption><b>AI 연동: 탭으로 묻기</b>켜 둔 Claude Code·Codex 로그인을 그대로 써요. AI 모드에서 ↓를 누르면 지난 대화를 골라 이어 가요. (예시 화면)</figcaption>
+        <figcaption><b>AI 연동: 탭으로 묻기</b>내 Claude Code·Codex 로그인을 그대로 써요. 빈 칸에서 ↓를 누르면 지난 대화를 골라 이어 가요. (예시 화면)</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="바탕화면 아래를 걷는 새" loading="lazy"></div></div>
         <figcaption><b>바탕화면의 새</b>일하는 동안 화면 아래와 창 위를 거닐고, 런처를 부르면 날아와 앉아요. (예시 화면)</figcaption>
       </figure>
       <figure class="shot">
-        <div class="scr"><div class="desk menuscr"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="" loading="lazy"><div class="pmenu"><div>자세히 보기…</div><div>이름 바꾸기…</div><hr><div class="on">내 새 조작하기</div><div>커서 따라오기</div><hr><div>놀 곳 ›</div><div>크기 ›</div><div>보이기 ›</div><hr><div>둥지섬 ›</div><div>Bird 설정…</div></div></div></div>
-        <figcaption><b>오른쪽 클릭 메뉴에 다 있어요</b>새를 오른쪽 클릭하면 자세히 보기, 이름 바꾸기, 내 새 조작하기, 커서 따라오기, 놀 곳과 크기, 둥지섬 보기를 바로 할 수 있어요. (예시 화면)</figcaption>
+        <div class="scr"><div class="desk menuscr"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="../magpie.webp" alt="" loading="lazy"><div class="pmenu"><div>자세히 보기…</div><div>이름 바꾸기…</div><hr><div class="on">내 새 조작하기</div><div>커서 따라오기</div><hr><div>보이기</div><div>둥지섬</div></div></div></div>
+        <figcaption><b>오른쪽 클릭 메뉴에 다 있어요</b>새를 오른쪽 클릭하면 자세히 보기, 이름 바꾸기, 내 새 조작하기, 커서 따라오기, 둥지섬 보기를 바로 할 수 있어요. (예시 화면)</figcaption>
       </figure>
     </div>
   </section>
@@ -461,7 +440,7 @@
         <p>안내자 아치가 물어 온 알에서 누가 나올지는 아무도 몰라요. 까치나 참새일 수도, 퍼핀이나 카카포일 수도 있어요. 모두 69종이에요. 깨어난 새는 런처를 부르면 손에 내려앉듯 날아오고, 업데이트도 물어 와요.</p>
       </div>
       <ul class="petl">
-        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<br><span>아치가 가져온 알 셋 중 하나를 골라 품어요. 새는 한 마리만 키워요. 어떤 새가 나올지는 깨어나 봐야 알고, 그다음엔 아기 새에서 어른 새까지 자라요.</span></div></li>
+        <li>🥚<div>알을 받아 부화시키고, 함께 자라는 새 펫<br><span>아치가 가져온 알 셋 중 하나를 골라 품어요. 어떤 새가 나올지는 깨어나 봐야 알고, 그다음엔 아기 새에서 어른 새까지 자라요.</span></div></li>
         <li>🪶<div>진짜 새처럼 움직여요.<br><span>깃을 고르고, 고개를 갸웃하고, 꼬리를 까딱이고, 창 위나 Dock·작업 표시줄에 내려앉아요.</span></div></li>
         <li>🏝️<div>둥지섬과 랭킹<br><span>모두의 새가 3D 둥지섬에 모이고, 게임마다 랭킹이 있어요. 로그인하면 어느 맥·PC에서든 같은 새가 와요.</span></div></li>
       </ul>
@@ -487,7 +466,7 @@
         <ol>
           <li>받은 <b>Acci.dmg</b>를 열어요.</li>
           <li>창에서 <b>Acci</b>를 <b>응용 프로그램</b> 폴더로 끌어다 놓고, 응용 프로그램 폴더(또는 Spotlight)에서 열어요.</li>
-          <li><kbd>⌘</kbd><kbd>Space</kbd>로 불러요. 빈 칸에서 <kbd>↓</kbd>를 누르면 나오는 팁에서 권한 허용, AI 켜기, 새 분양받기를 원할 때 해요.</li>
+          <li>처음 뜨는 <b>시작 안내</b>에서 단축키와 손쉬운 사용 권한을 정해요.</li>
         </ol>
         <p class="note">Apple 공증을 받은 앱이라 경고 없이 열려요.</p>
       </div>
@@ -509,9 +488,9 @@
       </div>
     </div>
     <div class="steps">
-      <div><h4>단축키로 열기</h4><p>맥은 <kbd>⌘</kbd><kbd>Space</kbd>(Spotlight 단축키는 팁 하나로 옮겨요), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정에서 바꿔요.</p></div>
+      <div><h4>단축키로 열기</h4><p>맥은 시작 안내에서 고른 키(⌥Space 등), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정 › 일반에서 바꿔요.</p></div>
       <div><h4>치고, Enter</h4><p>앱 이름, <code>12*34</code>, <code>100달러</code>… 빈 칸에서 <kbd>↓</kbd>를 누르면 해 볼 만한 것들이 나와요.</p></div>
-      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치고 <kbd>Tab</kbd>을 누르면 켜 둔 AI가 답해요. 설명서는 결과 아래 왼쪽 ≡ 버튼에 있어요.</p></div>
+      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치고 <kbd>Tab</kbd>을 누르면 연결된 AI가 답해요. 설명서는 왼쪽 아래 둥근 버튼에 있어요.</p></div>
     </div>
   </section>
 
@@ -537,14 +516,14 @@
         <ul>
           <li>런처에 <code>feedback</code> 또는 <code>피드백</code>을 치고 이어서 적은 뒤 Enter.</li>
           <li>스크린샷은 <kbd>⌘V</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>V</kbd>)로 붙여요. 4장까지.</li>
-          <li>긴 글은 결과 아래 왼쪽 ≡ 버튼 › 피드백 보내기 창에서.</li>
+          <li>긴 글은 왼쪽 아래 둥근 버튼 › 피드백 보내기 창에서.</li>
           <li>앱이 갑자기 꺼졌다면 다음에 켤 때 멈춘 기록을 보낼지 물어요.</li>
         </ul>
       </div>
       <div class="card">
         <h3>특히 봐 주세요</h3>
         <ul>
-          <li><b>AI 켜기</b>: 팁이나 설정 › AI에서 내 AI를 켜는 게 쉬웠나요?</li>
+          <li><b>AI 연결</b>: 처음 켰을 때 내 AI가 저절로 잡혔나요?</li>
           <li><b>검색</b>: 찾는 게 첫 줄에 나오나요? 엉뚱한 게 위에 뜨면 알려 주세요.</li>
           <li><b>단축키</b>: 다른 앱 단축키와 부딪히지 않나요?</li>
           <li><b>펫</b>: 화면 아래 펫이 귀여운가요, 거슬리나요?</li>
@@ -571,9 +550,9 @@
   <section id="faq">
     <div class="sh"><div class="lab">자주 묻는 것</div><h2>궁금한 것</h2></div>
     <details><summary>돈이 드나요?</summary><p>아니요. Acci는 무료예요. AI는 이미 쓰고 있는 Claude·ChatGPT 구독(또는 내 컴퓨터의 Ollama)을 그대로 쓰니 따로 내는 돈이 없어요.</p></details>
-    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, System Actions, 게임, 펫은 AI 없이 돼요. AI 연동만 AI 로그인과 켜기가 필요해요.</p></details>
+    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, System Actions, 게임, 펫은 AI 없이 돼요. AI 연동만 AI 로그인이 필요해요.</p></details>
     <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백, 보낼지 물어본 뒤 보낸 멈춤 기록, 하루 한 번 익명으로 세는 사용자 수뿐이에요. 로그인하면 새 기록이 계정에 저장돼요(<a href="privacy.html">개인정보 처리방침</a>).</p></details>
-    <details><summary>Raycast·Spotlight와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 처음부터 ⌘Space로 열리고, Spotlight 단축키는 팁 하나로 옮겨 줘요.</p></details>
+    <details><summary>Raycast·Spotlight와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 시작 안내에서 ⌘Space를 Acci로 바꿀 수도 있어요.</p></details>
     <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 새가 날아가 새 버전을 물어 오고, Acci가 새 버전으로 다시 켜지면 그걸 들고 돌아와요.</p></details>
   </section>
 
@@ -621,48 +600,41 @@
 addEventListener('scroll', () => document.querySelector('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// The launcher mock, as the Mac launcher is now: the empty bar shows a home line and one chip, typing opens inline rows
-// (title, gray owner, type on the right) under section names and the status bar; Tab turns it into AI mode.
+// The launcher mock: types an example, shows the rows the real launcher shows for it.
 (() => {
-  const T = { home: ['오늘은 무엇을 해 볼까요?', '앱을 열거나, 무엇이든 물어봐요', '12*3+4처럼 치면 바로 계산해요'], aiph: 'Claude에게 물어보기', ask: 'AI에게 묻기', act: '동작', send: '전송', model: '모델·노력', search: '검색', past: '지난 대화' };
   const ic = (bg, t) => `<span class="ico" style="background:${bg}">${t}</span>`;
   const S = [
-    { q: 'saf', enter: '열기', secs: [['결과', [[ic('#2f7cf6', '◎'), 'Safari', '', '앱']]], ['파일 및 폴더', [[ic('#8d8c94', '¶'), 'safety-checklist.pdf', '~/Documents', '파일']]]] },
-    { q: '12*34+5', enter: '결과 복사', secs: [['계산기', [[ic('#f2b33d', '='), '<span class="big">413</span>', '계산 결과 · Enter로 복사', '계산기']]]] },
-    { q: '100달러', enter: '결과 복사', secs: [['환율', [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '환율']]]] },
-    { q: 'brightness 40', enter: '밝기 맞추기', secs: [['결과', [[ic('#e0a020', '☀'), '화면 밝기 40%', '시스템 동작', '명령']]]] },
-    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, enter: '묻기', secs: [['더 찾아보기', [[ic('#7b6cf6', '✦'), 'Claude에게 묻기', '', 'AI']]]],
+    { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', '앱'], [ic('#6b6a72', '⚙'), 'Safari 설정', '시스템 설정', '명령'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', '문서', '파일']] },
+    { q: '12*34+5', sec: '계산기', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter로 복사']] },
+    { q: '100달러', sec: '환율', rows: [[ic('#3fa56b', '₩'), '<span class="big">약 14만 원</span>', 'USD → KRW', '예시 값']] },
+    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), '밝기 40%', 'System Actions', '명령'], [ic('#e0a020', '☀'), 'Set Brightness', 'System Actions', '명령']] },
+    { q: 'git rebase랑 merge 차이가 뭐야?', ai: true, sec: 'AI에게 묻기', rows: [],
       ans: '<code>merge</code>는 두 갈래를 합친 기록을 새로 남기고, <code>rebase</code>는 내 커밋을 상대 끝으로 옮겨 한 줄로 만들어요. 함께 쓰는 브랜치는 merge, 혼자 쓰는 브랜치 정리는 rebase가 무난해요.' },
   ];
-  const $ = id => document.getElementById(id);
-  const L = $('launcher'), bar = $('lbar'), q = $('q'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip');
+  const q = document.getElementById('q'), rows = document.getElementById('rows'), sec = document.getElementById('lsec');
+  const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint'), bar = document.querySelector('.lbar');
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  const hints = list => { keys.innerHTML = list.map(([l, k, c]) => `<span${c ? ` class="${c}"` : ''}>${l}<kbd>${k}</kbd></span>`).join(''); };
   const show = s => {
-    res.innerHTML = s.secs.map(([h, rs]) => `<div class="lsec">${h}</div><ul class="rows">` + rs.map(r => `<li>${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('') + '</ul>').join('');
-    const li = [...res.querySelectorAll('li')]; li[0].classList.add('sel');
-    li.forEach((x, i) => setTimeout(() => x.classList.add('in'), 40 + i * 60));
-    hints([[s.enter, '↩'], [T.ask, '⇥', 'x'], [T.act, '⌘K', 'x']]); L.classList.add('open');
+    sec.textContent = s.sec || '결과';
+    rows.innerHTML = s.rows.map((r, i) => `<li class="${i ? '' : 'sel'}">${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('');
+    [...rows.children].forEach((li, i) => setTimeout(() => li.classList.add('in'), 40 + i * 60));
   };
-  const aiMode = s => { bar.classList.add('aion'); L.classList.add('chatting'); hints([[T.send, '↩', 'hot'], [T.model, '⌘K', 'x'], [T.search, '⇥', 'x'], [T.past, '↓']]); };
-  const empty = (n) => { L.className = 'launcher'; bar.className = 'lbar'; chip.classList.remove('off'); me.textContent = ''; ans.innerHTML = ''; q.innerHTML = `<span class="ph">${T.home[n % T.home.length]}</span>`; };
-  if (still) { const s = S[S.length - 1]; show(s); aiMode(s); chip.classList.add('off'); me.textContent = s.q; ans.innerHTML = s.ans; q.innerHTML = `<span class="ph">${T.aiph}</span>`; return; }
+  if (still) { const s = S[4]; q.textContent = s.q; bar.classList.add('ai'); show(s); box.classList.add('on'); ans.innerHTML = s.ans; return; }
   (async () => {
     for (let n = 0; ; n = (n + 1) % S.length) {
       const s = S[n];
-      empty(n); await wait(1500);
-      chip.classList.add('off');
+      box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci'; bar.classList.remove('ai');
+      q.innerHTML = '<span class="ph">무엇이든 치세요…</span>'; await wait(700);
       let t = '';
       for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
-      await wait(160); show(s);
+      if (s.ai) { hint.textContent = '⇥ AI에게 묻기'; await wait(700); bar.classList.add('ai'); }
+      await wait(160); show(s); hint.textContent = s.ai ? '↩ 보내기' : (s.sec ? '↩ 복사' : '↩ 열기');
       if (s.ai) {
-        await wait(900); keys.children[1].classList.add('hot'); await wait(700);
-        aiMode(s); await wait(800);
-        me.textContent = s.q; q.innerHTML = `<span class="ph">${T.aiph}</span>`; await wait(500);
+        await wait(900); box.classList.add('on');
         const words = s.ans.split(/(?=\s)/);
         for (let i = 1; i <= words.length; i++) { ans.innerHTML = words.slice(0, i).join(''); await wait(55); }
         await wait(3600);
-      } else await wait(2400);
+      } else await wait(2200);
       if (window.birdHop) window.birdHop();
     }
   })();
@@ -672,15 +644,14 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 { const h = document.getElementById('perch');
   window.birdHop = () => { if (still) return; h.classList.remove('hop'); void h.offsetWidth; h.classList.add('hop'); };
   h.addEventListener('click', window.birdHop); }
-// 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋, 한국어 짝(ko)이 있으면 그것을
+// 업데이트 내역: changes.json(publish.mjs가 릴리스 때마다 만듦)에서 최근 셋
 (function () {
   const esc = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const item = t => { const m = /^\[(맥|윈도우|Mac|Windows)\]\s*/.exec(t); return '<li>' + (m ? '<span class="os">' + ({ Mac: '맥', Windows: '윈도우' }[m[1]] || m[1]) + '</span>' + esc(t.slice(m[0].length)) : esc(t)) + '</li>'; };
   const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
   fetch('../changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
-    document.getElementById('chipv').textContent = 'v' + es[0].v + ' 새 기능';   // the launcher mock's chip names the newest version
-    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e0 => e0.ko ? Object.assign({}, e0, e0.ko) : e0).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
+    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
     document.getElementById('updates').hidden = false;
   }).catch(() => {});
 })();
