@@ -30,32 +30,32 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.168",
-  "name": "Windows 0.5.168",
+  "tag_name": "win-v0.5.169",
+  "name": "Windows 0.5.169",
   "draft": false,
   "prerelease": false,
-  "body": "The gray label beside a search result now follows one rule.\n\n- A command shows the extension it belongs to (Play Games · Games), and a built-in extension's own row shows Acci (Games · Acci), the way Raycast does.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.168",
+  "body": "Your egg and bird no longer show explanation text around them and 9 more\n\n- Hints like \"the egg feels a little warmer\", the hatch and grow-up lines, the naming tip, poop and care replies, and intruder and control mode notes no longer pop up next to your egg or bird (on Windows, no more notification balloons for them).\n- Your bird's state shows through how it moves and glows. Commands you run yourself, like status, still answer.\n- The empty launcher shows one first hint at a time in place of the home line: press ↓ for suggestions and tips, then press ⇥ (Tab on Windows) to connect an AI if none is connected, then press ↓ to adopt a bird if you have none.\n- A hint goes away for good once you do it. Under its tip in the ↓ list, Remind Me Later hides it for three days and Don't Show Again ends it; a hint you leave alone rests after twelve opens and stops after its second rest.\n- In AI mode with no AI connected, the empty field says so and ↩ opens Settings › AI; ⌘K (Ctrl+K on Windows) has Connect AI, Remind Me Later and Don't Show Again. Typing a question still signs you in and asks, as before.\n- Tab for AI, past AI chats, System Actions, the store, Games, Win+arrow keys and the bird menu are on the page\n- The birds, the magpie and the egg screen are drawn by the app itself\n- When an update is out, only the update pill shows, and Enter installs it.\n- Otherwise, if you haven't seen What's New yet, its pill shows instead, and Enter on the empty bar opens it. The pill stays until you open it.\n- Signing in with a bird you already had uploaded it, but Settings › Account › My Bird still said there were no birds until Acci restarted. The list now refreshes after every sync.\n- The Try It, Next Update and Close rows under a What's New card now show plain gray line icons instead of colored tiles, like other action rows.\n- [Mac] Nest Island can be dragged by its top edge (the island still turns when you drag the scene), so it can go to another display or into macOS tiling; double-clicking the top edge zooms it.\n- [Mac] Acci's window commands (next/previous display, halves, maximize…) now move Acci's own windows too: Nest Island, games and settings.\n- [Mac] A Window menu while one of these windows is open, with macOS's own Fill, Center, Move & Resize and Move to display.\n- Both windows open where you left them, on the same display; if that display is gone they open on the current one.\n- The sign-in result page uses Acci's logo and the voxel magpie instead of an emoji, matches the download site's colors in light and dark mode, and shows which account you signed in with.\n- Sign-in stopped, timed out and failed pages share the same look and say how to try again; error details sit behind a Details toggle.\n- [Windows] After signing in, the Acci settings window comes back to the front, like on Mac.\n- Click your name to change it. It follows your account to every Mac and PC.\n- Click the picture to choose a photo or go back to the default picture.\n- Type `store` in the launcher and every extension is listed right away: name, a short description and whether it is installed, installed ones first. Type more to search the store.\n- Tab filters the list: all extensions, installed, Acci official or community.\n- Enter on an extension shows its details: get or install it, update it, open it, go to its settings or remove it, plus who made it, its version, permissions and commands.\n- The Store page is gone from Settings. Each extension's own settings stay on its page, and Publish to Store stays on the page of an extension you made.\n- [Mac] ⌘K on an extension shows the same actions, with Refresh Store.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.169",
   "assets": [
    {
-    "name": "acci-0.5.168-win-x64.zip",
-    "size": 104003793,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-0.5.168-win-x64.zip"
+    "name": "acci-0.5.169-win-x64.zip",
+    "size": 104030845,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-0.5.169-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.168-win-x64.zip",
-    "size": 104018567,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-dev-0.5.168-win-x64.zip"
+    "name": "acci-dev-0.5.169-win-x64.zip",
+    "size": 104045619,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-dev-0.5.169-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.168.exe",
-    "size": 74389926,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/Acci-Setup-0.5.168.exe"
+    "name": "Acci-Setup-0.5.169.exe",
+    "size": 74411207,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/Acci-Setup-0.5.169.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.168.exe",
-    "size": 74455944,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/AcciDev-Setup-0.5.168.exe"
+    "name": "AcciDev-Setup-0.5.169.exe",
+    "size": 74474691,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/AcciDev-Setup-0.5.169.exe"
    }
   ]
  }
