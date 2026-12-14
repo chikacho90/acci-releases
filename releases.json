@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.161",
-  "name": "Acci 0.5.161",
+  "tag_name": "v0.5.162",
+  "name": "Acci 0.5.162",
   "draft": false,
   "prerelease": false,
-  "body": "Redrawn sign-in icons in Settings › Account\n\n- The three \"When You Sign In\" rows now have proper drawn icons like the extension icons: two devices sharing one bird, a bird saved in the cloud, and one bird on the ranking podium.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.161",
+  "body": "Eggs on the adoption screen now have names and 1 more\n\n- Each egg is called by its color and markings, like \"Milky freckled egg\", with how it feels in your hand underneath.\n- New `control` command (Control My Bird): ← → (or A D) walks, rolls or waddles your bird or egg, Space or ↑ jumps or flies, ↓ or walking off the edge brings it down. Esc, clicking another app or switching apps turns it off.\n- New `follow` command (Follow the Cursor): your bird follows your cursor as far as it can, looks at it, pecks and plays with it up close, and flees if you shake the cursor hard. It goes back to its own business when the cursor rests, and running the command again turns it off.\n- Both keep the desktop bird rules: it never stays still in mid-air and only lands on window tops, the screen bottom and the Dock or taskbar.\n- [Mac] A small key hint shows above your bird while control mode is on.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.162",
   "assets": [
    {
-    "name": "Acci-0.5.161.dmg",
-    "size": 13067652,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/Acci-0.5.161.dmg"
+    "name": "Acci-0.5.162.zip",
+    "size": 12297592,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.zip"
    },
    {
-    "name": "Acci-0.5.161.zip",
-    "size": 12261953,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/Acci-0.5.161.zip"
+    "name": "Acci-0.5.162.dmg",
+    "size": 13099476,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.dmg"
    },
    {
-    "name": "AcciDev-0.5.161.dmg",
-    "size": 13129304,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/AcciDev-0.5.161.dmg"
+    "name": "AcciDev-0.5.162.dmg",
+    "size": 13159732,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.dmg"
    },
    {
-    "name": "AcciDev-0.5.161.zip",
-    "size": 12255342,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/AcciDev-0.5.161.zip"
+    "name": "AcciDev-0.5.162.zip",
+    "size": 12290841,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.zip"
    }
   ]
  },
