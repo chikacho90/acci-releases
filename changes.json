@@ -1,22 +1,6 @@
 {
  "entries": [
   {
-   "v": "0.5.167",
-   "date": "2026-12-14",
-   "title": "Smoother control mode",
-   "items": [
-    "The key hint over your bird shows only for a few seconds when control mode starts. After that, a small dot shows the mode is on.",
-    "Mashing the arrow keys and Space no longer makes your egg jump around or flicker."
-   ],
-   "ko": {
-    "title": "더 매끄러운 조작 모드",
-    "items": [
-     "조작 모드를 켜면 새 머리 위 키 안내가 몇 초만 보이고, 그 뒤엔 작은 점 하나로 켜져 있는 걸 알려요.",
-     "방향키와 스페이스를 마구 눌러도 알이 튀거나 깜빡이지 않아요."
-    ]
-   }
-  },
-  {
    "v": "0.5.166",
    "date": "2026-12-14",
    "title": "Everything for your bird in its right-click menu, System Actions now has Set Brightness",
