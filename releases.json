@@ -30,32 +30,32 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.167",
-  "name": "Windows 0.5.167",
+  "tag_name": "win-v0.5.168",
+  "name": "Windows 0.5.168",
   "draft": false,
   "prerelease": false,
-  "body": "Control mode is calmer and smoother.\n\n- The key hint over your bird shows only for a few seconds when control mode starts, then a small dot stays to show the mode is on.\n- Mashing the arrow keys and Space no longer makes your egg jump around or flicker: a jump pressed mid-roll waits for the roll to finish.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.167",
+  "body": "The gray label beside a search result now follows one rule.\n\n- A command shows the extension it belongs to (Play Games · Games), and a built-in extension's own row shows Acci (Games · Acci), the way Raycast does.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.168",
   "assets": [
    {
-    "name": "acci-0.5.167-win-x64.zip",
-    "size": 104003045,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-0.5.167-win-x64.zip"
+    "name": "acci-0.5.168-win-x64.zip",
+    "size": 104003793,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-0.5.168-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.167-win-x64.zip",
-    "size": 104017819,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-dev-0.5.167-win-x64.zip"
+    "name": "acci-dev-0.5.168-win-x64.zip",
+    "size": 104018567,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-dev-0.5.168-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.167.exe",
-    "size": 74399342,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/Acci-Setup-0.5.167.exe"
+    "name": "Acci-Setup-0.5.168.exe",
+    "size": 74389926,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/Acci-Setup-0.5.168.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.167.exe",
-    "size": 74450468,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/AcciDev-Setup-0.5.167.exe"
+    "name": "AcciDev-Setup-0.5.168.exe",
+    "size": 74455944,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/AcciDev-Setup-0.5.168.exe"
    }
   ]
  }
