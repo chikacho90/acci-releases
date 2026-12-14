@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.196",
+   "date": "2026-12-14T16:55:13Z",
+   "note": "Command names now stay in one language.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.196-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/acci-dev-0.5.196-win-x64.zip",
+    "AcciDev-Setup-0.5.196.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/AcciDev-Setup-0.5.196.exe",
+    "AcciDev-0.5.196.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.dmg",
+    "AcciDev-0.5.196.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.zip"
+   }
+  },
+  {
    "v": "0.5.195",
    "date": "2026-12-14T14:06:07Z",
    "note": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.",
@@ -1411,23 +1428,6 @@
     "Acci-0.5.115.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.115/Acci-0.5.115.zip",
     "acci-0.5.115-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/acci-0.5.115-win-x64.zip",
     "Acci-Setup-0.5.115.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/Acci-Setup-0.5.115.exe"
-   }
-  },
-  {
-   "v": "0.5.114",
-   "date": "2026-12-12T05:23:05Z",
-   "note": "런처에서 Bird 명령들도 둥지 알 아이콘으로 나와",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.114.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.dmg",
-    "Acci-0.5.114.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.zip",
-    "acci-0.5.114-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/acci-0.5.114-win-x64.zip",
-    "Acci-Setup-0.5.114.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/Acci-Setup-0.5.114.exe"
    }
   }
  ]
