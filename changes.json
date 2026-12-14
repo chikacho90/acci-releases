@@ -1,6 +1,20 @@
 {
  "entries": [
   {
+   "v": "0.5.156",
+   "date": "2026-12-14",
+   "title": "Poops no longer pile up on one spot",
+   "items": [
+    "When your bird stayed still, poops landed on top of each other, so cleaning one showed another. Now each lands a little to the side."
+   ],
+   "ko": {
+    "title": "똥이 한 자리에 겹쳐 쌓이지 않아요",
+    "items": [
+     "새가 한자리에 있으면 똥이 정확히 겹쳐 생겨서, 치워도 밑에 또 있었어요. 이제 하나씩 옆으로 비켜 놓여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.155",
    "date": "2026-12-14",
    "title": "The launcher keeps your place",
