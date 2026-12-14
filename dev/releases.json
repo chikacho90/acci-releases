@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.193",
-  "name": "Acci Dev 0.5.193",
+  "tag_name": "v0.5.194",
+  "name": "Acci Dev 0.5.194",
   "draft": false,
   "prerelease": false,
-  "body": "When you finish signing in in your browser, Acci now brings Settings › Account back to the front and shows you signed in.\n\n- Settings › Account comes to the front as soon as the browser sign-in is done, even if you closed Settings or moved to another page while waiting.\n- The page is drawn again right then, so it never stays on \"Signing in…\".\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.193",
+  "body": "Egg Dash starts again when you call it by name.\n\n- Typing Egg Dash (or dash) and pressing Enter, or picking it from the bird's menu, gets the mini-game and starts it right away, instead of opening the store. Since 0.5.172 it counted as not installed for people who had played before.\n- The game takes the keyboard back if another window had it, so Space jumps from the first press.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.194",
   "assets": [
    {
-    "name": "AcciDev-0.5.193.dmg",
-    "size": 13668900,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.193/AcciDev-0.5.193.dmg"
+    "name": "AcciDev-0.5.194.zip",
+    "size": 12822179,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.zip"
    },
    {
-    "name": "AcciDev-0.5.193.zip",
-    "size": 12821534,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.193/AcciDev-0.5.193.zip"
+    "name": "AcciDev-0.5.194.dmg",
+    "size": 13669306,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.dmg"
    }
   ]
  },
