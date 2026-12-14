@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.177",
-  "name": "Acci Dev 0.5.177",
+  "tag_name": "v0.5.178",
+  "name": "Acci Dev 0.5.178",
   "draft": false,
   "prerelease": false,
-  "body": "PR merges run on the Windows runner, so they no longer wait behind other Mac builds.\n\n- Internal: faster Acci Dev releases.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.177",
+  "body": "Acci Dev's menu bar icon is the same size as Acci's\n\n- [Mac] Acci Dev shows the Acci mark with a small orange D badge in the menu bar, in place of the mark with a wide \"DEV\" label beside it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.178",
   "assets": [
    {
-    "name": "AcciDev-0.5.177.dmg",
-    "size": 13523998,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.dmg"
+    "name": "AcciDev-0.5.178.zip",
+    "size": 12670001,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.zip"
    },
    {
-    "name": "AcciDev-0.5.177.zip",
-    "size": 12665651,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.zip"
+    "name": "AcciDev-0.5.178.dmg",
+    "size": 13528534,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.178",
-  "name": "Acci Dev Windows 0.5.178",
+  "tag_name": "win-v0.5.179",
+  "name": "Acci Dev Windows 0.5.179",
   "draft": false,
   "prerelease": false,
-  "body": "Acci Dev's menu bar icon is the same size as Acci's\n\n- [Mac] Acci Dev shows the Acci mark with a small orange D badge in the menu bar, in place of the mark with a wide \"DEV\" label beside it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.178",
+  "body": "Egg Dash is now a journey: your egg rolls out into a wild world\n\n- The run passes through four lands, each with its own sky and ground: a sunny meadow, a rocky field at dusk, dark woods at night and storm cliffs in the rain.\n- Press Space or ↑ again in the air for a double jump.\n- New things in the way: low thorn bushes, tall rocks that need a double jump, and gaps in the ground.\n- Big birds (crows, gulls, hawks) swoop at your egg. Jump over the low ones and stay down under the high ones. A \"!\" warns you before one arrives.\n- Each new land shows its name and what to watch for.\n- The Egg Dash leaderboard starts fresh for the new world.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.179",
   "assets": [
    {
-    "name": "acci-dev-0.5.178-win-x64.zip",
-    "size": 104220405,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.178/acci-dev-0.5.178-win-x64.zip"
+    "name": "acci-dev-0.5.179-win-x64.zip",
+    "size": 104232031,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/acci-dev-0.5.179-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.178.exe",
-    "size": 74617639,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.178/AcciDev-Setup-0.5.178.exe"
+    "name": "AcciDev-Setup-0.5.179.exe",
+    "size": 74640770,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/AcciDev-Setup-0.5.179.exe"
    }
   ]
  }
