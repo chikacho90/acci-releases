@@ -19,7 +19,7 @@
   {
    "v": "0.5.169",
    "date": "2026-12-14",
-   "title": "No more text around your bird, First hints in the launcher, One pill at a time in the launcher, Your bird shows in your account right after sign-in, Cleaner icons on the What's New card, Move Nest Island and games anywhere, A nicer sign-in page, Your name and picture in Settings › Account, The extension store opens in the launcher",
+   "title": "A quieter bird, simpler hints and the store in the launcher",
    "items": [
     "Hints and explanations like \"the egg feels a little warmer\" no longer pop up next to your egg or bird.",
     "Commands you run yourself, like status, still answer.",
@@ -43,7 +43,7 @@
     "The Store page is no longer in Settings."
    ],
    "ko": {
-    "title": "새 주변 설명 글이 사라졌어요, 런처 첫 사용 안내, 런처 알약이 한 번에 하나만 보여요, 로그인하면 내 새가 계정에 바로 보여요, 새 기능 카드 아이콘이 깔끔해졌어요, 둥지섬·게임 창을 어디로든 옮겨요, 로그인 화면이 깔끔해졌어요, 설정 › 계정에서 이름과 사진 바꾸기, 확장 스토어가 런처 안에서 열려요",
+    "title": "조용해진 새, 하나씩 나오는 안내, 런처 안 스토어",
     "items": [
      "'알이 조금 따뜻해진 것 같아' 같은 힌트와 설명이 알이나 새 옆에 더 이상 뜨지 않아요.",
      "상태 보기처럼 직접 부른 명령은 그대로 답해요.",
