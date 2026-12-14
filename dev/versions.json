@@ -1,0 +1,1426 @@
+{
+ "versions": [
+  {
+   "v": "0.5.190",
+   "date": "2026-12-14T12:49:12Z",
+   "note": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.190-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/acci-dev-0.5.190-win-x64.zip",
+    "AcciDev-Setup-0.5.190.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/AcciDev-Setup-0.5.190.exe",
+    "AcciDev-0.5.190.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.dmg",
+    "AcciDev-0.5.190.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.zip"
+   }
+  },
+  {
+   "v": "0.5.189",
+   "date": "2026-12-14T12:42:49Z",
+   "note": "Windows: signing in no longer spins forever after the browser says you're in.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.189-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/acci-dev-0.5.189-win-x64.zip",
+    "AcciDev-Setup-0.5.189.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/AcciDev-Setup-0.5.189.exe"
+   }
+  },
+  {
+   "v": "0.5.188",
+   "date": "2026-12-14T12:33:56Z",
+   "note": "The sign-in page shows the current magpie.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.188-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/acci-dev-0.5.188-win-x64.zip",
+    "AcciDev-Setup-0.5.188.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/AcciDev-Setup-0.5.188.exe",
+    "AcciDev-0.5.188.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.dmg",
+    "AcciDev-0.5.188.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.zip"
+   }
+  },
+  {
+   "v": "0.5.187",
+   "date": "2026-12-14T12:25:08Z",
+   "note": "Store, Game Store, Extensions and Games are now commands you open with Enter.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.187-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.187/acci-dev-0.5.187-win-x64.zip",
+    "AcciDev-Setup-0.5.187.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.187/AcciDev-Setup-0.5.187.exe",
+    "AcciDev-0.5.187.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.dmg",
+    "AcciDev-0.5.187.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.zip"
+   }
+  },
+  {
+   "v": "0.5.186",
+   "date": "2026-12-14T12:12:09Z",
+   "note": "The launcher no longer stays open without a cursor.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.186-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.186/acci-dev-0.5.186-win-x64.zip",
+    "AcciDev-Setup-0.5.186.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.186/AcciDev-Setup-0.5.186.exe",
+    "AcciDev-0.5.186.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.dmg",
+    "AcciDev-0.5.186.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.zip"
+   }
+  },
+  {
+   "v": "0.5.185",
+   "date": "2026-12-14T12:06:53Z",
+   "note": "Acci Dev checks for updates more often.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.185-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.185/acci-dev-0.5.185-win-x64.zip",
+    "AcciDev-Setup-0.5.185.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.185/AcciDev-Setup-0.5.185.exe"
+   }
+  },
+  {
+   "v": "0.5.183",
+   "date": "2026-12-14T11:58:05Z",
+   "note": "The installer disk ejects itself after you install Acci.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
+   "v": "0.5.181",
+   "date": "2026-12-14T11:53:18Z",
+   "note": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.181-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.181/acci-dev-0.5.181-win-x64.zip",
+    "AcciDev-Setup-0.5.181.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.181/AcciDev-Setup-0.5.181.exe",
+    "AcciDev-0.5.181.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.dmg",
+    "AcciDev-0.5.181.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.zip"
+   }
+  },
+  {
+   "v": "0.5.180",
+   "date": "2026-12-14T11:48:33Z",
+   "note": "The download page no longer goes back to an older copy and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
+   "v": "0.5.179",
+   "date": "2026-12-14T11:38:29Z",
+   "note": "Egg Dash is now a journey: your egg rolls out into a wild world",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.179-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/acci-dev-0.5.179-win-x64.zip",
+    "AcciDev-Setup-0.5.179.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/AcciDev-Setup-0.5.179.exe"
+   }
+  },
+  {
+   "v": "0.5.178",
+   "date": "2026-12-14T11:23:22Z",
+   "note": "Acci Dev's menu bar icon is the same size as Acci's",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.178-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.178/acci-dev-0.5.178-win-x64.zip",
+    "AcciDev-Setup-0.5.178.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.178/AcciDev-Setup-0.5.178.exe",
+    "AcciDev-0.5.178.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.dmg",
+    "AcciDev-0.5.178.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.zip"
+   }
+  },
+  {
+   "v": "0.5.177",
+   "date": "2026-12-14T11:15:56Z",
+   "note": "PR merges run on the Windows runner, so they no longer wait behind other Mac builds.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.177.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.dmg",
+    "AcciDev-0.5.177.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.zip"
+   }
+  },
+  {
+   "v": "0.5.176",
+   "date": "2026-12-14T11:08:07Z",
+   "note": "Tips is a real extension now, with its own icon on every tip.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.176-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/acci-dev-0.5.176-win-x64.zip",
+    "AcciDev-Setup-0.5.176.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/AcciDev-Setup-0.5.176.exe",
+    "AcciDev-0.5.176.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.dmg",
+    "AcciDev-0.5.176.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.zip"
+   }
+  },
+  {
+   "v": "0.5.175",
+   "date": "2026-12-14T10:57:57Z",
+   "note": "Eggs and birds stay sharp at any size",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.175-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/acci-dev-0.5.175-win-x64.zip",
+    "AcciDev-Setup-0.5.175.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/AcciDev-Setup-0.5.175.exe",
+    "AcciDev-0.5.175.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.dmg",
+    "AcciDev-0.5.175.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.zip"
+   }
+  },
+  {
+   "v": "0.5.174",
+   "date": "2026-12-14T10:12:41Z",
+   "note": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.174-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/acci-dev-0.5.174-win-x64.zip",
+    "AcciDev-Setup-0.5.174.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/AcciDev-Setup-0.5.174.exe",
+    "AcciDev-0.5.174.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.dmg",
+    "AcciDev-0.5.174.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.zip"
+   }
+  },
+  {
+   "v": "0.5.173",
+   "date": "2026-12-14T10:07:17Z",
+   "note": "Currency conversion is part of the Calculator now, for any currency.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.173-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.173/acci-dev-0.5.173-win-x64.zip",
+    "AcciDev-Setup-0.5.173.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.173/AcciDev-Setup-0.5.173.exe",
+    "AcciDev-0.5.173.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.dmg",
+    "AcciDev-0.5.173.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.zip"
+   }
+  },
+  {
+   "v": "0.5.172",
+   "date": "2026-12-14T09:46:51Z",
+   "note": "Your bird is now your account picture until you choose a photo and 7 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.172-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/acci-dev-0.5.172-win-x64.zip",
+    "AcciDev-Setup-0.5.172.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/AcciDev-Setup-0.5.172.exe",
+    "AcciDev-0.5.172.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.dmg",
+    "AcciDev-0.5.172.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.zip"
+   }
+  },
+  {
+   "v": "0.5.171",
+   "date": "2026-12-14T09:49:00Z",
+   "note": "A short welcome when you first open Acci.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.171.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.dmg",
+    "AcciDev-0.5.171.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.zip"
+   }
+  },
+  {
+   "v": "0.5.170",
+   "date": "2026-12-14T08:55:04Z",
+   "note": "The launcher finds commands only by the words you can see and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.170.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.170/Acci-0.5.170.dmg",
+    "Acci-0.5.170.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.170/Acci-0.5.170.zip",
+    "AcciDev-0.5.170.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.170/AcciDev-0.5.170.dmg",
+    "AcciDev-0.5.170.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.170/AcciDev-0.5.170.zip",
+    "acci-0.5.170-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/acci-0.5.170-win-x64.zip",
+    "acci-dev-0.5.170-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/acci-dev-0.5.170-win-x64.zip",
+    "Acci-Setup-0.5.170.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/Acci-Setup-0.5.170.exe",
+    "AcciDev-Setup-0.5.170.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/AcciDev-Setup-0.5.170.exe"
+   }
+  },
+  {
+   "v": "0.5.169",
+   "date": "2026-12-14T08:43:04Z",
+   "note": "Your egg and bird no longer show explanation text around them and 9 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.169.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/Acci-0.5.169.dmg",
+    "Acci-0.5.169.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/Acci-0.5.169.zip",
+    "AcciDev-0.5.169.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/AcciDev-0.5.169.dmg",
+    "AcciDev-0.5.169.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/AcciDev-0.5.169.zip",
+    "acci-0.5.169-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-0.5.169-win-x64.zip",
+    "acci-dev-0.5.169-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-dev-0.5.169-win-x64.zip",
+    "Acci-Setup-0.5.169.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/Acci-Setup-0.5.169.exe",
+    "AcciDev-Setup-0.5.169.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/AcciDev-Setup-0.5.169.exe"
+   }
+  },
+  {
+   "v": "0.5.168",
+   "date": "2026-12-14T08:12:10Z",
+   "note": "The gray label beside a search result now follows one rule.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.168.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/Acci-0.5.168.dmg",
+    "Acci-0.5.168.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/Acci-0.5.168.zip",
+    "AcciDev-0.5.168.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/AcciDev-0.5.168.dmg",
+    "AcciDev-0.5.168.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.168/AcciDev-0.5.168.zip",
+    "acci-0.5.168-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-0.5.168-win-x64.zip",
+    "acci-dev-0.5.168-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-dev-0.5.168-win-x64.zip",
+    "Acci-Setup-0.5.168.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/Acci-Setup-0.5.168.exe",
+    "AcciDev-Setup-0.5.168.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/AcciDev-Setup-0.5.168.exe"
+   }
+  },
+  {
+   "v": "0.5.167",
+   "date": "2026-12-14T07:16:11Z",
+   "note": "Control mode is calmer and smoother.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.167.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.dmg",
+    "Acci-0.5.167.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.zip",
+    "AcciDev-0.5.167.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.dmg",
+    "AcciDev-0.5.167.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.zip",
+    "acci-0.5.167-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-0.5.167-win-x64.zip",
+    "acci-dev-0.5.167-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-dev-0.5.167-win-x64.zip",
+    "Acci-Setup-0.5.167.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/Acci-Setup-0.5.167.exe",
+    "AcciDev-Setup-0.5.167.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/AcciDev-Setup-0.5.167.exe"
+   }
+  },
+  {
+   "v": "0.5.166",
+   "date": "2026-12-14T07:03:06Z",
+   "note": "Every bird action and setting is now in the bird's right-click menu and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.166.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/Acci-0.5.166.dmg",
+    "Acci-0.5.166.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/Acci-0.5.166.zip",
+    "AcciDev-0.5.166.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/AcciDev-0.5.166.dmg",
+    "AcciDev-0.5.166.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/AcciDev-0.5.166.zip",
+    "acci-0.5.166-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/acci-0.5.166-win-x64.zip",
+    "acci-dev-0.5.166-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/acci-dev-0.5.166-win-x64.zip",
+    "Acci-Setup-0.5.166.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/Acci-Setup-0.5.166.exe",
+    "AcciDev-Setup-0.5.166.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/AcciDev-Setup-0.5.166.exe"
+   }
+  },
+  {
+   "v": "0.5.165",
+   "date": "2026-12-14T06:44:26Z",
+   "note": "↑ and ↓ now pass through the empty launcher before switching sides.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.165.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.dmg",
+    "Acci-0.5.165.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.zip",
+    "AcciDev-0.5.165.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.dmg",
+    "AcciDev-0.5.165.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.zip",
+    "acci-0.5.165-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/acci-0.5.165-win-x64.zip",
+    "acci-dev-0.5.165-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/acci-dev-0.5.165-win-x64.zip",
+    "Acci-Setup-0.5.165.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/Acci-Setup-0.5.165.exe",
+    "AcciDev-Setup-0.5.165.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/AcciDev-Setup-0.5.165.exe"
+   }
+  },
+  {
+   "v": "0.5.164",
+   "date": "2026-12-14T06:31:14Z",
+   "note": "Extension pages in Acci Settings now show the extension's own settings first.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.164.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.dmg",
+    "Acci-0.5.164.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.zip",
+    "AcciDev-0.5.164.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.dmg",
+    "AcciDev-0.5.164.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.zip",
+    "acci-0.5.164-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.164/acci-0.5.164-win-x64.zip",
+    "acci-dev-0.5.164-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.164/acci-dev-0.5.164-win-x64.zip",
+    "Acci-Setup-0.5.164.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.164/Acci-Setup-0.5.164.exe",
+    "AcciDev-Setup-0.5.164.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.164/AcciDev-Setup-0.5.164.exe"
+   }
+  },
+  {
+   "v": "0.5.163",
+   "date": "2026-12-14T06:24:15Z",
+   "note": "Other birds now come by to pick on your egg or chick, and you can chase them off and 3 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.163.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/Acci-0.5.163.dmg",
+    "Acci-0.5.163.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/Acci-0.5.163.zip",
+    "AcciDev-0.5.163.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/AcciDev-0.5.163.dmg",
+    "AcciDev-0.5.163.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/AcciDev-0.5.163.zip",
+    "acci-0.5.163-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/acci-0.5.163-win-x64.zip",
+    "acci-dev-0.5.163-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/acci-dev-0.5.163-win-x64.zip",
+    "Acci-Setup-0.5.163.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/Acci-Setup-0.5.163.exe",
+    "AcciDev-Setup-0.5.163.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/AcciDev-Setup-0.5.163.exe"
+   }
+  },
+  {
+   "v": "0.5.162",
+   "date": "2026-12-14T06:02:11Z",
+   "note": "Eggs on the adoption screen now have names and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.162.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.dmg",
+    "Acci-0.5.162.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.zip",
+    "AcciDev-0.5.162.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.dmg",
+    "AcciDev-0.5.162.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.zip",
+    "acci-0.5.162-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/acci-0.5.162-win-x64.zip",
+    "acci-dev-0.5.162-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/acci-dev-0.5.162-win-x64.zip",
+    "Acci-Setup-0.5.162.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/Acci-Setup-0.5.162.exe",
+    "AcciDev-Setup-0.5.162.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/AcciDev-Setup-0.5.162.exe"
+   }
+  },
+  {
+   "v": "0.5.161",
+   "date": "2026-12-14T05:33:25Z",
+   "note": "Redrawn sign-in icons in Settings › Account",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.161.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/Acci-0.5.161.dmg",
+    "Acci-0.5.161.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/Acci-0.5.161.zip",
+    "AcciDev-0.5.161.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/AcciDev-0.5.161.dmg",
+    "AcciDev-0.5.161.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.161/AcciDev-0.5.161.zip",
+    "acci-0.5.161-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/acci-0.5.161-win-x64.zip",
+    "acci-dev-0.5.161-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/acci-dev-0.5.161-win-x64.zip",
+    "Acci-Setup-0.5.161.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/Acci-Setup-0.5.161.exe",
+    "AcciDev-Setup-0.5.161.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.161/AcciDev-Setup-0.5.161.exe"
+   }
+  },
+  {
+   "v": "0.5.160",
+   "date": "2026-12-14T05:10:49Z",
+   "note": "Acci Dev's DEV tag sits on the logo",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.160.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/Acci-0.5.160.dmg",
+    "Acci-0.5.160.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/Acci-0.5.160.zip",
+    "AcciDev-0.5.160.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/AcciDev-0.5.160.dmg",
+    "AcciDev-0.5.160.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.160/AcciDev-0.5.160.zip",
+    "acci-0.5.160-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-0.5.160-win-x64.zip",
+    "acci-dev-0.5.160-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/acci-dev-0.5.160-win-x64.zip",
+    "Acci-Setup-0.5.160.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/Acci-Setup-0.5.160.exe",
+    "AcciDev-Setup-0.5.160.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.160/AcciDev-Setup-0.5.160.exe"
+   }
+  },
+  {
+   "v": "0.5.159",
+   "date": "2026-12-14T04:51:13Z",
+   "note": "Your AI mode chats now stay in Acci, and you can pick them up again.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.159.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/Acci-0.5.159.dmg",
+    "Acci-0.5.159.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/Acci-0.5.159.zip",
+    "AcciDev-0.5.159.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/AcciDev-0.5.159.dmg",
+    "AcciDev-0.5.159.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.159/AcciDev-0.5.159.zip",
+    "acci-0.5.159-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/acci-0.5.159-win-x64.zip",
+    "acci-dev-0.5.159-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/acci-dev-0.5.159-win-x64.zip",
+    "Acci-Setup-0.5.159.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/Acci-Setup-0.5.159.exe",
+    "AcciDev-Setup-0.5.159.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/AcciDev-Setup-0.5.159.exe"
+   }
+  },
+  {
+   "v": "0.5.158",
+   "date": "2026-12-14T04:40:54Z",
+   "note": "On Windows, Win + arrow keys now arrange windows with Acci, and the Ctrl+Alt window keys start empty.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.158.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/Acci-0.5.158.dmg",
+    "Acci-0.5.158.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/Acci-0.5.158.zip",
+    "AcciDev-0.5.158.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/AcciDev-0.5.158.dmg",
+    "AcciDev-0.5.158.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/AcciDev-0.5.158.zip",
+    "acci-0.5.158-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/acci-0.5.158-win-x64.zip",
+    "acci-dev-0.5.158-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/acci-dev-0.5.158-win-x64.zip",
+    "Acci-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/Acci-Setup-0.5.158.exe",
+    "AcciDev-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/AcciDev-Setup-0.5.158.exe"
+   }
+  },
+  {
+   "v": "0.5.157",
+   "date": "2026-12-14T04:31:15Z",
+   "note": "The launcher shows Search or Ask AI on its logo instead of a switch on the right.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.157.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.dmg",
+    "Acci-0.5.157.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.zip",
+    "AcciDev-0.5.157.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.dmg",
+    "AcciDev-0.5.157.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.zip",
+    "acci-0.5.157-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/acci-0.5.157-win-x64.zip",
+    "acci-dev-0.5.157-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/acci-dev-0.5.157-win-x64.zip",
+    "Acci-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/Acci-Setup-0.5.157.exe",
+    "AcciDev-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/AcciDev-Setup-0.5.157.exe"
+   }
+  },
+  {
+   "v": "0.5.156",
+   "date": "2026-12-14T04:06:31Z",
+   "note": "Poops no longer pile up on one spot.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.156.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.dmg",
+    "Acci-0.5.156.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.zip",
+    "AcciDev-0.5.156.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.dmg",
+    "AcciDev-0.5.156.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.zip",
+    "acci-0.5.156-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/acci-0.5.156-win-x64.zip",
+    "acci-dev-0.5.156-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/acci-dev-0.5.156-win-x64.zip",
+    "Acci-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/Acci-Setup-0.5.156.exe",
+    "AcciDev-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/AcciDev-Setup-0.5.156.exe"
+   }
+  },
+  {
+   "v": "0.5.155",
+   "date": "2026-12-14T03:58:46Z",
+   "note": "The launcher keeps your place",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.155.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.dmg",
+    "Acci-0.5.155.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.zip",
+    "AcciDev-0.5.155.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.dmg",
+    "AcciDev-0.5.155.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.zip",
+    "acci-0.5.155-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/acci-0.5.155-win-x64.zip",
+    "acci-dev-0.5.155-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/acci-dev-0.5.155-win-x64.zip",
+    "Acci-Setup-0.5.155.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/Acci-Setup-0.5.155.exe",
+    "AcciDev-Setup-0.5.155.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/AcciDev-Setup-0.5.155.exe"
+   }
+  },
+  {
+   "v": "0.5.154",
+   "date": "2026-12-14T03:43:20Z",
+   "note": "The Games row in the launcher now reads like the extension it opens.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.154.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/Acci-0.5.154.dmg",
+    "Acci-0.5.154.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/Acci-0.5.154.zip",
+    "AcciDev-0.5.154.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/AcciDev-0.5.154.dmg",
+    "AcciDev-0.5.154.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/AcciDev-0.5.154.zip",
+    "acci-0.5.154-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.154/acci-0.5.154-win-x64.zip",
+    "acci-dev-0.5.154-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.154/acci-dev-0.5.154-win-x64.zip",
+    "Acci-Setup-0.5.154.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.154/Acci-Setup-0.5.154.exe",
+    "AcciDev-Setup-0.5.154.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.154/AcciDev-Setup-0.5.154.exe"
+   }
+  },
+  {
+   "v": "0.5.153",
+   "date": "2026-12-14T03:36:11Z",
+   "note": "Acci now follows your system language, keeps command names in English, and opens the launcher in the input you pick and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.153.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/Acci-0.5.153.dmg",
+    "Acci-0.5.153.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/Acci-0.5.153.zip",
+    "AcciDev-0.5.153.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/AcciDev-0.5.153.dmg",
+    "AcciDev-0.5.153.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.153/AcciDev-0.5.153.zip",
+    "acci-0.5.153-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.153/acci-0.5.153-win-x64.zip",
+    "acci-dev-0.5.153-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.153/acci-dev-0.5.153-win-x64.zip",
+    "Acci-Setup-0.5.153.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.153/Acci-Setup-0.5.153.exe",
+    "AcciDev-Setup-0.5.153.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.153/AcciDev-Setup-0.5.153.exe"
+   }
+  },
+  {
+   "v": "0.5.152",
+   "date": "2026-12-13T19:09:46Z",
+   "note": "Press Tab in the launcher to switch to AI mode",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.152.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.dmg",
+    "Acci-0.5.152.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/Acci-0.5.152.zip",
+    "AcciDev-0.5.152.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.dmg",
+    "AcciDev-0.5.152.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.152/AcciDev-0.5.152.zip",
+    "acci-0.5.152-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/acci-0.5.152-win-x64.zip",
+    "acci-dev-0.5.152-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/acci-dev-0.5.152-win-x64.zip",
+    "Acci-Setup-0.5.152.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/Acci-Setup-0.5.152.exe",
+    "AcciDev-Setup-0.5.152.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.152/AcciDev-Setup-0.5.152.exe"
+   }
+  },
+  {
+   "v": "0.5.151",
+   "date": "2026-12-13T18:36:42Z",
+   "note": "Minigame rankings now live only in the Games home.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.151.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/Acci-0.5.151.dmg",
+    "Acci-0.5.151.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/Acci-0.5.151.zip",
+    "AcciDev-0.5.151.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/AcciDev-0.5.151.dmg",
+    "AcciDev-0.5.151.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.151/AcciDev-0.5.151.zip",
+    "acci-0.5.151-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/acci-0.5.151-win-x64.zip",
+    "acci-dev-0.5.151-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/acci-dev-0.5.151-win-x64.zip",
+    "Acci-Setup-0.5.151.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/Acci-Setup-0.5.151.exe",
+    "AcciDev-Setup-0.5.151.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.151/AcciDev-Setup-0.5.151.exe"
+   }
+  },
+  {
+   "v": "0.5.150",
+   "date": "2026-12-13T18:26:31Z",
+   "note": "Acci Dev for Windows ships with the release",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.150.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/Acci-0.5.150.dmg",
+    "Acci-0.5.150.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/Acci-0.5.150.zip",
+    "AcciDev-0.5.150.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/AcciDev-0.5.150.dmg",
+    "AcciDev-0.5.150.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.150/AcciDev-0.5.150.zip",
+    "acci-0.5.150-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/acci-0.5.150-win-x64.zip",
+    "acci-dev-0.5.150-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/acci-dev-0.5.150-win-x64.zip",
+    "Acci-Setup-0.5.150.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/Acci-Setup-0.5.150.exe",
+    "AcciDev-Setup-0.5.150.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/AcciDev-Setup-0.5.150.exe"
+   }
+  },
+  {
+   "v": "0.5.149",
+   "date": "2026-12-13T18:05:44Z",
+   "note": "Acci Dev, a separate test copy that runs beside Acci",
+   "mac": null,
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "acci-0.5.149-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/acci-0.5.149-win-x64.zip",
+    "Acci-Setup-0.5.149.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/Acci-Setup-0.5.149.exe"
+   }
+  },
+  {
+   "v": "0.5.148",
+   "date": "2026-12-13T17:30:42Z",
+   "note": "Acci Games: one window for every game, with a home, rooms and rankings.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.148.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.dmg",
+    "Acci-0.5.148.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.zip",
+    "acci-0.5.148-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/acci-0.5.148-win-x64.zip",
+    "Acci-Setup-0.5.148.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/Acci-Setup-0.5.148.exe"
+   }
+  },
+  {
+   "v": "0.5.147",
+   "date": "2026-12-13T17:19:08Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.147.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.dmg",
+    "Acci-0.5.147.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.zip",
+    "acci-0.5.147-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/acci-0.5.147-win-x64.zip",
+    "Acci-Setup-0.5.147.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/Acci-Setup-0.5.147.exe"
+   }
+  },
+  {
+   "v": "0.5.146",
+   "date": "2026-12-13T17:07:39Z",
+   "note": "Groundwork for the first bird game",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.146.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.dmg",
+    "Acci-0.5.146.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.zip",
+    "acci-0.5.146-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/acci-0.5.146-win-x64.zip",
+    "Acci-Setup-0.5.146.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/Acci-Setup-0.5.146.exe"
+   }
+  },
+  {
+   "v": "0.5.145",
+   "date": "2026-12-13T16:30:41Z",
+   "note": "Groundwork for games that you install separately",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.145.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.dmg",
+    "Acci-0.5.145.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.zip",
+    "acci-0.5.145-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/acci-0.5.145-win-x64.zip",
+    "Acci-Setup-0.5.145.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/Acci-Setup-0.5.145.exe"
+   }
+  },
+  {
+   "v": "0.5.144",
+   "date": "2026-12-13T12:14:45Z",
+   "note": "Updating now always takes you to the newest version, even when several came out while you waited.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.144.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.dmg",
+    "Acci-0.5.144.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.zip",
+    "acci-0.5.144-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/acci-0.5.144-win-x64.zip",
+    "Acci-Setup-0.5.144.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/Acci-Setup-0.5.144.exe"
+   }
+  },
+  {
+   "v": "0.5.143",
+   "date": "2026-12-13T11:18:25Z",
+   "note": "Crested birds now raise and lower their crests.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.143.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.143/Acci-0.5.143.dmg",
+    "Acci-0.5.143.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.143/Acci-0.5.143.zip",
+    "acci-0.5.143-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/acci-0.5.143-win-x64.zip",
+    "Acci-Setup-0.5.143.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/Acci-Setup-0.5.143.exe"
+   }
+  },
+  {
+   "v": "0.5.142",
+   "date": "2026-12-13T10:56:08Z",
+   "note": "Each bird species now has habits of its own, not just its family's.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.142.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.dmg",
+    "Acci-0.5.142.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.zip",
+    "acci-0.5.142-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/acci-0.5.142-win-x64.zip",
+    "Acci-Setup-0.5.142.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/Acci-Setup-0.5.142.exe"
+   }
+  },
+  {
+   "v": "0.5.141",
+   "date": "2026-12-13T10:30:44Z",
+   "note": "Bird poop is smaller and looks more like a real dropping.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.141.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.141/Acci-0.5.141.dmg",
+    "Acci-0.5.141.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.141/Acci-0.5.141.zip",
+    "acci-0.5.141-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/acci-0.5.141-win-x64.zip",
+    "Acci-Setup-0.5.141.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/Acci-Setup-0.5.141.exe"
+   }
+  },
+  {
+   "v": "0.5.140",
+   "date": "2026-12-13T10:10:13Z",
+   "note": "Developer: woo ungrow takes the bird back one stage.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.140.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.dmg",
+    "Acci-0.5.140.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip",
+    "acci-0.5.140-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/acci-0.5.140-win-x64.zip",
+    "Acci-Setup-0.5.140.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/Acci-Setup-0.5.140.exe"
+   }
+  },
+  {
+   "v": "0.5.139",
+   "date": "2026-12-13T10:01:34Z",
+   "note": "The bird preview cheat draws the eggs in its bird list at full sharpness instead of stretching tiny pictures.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.139.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.dmg",
+    "Acci-0.5.139.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.zip",
+    "acci-0.5.139-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/acci-0.5.139-win-x64.zip",
+    "Acci-Setup-0.5.139.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/Acci-Setup-0.5.139.exe"
+   }
+  },
+  {
+   "v": "0.5.138",
+   "date": "2026-12-13T06:40:39Z",
+   "note": "20 new kinds of bird can hatch from your egg, from owls and cranes to hummingbirds and the kiwi.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.138.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.dmg",
+    "Acci-0.5.138.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.zip",
+    "acci-0.5.138-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/acci-0.5.138-win-x64.zip",
+    "Acci-Setup-0.5.138.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/Acci-Setup-0.5.138.exe"
+   }
+  },
+  {
+   "v": "0.5.137",
+   "date": "2026-12-13T06:16:19Z",
+   "note": "The bird's poop now looks like real bird droppings and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.137.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.137/Acci-0.5.137.dmg",
+    "Acci-0.5.137.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.137/Acci-0.5.137.zip",
+    "acci-0.5.137-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.137/acci-0.5.137-win-x64.zip",
+    "Acci-Setup-0.5.137.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.137/Acci-Setup-0.5.137.exe"
+   }
+  },
+  {
+   "v": "0.5.136",
+   "date": "2026-12-13T04:54:04Z",
+   "note": "Right-click the bird for Clean Up Poop, or type \"clean up\" or \"poop\" in the launcher: every poop on the desktop goes at once. Clicking one p",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.136.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.136/Acci-0.5.136.dmg",
+    "Acci-0.5.136.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.136/Acci-0.5.136.zip",
+    "acci-0.5.136-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.136/acci-0.5.136-win-x64.zip",
+    "Acci-Setup-0.5.136.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.136/Acci-Setup-0.5.136.exe"
+   }
+  },
+  {
+   "v": "0.5.135",
+   "date": "2026-12-12T19:06:41Z",
+   "note": "Your bird now waits for you before it hatches or grows, and the moment it changes plays out on screen.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.135.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.dmg",
+    "Acci-0.5.135.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.zip",
+    "acci-0.5.135-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/acci-0.5.135-win-x64.zip",
+    "Acci-Setup-0.5.135.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/Acci-Setup-0.5.135.exe"
+   }
+  },
+  {
+   "v": "0.5.134",
+   "date": "2026-12-12T17:05:25Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.134.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.dmg",
+    "Acci-0.5.134.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.zip",
+    "acci-0.5.134-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/acci-0.5.134-win-x64.zip",
+    "Acci-Setup-0.5.134.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/Acci-Setup-0.5.134.exe"
+   }
+  },
+  {
+   "v": "0.5.133",
+   "date": "2026-12-12T16:56:31Z",
+   "note": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.133.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.dmg",
+    "Acci-0.5.133.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.zip",
+    "acci-0.5.133-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/acci-0.5.133-win-x64.zip",
+    "Acci-Setup-0.5.133.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/Acci-Setup-0.5.133.exe"
+   }
+  },
+  {
+   "v": "0.5.132",
+   "date": "2026-12-12T16:17:04Z",
+   "note": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.132.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.dmg",
+    "Acci-0.5.132.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.zip",
+    "acci-0.5.132-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/acci-0.5.132-win-x64.zip",
+    "Acci-Setup-0.5.132.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/Acci-Setup-0.5.132.exe"
+   }
+  },
+  {
+   "v": "0.5.131",
+   "date": "2026-12-12T16:08:37Z",
+   "note": "Dropped birds now fly down with real wingbeats and glides.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.131.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.dmg",
+    "Acci-0.5.131.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.zip",
+    "acci-0.5.131-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/acci-0.5.131-win-x64.zip",
+    "Acci-Setup-0.5.131.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/Acci-Setup-0.5.131.exe"
+   }
+  },
+  {
+   "v": "0.5.130",
+   "date": "2026-12-12T15:18:58Z",
+   "note": "Birds no longer walk at one steady pace: each walk is slow, normal, brisk or a quick scurry and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.130.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.dmg",
+    "Acci-0.5.130.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.zip",
+    "acci-0.5.130-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/acci-0.5.130-win-x64.zip",
+    "Acci-Setup-0.5.130.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/Acci-Setup-0.5.130.exe"
+   }
+  },
+  {
+   "v": "0.5.129",
+   "date": "2026-12-12T15:02:18Z",
+   "note": "Dropped birds fall and slow down like real birds, and the bird sizes grow evenly.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.129.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.129/Acci-0.5.129.dmg",
+    "Acci-0.5.129.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.129/Acci-0.5.129.zip",
+    "acci-0.5.129-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/acci-0.5.129-win-x64.zip",
+    "Acci-Setup-0.5.129.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/Acci-Setup-0.5.129.exe"
+   }
+  },
+  {
+   "v": "0.5.128",
+   "date": "2026-12-12T14:29:25Z",
+   "note": "Your bird now acts like a real bird: it pecks, preens, stretches, chatters, dozes off at its own bedtime and eats seed by seed.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.128.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.dmg",
+    "Acci-0.5.128.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.zip",
+    "acci-0.5.128-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/acci-0.5.128-win-x64.zip",
+    "Acci-Setup-0.5.128.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/Acci-Setup-0.5.128.exe"
+   }
+  },
+  {
+   "v": "0.5.127",
+   "date": "2026-12-12T14:18:23Z",
+   "note": "Your bird goes to Nest Island while it's open",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.127.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.dmg",
+    "Acci-0.5.127.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.zip",
+    "acci-0.5.127-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/acci-0.5.127-win-x64.zip",
+    "Acci-Setup-0.5.127.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/Acci-Setup-0.5.127.exe"
+   }
+  },
+  {
+   "v": "0.5.126",
+   "date": "2026-12-12T14:13:03Z",
+   "note": "Every bird now has its own eyes and makes faces.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.126.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.dmg",
+    "Acci-0.5.126.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.126/Acci-0.5.126.zip",
+    "acci-0.5.126-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.126/acci-0.5.126-win-x64.zip",
+    "Acci-Setup-0.5.126.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.126/Acci-Setup-0.5.126.exe"
+   }
+  },
+  {
+   "v": "0.5.125",
+   "date": "2026-12-12T14:00:04Z",
+   "note": "Your bird flies off to fetch each update",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.125.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.125/Acci-0.5.125.dmg",
+    "Acci-0.5.125.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.125/Acci-0.5.125.zip",
+    "acci-0.5.125-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/acci-0.5.125-win-x64.zip",
+    "Acci-Setup-0.5.125.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/Acci-Setup-0.5.125.exe"
+   }
+  },
+  {
+   "v": "0.5.124",
+   "date": "2026-12-12T13:39:25Z",
+   "note": "Nest Island shows a simpler bird count and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.124.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.124/Acci-0.5.124.dmg",
+    "Acci-0.5.124.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.124/Acci-0.5.124.zip",
+    "acci-0.5.124-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.124/acci-0.5.124-win-x64.zip",
+    "Acci-Setup-0.5.124.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.124/Acci-Setup-0.5.124.exe"
+   }
+  },
+  {
+   "v": "0.5.123",
+   "date": "2026-12-12T13:28:32Z",
+   "note": "Name your bird when you want to.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.123.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.123/Acci-0.5.123.dmg",
+    "Acci-0.5.123.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.123/Acci-0.5.123.zip",
+    "acci-0.5.123-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/acci-0.5.123-win-x64.zip",
+    "Acci-Setup-0.5.123.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/Acci-Setup-0.5.123.exe"
+   }
+  },
+  {
+   "v": "0.5.122",
+   "date": "2026-12-12T13:16:00Z",
+   "note": "Choose whether your bird can hang and cling.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.122.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.dmg",
+    "Acci-0.5.122.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.zip",
+    "acci-0.5.122-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/acci-0.5.122-win-x64.zip",
+    "Acci-Setup-0.5.122.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/Acci-Setup-0.5.122.exe"
+   }
+  },
+  {
+   "v": "0.5.121",
+   "date": "2026-12-12T12:49:47Z",
+   "note": "Your bird no longer floats in mid-air.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.121.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.dmg",
+    "Acci-0.5.121.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.zip",
+    "acci-0.5.121-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/acci-0.5.121-win-x64.zip",
+    "Acci-Setup-0.5.121.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/Acci-Setup-0.5.121.exe"
+   }
+  },
+  {
+   "v": "0.5.120",
+   "date": "2026-12-12T08:08:13Z",
+   "note": "The bird preview cheat shows English bird names on the English screen and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.120.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.dmg",
+    "Acci-0.5.120.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.zip",
+    "acci-0.5.120-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/acci-0.5.120-win-x64.zip",
+    "Acci-Setup-0.5.120.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/Acci-Setup-0.5.120.exe"
+   }
+  },
+  {
+   "v": "0.5.119",
+   "date": "2026-12-12T07:57:12Z",
+   "note": "The bird preview cheat now lists each stage on its own row, so times and facts no longer squeeze into narrow cards.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.119.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.dmg",
+    "Acci-0.5.119.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.zip",
+    "acci-0.5.119-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/acci-0.5.119-win-x64.zip",
+    "Acci-Setup-0.5.119.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/Acci-Setup-0.5.119.exe"
+   }
+  },
+  {
+   "v": "0.5.118",
+   "date": "2026-12-12T07:25:17Z",
+   "note": "Developer tools now act on your real bird.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.118.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.dmg",
+    "Acci-0.5.118.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.zip",
+    "acci-0.5.118-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/acci-0.5.118-win-x64.zip",
+    "Acci-Setup-0.5.118.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/Acci-Setup-0.5.118.exe"
+   }
+  },
+  {
+   "v": "0.5.117",
+   "date": "2026-12-12T07:15:40Z",
+   "note": "The bird preview cheat now shows, for each stage, how long it takes in the app and how long the real bird takes and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.117.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.dmg",
+    "Acci-0.5.117.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.117/Acci-0.5.117.zip",
+    "acci-0.5.117-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/acci-0.5.117-win-x64.zip",
+    "Acci-Setup-0.5.117.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.117/Acci-Setup-0.5.117.exe"
+   }
+  },
+  {
+   "v": "0.5.116",
+   "date": "2026-12-12T07:04:31Z",
+   "note": "Developer tools: grow no longer makes your egg vanish and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.116.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.dmg",
+    "Acci-0.5.116.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.116/Acci-0.5.116.zip",
+    "acci-0.5.116-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/acci-0.5.116-win-x64.zip",
+    "Acci-Setup-0.5.116.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.116/Acci-Setup-0.5.116.exe"
+   }
+  },
+  {
+   "v": "0.5.115",
+   "date": "2026-12-12T05:34:21Z",
+   "note": "The launcher home line no longer gets cut off and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.115.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.115/Acci-0.5.115.dmg",
+    "Acci-0.5.115.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.115/Acci-0.5.115.zip",
+    "acci-0.5.115-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/acci-0.5.115-win-x64.zip",
+    "Acci-Setup-0.5.115.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.115/Acci-Setup-0.5.115.exe"
+   }
+  },
+  {
+   "v": "0.5.114",
+   "date": "2026-12-12T05:23:05Z",
+   "note": "런처에서 Bird 명령들도 둥지 알 아이콘으로 나와",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.114.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.dmg",
+    "Acci-0.5.114.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.114/Acci-0.5.114.zip",
+    "acci-0.5.114-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/acci-0.5.114-win-x64.zip",
+    "Acci-Setup-0.5.114.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.114/Acci-Setup-0.5.114.exe"
+   }
+  },
+  {
+   "v": "0.5.113",
+   "date": "2026-12-12T05:13:28Z",
+   "note": "Typing an extension command's keyword alone puts it first",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.113.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.dmg",
+    "Acci-0.5.113.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.113/Acci-0.5.113.zip",
+    "acci-0.5.113-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/acci-0.5.113-win-x64.zip",
+    "Acci-Setup-0.5.113.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.113/Acci-Setup-0.5.113.exe"
+   }
+  },
+  {
+   "v": "0.5.112",
+   "date": "2026-12-12T05:09:20Z",
+   "note": "On Nest Island, tap your bird or egg to bring the camera close.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.112.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.112/Acci-0.5.112.dmg",
+    "Acci-0.5.112.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.112/Acci-0.5.112.zip",
+    "acci-0.5.112-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.112/acci-0.5.112-win-x64.zip",
+    "Acci-Setup-0.5.112.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.112/Acci-Setup-0.5.112.exe"
+   }
+  },
+  {
+   "v": "0.5.111",
+   "date": "2026-12-12T04:52:13Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.111.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.111/Acci-0.5.111.dmg",
+    "Acci-0.5.111.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.111/Acci-0.5.111.zip",
+    "acci-0.5.111-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.111/acci-0.5.111-win-x64.zip",
+    "Acci-Setup-0.5.111.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.111/Acci-Setup-0.5.111.exe"
+   }
+  },
+  {
+   "v": "0.5.110",
+   "date": "2026-12-11T22:40:55Z",
+   "note": "The last Korean bits of the launcher are in English now and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.110.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.110/Acci-0.5.110.dmg",
+    "Acci-0.5.110.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.110/Acci-0.5.110.zip",
+    "acci-0.5.110-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/acci-0.5.110-win-x64.zip",
+    "Acci-Setup-0.5.110.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.110/Acci-Setup-0.5.110.exe"
+   }
+  },
+  {
+   "v": "0.5.109",
+   "date": "2026-12-11T22:38:18Z",
+   "note": "The 0.5.106 entry in What's New is fully in English now and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.109.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.dmg",
+    "Acci-0.5.109.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.109/Acci-0.5.109.zip",
+    "acci-0.5.109-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/acci-0.5.109-win-x64.zip",
+    "Acci-Setup-0.5.109.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.109/Acci-Setup-0.5.109.exe"
+   }
+  }
+ ]
+}
