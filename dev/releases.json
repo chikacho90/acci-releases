@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.196",
-  "name": "Acci Dev 0.5.196",
+  "tag_name": "v0.5.197",
+  "name": "Acci Dev 0.5.197",
   "draft": false,
   "prerelease": false,
-  "body": "Command names now stay in one language.\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.196",
+  "body": "Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.197",
   "assets": [
    {
-    "name": "AcciDev-0.5.196.dmg",
-    "size": 13704043,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.dmg"
+    "name": "AcciDev-0.5.197.zip",
+    "size": 12850890,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.zip"
    },
    {
-    "name": "AcciDev-0.5.196.zip",
-    "size": 12850205,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.zip"
+    "name": "AcciDev-0.5.197.dmg",
+    "size": 13703871,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.196",
-  "name": "Acci Dev Windows 0.5.196",
+  "tag_name": "win-v0.5.197",
+  "name": "Acci Dev Windows 0.5.197",
   "draft": false,
   "prerelease": false,
-  "body": "Command names now stay in one language.\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.196",
+  "body": "Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.197",
   "assets": [
    {
-    "name": "acci-dev-0.5.196-win-x64.zip",
-    "size": 104295025,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/acci-dev-0.5.196-win-x64.zip"
+    "name": "acci-dev-0.5.197-win-x64.zip",
+    "size": 104295266,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.197/acci-dev-0.5.197-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.196.exe",
-    "size": 74673402,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/AcciDev-Setup-0.5.196.exe"
+    "name": "AcciDev-Setup-0.5.197.exe",
+    "size": 74669865,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.197/AcciDev-Setup-0.5.197.exe"
    }
   ]
  }
