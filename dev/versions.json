@@ -22,10 +22,13 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
-   "files": {}
+   "files": {
+    "AcciDev-0.5.201.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.dmg",
+    "AcciDev-0.5.201.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.zip"
+   }
   },
   {
    "v": "0.5.200",
