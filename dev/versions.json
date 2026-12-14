@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.202",
+   "date": "2026-12-14T22:32:53Z",
+   "note": "Extensions are safer to run: no code from text, a time limit, and network only to listed hosts.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.202-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/acci-dev-0.5.202-win-x64.zip",
+    "AcciDev-Setup-0.5.202.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/AcciDev-Setup-0.5.202.exe"
+   }
+  },
+  {
+   "v": "0.5.201",
+   "date": "2026-12-14T22:26:53Z",
+   "note": "Picking which bird to keep is clearer",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
    "v": "0.5.200",
    "date": "2026-12-14T22:10:22Z",
    "note": "Extensions can't start programs any more.",
@@ -1398,40 +1425,6 @@
     "Acci-0.5.121.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.121/Acci-0.5.121.zip",
     "acci-0.5.121-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/acci-0.5.121-win-x64.zip",
     "Acci-Setup-0.5.121.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.121/Acci-Setup-0.5.121.exe"
-   }
-  },
-  {
-   "v": "0.5.120",
-   "date": "2026-12-12T08:08:13Z",
-   "note": "The bird preview cheat shows English bird names on the English screen and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.120.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.dmg",
-    "Acci-0.5.120.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.120/Acci-0.5.120.zip",
-    "acci-0.5.120-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/acci-0.5.120-win-x64.zip",
-    "Acci-Setup-0.5.120.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.120/Acci-Setup-0.5.120.exe"
-   }
-  },
-  {
-   "v": "0.5.119",
-   "date": "2026-12-12T07:57:12Z",
-   "note": "The bird preview cheat now lists each stage on its own row, so times and facts no longer squeeze into narrow cards.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.119.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.dmg",
-    "Acci-0.5.119.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.zip",
-    "acci-0.5.119-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/acci-0.5.119-win-x64.zip",
-    "Acci-Setup-0.5.119.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/Acci-Setup-0.5.119.exe"
    }
   }
  ]
