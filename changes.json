@@ -1,6 +1,22 @@
 {
  "entries": [
   {
+   "v": "0.5.158",
+   "date": "2026-12-14",
+   "title": "Win + arrows arrange windows",
+   "items": [
+    "[Windows] Win+← → put a window on a half (again for 2/3, 1/3), Win+↑ maximizes, Win+↓ goes back. Acci takes these keys in place of Windows Snap.",
+    "[Windows] The other window commands start with no key, so nothing clashes with Ctrl+Alt shortcuts in other apps. Set keys in Settings › Window Management."
+   ],
+   "ko": {
+    "title": "윈키 + 방향키로 창을 정리해요",
+    "items": [
+     "[윈도우] 윈키+← →는 창을 반쪽으로(다시 누르면 2/3, 1/3), 윈키+↑는 최대화, 윈키+↓는 전 크기로 돌려요. 이 키들은 Windows 스냅 대신 Acci가 받아요.",
+     "[윈도우] 다른 창 명령은 처음엔 키가 없어서 다른 앱의 Ctrl+Alt 단축키와 겹치지 않아요. 키는 설정 › 창 관리에서 정해요."
+    ]
+   }
+  },
+  {
    "v": "0.5.157",
    "date": "2026-12-14",
    "title": "Search or Ask AI, on the logo",
