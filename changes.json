@@ -1,6 +1,44 @@
 {
  "entries": [
   {
+   "v": "0.5.163",
+   "date": "2026-12-14",
+   "title": "Protect your egg from bully birds, Extensions show up by name, Default models for AI, with full model names, Egg Dash minigame",
+   "items": [
+    "While your bird is an egg or a young chick, grown birds sometimes land next to it and pick on it.",
+    "Shake your cursor near the visiting bird to chase it off. Your bird hops with hearts when it's gone.",
+    "It never harms your bird, and it leaves by itself after about 45 seconds.",
+    "Type an extension's name, like games, to see it with Acci beside it. Enter opens its tab in Acci Settings.",
+    "Opening the Games window is now Play Games, and rankings are Browse Rankings.",
+    "[Mac] Clipboard search is now Search Clipboard History.",
+    "Settings › AI › Default Models picks the model and effort for Quick AI and Create Extension. Last Used Model is the default.",
+    "Model names show their version, like Opus 5.5 and GPT-5.6 Sol.",
+    "Each connected AI shows its account and a Show Usage link.",
+    "New AI Chat and AI Chats open your Acci AI chats. Commands for Claude Code and Codex sessions are gone.",
+    "Type dash while your bird is an egg: it rolls along and hops over stones and puddles with Space or ↑",
+    "Hold the key to jump higher, grab feathers for bonus points",
+    "Replaces Egg Roll; your best goes to the minigame ranking"
+   ],
+   "ko": {
+    "title": "알을 노리는 새를 쫓아 주세요, 확장은 이름 그대로 나와요, AI 기본 모델을 고르고, 모델 이름이 버전까지 보여요, 데굴데굴 달리기 미니게임",
+    "items": [
+     "새가 아직 알이거나 어린 새끼일 때 다 큰 새가 가끔 곁에 내려앉아 괴롭혀요.",
+     "그 새 쪽으로 커서를 마구 휘저으면 쫓겨나요. 쫓아내면 내 새가 콩콩 뛰며 하트를 띄워요.",
+     "내 새를 해치지는 않고, 그냥 두면 45초쯤 뒤 스스로 가요.",
+     "games처럼 확장 이름을 치면 옆에 Acci가 붙은 그 확장이 나오고, Enter로 Acci 설정의 그 탭이 열려요.",
+     "게임 창 열기는 이제 게임하기, 랭킹은 랭킹 보기예요.",
+     "[맥] 클립보드 찾기는 이제 클립보드 기록 찾기예요.",
+     "설정 › AI › 기본 모델에서 Quick AI와 확장 만들기에 쓸 모델·노력을 골라요. 기본은 마지막에 쓴 모델이에요.",
+     "모델 이름이 Opus 5.5, GPT-5.6 Sol처럼 버전까지 보여요.",
+     "연결된 AI마다 계정과 '사용량 보기'가 보여요.",
+     "새 AI 채팅·AI 대화는 Acci에서 나눈 대화를 열어요. Claude Code·Codex 세션을 보던 명령은 없앴어요.",
+     "새가 아직 알일 때 dash를 치면 알이 데굴데굴 굴러가요. 스페이스나 ↑로 돌과 웅덩이를 넘어요",
+     "오래 누르면 더 높이 뛰고, 깃털을 먹으면 점수가 더 붙어요",
+     "알 굴리기 대신이에요. 최고 점수는 미니게임 랭킹에 올라가요"
+    ]
+   }
+  },
+  {
    "v": "0.5.162",
    "date": "2026-12-14",
    "title": "Eggs on the adoption screen have names now, Steer your bird, or let it follow your cursor",
