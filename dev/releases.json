@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.190",
-  "name": "Acci Dev 0.5.190",
+  "tag_name": "v0.5.191",
+  "name": "Acci Dev 0.5.191",
   "draft": false,
   "prerelease": false,
-  "body": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more\n\n- If a release is pulled because it broke something, Acci on that version updates back to the last good one.\n- Developer tools can release a tested build or roll back from inside the app.\n- Typing a formula or an amount of money shows a Calculator card: what you typed on the left, the answer on the right, and for money the currency names and when the rates are from.\n- Currency rows no longer show as separate ₩ ¥ € rows under a \"Currency\" section; they are part of the Calculator.\n- [Mac] ⌘K on the card copies the amount in other common currencies.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.190",
+  "body": "Type define and a word to see its meaning right in the launcher\n\n- Type `define` and a word or idea (`define serendipity`, `define 윤슬`) and the launcher shows a dictionary card on top: the word, how it sounds and its main meanings. Enter opens the full entry.\n- If no dictionary has it, the top row asks your AI what it means instead, with a short dictionary-like answer.\n- New `Define Word` command in the Dictionary extension fills in `define ` for you.\n- [Mac] Meanings come from the macOS Dictionary, Korean dictionaries first for Korean words. ⌘K on the card can also ask AI.\n- [Windows] Meanings come from free online dictionaries (Free Dictionary, Wiktionary), looked up only after `define`.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.191",
   "assets": [
    {
-    "name": "AcciDev-0.5.190.zip",
-    "size": 12766622,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.zip"
+    "name": "AcciDev-0.5.191.dmg",
+    "size": 13646421,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.dmg"
    },
    {
-    "name": "AcciDev-0.5.190.dmg",
-    "size": 13614269,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.dmg"
+    "name": "AcciDev-0.5.191.zip",
+    "size": 12799190,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.190",
-  "name": "Acci Dev Windows 0.5.190",
+  "tag_name": "win-v0.5.191",
+  "name": "Acci Dev Windows 0.5.191",
   "draft": false,
   "prerelease": false,
-  "body": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more\n\n- If a release is pulled because it broke something, Acci on that version updates back to the last good one.\n- Developer tools can release a tested build or roll back from inside the app.\n- Typing a formula or an amount of money shows a Calculator card: what you typed on the left, the answer on the right, and for money the currency names and when the rates are from.\n- Currency rows no longer show as separate ₩ ¥ € rows under a \"Currency\" section; they are part of the Calculator.\n- [Mac] ⌘K on the card copies the amount in other common currencies.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.190",
+  "body": "Type define and a word to see its meaning right in the launcher\n\n- Type `define` and a word or idea (`define serendipity`, `define 윤슬`) and the launcher shows a dictionary card on top: the word, how it sounds and its main meanings. Enter opens the full entry.\n- If no dictionary has it, the top row asks your AI what it means instead, with a short dictionary-like answer.\n- New `Define Word` command in the Dictionary extension fills in `define ` for you.\n- [Mac] Meanings come from the macOS Dictionary, Korean dictionaries first for Korean words. ⌘K on the card can also ask AI.\n- [Windows] Meanings come from free online dictionaries (Free Dictionary, Wiktionary), looked up only after `define`.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.191",
   "assets": [
    {
-    "name": "acci-dev-0.5.190-win-x64.zip",
-    "size": 104268301,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/acci-dev-0.5.190-win-x64.zip"
+    "name": "acci-dev-0.5.191-win-x64.zip",
+    "size": 104280007,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/acci-dev-0.5.191-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.190.exe",
-    "size": 74668114,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/AcciDev-Setup-0.5.190.exe"
+    "name": "AcciDev-Setup-0.5.191.exe",
+    "size": 74668426,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/AcciDev-Setup-0.5.191.exe"
    }
   ]
  }
