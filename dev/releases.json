@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.195",
-  "name": "Acci Dev 0.5.195",
+  "tag_name": "v0.5.196",
+  "name": "Acci Dev 0.5.196",
   "draft": false,
   "prerelease": false,
-  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.195",
+  "body": "Command names now stay in one language.\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.196",
   "assets": [
    {
-    "name": "AcciDev-0.5.195.dmg",
-    "size": 13702309,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.dmg"
+    "name": "AcciDev-0.5.196.zip",
+    "size": 12850205,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.zip"
    },
    {
-    "name": "AcciDev-0.5.195.zip",
-    "size": 12848322,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.195/AcciDev-0.5.195.zip"
+    "name": "AcciDev-0.5.196.dmg",
+    "size": 13704043,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.195",
-  "name": "Acci Dev Windows 0.5.195",
+  "tag_name": "win-v0.5.196",
+  "name": "Acci Dev Windows 0.5.196",
   "draft": false,
   "prerelease": false,
-  "body": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.\n\n- Picking a bird after sign-in now also shows at the top of Bird settings and in the bird's right-click menu.\n- Until you pick, Acci keeps raising the bird you've spent the most time with, and a note asks you to pick.\n- Each bird shows its real look, species, stage, name, age, time together and where it is now.\n- The choice stays after Acci restarts.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.195",
+  "body": "Command names now stay in one language.\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.196",
   "assets": [
    {
-    "name": "acci-dev-0.5.195-win-x64.zip",
-    "size": 104294463,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/acci-dev-0.5.195-win-x64.zip"
+    "name": "acci-dev-0.5.196-win-x64.zip",
+    "size": 104295025,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/acci-dev-0.5.196-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.195.exe",
-    "size": 74708755,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.195/AcciDev-Setup-0.5.195.exe"
+    "name": "AcciDev-Setup-0.5.196.exe",
+    "size": 74673402,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/AcciDev-Setup-0.5.196.exe"
    }
   ]
  }
