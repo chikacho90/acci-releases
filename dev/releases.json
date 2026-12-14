@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.181",
-  "name": "Acci Dev 0.5.181",
+  "tag_name": "v0.5.186",
+  "name": "Acci Dev 0.5.186",
   "draft": false,
   "prerelease": false,
-  "body": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more\n\n- [Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.\n- [Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.\n- [Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.\n- [Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.\n- [Mac] Setup opens in a real 1280×760 window with the close and minimize buttons, instead of a floating card. Closing it skips setup.\n- [Mac] [Windows] The first page opens with the egg in the middle, then it rises and the welcome text fades in. Sign in with Apple or Google right there (real Apple logo and Google's four-color G), or press Get Started.\n- [Mac] [Windows] Permissions are one list: Open at Login as a switch, and Accessibility, Files and Folders and App Control with Grant Access buttons. Icons look like System Settings'. Continue waits until Accessibility is granted.\n- [Mac] [Windows] The hotkey page says \"Try it now\" and shows your keys (⌘Space on Mac, Alt+Space on Windows). Hover the keys to see \"Record New Hotkey\", click them and a popover listens for the new keys; held keys show as you press. Esc or Enter closes it.\n- [Mac] If Spotlight uses the same keys, the page offers Replace Spotlight. If the other Acci (Acci or Acci Dev) uses them, it says so.\n- [Mac] [Windows] The last button, Open Acci, finishes setup and opens the launcher (or Choose My Bird when you have no bird yet).\n- [Mac] [Windows] ← and → go to the previous and next step. A thin white progress bar runs along the bottom edge of the window.\n- [Mac] [Windows] The \"three things to know\" and recommended extensions steps are gone; type store in the launcher for extensions.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.181",
+  "body": "The launcher no longer stays open without a cursor.\n\n- [Mac] When Acci and Acci Dev are both running on the same launcher keys, only Acci Dev opens. Before, both opened at once and fought over the keyboard, so one sat on screen with no cursor.\n- [Mac] Typing while the search field has lost the cursor (after clicking a row, the glass, or selected answer text) now goes into the field.\n- [Mac] The launcher takes the cursor back after its page changes, and closes instead of floating when it never got the keyboard.\n- [Windows] When Windows refuses to bring the launcher to the front, it asks once more; if still refused it closes instead of sitting on screen while keys go to the app behind.\n- [Windows] Clicking a row, a button or the glass no longer leaves the search box without the cursor.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.186",
   "assets": [
    {
-    "name": "AcciDev-0.5.181.dmg",
-    "size": 13544819,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.dmg"
+    "name": "AcciDev-0.5.186.zip",
+    "size": 12712560,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.zip"
    },
    {
-    "name": "AcciDev-0.5.181.zip",
-    "size": 12692765,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.zip"
+    "name": "AcciDev-0.5.186.dmg",
+    "size": 13565167,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.dmg"
    }
   ]
  },
