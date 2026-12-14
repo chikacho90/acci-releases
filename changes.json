@@ -1,6 +1,340 @@
 {
  "entries": [
   {
+   "v": "0.5.194",
+   "date": "2026-12-14",
+   "title": "Egg Dash starts again",
+   "items": [
+    "Typing Egg Dash and pressing Enter, or picking it from the bird's menu, now gets the game and starts it right away instead of opening the store.",
+    "The game takes the keyboard back if another window had it, so Space jumps from the first press."
+   ],
+   "ko": {
+    "title": "데굴데굴 달리기가 다시 켜져요",
+    "items": [
+     "데굴데굴 달리기를 치고 ↩하거나 새 메뉴에서 고르면 스토어 대신 바로 받아서 시작해요.",
+     "다른 창이 키보드를 갖고 있어도 게임이 다시 가져와, 처음 누른 스페이스부터 점프해요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.193",
+   "date": "2026-12-14",
+   "title": "Settings comes back when you sign in",
+   "items": [
+    "When the browser sign-in is done, Settings › Account comes to the front and shows you signed in."
+   ],
+   "ko": {
+    "title": "로그인하면 설정이 다시 떠요",
+    "items": [
+     "브라우저에서 로그인을 마치면 설정 › 계정이 앞으로 와서 로그인된 모습을 보여 줘요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.191",
+   "date": "2026-12-14",
+   "title": "Look up words with define",
+   "items": [
+    "Type define and a word or idea to see its dictionary meaning right in the launcher.",
+    "If no dictionary has it, your AI answers what it means instead.",
+    "[Mac] Meanings come from the macOS Dictionary, Korean dictionaries first for Korean words.",
+    "[Windows] Meanings come from free online dictionaries (Free Dictionary, Wiktionary)."
+   ],
+   "ko": {
+    "title": "define으로 낱말 뜻 찾기",
+    "items": [
+     "define 뒤에 낱말이나 개념을 치면 사전의 뜻을 런처 안에 바로 보여 줘요.",
+     "사전에 없으면 AI가 대신 뜻을 알려 줘요.",
+     "[맥] 뜻은 맥 사전에서, 한국어 낱말은 한국어 사전부터 찾아요.",
+     "[윈도우] 뜻은 무료 온라인 사전(Free Dictionary, Wiktionary)에서 가져와요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.190",
+   "date": "2026-12-14",
+   "title": "Calculator answers show as one card",
+   "items": [
+    "A formula or an amount of money now shows a big Calculator card at the top: what you typed on the left, the answer on the right.",
+    "For money the card shows both currency names and when the rates are from.",
+    "Currency is part of the Calculator, not separate rows under a Currency section.",
+    "[Mac] ⌘K on the card copies the amount in other common currencies."
+   ],
+   "ko": {
+    "title": "계산기 답이 카드 하나로 보여요",
+    "items": [
+     "식이나 금액을 치면 맨 위에 큰 계산기 카드가 떠요. 왼쪽은 친 것, 오른쪽은 답이에요.",
+     "돈이면 카드에 두 통화 이름과 언제 기준 환율인지 보여요.",
+     "환율은 계산기의 기능이라 '환율' 분류의 줄로 따로 나오지 않아요.",
+     "[맥] 카드에서 ⌘K로 다른 통화 금액도 복사할 수 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.189",
+   "date": "2026-12-14",
+   "title": "Sign-in finishes on Windows",
+   "items": [
+    "[Windows] Settings › Account shows your account as soon as you finish signing in in the browser, instead of spinning on \"Signing in…\""
+   ],
+   "ko": {
+    "title": "윈도우에서 로그인이 끝까지 돼요",
+    "items": [
+     "[윈도우] 브라우저에서 로그인을 마치면 설정 › 계정이 바로 내 계정으로 바뀌어요. 전에는 \"로그인하는 중…\"에서 계속 돌았어요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.187",
+   "date": "2026-12-14",
+   "title": "Store and Games open from commands",
+   "items": [
+    "Type store or games and press Enter on the command to open it",
+    "Tab switches between Extension Store and Game Store",
+    "Extensions shows the extensions you have, Games shows the games you got"
+   ],
+   "ko": {
+    "title": "스토어와 게임을 명령으로 열어요",
+    "items": [
+     "store나 games를 치고 나온 명령에서 Enter로 열어요",
+     "Tab으로 확장 스토어와 게임 스토어를 오가요",
+     "Extensions는 가진 확장, Games는 받은 게임을 보여 줘요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.186",
+   "date": "2026-12-14",
+   "title": "The launcher keeps its cursor",
+   "items": [
+    "[Mac] With Acci and Acci Dev both running on the same keys, only Acci Dev opens, so the launcher no longer shows up without a cursor.",
+    "[Mac] If the search field loses the cursor, typing still goes into it.",
+    "[Windows] The launcher no longer stays on screen while your typing goes to the app behind it."
+   ],
+   "ko": {
+    "title": "런처가 커서를 잃지 않아요",
+    "items": [
+     "[맥] Acci와 Acci Dev가 같은 키로 함께 켜져 있으면 Acci Dev만 열려서, 커서 없는 런처가 더는 뜨지 않아요.",
+     "[맥] 검색 칸이 커서를 잃어도 치는 글자는 칸에 들어가요.",
+     "[윈도우] 런처가 떠 있는데 글자가 뒤에 있는 앱으로 가는 일이 없어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.183",
+   "date": "2026-12-14",
+   "title": "Installer disk ejects itself",
+   "items": [
+    "[Mac] When Acci starts, any Acci installer disk still open on the desktop is ejected, including leftovers from earlier installs."
+   ],
+   "ko": {
+    "title": "설치 디스크가 저절로 꺼져요",
+    "items": [
+     "[맥] Acci가 켜질 때 바탕화면에 남은 Acci 설치 디스크를 꺼내요. 전에 깔면서 남은 것도 같이 정리돼요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.181",
+   "date": "2026-12-14",
+   "title": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more",
+   "items": [
+    "[Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.",
+    "[Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.",
+    "[Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.",
+    "[Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.",
+    "[Mac] Setup opens in a real 1280×760 window with the close and minimize buttons, instead of a floating card. Closing it skips setup.",
+    "[Mac] [Windows] The first page opens with the egg in the middle, then it rises and the welcome text fades in. Sign in with Apple or Google right there (real Apple logo and Google's four-color G), or press Get Started.",
+    "[Mac] [Windows] Permissions are one list: Open at Login as a switch, and Accessibility, Files and Folders and App Control with Grant Access buttons. Icons look like System Settings'. Continue waits until Accessibility is granted.",
+    "[Mac] [Windows] The hotkey page says \"Try it now\" and shows your keys (⌘Space on Mac, Alt+Space on Windows). Hover them to see \"Record New Hotkey\", click and a popover listens for new keys, showing held keys as you press. Esc or Enter closes it.",
+    "[Mac] If Spotlight uses the same keys, the page offers Replace Spotlight. If the other Acci (Acci or Acci Dev) uses them, it says so.",
+    "[Mac] [Windows] The last button, Open Acci, finishes setup and opens the launcher (or Choose My Bird when you have no bird yet).",
+    "[Mac] [Windows] ← and → go to the previous and next step, and a thin white bar along the bottom edge shows how far you are.",
+    "[Mac] [Windows] The tour and recommended extensions steps are gone; type store in the launcher for extensions."
+   ],
+   "ko": {
+    "title": "런처 단축키를 원하는 키로 기록하고, Acci와 Acci Dev가 겹치면 알려 줘요 외 1가지",
+    "items": [
+     "[맥] [윈도우] 런처 단축키를 네 가지 중에 고르지 않고 눌러서 정해요. ⌘·⌃·⌥(윈도우는 Ctrl·Alt·Win)와 함께 아무 키나 되고, Backspace로 끌 수 있어요.",
+     "[맥] [윈도우] 다른 Acci(Acci나 Acci Dev)가 이미 쓰는 키를 고르면 바로 알려 줘요. 그래도 쓰면 그 앱의 새 키를 고르거나 끌 수 있고, 그 앱 설정도 같이 바뀌어요.",
+     "[맥] 키를 누르는 동안 Spotlight의 ⌘Space와 다른 Acci의 키도 들어와서, Acci Dev에서도 ⌘Space를 고를 수 있어요.",
+     "[맥] [윈도우] Acci Dev도 이제 Acci와 같은 키로 시작해요. 런처 ⌘Space(윈도우 Alt+Space), 클립보드 히스토리 ⌘`, 창 관리 키 켬. 전에 깐 Dev도 옛 Dev 기본값이면 한 번 바꿔 줘요. 다른 Acci의 클립보드 키와 겹쳐도 런처처럼 알려 줘요.",
+     "[맥] 안내가 떠 있는 카드 대신 닫기·최소화 단추가 있는 진짜 창(1280×760)으로 열려요. 창을 닫으면 안내를 건너뛰어요.",
+     "[맥] [윈도우] 첫 장은 알이 가운데 나왔다가 위로 올라가며 환영 글이 나타나요. 여기서 Apple·Google로 로그인하거나(진짜 Apple 로고, Google 네 색 G) Get Started를 눌러요.",
+     "[맥] [윈도우] 권한은 한 목록이에요. 로그인할 때 열기는 스위치, 손쉬운 사용·파일과 폴더·앱 제어는 Grant Access 단추. 아이콘은 시스템 설정처럼 생겼고, 손쉬운 사용을 허용해야 계속할 수 있어요.",
+     "[맥] [윈도우] 단축키 장은 \"Try it now\"와 지금 키(맥 ⌘Space, 윈도우 Alt+Space)를 보여 줘요. 키에 올리면 \"Record New Hotkey\"가 뜨고, 누르면 말풍선이 새 키를 기다려요. 누르고 있는 키가 바로 보이고, Esc나 Enter로 닫아요.",
+     "[맥] Spotlight가 같은 키를 쓰면 Replace Spotlight 단추가 나와요. 다른 Acci(Acci나 Acci Dev)가 쓰면 그렇다고 알려 줘요.",
+     "[맥] [윈도우] 마지막 Open Acci 단추는 안내를 끝내고 런처를 열어요(새가 없으면 Choose My Bird).",
+     "[맥] [윈도우] ←·→로 이전·다음 장으로 가고, 창 맨 아래 얇은 흰 막대가 진행을 보여 줘요.",
+     "[맥] [윈도우] 기능 소개와 추천 확장 장은 뺐어요. 확장은 런처에 store를 쳐서 받아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.180",
+   "date": "2026-12-14",
+   "title": "No more egg count on the adoption screen",
+   "items": [
+    "The \"eggs waiting for a home\" number above the egg pile is gone."
+   ],
+   "ko": {
+    "title": "분양 화면에 알 개수가 안 나와요",
+    "items": [
+     "알 더미 위의 '분양 기다리는 알 N개' 문구를 뺐어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.179",
+   "date": "2026-12-14",
+   "title": "Egg Dash: a wild world",
+   "items": [
+    "Your egg rolls through four lands: a meadow, a rocky field at dusk, dark woods and storm cliffs.",
+    "Press Space or ↑ again in the air to double jump over tall rocks and wide gaps.",
+    "Big birds swoop at your egg: jump over the low ones, stay down under the high ones.",
+    "The Egg Dash leaderboard starts fresh."
+   ],
+   "ko": {
+    "title": "데굴데굴 달리기: 험한 세상으로",
+    "items": [
+     "내 알이 들판, 해 질 녘 돌밭, 어두운 숲, 폭풍 절벽을 차례로 지나가요.",
+     "공중에서 스페이스나 ↑를 한 번 더 누르면 이단 점프로 큰 바위와 넓은 틈을 넘어요.",
+     "큰 새가 알을 노리고 날아와요. 낮게 오면 뛰어넘고, 높게 오면 땅에 붙어 피해요.",
+     "데굴데굴 달리기 순위표는 새로 시작해요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.176",
+   "date": "2026-12-14",
+   "title": "Tips has its own icon",
+   "items": [
+    "Every tip row shows the Tips icon",
+    "Show Tips lists every tip left",
+    "Adopt a Bird always shows under ↓ until you have a bird",
+    "⌘K on a tip hides that tip, or all tips"
+   ],
+   "ko": {
+    "title": "팁에 팁 아이콘이 생겼어요",
+    "items": [
+     "팁 줄마다 팁 아이콘이 보여요",
+     "팁 보기(Show Tips)로 남은 팁을 다 봐요",
+     "새가 없으면 ↓에 새 분양받기가 늘 같이 나와요",
+     "팁에서 ⌘K로 그 팁만 또는 팁 전부 숨겨요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.175",
+   "date": "2026-12-14",
+   "title": "Eggs and birds stay sharp",
+   "items": [
+    "The egg on the first screen and every other egg or bird picture is drawn at the size it's shown, so it no longer looks smeared."
+   ],
+   "ko": {
+    "title": "알과 새가 어디서든 선명해요",
+    "items": [
+     "첫 화면의 알을 비롯해 모든 알·새 그림이 보이는 크기 그대로 그려져서 더는 뭉개져 보이지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.174",
+   "date": "2026-12-14",
+   "title": "Record any launcher shortcut",
+   "items": [
+    "[Mac] [Windows] The launcher shortcut is now recorded: click it and press any keys with ⌘, ⌃ or ⌥ (Ctrl, Alt or Win on Windows), instead of picking from four choices. Backspace turns it off.",
+    "[Mac] [Windows] Picking keys that the other Acci (Acci or Acci Dev) already opens on now says so right away. Use them anyway and choose the other app's new keys, or turn its shortcut off; its settings change too.",
+    "[Mac] While you record, Spotlight's ⌘Space and the other Acci's keys reach the field, so ⌘Space can be picked in Acci Dev.",
+    "[Mac] [Windows] Acci Dev now starts on the same keys as Acci: the launcher on ⌘Space (Alt+Space on Windows), Clipboard History on ⌘` and window keys on. Copies installed earlier move off Dev's old defaults once. Picking keys the other Acci's clipboard history uses is caught like the launcher.",
+    "While the welcome tour is open, Acci is in the Dock and ⌘Tab (Windows: taskbar and Alt+Tab)",
+    "[Mac] A window screenshot captures just the welcome tour"
+   ],
+   "ko": {
+    "title": "런처 단축키를 원하는 키로 기록해요",
+    "items": [
+     "[맥] [윈도우] 런처 단축키를 네 가지 중에 고르지 않고 눌러서 정해요. ⌘·⌃·⌥(윈도우는 Ctrl·Alt·Win)와 함께 아무 키나 되고, Backspace로 끌 수 있어요.",
+     "[맥] [윈도우] 다른 Acci(Acci나 Acci Dev)가 이미 쓰는 키를 고르면 바로 알려 줘요. 그래도 쓰면 그 앱의 새 키를 고르거나 끌 수 있고, 그 앱 설정도 같이 바뀌어요.",
+     "[맥] 키를 누르는 동안 Spotlight의 ⌘Space와 다른 Acci의 키도 들어와서, Acci Dev에서도 ⌘Space를 고를 수 있어요.",
+     "[맥] [윈도우] Acci Dev도 이제 Acci와 같은 키로 시작해요. 런처 ⌘Space(윈도우 Alt+Space), 클립보드 히스토리 ⌘`, 창 관리 키 켬. 전에 깐 Dev도 옛 Dev 기본값이면 한 번 바꿔 줘요. 다른 Acci의 클립보드 키와 겹쳐도 런처처럼 알려 줘요.",
+     "시작 안내가 떠 있는 동안 Acci가 Dock과 ⌘Tab에 보여요(윈도우는 작업 표시줄과 Alt+Tab)",
+     "[맥] 창 스크린샷으로 시작 안내만 찍혀요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.173",
+   "date": "2026-12-14",
+   "title": "The Calculator converts any currency",
+   "items": [
+    "Type an amount or a currency in the search field, like 100 usd, eur to krw or rates. Codes, names and symbols all work.",
+    "Each row says when its rates are from, and Enter copies the number.",
+    "[Windows] Currency conversion is new on Windows.",
+    "Dollar Rates is gone from the store, since the Calculator already does it."
+   ],
+   "ko": {
+    "title": "계산기에서 어느 통화든 환율을 바꿔요",
+    "items": [
+     "검색창에 100달러, 5만원 엔, 유로 환율처럼 치면 돼요. 코드·이름·기호 다 돼요.",
+     "줄마다 언제 기준 환율인지 보여 주고, Enter로 숫자를 복사해요.",
+     "[윈도우] 윈도우에도 환율이 들어왔어요.",
+     "스토어의 '달러 환율'은 뺐어요. 계산기가 이미 해요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.172",
+   "date": "2026-12-14",
+   "title": "11 new birds, games in the store and a harder Egg Dash",
+   "items": [
+    "It shows your egg while it's an egg and changes as your bird grows. A photo you choose always comes first, and Use My Bird goes back to the bird.",
+    "Barn owl, cardinal, robin, cuckoo, ostrich, pelican, quetzal, hornbill, shoebill, albatross and spoonbill: 80 kinds of bird in all.",
+    "Each one flies, walks, eats and sleeps its own way, and has a habit of its own.",
+    "Type store and you see extensions and games together. Tab switches between All, Extensions, Games and Installed, and games opens the Games tab.",
+    "Each game shows a picture, a short line and whether it opens in the game window or is a mini-game in the launcher.",
+    "A game's details show play scenes, your best score and that game's own ranking.",
+    "Egg Dash is a mini-game you get from the store. Type a game's name to play it.",
+    "[Mac] Open Acci from Spotlight, Finder or Launchpad and the launcher shows right away, even when Acci is already running",
+    "On a first launch the welcome tour comes first",
+    "Four stages, each with new obstacles: pairs of stones, low branches to roll under, puddles under branches and rows of three stones.",
+    "Stones grow taller, puddles wider and breaks shorter the further you roll.",
+    "The Egg Dash ranking starts fresh."
+   ],
+   "ko": {
+    "title": "새 11종, 스토어 속 게임, 더 어려워진 데굴데굴 달리기",
+    "items": [
+     "알일 땐 알이, 자라면 그 모습으로 바뀌어요. 직접 고른 사진이 있으면 그게 먼저고, '내 새로'를 누르면 새로 돌아가요.",
+     "원숭이올빼미, 홍관조, 유럽울새, 뻐꾸기, 타조, 분홍사다새, 케찰, 큰코뿔새, 넓적부리황새, 나그네알바트로스, 저어새까지 모두 80종이에요.",
+     "종마다 나는 법, 걷는 법, 먹는 법, 자는 시간이 다르고 저만의 버릇이 있어요.",
+     "store를 치면 확장과 게임이 함께 나와요. Tab으로 전체, 확장, 게임, 설치됨을 오가고, games를 치면 게임 탭이 바로 열려요.",
+     "게임마다 그림과 한 줄 소개, 그리고 게임 창에서 열리는지 런처에서 하는 미니게임인지 보여요.",
+     "게임 자세히 보기에는 플레이 장면, 내 최고 점수, 그 게임의 랭킹이 있어요.",
+     "데굴데굴 달리기는 스토어에서 받는 미니게임이 됐어요. 받은 게임은 이름을 쳐서 바로 해요.",
+     "[맥] Spotlight·Finder·Launchpad로 Acci를 열면 이미 켜져 있어도 런처가 바로 떠요",
+     "처음 켤 때는 시작 안내가 먼저 나와요",
+     "네 단계로 나뉘고 단계마다 새 장애물이 나와요: 돌 두 개, 밑으로 굴러가야 하는 낮은 가지, 가지 밑 웅덩이, 돌 세 개.",
+     "멀리 갈수록 돌은 높아지고 웅덩이는 넓어지고 쉬는 틈은 짧아져요.",
+     "데굴데굴 달리기 순위표는 새로 시작해요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.171",
+   "date": "2026-12-14",
+   "title": "A welcome tour on first launch",
+   "items": [
+    "New installs get a short tour: sign in, try your launcher key, grant every permission on one screen, meet the features, add recommended extensions and adopt an egg",
+    "Skip it any time with Esc. It shows only once"
+   ],
+   "ko": {
+    "title": "처음 켜면 짧은 안내가 나와요",
+    "items": [
+     "새로 깔면 짧은 안내가 떠요: 로그인, 런처 키 눌러 보기, 권한 한 화면에서 허용, 기능 소개, 추천 확장 받기, 알 분양",
+     "Esc로 언제든 건너뛸 수 있고, 한 번만 나와요"
+    ]
+   }
+  },
+  {
    "v": "0.5.170",
    "date": "2026-12-14",
    "title": "Search matches only what you see",
