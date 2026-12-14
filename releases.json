@@ -27,7 +27,8 @@
     "size": 12822179,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.194/AcciDev-0.5.194.zip"
    }
-  ]
+  ],
+  "pulled": []
  },
  {
   "tag_name": "win-v0.5.194",
@@ -57,6 +58,7 @@
     "size": 74682347,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/AcciDev-Setup-0.5.194.exe"
    }
-  ]
+  ],
+  "pulled": []
  }
 ]
