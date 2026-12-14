@@ -2,14 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>
-// 한국어 브라우저는 한국어판으로(우 12-14). 위쪽 언어 링크로 고른 것은 기억해 그대로 연다.
-(function () { try { var c = localStorage.getItem('acci-lang'), l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
-  if (c ? c === 'ko' : /^ko\b/i.test(l)) location.replace('ko/' + location.search + location.hash); } catch (e) {} })();
-</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Acci · Alpha</title>
-<meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. Turn on the Claude Code or Codex you are already signed in to and it uses them as they are. Alpha test for Mac and Windows.">
+<meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. It uses the Claude Code and Codex you are already signed in to. Alpha test for Mac and Windows.">
 <meta name="robots" content="noindex">
 <link rel="alternate" hreflang="ko" href="ko/">
 <meta name="color-scheme" content="light dark">
@@ -66,57 +61,43 @@
   .btn svg { width: 16px; height: 16px; }
   .hero .small { margin-top: 14px; font-size: 13px; color: var(--muted); }
 
-  /* launcher mock: the Mac launcher as it is now (main.swift RootView): gray mark, one chip, a home line when empty, inline rows, the status bar */
-  .stage { position: relative; padding-top: 140px; min-height: 430px; }
+  /* launcher mock */
+  .stage { position: relative; padding-top: 140px; }
   .perch { position: absolute; top: 0; right: 22px; width: 224px; height: auto; cursor: pointer; z-index: 2; transform-origin: 50% 100%; }
   .perch.hop { animation: hop .7s ease-out; }
   @keyframes hop { 0%,100% { transform: none; } 35% { transform: translateY(-22px) rotate(-4deg); } 60% { transform: translateY(-6px); } }
-  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 24px; overflow: hidden;
-    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06); font-size: 14px; }
-  .lbar { display: flex; align-items: center; gap: 12px; padding: 0 16px 0 20px; height: 64px; font-size: 21px; font-weight: 300; letter-spacing: -.01em; }
-  .launcher.open .lbar { border-bottom: 1px solid var(--lline); }
-  .mark { position: relative; width: 22px; height: 22px; flex: none; color: var(--lmut); transition: color .2s; }
-  .mark i { position: absolute; inset: 0; background: currentColor; -webkit-mask: url(mark.svg) center / contain no-repeat; mask: url(mark.svg) center / contain no-repeat; }
-  .mark b { position: absolute; right: -13px; top: -8px; font-size: 8.5px; line-height: 12px; font-weight: 800; letter-spacing: 0; color: #fff; border-radius: 99px; padding: 0 4px;
-    background: linear-gradient(135deg, #9e73ff, #5c63f2); box-shadow: 0 0 0 1px var(--lbg); opacity: 0; transform: scale(.4); transform-origin: 0 100%; transition: opacity .2s, transform .2s; }
-  .lbar.aion .mark { color: var(--lfg); }
-  .lbar.aion .mark b { opacity: 1; transform: none; }
-  .lbar .q { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .launcher { position: relative; background: var(--lbg); color: var(--lfg); border-radius: 18px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(255,255,255,.06) inset, 0 30px 60px -30px rgba(20,18,30,.55), 0 0 0 1px rgba(0,0,0,.06);
+    font-size: 14px; min-height: 312px; display: flex; flex-direction: column; }
+  .lbar { display: flex; align-items: center; gap: 12px; padding: 18px 20px 16px; border-bottom: 1px solid var(--lline); font-size: 19px; min-height: 62px; }
+  .lbar svg { width: 18px; height: 18px; color: var(--lmut); flex: none; }
+  .lbar .logo { position: relative; width: 22px; height: 22px; flex: none; }
+  .lbar .logo img { width: 22px; height: 22px; display: block; }
+  .lbar .logo b { position: absolute; right: -10px; bottom: -6px; font-size: 9px; line-height: 13px; font-weight: 700; background: #d97757; color: #fff; border-radius: 5px; padding: 0 3px; opacity: 0; transform: scale(.5); transition: opacity .2s, transform .2s; }
+  .lbar.ai .logo b { opacity: 1; transform: none; }
+  .lbar .q { white-space: nowrap; overflow: hidden; }
   .lbar .ph { color: var(--lmut); }
-  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; flex: none; }
+  .caret { width: 2px; height: 22px; background: var(--gold); animation: blink 1s steps(1) infinite; margin-left: -10px; }
   @keyframes blink { 50% { opacity: 0; } }
-  .lchip { margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; letter-spacing: 0; background: rgba(255,255,255,.08); border-radius: 99px; padding: 4px 10px 4px 8px; white-space: nowrap; transition: opacity .2s; }
-  .lchip svg { width: 13px; height: 13px; }
-  .lchip s { text-decoration: none; color: var(--lmut); font-size: 11px; font-weight: 600; }
-  .lchip.off { opacity: 0; }
-  .lbody { display: none; }
-  .launcher.open .lbody { display: block; }
-  .lsec { font-size: 11px; font-weight: 600; color: var(--lmut); padding: 10px 20px 3px; }
+  .lsec { font-size: 12px; color: var(--lmut); padding: 12px 20px 4px; }
   .rows { list-style: none; margin: 0; padding: 0 8px; }
-  .rows li { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
+  .rows li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-radius: 10px; opacity: 0; transform: translateY(4px); transition: opacity .25s, transform .25s; }
   .rows li.in { opacity: 1; transform: none; }
   .rows li.sel { background: var(--lsel); }
-  .ico { width: 24px; height: 24px; border-radius: 6px; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff; flex: none; }
-  .rows .t { font-weight: 500; white-space: nowrap; }
-  .rows .o { color: var(--lmut); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
-  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; white-space: nowrap; padding-left: 8px; }
-  .rows .big { font-size: 20px; font-weight: 600; letter-spacing: -.01em; }
-  .chatv { display: none; flex-direction: column; gap: 8px; padding: 12px 18px 4px; font-size: 13.5px; line-height: 1.6; }
-  .launcher.chatting .chatv { display: flex; }
-  .launcher.chatting .res { display: none; }
-  .chatv .me { align-self: flex-end; background: #34333b; border-radius: 12px 12px 3px 12px; padding: 5px 11px; max-width: 82%; }
-  .chatv .me:empty { display: none; }
-  .chatv .said { color: #d9d8d4; min-height: 6.6em; }
-  .chatv .who { font-size: 11.5px; color: var(--lmut); margin-bottom: 2px; }
-  .chatv code { background: #34333b; color: #f2f1ee; }
-  .lfoot { display: flex; align-items: center; gap: 14px; margin-top: 8px; padding: 7px 14px 7px 10px; border-top: 1px solid var(--lline); background: rgba(255,255,255,.03); color: var(--lmut); font-size: 11.5px; }
-  .lfoot .menu { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; flex: none; }
-  .lfoot .menu svg { width: 14px; height: 14px; }
-  .lfoot .r { margin-left: auto; display: flex; gap: 14px; white-space: nowrap; }
-  .lfoot .r span { transition: color .2s; }
-  .lfoot .r span.hot { color: var(--lfg); }
-  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; margin-left: 4px; }
-  @media (max-width: 560px) { .lfoot .r span.x { display: none; } }
+  .ico { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: #fff; flex: none; }
+  .rows .t { font-weight: 500; }
+  .rows .o { color: var(--lmut); margin-left: 4px; }
+  .rows .k { margin-left: auto; color: var(--lmut); font-size: 12px; }
+  .rows .big { font-size: 22px; font-weight: 600; letter-spacing: -.01em; }
+  .answer { margin: 6px 20px 0; padding: 12px 14px; border-radius: 12px; background: #26252c; color: #d9d8d4; font-size: 13.5px; line-height: 1.6; display: none; }
+  .answer.on { display: block; }
+  .answer .who { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--lmut); margin-bottom: 4px; }
+  .answer .who i { width: 8px; height: 8px; border-radius: 50%; background: #d97757; display: inline-block; }
+  .answer code { background: #34333b; color: #f2f1ee; }
+  .lfoot { margin-top: auto; display: flex; align-items: center; gap: 14px; padding: 10px 16px; border-top: 1px solid var(--lline); color: var(--lmut); font-size: 12px; }
+  .lfoot .dot { width: 22px; height: 22px; border-radius: 50%; border: 1px solid var(--lline); display: grid; place-items: center; }
+  .lfoot .r { margin-left: auto; display: flex; gap: 12px; }
+  .lfoot kbd { background: #2b2a31; border-color: #3a3940; color: #cfcec9; }
 
   /* sections */
   section { padding: 72px 0 8px; }
@@ -200,18 +181,11 @@
   .chat .ai { display: block; }
   .chat .who2 { color: #8d8c94; font-size: 11px; margin-bottom: 2px; }
   .chat .bar { margin-top: auto; border-top: 1px solid #2d2c33; padding-top: 8px; color: #8d8c94; display: flex; justify-content: space-between; }
-  .adopt { background: linear-gradient(160deg, #a9c3e8, #d9c9ec 55%, #f3d7c8); }
-  .adopt .eggs { position: absolute; left: 8%; bottom: 7%; width: 58%; height: auto; }
-  .adopt .guide { position: absolute; right: 5%; bottom: 6%; height: 40%; width: auto; }
-  .adopt .tag { position: absolute; left: 19%; bottom: 44%; transform: translateX(-50%) rotate(-2deg); background: #fffaf0; color: #29242f; font-size: 11px; line-height: 1.35; border-radius: 6px; padding: 5px 9px; box-shadow: 0 2px 6px rgba(0,0,0,.15); white-space: nowrap; }
-  .adopt .tag b { display: block; font-size: 12px; }
-  .adopt .tag span { color: #67606b; }
-  .adopt .say { position: absolute; left: 6%; top: 11%; color: #1f1c26; font-weight: 600; font-size: 15px; letter-spacing: -.02em; text-shadow: 0 1px 7px rgba(255,255,255,.9); white-space: nowrap; }
-  .adopt .say small { display: flex; align-items: center; gap: 10px; margin-top: 7px; font-size: 11px; font-weight: 400; letter-spacing: 0; color: rgba(31,28,38,.62); }
-  .adopt .say small i { width: 5px; height: 5px; border-radius: 50%; background: #1f1c26; opacity: .28; display: inline-block; margin-right: -6px; }
-  .adopt .say small i.on { opacity: 1; }
-  .adopt .say kbd { font-size: 10px; padding: 0 4px; background: transparent; border: 1px solid rgba(31,28,38,.4); border-radius: 4px; margin-right: 4px; }
-  @media (max-width: 760px) { .adopt .say { font-size: 12px; } .adopt .tag { font-size: 9.5px; padding: 3px 7px; } .adopt .tag b { font-size: 10px; } }
+  .adopt .box { position: absolute; left: 14%; right: 14%; bottom: 9%; height: 50%; background: #1c1b20; border-radius: 14px; box-shadow: 0 20px 40px -20px rgba(20,18,30,.6); }
+  .adopt .eggs { position: absolute; left: 7%; bottom: 14%; width: 86%; height: auto; }
+  .adopt .guide { position: absolute; left: 17%; bottom: 58%; height: 34%; width: auto; transform: scaleX(-1); }
+  .adopt .name { position: absolute; left: 50%; bottom: 63%; transform: translateX(-50%); background: #1c1b20; color: #e9e8e4; font-size: 11px; border-radius: 8px; padding: 4px 9px; white-space: nowrap; text-align: center; line-height: 1.35; }
+  .adopt .name span { display: block; color: #8d8c94; font-size: 10px; }
   .pmenu { position: absolute; left: 42%; top: 8%; width: 46%; background: rgba(248,247,245,.97); color: #1d1c21; border-radius: 9px; box-shadow: 0 14px 30px -12px rgba(30,20,50,.45); padding: 5px; font-size: 11px; line-height: 1.25; }
   .pmenu div { padding: 3px 9px; border-radius: 5px; }
   .pmenu div.on { background: #2f7cf6; color: #fff; }
@@ -300,7 +274,7 @@
     <b>Acci</b>
     <span class="pill">Alpha</span>
     <nav><a href="#story">Story</a><a href="#ai">AI</a><a href="#screens">Screens</a><a href="#features">Features</a><a href="#pet">Bird</a><a href="#updates">Updates</a><a href="#alpha">Alpha</a></nav>
-    <a class="lang" href="ko/" lang="ko" onclick="try{localStorage.setItem('acci-lang','ko')}catch(e){}">한국어</a>
+    <a class="lang" href="ko/" lang="ko">한국어</a>
     <a class="get" href="#download">Download</a>
   </div>
 </header>
@@ -310,7 +284,7 @@
     <div>
       <div class="eyebrow"><i></i>In alpha · Mac and Windows</div>
       <h1>The AI launcher<br>that lands<br>on your hand</h1>
-      <p class="lead">One hotkey finds apps, files, math and settings, and anything you don't know goes to AI right there. If you're already signed in to Claude Code or Codex, just turn it on, with no new account.</p>
+      <p class="lead">One hotkey finds apps, files, math and settings, and anything you don't know goes to AI right there. If you're already signed in to Claude Code or Codex, it connects with no new account.</p>
       <div class="cta">
         <a class="btn" href="#download" id="cta-main">Download</a>
         <a class="btn ghost" href="#features">What it can do</a>
@@ -319,16 +293,17 @@
     </div>
     <div class="stage" aria-label="Example of the Acci launcher">
       <img class="perch" id="perch" src="magpie.webp" width="460" height="332" alt="Acci, a voxel magpie, sitting on the launcher" title="Tap me">
-      <div class="launcher" id="launcher">
-        <div class="lbar" id="lbar">
-          <span class="mark"><i></i><b>AI</b></span>
-          <span class="q" id="q"><span class="ph">What shall we do today?</span></span><span class="caret"></span>
-          <span class="lchip" id="chip"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 3l1.8 4.9 4.9 1.8-4.9 1.8L10 16.4l-1.8-4.9-4.9-1.8 4.9-1.8z"/><path d="M18 13l.9 2.3 2.3.9-2.3.9-.9 2.3-.9-2.3-2.3-.9 2.3-.9z"/></svg><span id="chipv">What’s New</span><s>↩</s></span>
+      <div class="launcher">
+        <div class="lbar">
+          <span class="logo"><img src="icon.svg" alt=""><b>AI</b></span>
+          <span class="q" id="q"><span class="ph">Type anything…</span></span><span class="caret"></span>
         </div>
-        <div class="lbody">
-          <div class="res" id="res"></div>
-          <div class="chatv"><div class="me" id="me"></div><div class="said"><div class="who">Claude</div><div id="ans"></div></div></div>
-          <div class="lfoot"><span class="menu" title="Acci menu · feedback · manual · changelog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span><span class="r" id="keys"></span></div>
+        <div class="lsec" id="lsec">Results</div>
+        <ul class="rows" id="rows"></ul>
+        <div class="answer" id="answer"><div class="who"><i></i>AI · Claude</div><div id="ans"></div></div>
+        <div class="lfoot">
+          <span class="dot">•••</span><span id="hint">Acci</span>
+          <span class="r"><span>Open <kbd>↩</kbd></span><span>Actions <kbd>⌘K</kbd></span></span>
         </div>
       </div>
     </div>
@@ -344,12 +319,12 @@
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M18.5 15.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></div>
         <h3>AI built in</h3>
-        <p>Turn on the Claude Code or Codex you're signed in to on your computer with one press. Press Tab to ask AI right in the launcher, and pick up a past chat any time.</p>
+        <p>The Claude Code or Codex on your computer connects by itself. Press Tab to ask AI right in the launcher, and pick up a past chat any time.</p>
       </div>
       <div class="card">
         <div class="glyph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 14c3-1 5-4 7-8 1 3 3 5 6 5l3 1-4 2c-1 3-4 5-8 5l2-3c-3 0-5-1-6-2z"/></svg></div>
         <h3>A bird by your side</h3>
-        <p>Call Acci the magpie whenever you like and it brings three eggs. Pick one and hatch it, and the bird lives at the edge of your screen and flies over when you open the launcher.</p>
+        <p>Acci the magpie brings you eggs. Pick one and hatch it, and the bird lives at the edge of your screen and flies over when you open the launcher.</p>
       </div>
     </div>
   </section>
@@ -386,13 +361,13 @@
   <section id="ai">
     <div class="sh">
       <div class="lab">AI</div>
-      <h2>Your own AI, one switch away</h2>
+      <h2>Install it and your AI is already there</h2>
       <p>Acci charges nothing for AI. It finds the AI tools you're signed in to on this computer and uses them as they are. Your questions go straight to that company, not through Acci's servers.</p>
     </div>
     <div class="ai">
       <div class="card">
-        <h3>Turn it on once</h3>
-        <p>You choose which AI to turn on. If you're signed in to Claude Code or Codex, press <kbd>↓</kbd> on the empty field and pick the tip to turn it on, or turn it on in Settings › AI, and it's ready. If you're not signed in yet, a sign-in window opens there and it turns on when you're done.</p>
+        <h3>Connects on first launch</h3>
+        <p>If you're signed in to Claude Code or Codex, there's nothing to do. If not, press Connect once. A sign-in window opens, and it connects when you're done.</p>
         <div class="brains">
           <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
           <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
@@ -421,9 +396,8 @@
       <div><h4>Emoji <span class="os">Mac</span></h4><p>Find one by name, like <code>emoji heart</code>.</p></div>
       <div><h4>Window layout</h4><p>Mac: <kbd>⌃⌥</kbd> + arrow keys for halves, quarters and maximize. Windows: <kbd>Win</kbd> + arrow keys for halves and maximize.</p></div>
       <div><h4>System Actions</h4><p>Volume, mute, sleep, lock, dark mode, empty trash and more. <code>brightness 40</code> sets every screen at once. Type <code>system</code> to see them all.</p></div>
-      <div><h4>Store</h4><p>Type <code>store</code> and extensions are listed right in the launcher. Get and remove ones like Weather there.</p></div>
-      <div><h4>Games</h4><p>Type <code>games</code> for the Games window. Its home is where you get games, play them with your bird and see the rankings. A game opens as a room, and ‹ Home brings you back.</p></div>
-      <div><h4>Mini-games</h4><p>Short games right inside the launcher window. While your bird is an egg, <code>dash</code> starts Egg Dash.</p></div>
+      <div><h4>Store</h4><p>Type <code>store</code> to get and remove extensions, like Weather, right in the launcher.</p></div>
+      <div><h4>Games</h4><p>Type <code>games</code> for the Acci Games window: First Flight, rankings and more. While your bird is an egg, <code>dash</code> starts Egg Dash.</p></div>
       <div style="grid-column:span 2" class="wide"><h4>Create extensions</h4><p>Type <code>create extension</code> and describe what you want. AI asks what it needs, builds it, checks it and installs it. Say "publish it to the store" to share it.</p></div>
     </div>
   </section>
@@ -436,24 +410,24 @@
     </div>
     <div class="shots">
       <figure class="shot">
-        <div class="scr adopt"><img class="eggs" src="eggs.webp" width="780" height="203" alt="Three eggs in a row in a corner of the desktop" loading="lazy"><img class="guide" src="magpie.webp" alt="Acci the magpie facing the eggs" loading="lazy"><div class="tag"><b>Medium egg</b><span>Blue with brown speckles</span></div><div class="say">Pick just one of the three eggs.<small><i class="on"></i><i></i><i></i><span><kbd>↩</kbd>Next</span><span><kbd>esc</kbd>Later</span></small></div></div>
-        <figcaption><b>First meeting: pick an egg</b>Whenever you like, press the tip 'Adopt a Bird' and Acci brings three eggs to a corner of your desktop. Hover over an egg to see its size and markings, and you only find out the bird when it hatches. (Example screen)</figcaption>
+        <div class="scr adopt"><img class="guide" src="magpie.webp" alt="Acci the magpie sitting on the launcher" loading="lazy"><div class="box"><img class="eggs" src="eggs.webp" width="780" height="203" alt="Three eggs waiting to be adopted inside the launcher" loading="lazy"></div><div class="name">Milky freckled egg<span>Fits in one hand</span></div></div>
+        <figcaption><b>First meeting: pick an egg</b>Acci lands on the launcher with three eggs from the egg pile. Each egg is named for its color and markings, and you only find out the bird when it hatches. (Example screen)</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="chat">
           <div class="me">Sum up the meeting notes in three lines</div>
-          <div class="ai"><div class="who2">Claude</div><div>1. Launch in the second week of next month. 2. Design locked by Friday. 3. Find 20 more testers.</div></div>
-          <div class="bar"><span>Claude · ask a follow-up</span><span>Model &amp; Effort ⌘K</span></div>
+          <div class="ai"><div class="who2">AI · Claude</div><div>1. Launch in the second week of next month. 2. Design locked by Friday. 3. Find 20 more testers.</div></div>
+          <div class="bar"><span>Opus 5.5 · ask a follow-up</span><span>⌘K model</span></div>
         </div></div>
-        <figcaption><b>AI: ask with Tab</b>Uses the Claude Code or Codex sign-in you turned on. Press ↓ in AI mode to pick up a past chat. (Example screen)</figcaption>
+        <figcaption><b>AI: ask with Tab</b>Uses your own Claude Code or Codex sign-in. Press ↓ on an empty field to pick up a past chat. (Example screen)</figcaption>
       </figure>
       <figure class="shot">
         <div class="scr"><div class="desk"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="magpie.webp" alt="A bird walking along the bottom of the desktop" loading="lazy"></div></div>
         <figcaption><b>A bird on your desktop</b>It walks along the bottom of the screen and on top of windows while you work, and flies over when you call the launcher. (Example screen)</figcaption>
       </figure>
       <figure class="shot">
-        <div class="scr"><div class="desk menuscr"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="magpie.webp" alt="" loading="lazy"><div class="pmenu"><div>Take a Closer Look…</div><div>Rename…</div><hr><div class="on">Control My Bird</div><div>Follow the Cursor</div><hr><div>Where to Play ›</div><div>Size ›</div><div>Visibility ›</div><hr><div>Nest Island ›</div><div>Bird Settings…</div></div></div></div>
-        <figcaption><b>Everything in the right-click menu</b>Right-click your bird to take a closer look, rename it, steer it with Control My Bird or let it follow your cursor, pick where it plays and its size, and open Nest Island. (Example screen)</figcaption>
+        <div class="scr"><div class="desk menuscr"><div class="win"><i style="top:30%"></i><i style="top:44%;right:30%"></i><i style="top:58%;right:18%"></i></div><div class="dock"></div><img class="walker" src="magpie.webp" alt="" loading="lazy"><div class="pmenu"><div>Take a Closer Look…</div><div>Rename…</div><hr><div class="on">Control My Bird</div><div>Follow the Cursor</div><hr><div>Visibility</div><div>Nest Island</div><div>Bird Settings…</div></div></div></div>
+        <figcaption><b>Everything in the right-click menu</b>Right-click your bird to take a closer look, rename it, steer it with Control My Bird or let it follow your cursor, and open Nest Island. (Example screen)</figcaption>
       </figure>
     </div>
   </section>
@@ -466,7 +440,7 @@
         <p>Nobody knows what will come out of the egg Acci brings. It could be any of 69 kinds, from a magpie or a sparrow to a puffin or a kakapo. Once hatched, it flies to your hand when you call the launcher, and it even fetches your updates.</p>
       </div>
       <ul class="petl">
-        <li>🥚<div>Get an egg, hatch it, and grow up together<br><span>Pick one of the three eggs Acci brings and keep it warm. You raise one bird at a time. You only find out which bird it is when it hatches, and then it grows from chick to adult.</span></div></li>
+        <li>🥚<div>Get an egg, hatch it, and grow up together<br><span>Pick one of the three eggs Acci brings and keep it warm. You only find out which bird it is when it hatches, and then it grows from chick to adult.</span></div></li>
         <li>🪶<div>It moves like a real bird.<br><span>It preens, tilts its head, flicks its tail, and lands on window tops and the Dock or taskbar.</span></div></li>
         <li>🏝️<div>Nest Island and rankings<br><span>Everyone's birds gather on Nest Island in 3D, and games keep a ranking. Sign in and the same bird follows you to every Mac and PC.</span></div></li>
       </ul>
@@ -492,7 +466,7 @@
         <ol>
           <li>Open the downloaded <b>Acci.dmg</b>.</li>
           <li>Drag <b>Acci</b> into the <b>Applications</b> folder, then open it from Applications (or Spotlight).</li>
-          <li>Call it with <kbd>⌘</kbd><kbd>Space</kbd>. Press <kbd>↓</kbd> on the empty field for tips to allow permissions, turn on AI and adopt a bird when you're ready.</li>
+          <li>In the <b>welcome guide</b> that opens first, set your hotkey and Accessibility permission.</li>
         </ol>
         <p class="note">The app is notarized by Apple, so it opens without warnings.</p>
       </div>
@@ -514,9 +488,9 @@
       </div>
     </div>
     <div class="steps">
-      <div><h4>Open with a hotkey</h4><p>On Mac, <kbd>⌘</kbd><kbd>Space</kbd> (one tip moves Spotlight's shortcut out of the way). On Windows, <kbd>Alt</kbd>+<kbd>Space</kbd>. Change it in Settings.</p></div>
+      <div><h4>Open with a hotkey</h4><p>On Mac, the key you picked in the welcome guide (like ⌥Space). On Windows, <kbd>Alt</kbd>+<kbd>Space</kbd>. Change it in Settings › General.</p></div>
       <div><h4>Type, then Enter</h4><p>An app name, <code>12*34</code>, <code>100 usd</code>… Press <kbd>↓</kbd> in the empty box for things to try.</p></div>
-      <div><h4>Ask AI the rest</h4><p>Type any question and press <kbd>Tab</kbd>, and the AI you turned on answers. The manual is behind the ≡ button at the bottom left of the results.</p></div>
+      <div><h4>Ask AI the rest</h4><p>Type any question and press <kbd>Tab</kbd>, and your connected AI answers. The manual is behind the round button at the bottom left.</p></div>
     </div>
   </section>
 
@@ -542,14 +516,14 @@
         <ul>
           <li>Type <code>feedback</code> in the launcher, write your note after it and press Enter.</li>
           <li>Paste screenshots with <kbd>⌘V</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>V</kbd>), up to 4.</li>
-          <li>For longer notes, use the ≡ button at the bottom left of the results › Send Feedback.</li>
+          <li>For longer notes, use the round button at the bottom left › Send Feedback.</li>
           <li>If the app quit suddenly, it asks next time whether to send the crash log.</li>
         </ul>
       </div>
       <div class="card">
         <h3>Please look closely at</h3>
         <ul>
-          <li><b>Turning on AI</b>: was it easy to turn on your AI from a tip or Settings › AI?</li>
+          <li><b>AI connection</b>: did your AI connect by itself on first launch?</li>
           <li><b>Search</b>: is what you want on the first line? Tell us when something odd comes first.</li>
           <li><b>Hotkeys</b>: do they clash with other apps' hotkeys?</li>
           <li><b>Bird</b>: is the bird at the bottom of the screen cute, or in the way?</li>
@@ -576,9 +550,9 @@
   <section id="faq">
     <div class="sh"><div class="lab">FAQ</div><h2>Questions</h2></div>
     <details><summary>Does it cost anything?</summary><p>No. Acci is free. AI runs on the Claude or ChatGPT subscription you already have (or Ollama on your computer), so there's nothing extra to pay.</p></details>
-    <details><summary>Can I use it without an AI subscription?</summary><p>Yes. Finding apps and files, math and currency, the clipboard, window layout, system actions, games and the bird all work without AI. Only the AI features need an AI sign-in, turned on in Acci.</p></details>
+    <details><summary>Can I use it without an AI subscription?</summary><p>Yes. Finding apps and files, math and currency, the clipboard, window layout, system actions, games and the bird all work without AI. Only the AI features need an AI sign-in.</p></details>
     <details><summary>Where do my questions and files go?</summary><p>AI questions go straight to that AI company (Anthropic, OpenAI, Google) under your own sign-in. File search stays on this computer. Acci only receives feedback you send, crash logs you agree to send and an anonymous once-a-day count of users. If you sign in, your bird's record is saved to your account (see the <a href="privacy.html">privacy policy</a>).</p></details>
-    <details><summary>How is it different from Raycast or Spotlight?</summary><p>AI is built in from the start, and it's your own subscription, so there's no extra fee. It works the same on Mac and Windows, and a bird keeps you company. On Mac, it opens with ⌘Space from the start, and one tip moves Spotlight's shortcut.</p></details>
+    <details><summary>How is it different from Raycast or Spotlight?</summary><p>AI is built in from the start, and it's your own subscription, so there's no extra fee. It works the same on Mac and Windows, and a bird keeps you company. On Mac, the welcome guide can also hand ⌘Space to Acci.</p></details>
     <details><summary>How do I get updates?</summary><p>The app checks for a new version every 30 minutes and when you open the launcher. When "v… Update ↩" shows at the right of the empty search box, press Enter. Your bird flies off to fetch it, Acci restarts on the new version, and the bird flies back carrying it.</p></details>
   </section>
 
@@ -626,48 +600,41 @@
 addEventListener('scroll', () => document.querySelector('header').classList.toggle('scrolled', scrollY > 8), { passive: true });
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// The launcher mock, as the Mac launcher is now: the empty bar shows a home line and one chip, typing opens inline rows
-// (title, gray owner, type on the right) under section names and the status bar; Tab turns it into AI mode.
+// The launcher mock: types an example, shows the rows the real launcher shows for it.
 (() => {
-  const T = { home: ['What shall we do today?', 'Open an app, or ask anything', 'Type 12*3+4 to calculate right here'], aiph: 'Ask Claude', ask: 'Ask AI', act: 'Actions', send: 'Send', model: 'Model & Effort', search: 'Search', past: 'Past Chats' };
   const ic = (bg, t) => `<span class="ico" style="background:${bg}">${t}</span>`;
   const S = [
-    { q: 'saf', enter: 'Open', secs: [['Results', [[ic('#2f7cf6', '◎'), 'Safari', '', 'App']]], ['Files and Folders', [[ic('#8d8c94', '¶'), 'safety-checklist.pdf', '~/Documents', 'File']]]] },
-    { q: '12*34+5', enter: 'Copy Result', secs: [['Calculator', [[ic('#f2b33d', '='), '<span class="big">413</span>', 'Result · Enter to copy', 'Calculator']]]] },
-    { q: '100 usd', enter: 'Copy Result', secs: [['Currency', [[ic('#3fa56b', '€'), '<span class="big">about €92</span>', 'USD → EUR', 'Currency']]]] },
-    { q: 'brightness 40', enter: 'Set Brightness', secs: [['Results', [[ic('#e0a020', '☀'), 'Brightness 40%', 'System Actions', 'Command']]]] },
-    { q: 'what is the difference between git rebase and merge?', ai: true, enter: 'Ask', secs: [['Look Further', [[ic('#7b6cf6', '✦'), 'Ask Claude', '', 'AI']]]],
+    { q: 'saf', rows: [[ic('#2f7cf6', '◎'), 'Safari', '', 'App'], [ic('#6b6a72', '⚙'), 'Safari Settings', 'System Settings', 'Command'], [ic('#8d8c94', '¶'), 'safety-checklist.pdf', 'Documents', 'File']] },
+    { q: '12*34+5', sec: 'Calculator', rows: [[ic('#f2b33d', '='), '<span class="big">413</span>', '12 × 34 + 5', 'Enter to copy']] },
+    { q: '100 usd', sec: 'Currency', rows: [[ic('#3fa56b', '€'), '<span class="big">about €92</span>', 'USD → EUR', 'Example value']] },
+    { q: 'brightness 40', rows: [[ic('#e0a020', '☀'), 'Set Brightness 40%', 'System Actions', 'Command'], [ic('#e0a020', '☀'), 'Set Brightness', 'System Actions', 'Command']] },
+    { q: 'what is the difference between git rebase and merge?', ai: true, sec: 'Ask AI', rows: [],
       ans: '<code>merge</code> records a new commit that joins the two branches, while <code>rebase</code> moves your commits onto the tip of the other branch so history stays in one line. Merge shared branches, and rebase to tidy a branch only you use.' },
   ];
-  const $ = id => document.getElementById(id);
-  const L = $('launcher'), bar = $('lbar'), q = $('q'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip');
+  const q = document.getElementById('q'), rows = document.getElementById('rows'), sec = document.getElementById('lsec');
+  const box = document.getElementById('answer'), ans = document.getElementById('ans'), hint = document.getElementById('hint'), bar = document.querySelector('.lbar');
   const wait = ms => new Promise(r => setTimeout(r, ms));
-  const hints = list => { keys.innerHTML = list.map(([l, k, c]) => `<span${c ? ` class="${c}"` : ''}>${l}<kbd>${k}</kbd></span>`).join(''); };
   const show = s => {
-    res.innerHTML = s.secs.map(([h, rs]) => `<div class="lsec">${h}</div><ul class="rows">` + rs.map(r => `<li>${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('') + '</ul>').join('');
-    const li = [...res.querySelectorAll('li')]; li[0].classList.add('sel');
-    li.forEach((x, i) => setTimeout(() => x.classList.add('in'), 40 + i * 60));
-    hints([[s.enter, '↩'], [T.ask, '⇥', 'x'], [T.act, '⌘K', 'x']]); L.classList.add('open');
+    sec.textContent = s.sec || 'Results';
+    rows.innerHTML = s.rows.map((r, i) => `<li class="${i ? '' : 'sel'}">${r[0]}<span class="t">${r[1]}</span>${r[2] ? `<span class="o">${r[2]}</span>` : ''}<span class="k">${r[3]}</span></li>`).join('');
+    [...rows.children].forEach((li, i) => setTimeout(() => li.classList.add('in'), 40 + i * 60));
   };
-  const aiMode = s => { bar.classList.add('aion'); L.classList.add('chatting'); hints([[T.send, '↩', 'hot'], [T.model, '⌘K', 'x'], [T.search, '⇥', 'x'], [T.past, '↓']]); };
-  const empty = (n) => { L.className = 'launcher'; bar.className = 'lbar'; chip.classList.remove('off'); me.textContent = ''; ans.innerHTML = ''; q.innerHTML = `<span class="ph">${T.home[n % T.home.length]}</span>`; };
-  if (still) { const s = S[S.length - 1]; show(s); aiMode(s); chip.classList.add('off'); me.textContent = s.q; ans.innerHTML = s.ans; q.innerHTML = `<span class="ph">${T.aiph}</span>`; return; }
+  if (still) { const s = S[4]; q.textContent = s.q; bar.classList.add('ai'); show(s); box.classList.add('on'); ans.innerHTML = s.ans; return; }
   (async () => {
     for (let n = 0; ; n = (n + 1) % S.length) {
       const s = S[n];
-      empty(n); await wait(1500);
-      chip.classList.add('off');
+      box.classList.remove('on'); ans.innerHTML = ''; rows.innerHTML = ''; hint.textContent = 'Acci'; bar.classList.remove('ai');
+      q.innerHTML = '<span class="ph">Type anything…</span>'; await wait(700);
       let t = '';
       for (const ch of s.q) { t += ch; q.textContent = t; await wait(s.ai ? 45 : 85); }
-      await wait(160); show(s);
+      if (s.ai) { hint.textContent = '⇥ Ask AI'; await wait(700); bar.classList.add('ai'); }
+      await wait(160); show(s); hint.textContent = s.ai ? '↩ Send' : (s.sec ? '↩ Copy' : '↩ Open');
       if (s.ai) {
-        await wait(900); keys.children[1].classList.add('hot'); await wait(700);
-        aiMode(s); await wait(800);
-        me.textContent = s.q; q.innerHTML = `<span class="ph">${T.aiph}</span>`; await wait(500);
+        await wait(900); box.classList.add('on');
         const words = s.ans.split(/(?=\s)/);
         for (let i = 1; i <= words.length; i++) { ans.innerHTML = words.slice(0, i).join(''); await wait(55); }
         await wait(3600);
-      } else await wait(2400);
+      } else await wait(2200);
       if (window.birdHop) window.birdHop();
     }
   })();
@@ -684,7 +651,6 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const day = d => { const [, m, dd] = d.split('-').map(Number); return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + dd; };
   fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
-    document.getElementById('chipv').textContent = 'What’s New in v' + es[0].v;   // the launcher mock's chip names the newest version
     document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
     document.getElementById('updates').hidden = false;
   }).catch(() => {});
