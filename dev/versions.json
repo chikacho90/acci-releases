@@ -3,18 +3,22 @@
   {
    "v": "0.5.199",
    "date": "2026-12-14T21:46:08Z",
-   "note": "Picking a bird after signing in is now one clear, final choice that's the same on every device.",
-   "mac": null,
-   "win": null,
+   "note": "Command names now stay in one language and 3 more",
+   "mac": "out",
+   "win": "out",
    "dev": {
     "mac": true,
     "win": true
    },
    "files": {
-    "acci-dev-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.199/acci-dev-0.5.199-win-x64.zip",
-    "AcciDev-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.199/AcciDev-Setup-0.5.199.exe",
-    "AcciDev-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.dmg",
-    "AcciDev-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.199/AcciDev-0.5.199.zip"
+    "Acci-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.dmg",
+    "Acci-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.zip",
+    "AcciDev-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.dmg",
+    "AcciDev-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.zip",
+    "acci-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-0.5.199-win-x64.zip",
+    "acci-dev-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-dev-0.5.199-win-x64.zip",
+    "Acci-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/Acci-Setup-0.5.199.exe",
+    "AcciDev-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/AcciDev-Setup-0.5.199.exe"
    }
   },
   {
