@@ -1,6 +1,40 @@
 {
  "entries": [
   {
+   "v": "0.5.199",
+   "date": "2026-12-15",
+   "title": "Pick your bird once, on every device",
+   "items": [
+    "With two or more birds in your account, you pick one. Until then every device raises the older bird, and you can see both in Bird settings.",
+    "You have a week to pick; after that the older bird is kept for you. The rest are set free on the other island everywhere.",
+    "Other devices switch to the bird you kept on their next sync and tell you why.",
+    "A bird from a different Acci account no longer gets stuck; Acci tells you what happened."
+   ],
+   "ko": {
+    "title": "새는 한 번 고르면 모든 기기에서 그대로예요",
+    "items": [
+     "계정에 새가 둘 이상이면 한 마리를 골라요. 고르기 전엔 모든 기기가 더 오래된 새를 키우고, 두 새 다 Bird 설정에서 자세히 볼 수 있어요.",
+     "일주일 안에 고르지 않으면 더 오래된 새로 저절로 정해져요. 나머지는 모든 기기에서 다른 섬으로 풀어 줘요.",
+     "다른 기기는 다음에 맞출 때 고른 새로 바뀌고 왜 바뀌었는지 한 줄로 알려 줘요.",
+     "다른 Acci 계정의 새라 옮길 수 없을 때 멈추지 않고 이유를 알려 줘요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.196",
+   "date": "2026-12-15",
+   "title": "Command names stay in one language",
+   "items": [
+    "Command, extension and settings names are English everywhere in the launcher, Bird care commands included. They switch to Korean only when launcher input is fixed to Korean."
+   ],
+   "ko": {
+    "title": "명령 이름이 한 언어로 보여요",
+    "items": [
+     "명령·확장·설정 이름이 런처 어디서나 영어로 보여요(새 돌보기 명령 포함). 런처 입력을 한국어로 고정하면 그때만 한국어로 바뀌어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.195",
    "date": "2026-12-15",
    "title": "Pick your bird with a better look",
