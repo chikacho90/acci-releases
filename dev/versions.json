@@ -3,18 +3,22 @@
   {
    "v": "0.5.194",
    "date": "2026-12-14T13:29:48Z",
-   "note": "Egg Dash starts again when you call it by name.",
-   "mac": null,
-   "win": null,
+   "note": "A short welcome when you first open Acci and 20 more",
+   "mac": "out",
+   "win": "out",
    "dev": {
     "mac": true,
     "win": true
    },
    "files": {
-    "acci-dev-0.5.194-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.194/acci-dev-0.5.194-win-x64.zip",
-    "AcciDev-Setup-0.5.194.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.194/AcciDev-Setup-0.5.194.exe",
-    "AcciDev-0.5.194.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.dmg",
-    "AcciDev-0.5.194.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.194/AcciDev-0.5.194.zip"
+    "Acci-0.5.194.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.194/Acci-0.5.194.dmg",
+    "Acci-0.5.194.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.194/Acci-0.5.194.zip",
+    "AcciDev-0.5.194.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.194/AcciDev-0.5.194.dmg",
+    "AcciDev-0.5.194.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.194/AcciDev-0.5.194.zip",
+    "acci-0.5.194-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/acci-0.5.194-win-x64.zip",
+    "acci-dev-0.5.194-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/acci-dev-0.5.194-win-x64.zip",
+    "Acci-Setup-0.5.194.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/Acci-Setup-0.5.194.exe",
+    "AcciDev-Setup-0.5.194.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.194/AcciDev-Setup-0.5.194.exe"
    }
   },
   {
