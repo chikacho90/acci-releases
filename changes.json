@@ -1,22 +1,6 @@
 {
  "entries": [
   {
-   "v": "0.5.154",
-   "date": "2026-12-14",
-   "title": "Games shows up as Games",
-   "items": [
-    "Searching games shows Games with the extension's own icon, and Acci beside it.",
-    "acci games finds it too."
-   ],
-   "ko": {
-    "title": "게임 줄이 Games로 보여요",
-    "items": [
-     "games를 치면 Games 확장과 같은 아이콘으로 Games가 나오고, 옆에 Acci가 보여요.",
-     "acci games로 쳐도 나와요."
-    ]
-   }
-  },
-  {
    "v": "0.5.153",
    "date": "2026-12-14",
    "title": "Your language, English names, and the input you pick",
