@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.175",
-  "name": "Acci Dev 0.5.175",
+  "tag_name": "v0.5.176",
+  "name": "Acci Dev 0.5.176",
   "draft": false,
   "prerelease": false,
-  "body": "Eggs and birds stay sharp at any size\n\n- The egg on the first screen no longer looks smeared: it was drawn small and stretched to fill its spot.\n- Every place that shows an egg or a bird (first screen, egg adoption, game home, games, account picture, mini game, nest island) now draws it at the exact pixels it is shown at, on any screen scale.\n- Games can ask for a bird picture by its shown size (`birdImage({ height })`); the older `size` still works.\n- A build check now fails if a page asks for a small bird picture to stretch, or if an egg comes out the wrong size or with holes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.175",
+  "body": "Tips is a real extension now, with its own icon on every tip.\n\n- Every tip row shows the Tips extension's icon, with Tips as its extension name.\n- New command Show Tips lists every tip left.\n- If you haven't adopted a bird yet, \"Adopt a Bird\" always shows with the tips under ↓.\n- ⌘K on a tip (Ctrl+K on Windows) has Don't Show This Tip Again and Don't Show Tips Anymore. Hidden tips come back with Show Hidden Tips Again in `tips`.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.176",
   "assets": [
    {
-    "name": "AcciDev-0.5.175.dmg",
-    "size": 13489631,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.dmg"
+    "name": "AcciDev-0.5.176.zip",
+    "size": 12664813,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.zip"
    },
    {
-    "name": "AcciDev-0.5.175.zip",
-    "size": 12631771,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.zip"
+    "name": "AcciDev-0.5.176.dmg",
+    "size": 13522925,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.dmg"
    }
   ]
  },
