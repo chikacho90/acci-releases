@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.200",
+   "date": "2026-12-14T22:10:22Z",
+   "note": "Extensions can't start programs any more.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.200-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.200/acci-dev-0.5.200-win-x64.zip",
+    "AcciDev-Setup-0.5.200.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.200/AcciDev-Setup-0.5.200.exe"
+   }
+  },
+  {
    "v": "0.5.199",
    "date": "2026-12-14T21:46:08Z",
    "note": "Command names now stay in one language and 3 more",
@@ -1415,23 +1430,6 @@
     "Acci-0.5.119.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.119/Acci-0.5.119.zip",
     "acci-0.5.119-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/acci-0.5.119-win-x64.zip",
     "Acci-Setup-0.5.119.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.119/Acci-Setup-0.5.119.exe"
-   }
-  },
-  {
-   "v": "0.5.118",
-   "date": "2026-12-12T07:25:17Z",
-   "note": "Developer tools now act on your real bird.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.118.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.dmg",
-    "Acci-0.5.118.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.118/Acci-0.5.118.zip",
-    "acci-0.5.118-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/acci-0.5.118-win-x64.zip",
-    "Acci-Setup-0.5.118.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.118/Acci-Setup-0.5.118.exe"
    }
   }
  ]
