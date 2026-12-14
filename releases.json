@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.164",
-  "name": "Acci 0.5.164",
+  "tag_name": "v0.5.165",
+  "name": "Acci 0.5.165",
   "draft": false,
   "prerelease": false,
-  "body": "Extension pages in Acci Settings now show the extension's own settings first.\n\n- On each extension's page, its settings (like My Bird) come right under the header, and its commands list moves to the bottom.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.164",
+  "body": "↑ and ↓ now pass through the empty launcher before switching sides.\n\n- With the suggestions open, ↑ on the top row folds them away first; the next ↑ brings back your last search.\n- Walking back down through earlier searches, ↓ past the newest stops at the empty launcher; the next ↓ opens the suggestions.\n- Holding an arrow key stops at the empty launcher too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.165",
   "assets": [
    {
-    "name": "Acci-0.5.164.dmg",
-    "size": 13151051,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.dmg"
+    "name": "Acci-0.5.165.zip",
+    "size": 12348671,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.zip"
    },
    {
-    "name": "Acci-0.5.164.zip",
-    "size": 12346964,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.zip"
+    "name": "Acci-0.5.165.dmg",
+    "size": 13151138,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.dmg"
    },
    {
-    "name": "AcciDev-0.5.164.dmg",
-    "size": 13207727,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.dmg"
+    "name": "AcciDev-0.5.165.dmg",
+    "size": 13209204,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.dmg"
    },
    {
-    "name": "AcciDev-0.5.164.zip",
-    "size": 12339938,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.zip"
+    "name": "AcciDev-0.5.165.zip",
+    "size": 12341522,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.zip"
    }
   ]
  },
