@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.188",
   "assets": [
    {
-    "name": "AcciDev-0.5.188.zip",
-    "size": 12714270,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.zip"
-   },
-   {
     "name": "AcciDev-0.5.188.dmg",
     "size": 13566119,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.188.zip",
+    "size": 12714270,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.189",
-  "name": "Acci Dev Windows 0.5.189",
+  "tag_name": "win-v0.5.190",
+  "name": "Acci Dev Windows 0.5.190",
   "draft": false,
   "prerelease": false,
-  "body": "Windows: signing in no longer spins forever after the browser says you're in.\n\n- [Windows] Settings › Account now switches to your account as soon as the browser sign-in finishes. Before, it could stay on \"Signing in with Google…\" until you reopened Settings.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.189",
+  "body": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more\n\n- If a release is pulled because it broke something, Acci on that version updates back to the last good one.\n- Developer tools can release a tested build or roll back from inside the app.\n- Typing a formula or an amount of money shows a Calculator card: what you typed on the left, the answer on the right, and for money the currency names and when the rates are from.\n- Currency rows no longer show as separate ₩ ¥ € rows under a \"Currency\" section; they are part of the Calculator.\n- [Mac] ⌘K on the card copies the amount in other common currencies.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.190",
   "assets": [
    {
-    "name": "acci-dev-0.5.189-win-x64.zip",
-    "size": 104252502,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/acci-dev-0.5.189-win-x64.zip"
+    "name": "acci-dev-0.5.190-win-x64.zip",
+    "size": 104268301,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/acci-dev-0.5.190-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.189.exe",
-    "size": 74654761,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/AcciDev-Setup-0.5.189.exe"
+    "name": "AcciDev-Setup-0.5.190.exe",
+    "size": 74668114,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/AcciDev-Setup-0.5.190.exe"
    }
   ]
  }
