@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.163",
-  "name": "Acci 0.5.163",
+  "tag_name": "v0.5.164",
+  "name": "Acci 0.5.164",
   "draft": false,
   "prerelease": false,
-  "body": "Other birds now come by to pick on your egg or chick, and you can chase them off and 3 more\n\n- While your bird is still an egg or a young chick, a grown bird (a crow, gull, hawk and others) now and then flies in, lands next to it and pecks, calls and flaps at it. Your egg wobbles and your chick startles.\n- Shake your cursor near the visiting bird to chase it off. It flies away and your bird hops with a couple of hearts. Left alone, it gets bored and leaves after about 45 seconds.\n- It never harms your bird: warmth, hunger and mood stay as they are. It only comes while you're at your computer and your bird is standing out on the desktop.\n- Each built-in extension shows up under its own name with Acci beside it, and Enter opens its tab in Acci Settings.\n- Commands that shared an extension's name now have their own: Play Games, Browse Rankings and (Mac) Search Clipboard History.\n- Store is one row, and the separate \"… Settings\" rows are gone.\n- Settings › AI › Default Models: choose the model and effort for Quick AI (Tab in the launcher) and for Create Extension. Quick AI starts with Last Used Model, which picks up the AI, model and effort of your latest chat.\n- Model names show the full version everywhere, such as Opus 5.5 and GPT-5.6 Sol, in settings, the ⌘K (Ctrl+K) list and the tag at the top right of a chat.\n- Each connected AI shows its account and plan, with a Show Usage link.\n- AI commands are simpler: New AI Chat and AI Chats open the chats you have in Acci. The commands that browsed Claude Code and Codex sessions, projects and Claude app chats are gone.\n- Type `dash` (or `roll`) while your bird is still an egg: the egg rolls along a block field.\n- Press Space or ↑ to hop over stones and puddles. Hold it to jump higher.\n- Grab feathers for bonus points. Your best is kept per bird and goes to the minigame ranking.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.163",
+  "body": "Extension pages in Acci Settings now show the extension's own settings first.\n\n- On each extension's page, its settings (like My Bird) come right under the header, and its commands list moves to the bottom.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.164",
   "assets": [
    {
-    "name": "Acci-0.5.163.dmg",
-    "size": 13150436,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/Acci-0.5.163.dmg"
+    "name": "Acci-0.5.164.zip",
+    "size": 12346964,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.zip"
    },
    {
-    "name": "Acci-0.5.163.zip",
-    "size": 12346789,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/Acci-0.5.163.zip"
+    "name": "Acci-0.5.164.dmg",
+    "size": 13151051,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/Acci-0.5.164.dmg"
    },
    {
-    "name": "AcciDev-0.5.163.dmg",
-    "size": 13208152,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/AcciDev-0.5.163.dmg"
+    "name": "AcciDev-0.5.164.dmg",
+    "size": 13207727,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.dmg"
    },
    {
-    "name": "AcciDev-0.5.163.zip",
-    "size": 12339909,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.163/AcciDev-0.5.163.zip"
+    "name": "AcciDev-0.5.164.zip",
+    "size": 12339938,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.164/AcciDev-0.5.164.zip"
    }
   ]
  },
