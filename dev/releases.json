@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.175",
-  "name": "Acci Dev Windows 0.5.175",
+  "tag_name": "win-v0.5.176",
+  "name": "Acci Dev Windows 0.5.176",
   "draft": false,
   "prerelease": false,
-  "body": "Eggs and birds stay sharp at any size\n\n- The egg on the first screen no longer looks smeared: it was drawn small and stretched to fill its spot.\n- Every place that shows an egg or a bird (first screen, egg adoption, game home, games, account picture, mini game, nest island) now draws it at the exact pixels it is shown at, on any screen scale.\n- Games can ask for a bird picture by its shown size (`birdImage({ height })`); the older `size` still works.\n- A build check now fails if a page asks for a small bird picture to stretch, or if an egg comes out the wrong size or with holes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.175",
+  "body": "Tips is a real extension now, with its own icon on every tip.\n\n- Every tip row shows the Tips extension's icon, with Tips as its extension name.\n- New command Show Tips lists every tip left.\n- If you haven't adopted a bird yet, \"Adopt a Bird\" always shows with the tips under ↓.\n- ⌘K on a tip (Ctrl+K on Windows) has Don't Show This Tip Again and Don't Show Tips Anymore. Hidden tips come back with Show Hidden Tips Again in `tips`.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.176",
   "assets": [
    {
-    "name": "acci-dev-0.5.175-win-x64.zip",
-    "size": 104187462,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/acci-dev-0.5.175-win-x64.zip"
+    "name": "acci-dev-0.5.176-win-x64.zip",
+    "size": 104219864,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/acci-dev-0.5.176-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.175.exe",
-    "size": 74593529,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/AcciDev-Setup-0.5.175.exe"
+    "name": "AcciDev-Setup-0.5.176.exe",
+    "size": 74620661,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/AcciDev-Setup-0.5.176.exe"
    }
   ]
  }
