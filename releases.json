@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.166",
-  "name": "Acci 0.5.166",
+  "tag_name": "v0.5.167",
+  "name": "Acci 0.5.167",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird action and setting is now in the bird's right-click menu and 1 more\n\n- Control My Bird and Follow the Cursor sit in the menu, checked while on; pick again to turn off.\n- An egg gets Keep the Egg Warm (pick a cover or take it off) and Egg Dash.\n- New: Visibility (always or with the launcher), Reacts to Touch, and a Nest Island submenu (open it, show your bird there, show its name in the ranking).\n- Before you have an egg, the menu offers Get an Egg.\n- The System extension is renamed System Actions, like Raycast. Its commands show “System Actions” under their names, and typing ‘system’ still lists them all.\n- Set Brightness is a command of System Actions, next to Set Volume, instead of its own Brightness extension. Settings no longer lists Brightness separately.\n- ‘brightness 40’ and ‘set brightness 40’ still set every screen at once, and external monitors still change through DDC/CI. If you had turned Brightness off, only Set Brightness stays off.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.166",
+  "body": "Control mode is calmer and smoother.\n\n- The key hint over your bird shows only for a few seconds when control mode starts, then a small dot stays to show the mode is on.\n- Mashing the arrow keys and Space no longer makes your egg jump around or flicker: a jump pressed mid-roll waits for the roll to finish.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.167",
   "assets": [
    {
-    "name": "Acci-0.5.166.dmg",
-    "size": 13155745,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/Acci-0.5.166.dmg"
+    "name": "Acci-0.5.167.zip",
+    "size": 12356141,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.zip"
    },
    {
-    "name": "Acci-0.5.166.zip",
-    "size": 12353831,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/Acci-0.5.166.zip"
+    "name": "Acci-0.5.167.dmg",
+    "size": 13158381,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.dmg"
    },
    {
-    "name": "AcciDev-0.5.166.dmg",
-    "size": 13214658,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/AcciDev-0.5.166.dmg"
+    "name": "AcciDev-0.5.167.dmg",
+    "size": 13219095,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.dmg"
    },
    {
-    "name": "AcciDev-0.5.166.zip",
-    "size": 12346537,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.166/AcciDev-0.5.166.zip"
+    "name": "AcciDev-0.5.167.zip",
+    "size": 12348702,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.zip"
    }
   ]
  },
