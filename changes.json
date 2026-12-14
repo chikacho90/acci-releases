@@ -1,6 +1,62 @@
 {
  "entries": [
   {
+   "v": "0.5.166",
+   "date": "2026-12-14",
+   "title": "Everything for your bird in its right-click menu, System Actions now has Set Brightness",
+   "items": [
+    "Control My Bird and Follow the Cursor are in the bird's right-click menu",
+    "Eggs get Keep the Egg Warm and Egg Dash there too",
+    "Visibility, Reacts to Touch and Nest Island options are in the menu as well",
+    "The System extension is now called System Actions, like Raycast. Typing ‘system’ still lists all of its commands.",
+    "Set Brightness moved into System Actions. Settings no longer has a separate Brightness extension.",
+    "‘brightness 40’ still sets every screen at once, and external monitors still change through DDC/CI."
+   ],
+   "ko": {
+    "title": "새 오른쪽 클릭 메뉴에서 다 할 수 있어요, System Actions에 Set Brightness가 들어왔어요",
+    "items": [
+     "새 오른쪽 클릭 메뉴에 내 새 조작하기·커서 따라오기가 생겼어요",
+     "알이면 알 품기·데굴데굴 달리기도 거기서 해요",
+     "보이기·만지면 반응하기·둥지섬 설정도 메뉴에 있어요",
+     "System 확장 이름이 Raycast처럼 System Actions가 됐어요. ‘system’을 치면 그대로 명령이 다 나와요.",
+     "Set Brightness가 System Actions 안으로 들어갔어요. 설정에 따로 된 Brightness 확장은 없어요.",
+     "‘brightness 40’은 그대로 모든 화면 밝기를 한 번에 맞추고, 바깥 모니터도 그대로 DDC/CI로 바꿔요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.165",
+   "date": "2026-12-14",
+   "title": "↑ ↓ stop at the empty launcher",
+   "items": [
+    "With the suggestions open, ↑ on the top row folds them away first. The next ↑ brings back your last search.",
+    "Going back down through earlier searches, ↓ past the newest stops at the empty launcher. The next ↓ opens the suggestions.",
+    "Holding an arrow key stops at the empty launcher too."
+   ],
+   "ko": {
+    "title": "↑ ↓ 사이에 빈 런처가 있어요",
+    "items": [
+     "추천을 펼친 채 맨 위에서 ↑를 누르면 먼저 접혀요. 한 번 더 누르면 지난 검색어가 나와요.",
+     "지난 검색어를 보다가 가장 최근 것에서 ↓를 누르면 빈 런처로 돌아와요. 한 번 더 누르면 추천이 펼쳐져요.",
+     "방향키를 꾹 누르고 있어도 빈 런처에서 멈춰요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.164",
+   "date": "2026-12-14",
+   "title": "Extension settings come first",
+   "items": [
+    "On each extension's page in Acci Settings, its own settings now come first and its commands list is at the bottom."
+   ],
+   "ko": {
+    "title": "확장 설정이 먼저 나와요",
+    "items": [
+     "Acci 설정의 확장 페이지에서 그 확장의 설정이 먼저 나오고, 명령 목록은 맨 아래로 갔어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.163",
    "date": "2026-12-14",
    "title": "Protect your egg from bully birds, Extensions show up by name, Default models for AI, with full model names, Egg Dash minigame",
