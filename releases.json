@@ -1,31 +1,31 @@
 [
  {
-  "tag_name": "v0.5.154",
-  "name": "Acci 0.5.154",
+  "tag_name": "v0.5.155",
+  "name": "Acci 0.5.155",
   "draft": false,
   "prerelease": false,
-  "body": "The Games row in the launcher now reads like the extension it opens.\n\n- Searching `games` shows **Games** with the Games extension's own icon, and **Acci** beside it as the owner.\n- `acci games` finds the same row.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.154",
+  "body": "The launcher keeps your place\n\n- Closing the launcher inside a command, extension or chat keeps it there. Open it again within 90 seconds and you're back where you were.\n- Esc goes back one level at a time, and closes the launcher at the home.\n- While you're inside a level, the logo turns into a back button.\n- Pick how long the launcher keeps your place in Settings › Launcher: right away, 30 seconds, 90 seconds, 3 minutes, 10 minutes or never.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.155",
   "assets": [
    {
-    "name": "Acci-0.5.154.dmg",
-    "size": 12969939,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/Acci-0.5.154.dmg"
+    "name": "Acci-0.5.155.dmg",
+    "size": 12967363,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.dmg"
    },
    {
-    "name": "Acci-0.5.154.zip",
-    "size": 12142567,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/Acci-0.5.154.zip"
+    "name": "Acci-0.5.155.zip",
+    "size": 12164223,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.zip"
    },
    {
-    "name": "AcciDev-0.5.154.dmg",
-    "size": 13007503,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/AcciDev-0.5.154.dmg"
+    "name": "AcciDev-0.5.155.dmg",
+    "size": 13030856,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.dmg"
    },
    {
-    "name": "AcciDev-0.5.154.zip",
-    "size": 12137336,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.154/AcciDev-0.5.154.zip"
+    "name": "AcciDev-0.5.155.zip",
+    "size": 12158844,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.zip"
    }
   ]
  },
