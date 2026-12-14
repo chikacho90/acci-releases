@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.200",
-  "name": "Acci Dev 0.5.200",
+  "tag_name": "v0.5.201",
+  "name": "Acci Dev 0.5.201",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can't start programs any more.\n\n- An extension's open (a row's `open`, `acci.open`) opens links (https, http, mailto), files and folders. A program, script or installer is never run: its folder opens instead. On Windows, a bare program name or another link type did run before.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.200",
+  "body": "Picking which bird to keep is clearer\n\n- When your account has more than one bird, they now sit side by side as small tiles, with the bird you're raising first and marked with a green check.\n- Tap a tile to see that one bird's details below, instead of every bird's full card repeated down the page.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.201",
   "assets": [
    {
-    "name": "AcciDev-0.5.200.dmg",
-    "size": 13701901,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.dmg"
+    "name": "AcciDev-0.5.201.zip",
+    "size": 12873793,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.zip"
    },
    {
-    "name": "AcciDev-0.5.200.zip",
-    "size": 12852417,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.zip"
+    "name": "AcciDev-0.5.201.dmg",
+    "size": 13718329,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.dmg"
    }
   ]
  },
