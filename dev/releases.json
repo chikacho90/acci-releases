@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.222",
-  "name": "Acci Dev 0.5.222",
+  "tag_name": "v0.5.223",
+  "name": "Acci Dev 0.5.223",
   "draft": false,
   "prerelease": false,
-  "body": "Onboarding text now breaks into even lines, and the first screen's button says you're starting without signing in.\n\n- Every onboarding headline, sentence and permission description now wraps into lines of similar length instead of one long line and a short leftover.\n- The first screen's main button reads \"Start without Signing In\" when sign-in is offered, so it's clear Enter skips signing in. After you sign in it reads \"Continue\".\n- The sign-in sentence on the first screen is shorter.\n- On smaller Mac screens the command keycap no longer splits its label across two lines.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.222",
+  "body": "Egg Dash says why it can't start instead of doing nothing.\n\n- Pressing ↩ on Egg Dash before you have a bird shows the reason right under the row. Typing, moving or esc clears it.\n- The store shows the same reason under Egg Dash.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.223",
   "assets": [
    {
-    "name": "AcciDev-0.5.222.dmg",
-    "size": 13888774,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.dmg"
+    "name": "AcciDev-0.5.223.zip",
+    "size": 13057858,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.zip"
    },
    {
-    "name": "AcciDev-0.5.222.zip",
-    "size": 13054965,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.zip"
+    "name": "AcciDev-0.5.223.dmg",
+    "size": 13891147,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.dmg"
    }
   ]
  },
