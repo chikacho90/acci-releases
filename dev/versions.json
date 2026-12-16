@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.211",
+   "date": "2026-12-16T08:10:33Z",
+   "note": "Nest Island shows every signed-in bird",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.211-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/acci-dev-0.5.211-win-x64.zip",
+    "AcciDev-Setup-0.5.211.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/AcciDev-Setup-0.5.211.exe"
+   }
+  },
+  {
    "v": "0.5.209",
    "date": "2026-12-16T08:03:36Z",
    "note": "Both of your bird's eyes now show in Closer Look.",
@@ -1404,23 +1419,6 @@
     "Acci-0.5.128.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.zip",
     "acci-0.5.128-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/acci-0.5.128-win-x64.zip",
     "Acci-Setup-0.5.128.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/Acci-Setup-0.5.128.exe"
-   }
-  },
-  {
-   "v": "0.5.127",
-   "date": "2026-12-12T14:18:23Z",
-   "note": "Your bird goes to Nest Island while it's open",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.127.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.dmg",
-    "Acci-0.5.127.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.127/Acci-0.5.127.zip",
-    "acci-0.5.127-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/acci-0.5.127-win-x64.zip",
-    "Acci-Setup-0.5.127.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.127/Acci-Setup-0.5.127.exe"
    }
   }
  ]
