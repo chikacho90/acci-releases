@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.216",
+   "date": "2026-12-16T08:55:53Z",
+   "note": "New built-in extension Screen Effects, starting with confetti.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.216-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.216/acci-dev-0.5.216-win-x64.zip",
+    "AcciDev-Setup-0.5.216.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.216/AcciDev-Setup-0.5.216.exe"
+   }
+  },
+  {
+   "v": "0.5.215",
+   "date": "2026-12-16T08:50:10Z",
+   "note": "Nest Island keeps a nest spot for every egg",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
    "v": "0.5.214",
    "date": "2026-12-16T08:41:43Z",
    "note": "Moving Nest Island or the Games window to another display with a window key no longer closes Acci.",
@@ -1381,40 +1408,6 @@
     "Acci-0.5.133.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.zip",
     "acci-0.5.133-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/acci-0.5.133-win-x64.zip",
     "Acci-Setup-0.5.133.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/Acci-Setup-0.5.133.exe"
-   }
-  },
-  {
-   "v": "0.5.132",
-   "date": "2026-12-12T16:17:04Z",
-   "note": "On Mac, Acci no longer freezes for a moment when the bird changes or moves to another screen.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.132.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.dmg",
-    "Acci-0.5.132.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.132/Acci-0.5.132.zip",
-    "acci-0.5.132-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/acci-0.5.132-win-x64.zip",
-    "Acci-Setup-0.5.132.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.132/Acci-Setup-0.5.132.exe"
-   }
-  },
-  {
-   "v": "0.5.131",
-   "date": "2026-12-12T16:08:37Z",
-   "note": "Dropped birds now fly down with real wingbeats and glides.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.131.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.dmg",
-    "Acci-0.5.131.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.zip",
-    "acci-0.5.131-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/acci-0.5.131-win-x64.zip",
-    "Acci-Setup-0.5.131.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/Acci-Setup-0.5.131.exe"
    }
   }
  ]
