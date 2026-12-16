@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.204",
+   "date": "2026-12-16T05:35:38Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.204.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.dmg",
+    "AcciDev-0.5.204.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.zip"
+   }
+  },
+  {
    "v": "0.5.203",
    "date": "2026-12-14T22:45:11Z",
    "note": "Extensions you make with AI are now projects you can come back to.",
@@ -1413,23 +1428,6 @@
     "Acci-0.5.123.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.123/Acci-0.5.123.zip",
     "acci-0.5.123-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/acci-0.5.123-win-x64.zip",
     "Acci-Setup-0.5.123.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.123/Acci-Setup-0.5.123.exe"
-   }
-  },
-  {
-   "v": "0.5.122",
-   "date": "2026-12-12T13:16:00Z",
-   "note": "Choose whether your bird can hang and cling.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.122.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.dmg",
-    "Acci-0.5.122.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.122/Acci-0.5.122.zip",
-    "acci-0.5.122-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/acci-0.5.122-win-x64.zip",
-    "Acci-Setup-0.5.122.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.122/Acci-Setup-0.5.122.exe"
    }
   }
  ]
