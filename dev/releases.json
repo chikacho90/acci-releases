@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.205",
   "assets": [
    {
-    "name": "AcciDev-0.5.205.zip",
-    "size": 12906831,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.zip"
-   },
-   {
     "name": "AcciDev-0.5.205.dmg",
     "size": 13744380,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.205.zip",
+    "size": 12906831,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.203",
-  "name": "Acci Dev Windows 0.5.203",
+  "tag_name": "win-v0.5.205",
+  "name": "Acci Dev Windows 0.5.205",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions you make with AI are now projects you can come back to.\n\n- An extension you build by talking with Claude or Codex stays as a project. Type `projects` in the launcher to open one again days later: the chat is as you left it, and the AI picks up in the same session.\n- `create extension` alone also lists your three latest projects.\n- `delete project <name>` removes a project and its chat (an extension it installed stays). On Mac, ⌘K in the chat has Delete Project and Show Project Folder too.\n- Projects no longer disappear after a week.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.203",
+  "body": "Stability fixes. Nothing changes for you.\r\n\r\n- Small fixes under the hood.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.205",
   "assets": [
    {
-    "name": "acci-dev-0.5.203-win-x64.zip",
-    "size": 104308437,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/acci-dev-0.5.203-win-x64.zip"
+    "name": "acci-dev-0.5.205-win-x64.zip",
+    "size": 104379699,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/acci-dev-0.5.205-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.203.exe",
-    "size": 74672072,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/AcciDev-Setup-0.5.203.exe"
+    "name": "AcciDev-Setup-0.5.205.exe",
+    "size": 74759336,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/AcciDev-Setup-0.5.205.exe"
    }
   ]
  }
