@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.243",
+   "date": "2026-12-16T11:50:54Z",
+   "note": "Bird Run is now called Acci Run.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.243.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.dmg",
+    "AcciDev-0.5.243.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.zip"
+   }
+  },
+  {
    "v": "0.5.242",
    "date": "2026-12-16T11:44:17Z",
    "note": "The first setup screen now says what Acci does.",
@@ -1369,21 +1384,6 @@
     "acci-dev-0.5.150-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/acci-dev-0.5.150-win-x64.zip",
     "Acci-Setup-0.5.150.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/Acci-Setup-0.5.150.exe",
     "AcciDev-Setup-0.5.150.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.150/AcciDev-Setup-0.5.150.exe"
-   }
-  },
-  {
-   "v": "0.5.149",
-   "date": "2026-12-13T18:05:44Z",
-   "note": "Acci Dev, a separate test copy that runs beside Acci",
-   "mac": null,
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "acci-0.5.149-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/acci-0.5.149-win-x64.zip",
-    "Acci-Setup-0.5.149.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/Acci-Setup-0.5.149.exe"
    }
   }
  ]
