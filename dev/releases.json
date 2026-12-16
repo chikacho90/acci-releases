@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.231",
-  "name": "Acci Dev 0.5.231",
+  "tag_name": "v0.5.232",
+  "name": "Acci Dev 0.5.232",
   "draft": false,
   "prerelease": false,
-  "body": "Enter on a blocked command now takes you to the fix.\n\n- Egg Dash without an egg, and bird commands without a bird, say what they need on the row, and Enter gets you an egg.\n- Getting an egg while signed out first offers to sign in, so a bird you raised on another device comes here. Getting a new egg is right below it.\n- Game Store games that need an egg send you to get one instead of stopping.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.231",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.232",
   "assets": [
    {
-    "name": "AcciDev-0.5.231.dmg",
-    "size": 13942161,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.dmg"
+    "name": "AcciDev-0.5.232.zip",
+    "size": 13111355,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.232/AcciDev-0.5.232.zip"
    },
    {
-    "name": "AcciDev-0.5.231.zip",
-    "size": 13109858,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.zip"
+    "name": "AcciDev-0.5.232.dmg",
+    "size": 13941682,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.232/AcciDev-0.5.232.dmg"
    }
   ]
  },
