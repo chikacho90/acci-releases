@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.234",
+   "date": "2026-12-16T11:10:40Z",
+   "note": "Cleaner Tips icon",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.234-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/acci-dev-0.5.234-win-x64.zip",
+    "AcciDev-Setup-0.5.234.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/AcciDev-Setup-0.5.234.exe"
+   }
+  },
+  {
    "v": "0.5.233",
    "date": "2026-12-16T11:05:27Z",
    "note": "Clipboard history on Windows",
@@ -1379,23 +1394,6 @@
     "Acci-0.5.143.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.143/Acci-0.5.143.zip",
     "acci-0.5.143-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/acci-0.5.143-win-x64.zip",
     "Acci-Setup-0.5.143.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.143/Acci-Setup-0.5.143.exe"
-   }
-  },
-  {
-   "v": "0.5.142",
-   "date": "2026-12-13T10:56:08Z",
-   "note": "Each bird species now has habits of its own, not just its family's.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.142.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.dmg",
-    "Acci-0.5.142.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.142/Acci-0.5.142.zip",
-    "acci-0.5.142-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/acci-0.5.142-win-x64.zip",
-    "Acci-Setup-0.5.142.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.142/Acci-Setup-0.5.142.exe"
    }
   }
  ]
