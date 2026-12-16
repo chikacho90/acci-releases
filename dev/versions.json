@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.232",
+   "date": "2026-12-16T11:01:46Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.232.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.232/AcciDev-0.5.232.dmg",
+    "AcciDev-0.5.232.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.232/AcciDev-0.5.232.zip"
+   }
+  },
+  {
    "v": "0.5.231",
    "date": "2026-12-16T10:54:18Z",
    "note": "Enter on a blocked command now takes you to the fix.",
@@ -1381,23 +1396,6 @@
     "Acci-0.5.141.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.141/Acci-0.5.141.zip",
     "acci-0.5.141-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/acci-0.5.141-win-x64.zip",
     "Acci-Setup-0.5.141.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.141/Acci-Setup-0.5.141.exe"
-   }
-  },
-  {
-   "v": "0.5.140",
-   "date": "2026-12-13T10:10:13Z",
-   "note": "Developer: woo ungrow takes the bird back one stage.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.140.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.dmg",
-    "Acci-0.5.140.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip",
-    "acci-0.5.140-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/acci-0.5.140-win-x64.zip",
-    "Acci-Setup-0.5.140.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/Acci-Setup-0.5.140.exe"
    }
   }
  ]
