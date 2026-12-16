@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.231",
+   "date": "2026-12-16T10:54:18Z",
+   "note": "Enter on a blocked command now takes you to the fix.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.231.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.dmg",
+    "AcciDev-0.5.231.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.zip"
+   }
+  },
+  {
    "v": "0.5.227",
    "date": "2026-12-16T10:44:12Z",
    "note": "A cleaner way back inside the launcher.",
@@ -1383,23 +1398,6 @@
     "Acci-0.5.140.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.140/Acci-0.5.140.zip",
     "acci-0.5.140-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/acci-0.5.140-win-x64.zip",
     "Acci-Setup-0.5.140.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.140/Acci-Setup-0.5.140.exe"
-   }
-  },
-  {
-   "v": "0.5.139",
-   "date": "2026-12-13T10:01:34Z",
-   "note": "The bird preview cheat draws the eggs in its bird list at full sharpness instead of stretching tiny pictures.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.139.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.dmg",
-    "Acci-0.5.139.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.zip",
-    "acci-0.5.139-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/acci-0.5.139-win-x64.zip",
-    "Acci-Setup-0.5.139.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/Acci-Setup-0.5.139.exe"
    }
   }
  ]
