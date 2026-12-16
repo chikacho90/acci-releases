@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.219",
+   "date": "2026-12-16T09:45:25Z",
+   "note": "Your bird now shows what it wants without opening the menu.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.219.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.219/AcciDev-0.5.219.dmg",
+    "AcciDev-0.5.219.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.219/AcciDev-0.5.219.zip"
+   }
+  },
+  {
    "v": "0.5.218",
    "date": "2026-12-16T09:28:22Z",
    "note": "First run opens the launcher with no forced egg adoption, and the magpie now carries your real egg.",
@@ -1393,23 +1408,6 @@
     "Acci-0.5.135.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.zip",
     "acci-0.5.135-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/acci-0.5.135-win-x64.zip",
     "Acci-Setup-0.5.135.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/Acci-Setup-0.5.135.exe"
-   }
-  },
-  {
-   "v": "0.5.134",
-   "date": "2026-12-12T17:05:25Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.134.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.dmg",
-    "Acci-0.5.134.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.zip",
-    "acci-0.5.134-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/acci-0.5.134-win-x64.zip",
-    "Acci-Setup-0.5.134.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/Acci-Setup-0.5.134.exe"
    }
   }
  ]
