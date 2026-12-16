@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.212",
+   "date": "2026-12-16T08:27:14Z",
+   "note": "The bird that comes after your egg now really looks like it's bullying it, and shooing it away works anywhere near your bird.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.212-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.212/acci-dev-0.5.212-win-x64.zip",
+    "AcciDev-Setup-0.5.212.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.212/AcciDev-Setup-0.5.212.exe"
+   }
+  },
+  {
    "v": "0.5.211",
    "date": "2026-12-16T08:10:33Z",
    "note": "Nest Island shows every signed-in bird",
@@ -1402,23 +1417,6 @@
     "Acci-0.5.129.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.129/Acci-0.5.129.zip",
     "acci-0.5.129-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/acci-0.5.129-win-x64.zip",
     "Acci-Setup-0.5.129.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/Acci-Setup-0.5.129.exe"
-   }
-  },
-  {
-   "v": "0.5.128",
-   "date": "2026-12-12T14:29:25Z",
-   "note": "Your bird now acts like a real bird: it pecks, preens, stretches, chatters, dozes off at its own bedtime and eats seed by seed.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.128.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.dmg",
-    "Acci-0.5.128.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.128/Acci-0.5.128.zip",
-    "acci-0.5.128-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/acci-0.5.128-win-x64.zip",
-    "Acci-Setup-0.5.128.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.128/Acci-Setup-0.5.128.exe"
    }
   }
  ]
