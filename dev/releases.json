@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.218",
-  "name": "Acci Dev 0.5.218",
+  "tag_name": "v0.5.219",
+  "name": "Acci Dev 0.5.219",
   "draft": false,
   "prerelease": false,
-  "body": "First run opens the launcher with no forced egg adoption, and the magpie now carries your real egg.\n\n- After first-run setup, Acci just opens the launcher. You can adopt an egg any time from Bird settings or the \"Adopt a Bird\" tip.\n- When you adopt, the magpie carries the very egg that will sit on your desktop, at its real size, and sets it down right where it stays. No more giant stand-in egg overlapping your egg.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.218",
+  "body": "Your bird now shows what it wants without opening the menu.\n\n- When it's hungry, lonely or grubby, a little thought bubble pops up over its head (a food bowl, an empty heart, soap bubbles), and it acts it out: pecking at the empty floor, drooping toward your cursor, shaking its feathers.\n- When it only wants a little, it just acts it out now and then; when all is well, it hops with a happy note.\n- Rest the cursor on your bird for a moment to see everything it wants in one bubble, or a heart if it's all good.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.219",
   "assets": [
    {
-    "name": "AcciDev-0.5.218.dmg",
-    "size": 13847691,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.dmg"
+    "name": "AcciDev-0.5.219.zip",
+    "size": 13024556,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.219/AcciDev-0.5.219.zip"
    },
    {
-    "name": "AcciDev-0.5.218.zip",
-    "size": 13013460,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.zip"
+    "name": "AcciDev-0.5.219.dmg",
+    "size": 13859338,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.219/AcciDev-0.5.219.dmg"
    }
   ]
  },
