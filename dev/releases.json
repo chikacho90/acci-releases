@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.236",
-  "name": "Acci Dev 0.5.236",
+  "tag_name": "v0.5.238",
+  "name": "Acci Dev 0.5.238",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.236",
+  "body": "Moving the mouse over the launcher now lights up the row under the pointer.\n\n- [Mac] The row the pointer moves onto becomes the selected row, as on Windows and in Raycast: Enter and ⌘K act on it.\n- [Mac] The ⌘K actions menu lights up the action under the pointer too.\n- [Mac] Only a real mouse move picks a row: typing or scrolling under a resting pointer keeps your keyboard selection.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.238",
   "assets": [
    {
-    "name": "AcciDev-0.5.236.zip",
-    "size": 13110904,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.236/AcciDev-0.5.236.zip"
+    "name": "AcciDev-0.5.238.zip",
+    "size": 13128639,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.zip"
    },
    {
-    "name": "AcciDev-0.5.236.dmg",
-    "size": 13937146,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.236/AcciDev-0.5.236.dmg"
+    "name": "AcciDev-0.5.238.dmg",
+    "size": 13952897,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.dmg"
    }
   ]
  },
