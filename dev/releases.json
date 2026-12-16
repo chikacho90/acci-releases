@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.243",
-  "name": "Acci Dev 0.5.243",
+  "tag_name": "v0.5.244",
+  "name": "Acci Dev 0.5.244",
   "draft": false,
   "prerelease": false,
-  "body": "Bird Run is now called Acci Run.\n\n- The launcher mini-game your bird plays at every stage has a new name: Acci Run (아치런). Type `acci run` or `dash` to play.\n- Its leaderboards and best scores stay as they were.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.243",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.244",
   "assets": [
    {
-    "name": "AcciDev-0.5.243.dmg",
-    "size": 13987165,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.dmg"
+    "name": "AcciDev-0.5.244.zip",
+    "size": 13167017,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.zip"
    },
    {
-    "name": "AcciDev-0.5.243.zip",
-    "size": 13165996,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.zip"
+    "name": "AcciDev-0.5.244.dmg",
+    "size": 13987887,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.dmg"
    }
   ]
  },
