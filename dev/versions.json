@@ -1,6 +1,36 @@
 {
  "versions": [
   {
+   "v": "0.5.241",
+   "date": "2026-12-16T11:36:36Z",
+   "note": "Usage shows each limit as its own bar, colored by whether it will last until reset",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.241.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.dmg",
+    "AcciDev-0.5.241.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.zip"
+   }
+  },
+  {
+   "v": "0.5.240",
+   "date": "2026-12-16T11:34:03Z",
+   "note": "Changes you make while a sync is running are no longer undone",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.240-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/acci-dev-0.5.240-win-x64.zip",
+    "AcciDev-Setup-0.5.240.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/AcciDev-Setup-0.5.240.exe"
+   }
+  },
+  {
    "v": "0.5.239",
    "date": "2026-12-16T11:27:12Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1356,40 +1386,6 @@
     "Acci-0.5.148.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.zip",
     "acci-0.5.148-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/acci-0.5.148-win-x64.zip",
     "Acci-Setup-0.5.148.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/Acci-Setup-0.5.148.exe"
-   }
-  },
-  {
-   "v": "0.5.147",
-   "date": "2026-12-13T17:19:08Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.147.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.dmg",
-    "Acci-0.5.147.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.147/Acci-0.5.147.zip",
-    "acci-0.5.147-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/acci-0.5.147-win-x64.zip",
-    "Acci-Setup-0.5.147.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.147/Acci-Setup-0.5.147.exe"
-   }
-  },
-  {
-   "v": "0.5.146",
-   "date": "2026-12-13T17:07:39Z",
-   "note": "Groundwork for the first bird game",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.146.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.dmg",
-    "Acci-0.5.146.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.zip",
-    "acci-0.5.146-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/acci-0.5.146-win-x64.zip",
-    "Acci-Setup-0.5.146.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/Acci-Setup-0.5.146.exe"
    }
   }
  ]
