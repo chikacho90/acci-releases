@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.205",
-  "name": "Acci Dev Windows 0.5.205",
+  "tag_name": "win-v0.5.206",
+  "name": "Acci Dev Windows 0.5.206",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\r\n\r\n- Small fixes under the hood.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.205",
+  "body": "First Flight no longer tells you your bird's species before you've found it out.\r\n\r\n- First Flight: a bird that isn't a young bird yet is called by its stage (still an egg, a chick, a stubby chick) or its name, never by its species.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.206",
   "assets": [
    {
-    "name": "acci-dev-0.5.205-win-x64.zip",
-    "size": 104379699,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/acci-dev-0.5.205-win-x64.zip"
+    "name": "acci-dev-0.5.206-win-x64.zip",
+    "size": 104381069,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/acci-dev-0.5.206-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.205.exe",
-    "size": 74759336,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/AcciDev-Setup-0.5.205.exe"
+    "name": "AcciDev-Setup-0.5.206.exe",
+    "size": 74759107,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/AcciDev-Setup-0.5.206.exe"
    }
   ]
  }
