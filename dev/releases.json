@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.211",
   "assets": [
    {
-    "name": "AcciDev-0.5.211.zip",
-    "size": 12924806,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.zip"
-   },
-   {
     "name": "AcciDev-0.5.211.dmg",
     "size": 13760110,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.211.zip",
+    "size": 12924806,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.213",
-  "name": "Acci Dev Windows 0.5.213",
+  "tag_name": "win-v0.5.214",
+  "name": "Acci Dev Windows 0.5.214",
   "draft": false,
   "prerelease": false,
-  "body": "Groundwork for sharing extensions you make with Acci.\r\n\r\n- The account server can now hold extensions people make, with private, testers and everyone stages. The app moves to it in a later update.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.213",
+  "body": "Moving Nest Island or the Games window to another display with a window key no longer closes Acci.\r\n\r\n- [Mac] Window keys (next display, maximize, halves and the rest) move Acci's own windows (Nest Island, Games, Settings) through the app itself instead of through Accessibility, which closed the app.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.214",
   "assets": [
    {
-    "name": "acci-dev-0.5.213-win-x64.zip",
-    "size": 104389520,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/acci-dev-0.5.213-win-x64.zip"
+    "name": "acci-dev-0.5.214-win-x64.zip",
+    "size": 104389991,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/acci-dev-0.5.214-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.213.exe",
-    "size": 74750965,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/AcciDev-Setup-0.5.213.exe"
+    "name": "AcciDev-Setup-0.5.214.exe",
+    "size": 74771854,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/AcciDev-Setup-0.5.214.exe"
    }
   ]
  }
