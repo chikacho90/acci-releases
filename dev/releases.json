@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.223",
-  "name": "Acci Dev 0.5.223",
+  "tag_name": "v0.5.224",
+  "name": "Acci Dev 0.5.224",
   "draft": false,
   "prerelease": false,
-  "body": "Egg Dash says why it can't start instead of doing nothing.\n\n- Pressing ↩ on Egg Dash before you have a bird shows the reason right under the row. Typing, moving or esc clears it.\n- The store shows the same reason under Egg Dash.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.223",
+  "body": "Stability fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.224",
   "assets": [
    {
-    "name": "AcciDev-0.5.223.dmg",
-    "size": 13891147,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.dmg"
+    "name": "AcciDev-0.5.224.zip",
+    "size": 13052364,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.224/AcciDev-0.5.224.zip"
    },
    {
-    "name": "AcciDev-0.5.223.zip",
-    "size": 13057858,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.zip"
+    "name": "AcciDev-0.5.224.dmg",
+    "size": 13884040,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.224/AcciDev-0.5.224.dmg"
    }
   ]
  },
