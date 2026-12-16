@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.227",
+   "date": "2026-12-16T10:44:12Z",
+   "note": "A cleaner way back inside the launcher.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.227.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.227/AcciDev-0.5.227.dmg",
+    "AcciDev-0.5.227.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.227/AcciDev-0.5.227.zip"
+   }
+  },
+  {
    "v": "0.5.224",
    "date": "2026-12-16T10:24:43Z",
    "note": "Stability fixes.",
@@ -1385,23 +1400,6 @@
     "Acci-0.5.139.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.139/Acci-0.5.139.zip",
     "acci-0.5.139-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/acci-0.5.139-win-x64.zip",
     "Acci-Setup-0.5.139.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.139/Acci-Setup-0.5.139.exe"
-   }
-  },
-  {
-   "v": "0.5.138",
-   "date": "2026-12-13T06:40:39Z",
-   "note": "20 new kinds of bird can hatch from your egg, from owls and cranes to hummingbirds and the kiwi.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.138.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.dmg",
-    "Acci-0.5.138.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.138/Acci-0.5.138.zip",
-    "acci-0.5.138-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/acci-0.5.138-win-x64.zip",
-    "Acci-Setup-0.5.138.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.138/Acci-Setup-0.5.138.exe"
    }
   }
  ]
