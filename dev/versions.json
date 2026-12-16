@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.239",
+   "date": "2026-12-16T11:27:12Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.239-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.239/acci-dev-0.5.239-win-x64.zip",
+    "AcciDev-Setup-0.5.239.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.239/AcciDev-Setup-0.5.239.exe"
+   }
+  },
+  {
    "v": "0.5.238",
    "date": "2026-12-16T11:23:45Z",
    "note": "Moving the mouse over the launcher now lights up the row under the pointer.",
@@ -1373,23 +1388,6 @@
     "Acci-0.5.146.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.146/Acci-0.5.146.zip",
     "acci-0.5.146-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/acci-0.5.146-win-x64.zip",
     "Acci-Setup-0.5.146.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.146/Acci-Setup-0.5.146.exe"
-   }
-  },
-  {
-   "v": "0.5.145",
-   "date": "2026-12-13T16:30:41Z",
-   "note": "Groundwork for games that you install separately",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.145.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.dmg",
-    "Acci-0.5.145.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.zip",
-    "acci-0.5.145-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/acci-0.5.145-win-x64.zip",
-    "Acci-Setup-0.5.145.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/Acci-Setup-0.5.145.exe"
    }
   }
  ]
