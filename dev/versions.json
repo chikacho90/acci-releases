@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.213",
+   "date": "2026-12-16T08:33:57Z",
+   "note": "Groundwork for sharing extensions you make with Acci.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.213-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/acci-dev-0.5.213-win-x64.zip",
+    "AcciDev-Setup-0.5.213.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/AcciDev-Setup-0.5.213.exe"
+   }
+  },
+  {
    "v": "0.5.212",
    "date": "2026-12-16T08:27:14Z",
    "note": "The bird that comes after your egg now really looks like it's bullying it, and shooing it away works anywhere near your bird.",
@@ -22,12 +37,14 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.211-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/acci-dev-0.5.211-win-x64.zip",
-    "AcciDev-Setup-0.5.211.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/AcciDev-Setup-0.5.211.exe"
+    "AcciDev-Setup-0.5.211.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/AcciDev-Setup-0.5.211.exe",
+    "AcciDev-0.5.211.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.dmg",
+    "AcciDev-0.5.211.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.zip"
    }
   },
   {
@@ -1400,23 +1417,6 @@
     "Acci-0.5.130.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.zip",
     "acci-0.5.130-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/acci-0.5.130-win-x64.zip",
     "Acci-Setup-0.5.130.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/Acci-Setup-0.5.130.exe"
-   }
-  },
-  {
-   "v": "0.5.129",
-   "date": "2026-12-12T15:02:18Z",
-   "note": "Dropped birds fall and slow down like real birds, and the bird sizes grow evenly.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.129.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.129/Acci-0.5.129.dmg",
-    "Acci-0.5.129.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.129/Acci-0.5.129.zip",
-    "acci-0.5.129-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/acci-0.5.129-win-x64.zip",
-    "Acci-Setup-0.5.129.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.129/Acci-Setup-0.5.129.exe"
    }
   }
  ]
