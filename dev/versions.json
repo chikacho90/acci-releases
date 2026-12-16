@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.206",
+   "date": "2026-12-16T07:51:03Z",
+   "note": "First Flight no longer tells you your bird's species before you've found it out.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.206-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/acci-dev-0.5.206-win-x64.zip",
+    "AcciDev-Setup-0.5.206.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/AcciDev-Setup-0.5.206.exe"
+   }
+  },
+  {
    "v": "0.5.205",
    "date": "2026-12-16T07:40:26Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1411,23 +1426,6 @@
     "Acci-0.5.125.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.125/Acci-0.5.125.zip",
     "acci-0.5.125-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/acci-0.5.125-win-x64.zip",
     "Acci-Setup-0.5.125.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.125/Acci-Setup-0.5.125.exe"
-   }
-  },
-  {
-   "v": "0.5.124",
-   "date": "2026-12-12T13:39:25Z",
-   "note": "Nest Island shows a simpler bird count and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.124.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.124/Acci-0.5.124.dmg",
-    "Acci-0.5.124.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.124/Acci-0.5.124.zip",
-    "acci-0.5.124-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.124/acci-0.5.124-win-x64.zip",
-    "Acci-Setup-0.5.124.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.124/Acci-Setup-0.5.124.exe"
    }
   }
  ]
