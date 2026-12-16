@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.1",
-  "name": "Acci Dev 0.5.245.1",
+  "tag_name": "v0.5.245.2",
+  "name": "Acci Dev 0.5.245.2",
   "draft": false,
   "prerelease": false,
-  "body": "Acci Dev builds are now numbered after the next Acci release.\n\n- Acci Dev shows the number of the next Acci release plus a build count (0.5.245.1, 0.5.245.2 …).\n- Acci now goes up one number per release, with a short summary of what changed since the last one.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.1",
+  "body": "The account server can now hold friends, ready for the Friends extension.\n\n- Account server: friend requests that the other person accepts, friend codes and invite links, exact-email search, same-company and friends-of-friends suggestions with an off switch, contacts matching by hashed email, and requests from a ranking or Nest Island bird.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.1.dmg",
-    "size": 13989838,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.dmg"
+    "name": "AcciDev-0.5.245.2.zip",
+    "size": 13168152,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.2/AcciDev-0.5.245.2.zip"
    },
    {
-    "name": "AcciDev-0.5.245.1.zip",
-    "size": 13168148,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.zip"
+    "name": "AcciDev-0.5.245.2.dmg",
+    "size": 13989873,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.2/AcciDev-0.5.245.2.dmg"
    }
   ]
  },
