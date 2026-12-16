@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.241",
-  "name": "Acci Dev 0.5.241",
+  "tag_name": "v0.5.242",
+  "name": "Acci Dev 0.5.242",
   "draft": false,
   "prerelease": false,
-  "body": "Usage shows each limit as its own bar, colored by whether it will last until reset\n\n- The command is now just \"Usage\" (was \"AI Usage\").\n- Usage shows one thin bar per limit: 5-hour, weekly, per-model weekly (Opus, Sonnet, Fable when the account has it), extra usage, and Codex extra limits and code review. Each bar shows what is left and when it refills.\n- Bars are colored by pace: the service color when you are on track, yellow when you would run out before reset at the current pace, red when you are close to empty or running out well before reset.\n- Extra usage shows the money left of your monthly limit; Codex credits show as a line under the bars.\n- The walking fox and robot no longer appear on the Usage page and window.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.241",
+  "body": "The first setup screen now says what Acci does.\n\n- New welcome line: \"Whatever you need, your bird brings it.\"\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.242",
   "assets": [
    {
-    "name": "AcciDev-0.5.241.dmg",
-    "size": 13985155,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.dmg"
+    "name": "AcciDev-0.5.242.zip",
+    "size": 13165463,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.zip"
    },
    {
-    "name": "AcciDev-0.5.241.zip",
-    "size": 13164643,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.zip"
+    "name": "AcciDev-0.5.242.dmg",
+    "size": 13986811,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.dmg"
    }
   ]
  },
