@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.206",
-  "name": "Acci Dev 0.5.206",
+  "tag_name": "v0.5.211",
+  "name": "Acci Dev 0.5.211",
   "draft": false,
   "prerelease": false,
-  "body": "First Flight no longer tells you your bird's species before you've found it out.\n\n- First Flight: a bird that isn't a young bird yet is called by its stage (still an egg, a chick, a stubby chick) or its name, never by its species.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.206",
+  "body": "Nest Island shows every signed-in bird\n\n- If you're signed in, your bird is on Nest Island even when none of your devices are on. While you're still picking which bird to keep, the older one shows there.\n- Signing in with another account on a device no longer takes your other account's bird off the island.\n- When the island can't be reached, your bird's new stage is sent again 10 minutes later instead of 6 hours.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.211",
   "assets": [
    {
-    "name": "AcciDev-0.5.206.dmg",
-    "size": 13744726,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.dmg"
+    "name": "AcciDev-0.5.211.zip",
+    "size": 12924806,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.zip"
    },
    {
-    "name": "AcciDev-0.5.206.zip",
-    "size": 12909009,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.zip"
+    "name": "AcciDev-0.5.211.dmg",
+    "size": 13760110,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.212",
-  "name": "Acci Dev Windows 0.5.212",
+  "tag_name": "win-v0.5.213",
+  "name": "Acci Dev Windows 0.5.213",
   "draft": false,
   "prerelease": false,
-  "body": "The bird that comes after your egg now really looks like it's bullying it, and shooing it away works anywhere near your bird.\r\n\r\n- The visiting bird pecks harder, lunges at your egg or chick and stares it down, with a red angry mark over its head.\r\n- Your egg or chick cowers and trembles while it's there, with a yellow warning sign and nervous sweat.\r\n- [Mac] Waving the cursor now shoos the bird even over your own bird or other Acci windows, and waving near your egg or chick counts too.\r\n- [Windows] Waving the cursor near your egg or chick now shoos the bird too.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.212",
+  "body": "Groundwork for sharing extensions you make with Acci.\r\n\r\n- The account server can now hold extensions people make, with private, testers and everyone stages. The app moves to it in a later update.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.213",
   "assets": [
    {
-    "name": "acci-dev-0.5.212-win-x64.zip",
-    "size": 104389256,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.212/acci-dev-0.5.212-win-x64.zip"
+    "name": "acci-dev-0.5.213-win-x64.zip",
+    "size": 104389520,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/acci-dev-0.5.213-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.212.exe",
-    "size": 74750545,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.212/AcciDev-Setup-0.5.212.exe"
+    "name": "AcciDev-Setup-0.5.213.exe",
+    "size": 74750965,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/AcciDev-Setup-0.5.213.exe"
    }
   ]
  }
