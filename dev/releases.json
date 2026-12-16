@@ -20,22 +20,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.209",
-  "name": "Acci Dev Windows 0.5.209",
+  "tag_name": "win-v0.5.211",
+  "name": "Acci Dev Windows 0.5.211",
   "draft": false,
   "prerelease": false,
-  "body": "Both of your bird's eyes now show in Closer Look.\r\n\r\n- Fixed: in Closer Look, turning the bird to its other side showed only one eye for many species and stages (mostly chicks). The eye on that side sat inside the body; it now matches the first eye.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.209",
+  "body": "Nest Island shows every signed-in bird\r\n\r\n- If you're signed in, your bird is on Nest Island even when none of your devices are on. While you're still picking which bird to keep, the older one shows there.\r\n- Signing in with another account on a device no longer takes your other account's bird off the island.\r\n- When the island can't be reached, your bird's new stage is sent again 10 minutes later instead of 6 hours.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.211",
   "assets": [
    {
-    "name": "acci-dev-0.5.209-win-x64.zip",
-    "size": 104382285,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.209/acci-dev-0.5.209-win-x64.zip"
+    "name": "acci-dev-0.5.211-win-x64.zip",
+    "size": 104387113,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/acci-dev-0.5.211-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.209.exe",
-    "size": 74758954,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.209/AcciDev-Setup-0.5.209.exe"
+    "name": "AcciDev-Setup-0.5.211.exe",
+    "size": 74750831,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/AcciDev-Setup-0.5.211.exe"
    }
   ]
  }
