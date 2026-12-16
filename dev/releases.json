@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.244",
-  "name": "Acci Dev 0.5.244",
+  "tag_name": "v0.5.245.1",
+  "name": "Acci Dev 0.5.245.1",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.244",
+  "body": "Acci Dev builds are now numbered after the next Acci release.\n\n- Acci Dev shows the number of the next Acci release plus a build count (0.5.245.1, 0.5.245.2 …).\n- Acci now goes up one number per release, with a short summary of what changed since the last one.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.244.dmg",
-    "size": 13987887,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.dmg"
+    "name": "AcciDev-0.5.245.1.zip",
+    "size": 13168148,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.zip"
    },
    {
-    "name": "AcciDev-0.5.244.zip",
-    "size": 13167017,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.zip"
+    "name": "AcciDev-0.5.245.1.dmg",
+    "size": 13989838,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.dmg"
    }
   ]
  },
