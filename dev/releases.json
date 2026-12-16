@@ -8,34 +8,34 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.233",
   "assets": [
    {
-    "name": "AcciDev-0.5.233.zip",
-    "size": 13112513,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.233/AcciDev-0.5.233.zip"
-   },
-   {
     "name": "AcciDev-0.5.233.dmg",
     "size": 13941303,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.233/AcciDev-0.5.233.dmg"
+   },
+   {
+    "name": "AcciDev-0.5.233.zip",
+    "size": 13112513,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.233/AcciDev-0.5.233.zip"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.233",
-  "name": "Acci Dev Windows 0.5.233",
+  "tag_name": "win-v0.5.234",
+  "name": "Acci Dev Windows 0.5.234",
   "draft": false,
   "prerelease": false,
-  "body": "Clipboard history on Windows\r\n\r\n- [Windows] Clipboard History is here, as on the Mac: text, images, links and files you copy are kept (the last 200, on this PC only).\r\n- [Windows] Open it with Alt+` (Alt+₩ on a Korean keyboard) from any app or ‘Search Clipboard History’ in the launcher. Type to search, Tab picks a kind, Enter pastes into the app you were in.\r\n- [Windows] The right side shows the selected entry with its source app, size and when you copied it. Copies password managers mark as private are left out.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.233",
+  "body": "Cleaner Tips icon\r\n\r\n- The Tips extension icon is now a simple white light bulb on yellow.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.234",
   "assets": [
    {
-    "name": "acci-dev-0.5.233-win-x64.zip",
-    "size": 104507350,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.233/acci-dev-0.5.233-win-x64.zip"
+    "name": "acci-dev-0.5.234-win-x64.zip",
+    "size": 104497741,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/acci-dev-0.5.234-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.233.exe",
-    "size": 74845682,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.233/AcciDev-Setup-0.5.233.exe"
+    "name": "AcciDev-Setup-0.5.234.exe",
+    "size": 74826077,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/AcciDev-Setup-0.5.234.exe"
    }
   ]
  }
