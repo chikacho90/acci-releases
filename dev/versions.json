@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.238",
+   "date": "2026-12-16T11:23:45Z",
+   "note": "Moving the mouse over the launcher now lights up the row under the pointer.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.238.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.dmg",
+    "AcciDev-0.5.238.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.zip"
+   }
+  },
+  {
    "v": "0.5.236",
    "date": "2026-12-16T11:16:21Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1375,23 +1390,6 @@
     "Acci-0.5.145.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.145/Acci-0.5.145.zip",
     "acci-0.5.145-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/acci-0.5.145-win-x64.zip",
     "Acci-Setup-0.5.145.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.145/Acci-Setup-0.5.145.exe"
-   }
-  },
-  {
-   "v": "0.5.144",
-   "date": "2026-12-13T12:14:45Z",
-   "note": "Updating now always takes you to the newest version, even when several came out while you waited.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.144.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.dmg",
-    "Acci-0.5.144.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.144/Acci-0.5.144.zip",
-    "acci-0.5.144-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/acci-0.5.144-win-x64.zip",
-    "Acci-Setup-0.5.144.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.144/Acci-Setup-0.5.144.exe"
    }
   }
  ]
