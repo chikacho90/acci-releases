@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.242",
+   "date": "2026-12-16T11:44:17Z",
+   "note": "The first setup screen now says what Acci does.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.242.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.dmg",
+    "AcciDev-0.5.242.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.zip"
+   }
+  },
+  {
    "v": "0.5.241",
    "date": "2026-12-16T11:36:36Z",
    "note": "Usage shows each limit as its own bar, colored by whether it will last until reset",
@@ -1369,23 +1384,6 @@
    "files": {
     "acci-0.5.149-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/acci-0.5.149-win-x64.zip",
     "Acci-Setup-0.5.149.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.149/Acci-Setup-0.5.149.exe"
-   }
-  },
-  {
-   "v": "0.5.148",
-   "date": "2026-12-13T17:30:42Z",
-   "note": "Acci Games: one window for every game, with a home, rooms and rankings.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.148.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.dmg",
-    "Acci-0.5.148.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.148/Acci-0.5.148.zip",
-    "acci-0.5.148-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/acci-0.5.148-win-x64.zip",
-    "Acci-Setup-0.5.148.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.148/Acci-Setup-0.5.148.exe"
    }
   }
  ]
