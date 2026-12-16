@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.214",
+   "date": "2026-12-16T08:41:43Z",
+   "note": "Moving Nest Island or the Games window to another display with a window key no longer closes Acci.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.214-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/acci-dev-0.5.214-win-x64.zip",
+    "AcciDev-Setup-0.5.214.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/AcciDev-Setup-0.5.214.exe"
+   }
+  },
+  {
    "v": "0.5.213",
    "date": "2026-12-16T08:33:57Z",
    "note": "Groundwork for sharing extensions you make with Acci.",
@@ -1400,23 +1415,6 @@
     "Acci-0.5.131.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.131/Acci-0.5.131.zip",
     "acci-0.5.131-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/acci-0.5.131-win-x64.zip",
     "Acci-Setup-0.5.131.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.131/Acci-Setup-0.5.131.exe"
-   }
-  },
-  {
-   "v": "0.5.130",
-   "date": "2026-12-12T15:18:58Z",
-   "note": "Birds no longer walk at one steady pace: each walk is slow, normal, brisk or a quick scurry and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.130.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.dmg",
-    "Acci-0.5.130.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.130/Acci-0.5.130.zip",
-    "acci-0.5.130-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/acci-0.5.130-win-x64.zip",
-    "Acci-Setup-0.5.130.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.130/Acci-Setup-0.5.130.exe"
    }
   }
  ]
