@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.222",
+   "date": "2026-12-16T09:55:05Z",
+   "note": "Onboarding text now breaks into even lines, and the first screen's button says you're starting without signing in.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.222.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.dmg",
+    "AcciDev-0.5.222.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.zip"
+   }
+  },
+  {
    "v": "0.5.219",
    "date": "2026-12-16T09:45:25Z",
    "note": "Your bird now shows what it wants without opening the menu.",
@@ -1391,23 +1406,6 @@
     "Acci-0.5.136.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.136/Acci-0.5.136.zip",
     "acci-0.5.136-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.136/acci-0.5.136-win-x64.zip",
     "Acci-Setup-0.5.136.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.136/Acci-Setup-0.5.136.exe"
-   }
-  },
-  {
-   "v": "0.5.135",
-   "date": "2026-12-12T19:06:41Z",
-   "note": "Your bird now waits for you before it hatches or grows, and the moment it changes plays out on screen.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.135.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.dmg",
-    "Acci-0.5.135.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.135/Acci-0.5.135.zip",
-    "acci-0.5.135-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/acci-0.5.135-win-x64.zip",
-    "Acci-Setup-0.5.135.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.135/Acci-Setup-0.5.135.exe"
    }
   }
  ]
