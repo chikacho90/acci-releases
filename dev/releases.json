@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.214",
-  "name": "Acci Dev 0.5.214",
+  "tag_name": "v0.5.216",
+  "name": "Acci Dev 0.5.216",
   "draft": false,
   "prerelease": false,
-  "body": "Moving Nest Island or the Games window to another display with a window key no longer closes Acci.\n\n- [Mac] Window keys (next display, maximize, halves and the rest) move Acci's own windows (Nest Island, Games, Settings) through the app itself instead of through Accessibility, which closed the app.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.214",
+  "body": "New built-in extension Screen Effects, starting with confetti.\n\n- Type `confetti` (or 꽃가루) and press Enter: two confetti cannons fire from the bottom corners of every screen.\n- Clicks go through the confetti, and it never takes the keyboard from what you're doing.\n- On the last onboarding step, pressing your launcher shortcut now opens the launcher right away, with confetti. The button below becomes a quiet Skip for when the shortcut is taken by another app.\n- More effects will be added to Screen Effects as commands of their own.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.216",
   "assets": [
    {
-    "name": "AcciDev-0.5.214.dmg",
-    "size": 13764675,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.dmg"
+    "name": "AcciDev-0.5.216.zip",
+    "size": 12972934,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.zip"
    },
    {
-    "name": "AcciDev-0.5.214.zip",
-    "size": 12934139,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.zip"
+    "name": "AcciDev-0.5.216.dmg",
+    "size": 13801251,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.dmg"
    }
   ]
  },
