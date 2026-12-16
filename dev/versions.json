@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.218",
+   "date": "2026-12-16T09:28:22Z",
+   "note": "First run opens the launcher with no forced egg adoption, and the magpie now carries your real egg.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.218.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.dmg",
+    "AcciDev-0.5.218.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.zip"
+   }
+  },
+  {
    "v": "0.5.216",
    "date": "2026-12-16T08:55:53Z",
    "note": "New built-in extension Screen Effects, starting with confetti.",
@@ -1395,23 +1410,6 @@
     "Acci-0.5.134.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.134/Acci-0.5.134.zip",
     "acci-0.5.134-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/acci-0.5.134-win-x64.zip",
     "Acci-Setup-0.5.134.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.134/Acci-Setup-0.5.134.exe"
-   }
-  },
-  {
-   "v": "0.5.133",
-   "date": "2026-12-12T16:56:31Z",
-   "note": "Every bird feature now has a launcher command, Closer Look text is easier to read, and beaks look like beaks and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.133.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.dmg",
-    "Acci-0.5.133.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.133/Acci-0.5.133.zip",
-    "acci-0.5.133-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/acci-0.5.133-win-x64.zip",
-    "Acci-Setup-0.5.133.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.133/Acci-Setup-0.5.133.exe"
    }
   }
  ]
