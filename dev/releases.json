@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.10",
-  "name": "Acci Dev 0.5.245.10",
+  "tag_name": "v0.5.245.11",
+  "name": "Acci Dev 0.5.245.11",
   "draft": false,
   "prerelease": false,
-  "body": "The Mac installer window has a new hand-painted picture.\n\n- [Mac] The disk image window now shows a magpie carrying Acci across a snowy hanok yard to a laptop, with a house cat that thinks it's a tiger watching. Drag Acci along the ink arrow onto Applications to install.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.10",
+  "body": "Nest Island runs smoothly, speaks your language, and lets you follow your bird or watch a random one.\n\n- Nest Island no longer stutters on large or high-refresh screens: it draws at up to 60 frames a second, redraws shadows less often, and lowers its resolution by itself when the computer is busy.\n- \"My bird\" (F) follows your bird again, and the button always shows; if you have no bird yet it is dimmed and says why.\n- New \"Another bird\" (R): each press follows a different random bird on the island until you have seen them all.\n- \"Whole island\" (esc) goes back to the free view; esc again closes the window.\n- Nest Island text, including what the birds are doing, now follows your system language.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.10.dmg",
-    "size": 16675147,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.dmg"
+    "name": "AcciDev-0.5.245.11.zip",
+    "size": 13248550,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.zip"
    },
    {
-    "name": "AcciDev-0.5.245.10.zip",
-    "size": 13243731,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.zip"
+    "name": "AcciDev-0.5.245.11.dmg",
+    "size": 16686922,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.dmg"
    }
   ]
  },
