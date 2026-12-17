@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.10",
+   "date": "2026-12-17T10:16:19Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.dmg",
+    "AcciDev-0.5.249.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.zip"
+   }
+  },
+  {
    "v": "0.5.249.8",
    "date": "2026-12-17T10:08:26Z",
    "note": "When you play with your bird, its spin is now a real turn in 3D.",
@@ -1211,21 +1226,6 @@
     "AcciDev-Setup-0.5.211.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.211/AcciDev-Setup-0.5.211.exe",
     "AcciDev-0.5.211.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.dmg",
     "AcciDev-0.5.211.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.211/AcciDev-0.5.211.zip"
-   }
-  },
-  {
-   "v": "0.5.209",
-   "date": "2026-12-16T08:03:36Z",
-   "note": "Both of your bird's eyes now show in Closer Look.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.209-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.209/acci-dev-0.5.209-win-x64.zip",
-    "AcciDev-Setup-0.5.209.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.209/AcciDev-Setup-0.5.209.exe"
    }
   }
  ]
