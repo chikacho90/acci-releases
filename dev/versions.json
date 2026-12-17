@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.247.10",
+   "date": "2026-12-17T07:15:10Z",
+   "note": "New Appearance settings page: hide the menu bar icon.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.247.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.dmg",
+    "AcciDev-0.5.247.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.zip"
+   }
+  },
+  {
    "v": "0.5.247.9",
    "date": "2026-12-17T07:07:59Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1242,23 +1257,6 @@
    "files": {
     "acci-dev-0.5.189-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/acci-dev-0.5.189-win-x64.zip",
     "AcciDev-Setup-0.5.189.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/AcciDev-Setup-0.5.189.exe"
-   }
-  },
-  {
-   "v": "0.5.188",
-   "date": "2026-12-14T12:33:56Z",
-   "note": "The sign-in page shows the current magpie.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.188-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/acci-dev-0.5.188-win-x64.zip",
-    "AcciDev-Setup-0.5.188.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.188/AcciDev-Setup-0.5.188.exe",
-    "AcciDev-0.5.188.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.dmg",
-    "AcciDev-0.5.188.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.188/AcciDev-0.5.188.zip"
    }
   }
  ]
