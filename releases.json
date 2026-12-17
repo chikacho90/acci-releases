@@ -1,31 +1,21 @@
 [
  {
-  "tag_name": "v0.5.199",
-  "name": "Acci 0.5.199",
+  "tag_name": "v0.5.245",
+  "name": "Acci 0.5.245",
   "draft": false,
   "prerelease": false,
-  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.199",
+  "body": "Friends and 2 more\n\n- Friends\n- Nest Island is smoother and lets you watch any bird\n- Shoo the bothering bird with the keyboard\n- Plus 27 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.245",
   "assets": [
    {
-    "name": "Acci-0.5.199.dmg",
-    "size": 13636584,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.dmg"
+    "name": "Acci-0.5.245.zip",
+    "size": 13332286,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.zip"
    },
    {
-    "name": "Acci-0.5.199.zip",
-    "size": 12863793,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.zip"
-   },
-   {
-    "name": "AcciDev-0.5.199.dmg",
-    "size": 13699546,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.dmg"
-   },
-   {
-    "name": "AcciDev-0.5.199.zip",
-    "size": 12850509,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.zip"
+    "name": "Acci-0.5.245.dmg",
+    "size": 16958142,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.dmg"
    }
   ],
   "pulled": [
@@ -33,32 +23,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.199",
-  "name": "Windows 0.5.199",
+  "tag_name": "win-v0.5.245",
+  "name": "Windows 0.5.245",
   "draft": false,
   "prerelease": false,
-  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.199",
+  "body": "Friends and 2 more\n\n- Friends\n- Nest Island is smoother and lets you watch any bird\n- Shoo the bothering bird with the keyboard\n- Plus 27 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.245",
   "assets": [
    {
-    "name": "acci-0.5.199-win-x64.zip",
-    "size": 104282870,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-0.5.199-win-x64.zip"
+    "name": "acci-0.5.245-win-x64.zip",
+    "size": 104568014,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/acci-0.5.245-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.199-win-x64.zip",
-    "size": 104297644,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-dev-0.5.199-win-x64.zip"
-   },
-   {
-    "name": "Acci-Setup-0.5.199.exe",
-    "size": 74625310,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/Acci-Setup-0.5.199.exe"
-   },
-   {
-    "name": "AcciDev-Setup-0.5.199.exe",
-    "size": 74683340,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/AcciDev-Setup-0.5.199.exe"
+    "name": "Acci-Setup-0.5.245.exe",
+    "size": 75972445,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/Acci-Setup-0.5.245.exe"
    }
   ],
   "pulled": [
