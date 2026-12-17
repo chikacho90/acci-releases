@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.19",
-  "name": "Acci Dev 0.5.245.19",
+  "tag_name": "v0.5.245.20",
+  "name": "Acci Dev 0.5.245.20",
   "draft": false,
   "prerelease": false,
-  "body": "Installer disks no longer pile up on the desktop when you reinstall.\n\n- [Mac] When you open Acci again while it's running, or open a newer installer, the older Acci installer disks are ejected.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.19",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.20",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.19.dmg",
-    "size": 16714515,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.dmg"
+    "name": "AcciDev-0.5.245.20.zip",
+    "size": 13300115,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.zip"
    },
    {
-    "name": "AcciDev-0.5.245.19.zip",
-    "size": 13300627,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.zip"
+    "name": "AcciDev-0.5.245.20.dmg",
+    "size": 16714082,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.dmg"
    }
   ]
  },
