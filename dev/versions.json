@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.247.7",
+   "date": "2026-12-17T06:53:10Z",
+   "note": "Nest Island keeps up with the flock while it's open, moves more smoothly, and the bird you're watching is easy to spot.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.247.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.dmg",
+    "AcciDev-0.5.247.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.zip"
+   }
+  },
+  {
    "v": "0.5.247.5",
    "date": "2026-12-17T06:46:00Z",
    "note": "Your bird now really plays when you play with it.",
@@ -1246,23 +1261,6 @@
     "AcciDev-Setup-0.5.187.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.187/AcciDev-Setup-0.5.187.exe",
     "AcciDev-0.5.187.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.dmg",
     "AcciDev-0.5.187.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.187/AcciDev-0.5.187.zip"
-   }
-  },
-  {
-   "v": "0.5.186",
-   "date": "2026-12-14T12:12:09Z",
-   "note": "The launcher no longer stays open without a cursor.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.186-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.186/acci-dev-0.5.186-win-x64.zip",
-    "AcciDev-Setup-0.5.186.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.186/AcciDev-Setup-0.5.186.exe",
-    "AcciDev-0.5.186.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.dmg",
-    "AcciDev-0.5.186.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.zip"
    }
   }
  ]
