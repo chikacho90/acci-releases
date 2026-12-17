@@ -3,20 +3,18 @@
   {
    "v": "0.5.246",
    "date": "2026-12-17",
-   "title": "The launcher tells you when another app uses its keys and 2 more",
+   "title": "What's New waits until you read it and 1 more",
    "items": [
-    "The launcher tells you when another app uses its keys",
-    "Names you can tell apart",
-    "Nest Island setting follows your account",
-    "Plus 3 smaller improvements and bug fixes."
+    "What's New waits until you read it",
+    "Birds on Nest Island draw clean",
+    "Plus one smaller improvement or bug fix."
    ],
    "ko": {
-    "title": "다른 앱이 런처 키를 쓰면 알려 줘요 외 2가지",
+    "title": "새 기능은 읽을 때까지 남아요, 둥지섬 새가 깨끗하게 보여요",
     "items": [
-     "다른 앱이 런처 키를 쓰면 알려 줘요",
-     "구분되는 이름",
-     "둥지섬 설정이 계정을 따라가요",
-     "그 밖에 작은 개선과 버그 수정 3가지가 들어 있어요."
+     "새 기능은 읽을 때까지 남아요",
+     "둥지섬 새가 깨끗하게 보여요",
+     "그 밖에 작은 개선과 버그 수정 1가지가 들어 있어요."
     ]
    }
   },
