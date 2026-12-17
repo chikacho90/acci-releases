@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248",
-  "name": "Acci 0.5.248",
+  "tag_name": "v0.5.249",
+  "name": "Acci 0.5.249",
   "draft": false,
   "prerelease": false,
-  "body": "Every permission says what it's for and 2 more\n\n- Every permission says what it's for\n- The launcher's bottom bar and actions panel work like Raycast's\n- Nest Island and Games in their own windows\n- Plus one smaller improvement or bug fix.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.248",
+  "body": "A starter guide for adopting your bird and 2 more\n\n- A starter guide for adopting your bird\n- Bird tips that guide you along\n- Turn off any built-in extension, Bird and AI too\n- Plus 15 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.249",
   "assets": [
    {
-    "name": "Acci-0.5.248.dmg",
-    "size": 18086967,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.dmg"
+    "name": "Acci-0.5.249.zip",
+    "size": 14581139,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.zip"
    },
    {
-    "name": "Acci-0.5.248.zip",
-    "size": 14468146,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.zip"
+    "name": "Acci-0.5.249.dmg",
+    "size": 18182073,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.dmg"
    }
   ],
   "pulled": [
