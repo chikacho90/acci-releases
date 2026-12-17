@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.247.12",
+   "date": "2026-12-17T07:38:33Z",
+   "note": "Nest Island and Acci Games now open as apps of their own, with their own name and icon in ⌘Tab, the Dock and the taskbar.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.247.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.12/AcciDev-0.5.247.12.dmg",
+    "AcciDev-0.5.247.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.12/AcciDev-0.5.247.12.zip"
+   }
+  },
+  {
    "v": "0.5.247.11",
    "date": "2026-12-17T07:30:08Z",
    "note": "Feedback and crash reports now go to Acci's own inbox.",
@@ -1242,23 +1257,6 @@
     "AcciDev-Setup-0.5.191.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/AcciDev-Setup-0.5.191.exe",
     "AcciDev-0.5.191.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.dmg",
     "AcciDev-0.5.191.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.zip"
-   }
-  },
-  {
-   "v": "0.5.190",
-   "date": "2026-12-14T12:49:12Z",
-   "note": "Acci can follow a rollback: if a release is taken back, the update row offers the version before it and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.190-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/acci-dev-0.5.190-win-x64.zip",
-    "AcciDev-Setup-0.5.190.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/AcciDev-Setup-0.5.190.exe",
-    "AcciDev-0.5.190.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.dmg",
-    "AcciDev-0.5.190.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.zip"
    }
   }
  ]
