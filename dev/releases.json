@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.3",
-  "name": "Acci Dev 0.5.248.3",
+  "tag_name": "v0.5.248.4",
+  "name": "Acci Dev 0.5.248.4",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island has its own key for the whole island, esc no longer leaves full screen while you follow a bird, and the bird you watch gets an arrow over its head.\n\n- Nest Island: I shows the whole island (the button shows I instead of esc).\n- [Mac] In full screen, esc while following a bird goes back to the whole island and keeps full screen; esc on the whole island leaves full screen instead of closing.\n- Nest Island: the other bird you're watching gets a light blue arrow over its head, like the gold one over yours, instead of a ring on the ground.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.3",
+  "body": "The launcher no longer opens and closes right away when another app uses the same shortcut.\n\n- [Mac] The launcher shortcut now belongs to Acci while it runs, so apps like Claude, ChatGPT, Raycast or Alfred on the same keys no longer open with it and close the launcher.\n- [Mac] On first run, Acci suggests the key you already use for Spotlight (⌘ Space, ⌥ Space or another) and offers to replace Spotlight, or keep Spotlight and record other keys.\n- [Mac] Recording a shortcut shows right away which macOS shortcut or other app (Claude, ChatGPT, Perplexity and others) already uses it, with a button to open that app or Keyboard Settings.\n- [Windows] Recording a shortcut also checks Command Palette, PowerToys Run and ChatGPT's Alt+Space.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.3.dmg",
-    "size": 18167214,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.dmg"
+    "name": "AcciDev-0.5.248.4.zip",
+    "size": 14487094,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.4/AcciDev-0.5.248.4.zip"
    },
    {
-    "name": "AcciDev-0.5.248.3.zip",
-    "size": 14462325,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.zip"
+    "name": "AcciDev-0.5.248.4.dmg",
+    "size": 18192158,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.4/AcciDev-0.5.248.4.dmg"
    }
   ]
  },
