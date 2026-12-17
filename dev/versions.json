@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.4",
+   "date": "2026-12-17T09:37:05Z",
+   "note": "The launcher now grows with your screen.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.dmg",
+    "AcciDev-0.5.249.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.zip"
+   }
+  },
+  {
    "v": "0.5.249.3",
    "date": "2026-12-17T09:29:27Z",
    "note": "Publishing an extension while signed out now says to sign in instead of \"GitHub 404\".",
@@ -1212,23 +1227,6 @@
    "files": {
     "AcciDev-0.5.204.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.dmg",
     "AcciDev-0.5.204.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.zip"
-   }
-  },
-  {
-   "v": "0.5.203",
-   "date": "2026-12-14T22:45:11Z",
-   "note": "Extensions you make with AI are now projects you can come back to.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.203-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/acci-dev-0.5.203-win-x64.zip",
-    "AcciDev-Setup-0.5.203.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.203/AcciDev-Setup-0.5.203.exe",
-    "AcciDev-0.5.203.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.203/AcciDev-0.5.203.dmg",
-    "AcciDev-0.5.203.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.203/AcciDev-0.5.203.zip"
    }
   }
  ]
