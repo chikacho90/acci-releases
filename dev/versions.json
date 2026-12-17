@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.247.13",
+   "date": "2026-12-17T07:48:06Z",
+   "note": "The launcher's bottom bar and actions panel now work like Raycast's.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.247.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.dmg",
+    "AcciDev-0.5.247.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.zip"
+   }
+  },
+  {
    "v": "0.5.247.12",
    "date": "2026-12-17T07:38:33Z",
    "note": "Nest Island and Acci Games now open as apps of their own, with their own name and icon in ⌘Tab, the Dock and the taskbar.",
@@ -1240,23 +1255,6 @@
     "AcciDev-Setup-0.5.193.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.193/AcciDev-Setup-0.5.193.exe",
     "AcciDev-0.5.193.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.193/AcciDev-0.5.193.dmg",
     "AcciDev-0.5.193.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.193/AcciDev-0.5.193.zip"
-   }
-  },
-  {
-   "v": "0.5.192",
-   "date": "2026-12-14T13:11:13Z",
-   "note": "Developer tools: a list of every user's bird.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.192-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.192/acci-dev-0.5.192-win-x64.zip",
-    "AcciDev-Setup-0.5.192.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.192/AcciDev-Setup-0.5.192.exe",
-    "AcciDev-0.5.192.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.dmg",
-    "AcciDev-0.5.192.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.zip"
    }
   }
  ]
