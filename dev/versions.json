@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.23",
+   "date": "2026-12-17T05:02:01Z",
+   "note": "The Nest Island panel keeps one size whichever bird you watch.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.23.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.dmg",
+    "AcciDev-0.5.245.23.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.zip"
+   }
+  },
+  {
    "v": "0.5.245.22",
    "date": "2026-12-17T04:52:38Z",
    "note": "The installer window shows the whole picture.",
@@ -1247,21 +1262,6 @@
     "AcciDev-Setup-0.5.172.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/AcciDev-Setup-0.5.172.exe",
     "AcciDev-0.5.172.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.dmg",
     "AcciDev-0.5.172.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.zip"
-   }
-  },
-  {
-   "v": "0.5.171",
-   "date": "2026-12-14T09:49:00Z",
-   "note": "A short welcome when you first open Acci.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.171.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.dmg",
-    "AcciDev-0.5.171.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.171/AcciDev-0.5.171.zip"
    }
   }
  ]
