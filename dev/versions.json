@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.21",
+   "date": "2026-12-17T04:27:53Z",
+   "note": "The installer window's picture is no longer covered by Finder's bars.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.dmg",
+    "AcciDev-0.5.245.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.zip"
+   }
+  },
+  {
    "v": "0.5.245.20",
    "date": "2026-12-17T04:08:46Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1249,27 +1264,6 @@
     "acci-dev-0.5.170-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/acci-dev-0.5.170-win-x64.zip",
     "Acci-Setup-0.5.170.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/Acci-Setup-0.5.170.exe",
     "AcciDev-Setup-0.5.170.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.170/AcciDev-Setup-0.5.170.exe"
-   }
-  },
-  {
-   "v": "0.5.169",
-   "date": "2026-12-14T08:43:04Z",
-   "note": "Your egg and bird no longer show explanation text around them and 9 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.169.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/Acci-0.5.169.dmg",
-    "Acci-0.5.169.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/Acci-0.5.169.zip",
-    "AcciDev-0.5.169.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/AcciDev-0.5.169.dmg",
-    "AcciDev-0.5.169.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.169/AcciDev-0.5.169.zip",
-    "acci-0.5.169-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-0.5.169-win-x64.zip",
-    "acci-dev-0.5.169-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/acci-dev-0.5.169-win-x64.zip",
-    "Acci-Setup-0.5.169.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/Acci-Setup-0.5.169.exe",
-    "AcciDev-Setup-0.5.169.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.169/AcciDev-Setup-0.5.169.exe"
    }
   }
  ]
