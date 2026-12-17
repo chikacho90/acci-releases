@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.248.3",
+   "date": "2026-12-17T08:19:46Z",
+   "note": "Nest Island has its own key for the whole island, esc no longer leaves full screen while you follow a bird, and the bird you watch gets an a",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.248.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.dmg",
+    "AcciDev-0.5.248.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.zip"
+   }
+  },
+  {
    "v": "0.5.248.2",
    "date": "2026-12-17T08:12:05Z",
    "note": "Set Brightness and Set Volume open their own step, and search puts commands named like what you typed first.",
@@ -23,9 +38,11 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
+    "acci-dev-0.5.248.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/acci-dev-0.5.248.1-win-x64.zip",
+    "AcciDev-Setup-0.5.248.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/AcciDev-Setup-0.5.248.1.exe",
     "AcciDev-0.5.248.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.dmg",
     "AcciDev-0.5.248.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.zip"
    }
@@ -1226,27 +1243,6 @@
     "AcciDev-Setup-0.5.196.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/AcciDev-Setup-0.5.196.exe",
     "AcciDev-0.5.196.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.dmg",
     "AcciDev-0.5.196.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.zip"
-   }
-  },
-  {
-   "v": "0.5.195",
-   "date": "2026-12-14T14:06:07Z",
-   "note": "When two birds meet at sign-in, you can now see which is which and pick in Bird settings too.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "Acci-0.5.195.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.dmg",
-    "Acci-0.5.195.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/Acci-0.5.195.zip",
-    "AcciDev-0.5.195.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/AcciDev-0.5.195.dmg",
-    "AcciDev-0.5.195.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.195/AcciDev-0.5.195.zip",
-    "acci-0.5.195-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-0.5.195-win-x64.zip",
-    "acci-dev-0.5.195-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/acci-dev-0.5.195-win-x64.zip",
-    "Acci-Setup-0.5.195.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/Acci-Setup-0.5.195.exe",
-    "AcciDev-Setup-0.5.195.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.195/AcciDev-Setup-0.5.195.exe"
    }
   }
  ]
