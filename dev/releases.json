@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.12",
-  "name": "Acci Dev 0.5.250.12",
+  "tag_name": "v0.5.250.13",
+  "name": "Acci Dev 0.5.250.13",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.12",
+  "body": "Acci Dev is counted apart from Acci\n\n- Acci Dev now sends the same once-a-day anonymous signal as Acci, with yesterday's launcher numbers. The server keeps it on its own line, so Acci's numbers stay Acci's only.\n- Acci Stats shows Acci Dev in its own section: devices, usage and versions.\n- The app ranking on Acci Stats lists an app only when three or more computers opened it on the same day.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.13",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.12.dmg",
-    "size": 18336197,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.12/AcciDev-0.5.250.12.dmg"
+    "name": "AcciDev-0.5.250.13.zip",
+    "size": 14651868,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.13/AcciDev-0.5.250.13.zip"
    },
    {
-    "name": "AcciDev-0.5.250.12.zip",
-    "size": 14651876,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.12/AcciDev-0.5.250.12.zip"
+    "name": "AcciDev-0.5.250.13.dmg",
+    "size": 18336177,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.13/AcciDev-0.5.250.13.dmg"
    }
   ]
  },
