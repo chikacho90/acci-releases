@@ -108,6 +108,14 @@
   #veil.open .cl.r { transform: translateX(75vw) scale(1.15); opacity: 0; }
   @media (prefers-reduced-motion: reduce) { .cl i { animation: none; } .cl { transition: opacity .4s ease; } #veil.open .cl.l, #veil.open .cl.r { transform: none; } }
   @media (max-width: 720px) { #hint { display: none; } }
+  /* a phone (no keyboard): the key letters go, and the panel fits a narrow screen */
+  @media (hover: none) { .cams kbd { display: none; } }
+  @media (max-width: 520px) {
+    #top { left: 10px; right: 10px; top: var(--top, 10px); max-width: none; padding: 10px 12px; gap: 8px; }
+    #top .info { width: auto; flex: 1 1 100%; min-width: 0; }
+    .cams { flex-wrap: nowrap; } .cams button { padding: 7px 9px; }
+    #feed { left: 10px; bottom: 10px; width: calc(100vw - 20px); max-height: 30vh; overflow: hidden; }
+  }
 </style>
 </head>
 <body>
@@ -330,7 +338,9 @@ if (!window.webkit?.messageHandlers?.acci && !window.chrome?.webview) window.isl
 const paintCount = (D) => { $('count').textContent = $('count').title = D.failed ? (WEB ? T('Could not reach the birds', '새들을 불러오지 못했어요') : T('Only your bird for now', '지금은 내 새만 있어요')) : countLine(D); };
 if (WEB) $('mine').style.display = 'none';   // a browser has no bird of its own
 paintCount(D);
-$('hint').textContent = T('Drag to turn · scroll to zoom · tap a bird', '끌어서 돌리기 · 스크롤로 확대 · 새를 눌러 보세요');
+$('hint').textContent = matchMedia('(pointer: coarse)').matches
+  ? T('Drag to turn · pinch to zoom · tap a bird', '끌어서 돌리기 · 두 손가락으로 확대 · 새를 눌러 보세요')
+  : T('Drag to turn · scroll to zoom · tap a bird', '끌어서 돌리기 · 스크롤로 확대 · 새를 눌러 보세요');
 
 // ---- camera: my bird (F) · another bird at random (R, a different one each press) · the whole island (I) ----
 function paintButtons() {
@@ -362,22 +372,42 @@ const watchIsland = () => { world.watch(null); paintCams(); };
 $('mine').onclick = watchMine; $('other').onclick = watchOther; $('whole').onclick = watchIsland;
 paintCams();
 
-// drag to turn, scroll to zoom
+// drag to turn, scroll or pinch to zoom
 let drag = null, hover = null;
 // every input moves view.goal; the world eases the camera toward it each frame, so turning and zooming glide
 const goal = world.view.goal;
-canvas.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, az: goal.az, el: goal.el, moved: false }; canvas.setPointerCapture(e.pointerId); });
+const ZMIN = 0.6, ZMAX = 4, clampZoom = (z) => Math.max(ZMIN, Math.min(ZMAX, z));
+// fingers on the canvas (우 12-17 "웹버전은 확대도 안되네", on a phone): one drags to turn, two pinch to zoom. The canvas has
+// touch-action: none, so the page itself never zooms or scrolls and every finger comes here.
+const fingers = new Map();
+let pinch = null;
+const spread = () => { const [a, b] = [...fingers.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; };
+canvas.addEventListener('pointerdown', (e) => {
+  fingers.set(e.pointerId, [e.clientX, e.clientY]);
+  canvas.setPointerCapture(e.pointerId);
+  if (fingers.size === 2) { pinch = { d: spread(), zoom: goal.zoom }; drag = null; return; }   // a pinch is never a tap
+  if (fingers.size === 1) drag = { x: e.clientX, y: e.clientY, az: goal.az, el: goal.el, moved: false };
+});
 canvas.addEventListener('pointermove', (e) => {
+  if (fingers.has(e.pointerId)) fingers.set(e.pointerId, [e.clientX, e.clientY]);
+  if (pinch && fingers.size >= 2) { goal.zoom = clampZoom(pinch.zoom * spread() / pinch.d); return; }
   if (drag) {
     if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) drag.moved = true;
     if (drag.moved) { goal.az = drag.az - (e.clientX - drag.x) * 0.006; goal.el = Math.max(0.25, Math.min(1.1, drag.el + (e.clientY - drag.y) * 0.004)); world.turned(); }
     return;
   }
-  hover = [e.clientX, e.clientY];   // looked up at most 10 times a second, not on every mouse move
+  if (e.pointerType === 'mouse') hover = [e.clientX, e.clientY];   // looked up at most 10 times a second, not on every mouse move
 });
 canvas.addEventListener('pointerleave', () => { hover = null; canvas.style.cursor = ''; });
+const lift = (e) => {
+  fingers.delete(e.pointerId);
+  if (pinch) { if (fingers.size < 2) pinch = null; drag = null; return false; }   // the fingers of a pinch end without a tap
+  return true;
+};
+canvas.addEventListener('pointercancel', (e) => { lift(e); drag = null; });
 // a click (not a drag) on a bird or an egg: it answers; a click on mine also brings the camera to it
 canvas.addEventListener('pointerup', (e) => {
+  if (!lift(e)) return;
   const was = drag; drag = null;
   if (!was || was.moved) return;
   const b = world.pick(e.clientX, e.clientY);
@@ -385,7 +415,9 @@ canvas.addEventListener('pointerup', (e) => {
   world.poke(b);
   if (b.me && world.view.target !== b) { world.watch(b); paintCams(); }
 });
-canvas.addEventListener('wheel', (e) => { e.preventDefault(); goal.zoom = Math.max(0.6, Math.min(4, goal.zoom * Math.exp(-e.deltaY * 0.0015))); }, { passive: false });
+// Safari's own pinch (gesture events) would zoom the whole page around the panels
+for (const g of ['gesturestart', 'gesturechange']) document.addEventListener(g, (e) => e.preventDefault());
+canvas.addEventListener('wheel', (e) => { e.preventDefault(); goal.zoom = clampZoom(goal.zoom * Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0015))); }, { passive: false });   // ctrlKey: a trackpad pinch
 // the window fills its screen: the Mac's full screen (or the page's own)
 const fullScreen = () => !!document.fullscreenElement || (Math.abs(innerWidth - screen.width) < 2 && Math.abs(innerHeight - screen.height) < 2);
 addEventListener('keydown', (e) => {
@@ -403,8 +435,8 @@ addEventListener('keydown', (e) => {
   else if (e.code === 'KeyR') watchOther();
   else if (e.key === 'ArrowLeft') { goal.az += 0.12; world.turned(); }
   else if (e.key === 'ArrowRight') { goal.az -= 0.12; world.turned(); }
-  else if (e.key === '=' || e.key === '+') goal.zoom = Math.min(4, goal.zoom * 1.15);
-  else if (e.key === '-') goal.zoom = Math.max(0.6, goal.zoom / 1.15);
+  else if (e.key === '=' || e.key === '+') goal.zoom = clampZoom(goal.zoom * 1.15);
+  else if (e.key === '-') goal.zoom = clampZoom(goal.zoom / 1.15);
 });
 
 // ---- sky ----
