@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.248.8",
+   "date": "2026-12-17T09:21:39Z",
+   "note": "Window Management now helps when Raycast or another app already holds its shortcuts.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.248.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.dmg",
+    "AcciDev-0.5.248.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.zip"
+   }
+  },
+  {
    "v": "0.5.248.7",
    "date": "2026-12-17T09:13:14Z",
    "note": "Every built-in extension, Bird and AI included, can be turned off, and Weather is built in again.",
@@ -1216,21 +1231,6 @@
     "AcciDev-Setup-0.5.202.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.202/AcciDev-Setup-0.5.202.exe",
     "AcciDev-0.5.202.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.202/AcciDev-0.5.202.dmg",
     "AcciDev-0.5.202.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.202/AcciDev-0.5.202.zip"
-   }
-  },
-  {
-   "v": "0.5.201",
-   "date": "2026-12-14T22:26:53Z",
-   "note": "Picking which bird to keep is clearer",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "AcciDev-0.5.201.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.dmg",
-    "AcciDev-0.5.201.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.201/AcciDev-0.5.201.zip"
    }
   }
  ]
