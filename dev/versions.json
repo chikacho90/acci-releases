@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.7",
+   "date": "2026-12-17T10:00:45Z",
+   "note": "New here and want a bird? A starter guide now waits under ↓ until you decide and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.7/AcciDev-0.5.249.7.dmg",
+    "AcciDev-0.5.249.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.7/AcciDev-0.5.249.7.zip"
+   }
+  },
+  {
    "v": "0.5.249.6",
    "date": "2026-12-17T09:52:51Z",
    "note": "You can now delete extensions you made with AI and their projects.",
@@ -1209,23 +1224,6 @@
     "win": true
    },
    "files": {}
-  },
-  {
-   "v": "0.5.206",
-   "date": "2026-12-16T07:51:03Z",
-   "note": "First Flight no longer tells you your bird's species before you've found it out.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.206-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/acci-dev-0.5.206-win-x64.zip",
-    "AcciDev-Setup-0.5.206.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/AcciDev-Setup-0.5.206.exe",
-    "AcciDev-0.5.206.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.dmg",
-    "AcciDev-0.5.206.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.zip"
-   }
   }
  ]
 }
