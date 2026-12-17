@@ -93,6 +93,23 @@
    }
   },
   {
+   "v": "0.5.248",
+   "date": "2026-12-17T09:11:30Z",
+   "note": "Every permission says what it's for and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.248.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.dmg",
+    "Acci-0.5.248.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.zip",
+    "acci-0.5.248-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/acci-0.5.248-win-x64.zip",
+    "Acci-Setup-0.5.248.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/Acci-Setup-0.5.248.exe"
+   }
+  },
+  {
    "v": "0.5.247.13",
    "date": "2026-12-17T07:48:06Z",
    "note": "The launcher's bottom bar and actions panel now work like Raycast's.",
@@ -1216,27 +1233,6 @@
     "AcciDev-Setup-0.5.200.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.200/AcciDev-Setup-0.5.200.exe",
     "AcciDev-0.5.200.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.dmg",
     "AcciDev-0.5.200.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.200/AcciDev-0.5.200.zip"
-   }
-  },
-  {
-   "v": "0.5.199",
-   "date": "2026-12-14T21:46:08Z",
-   "note": "Command names now stay in one language and 3 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "Acci-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.dmg",
-    "Acci-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.zip",
-    "AcciDev-0.5.199.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.dmg",
-    "AcciDev-0.5.199.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.zip",
-    "acci-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-0.5.199-win-x64.zip",
-    "acci-dev-0.5.199-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-dev-0.5.199-win-x64.zip",
-    "Acci-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/Acci-Setup-0.5.199.exe",
-    "AcciDev-Setup-0.5.199.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/AcciDev-Setup-0.5.199.exe"
    }
   }
  ]
