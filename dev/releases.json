@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.7",
-  "name": "Acci Dev 0.5.250.7",
+  "tag_name": "v0.5.250.8",
+  "name": "Acci Dev 0.5.250.8",
   "draft": false,
   "prerelease": false,
-  "body": "Bird tips now read \"새 키우기 팁\" in Korean, so they no longer look like \"new tips\".\n\n- In Korean, every bird tip label says 새 키우기 팁 (Bird Tips), like \"새 키우기 팁 그만 보기\". Typing 새 팁 still finds them.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.7",
+  "body": "Past release notes and the intro site describe features in Acci's own words.\n\n- Release notes, update history and the intro site no longer compare Acci to other products.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.7.dmg",
-    "size": 18333986,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.dmg"
+    "name": "AcciDev-0.5.250.8.zip",
+    "size": 14649762,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.8/AcciDev-0.5.250.8.zip"
    },
    {
-    "name": "AcciDev-0.5.250.7.zip",
-    "size": 14649920,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.zip"
+    "name": "AcciDev-0.5.250.8.dmg",
+    "size": 18333839,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.8/AcciDev-0.5.250.8.dmg"
    }
   ]
  },
