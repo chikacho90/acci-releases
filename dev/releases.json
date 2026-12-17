@@ -15,22 +15,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.246.2",
-  "name": "Acci Dev Windows 0.5.246.2",
+  "tag_name": "win-v0.5.246.3",
+  "name": "Acci Dev Windows 0.5.246.3",
   "draft": false,
   "prerelease": false,
-  "body": "Developer tools: the real Acci can install the newest Acci Dev.\r\n\r\n- [Mac] Developer only: \"Install Acci Dev\" in the real Acci downloads the newest Acci Dev, checks its signature, quits the running Acci Dev, puts the new one in Applications (its data and sign-in stay) and opens it. It shows on the developer's Macs and wherever the signed-in account is the developer's.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.246.2",
+  "body": "\"Show my bird on Nest Island\" is now one setting for your whole account.\r\n\r\n- Turning \"Show my bird on Nest Island\" on or off on one device now changes it for your account, and every signed-in device follows.\r\n- A device that still has it off no longer takes your bird off Nest Island just by syncing.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.246.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.246.2-win-x64.zip",
-    "size": 104585922,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.2/acci-dev-0.5.246.2-win-x64.zip"
+    "name": "acci-dev-0.5.246.3-win-x64.zip",
+    "size": 104586582,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/acci-dev-0.5.246.3-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.246.2.exe",
-    "size": 76016718,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.2/AcciDev-Setup-0.5.246.2.exe"
+    "name": "AcciDev-Setup-0.5.246.3.exe",
+    "size": 76018987,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/AcciDev-Setup-0.5.246.3.exe"
    }
   ]
  }
