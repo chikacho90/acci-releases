@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.25",
+   "date": "2026-12-17T05:15:49Z",
+   "note": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.25.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.dmg",
+    "AcciDev-0.5.245.25.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.zip"
+   }
+  },
+  {
    "v": "0.5.245.24",
    "date": "2026-12-17T05:09:00Z",
    "note": "Your egg or bird can now get on and off the Dock, and arrow keys move it faster.",
@@ -1243,23 +1258,6 @@
     "AcciDev-Setup-0.5.174.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/AcciDev-Setup-0.5.174.exe",
     "AcciDev-0.5.174.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.dmg",
     "AcciDev-0.5.174.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.zip"
-   }
-  },
-  {
-   "v": "0.5.173",
-   "date": "2026-12-14T10:07:17Z",
-   "note": "Currency conversion is part of the Calculator now, for any currency.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.173-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.173/acci-dev-0.5.173-win-x64.zip",
-    "AcciDev-Setup-0.5.173.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.173/AcciDev-Setup-0.5.173.exe",
-    "AcciDev-0.5.173.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.dmg",
-    "AcciDev-0.5.173.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.zip"
    }
   }
  ]
