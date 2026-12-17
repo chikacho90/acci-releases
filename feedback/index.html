@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feedback · Acci</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<!--
+  Acci 피드백 창구 (우 12-17 "acci.woo.moi/feedback … 내 계정으로 로그인해야지만").
+  이 쪽에는 데이터가 하나도 없다. Acci 로그인(Google·Apple, 계정 서버 cloud/server.mjs scope 'feedback')을 하면 woo 계정만 토큰을 받고,
+  그 토큰으로 acci-api.woo.moi/v1/feedback을 불러 목록과 그림을 그린다(cloud/feedback.mjs). 토큰은 이 브라우저 localStorage에만, 30일.
+-->
+<style>
+  :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased; word-break: keep-all;
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
+  header { display: flex; align-items: center; gap: 10px; height: 64px; padding: 0 24px; border-bottom: 1px solid var(--line); }
+  header a.home { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+  header img { width: 26px; height: 26px; border-radius: 7px; box-shadow: 0 0 0 1px var(--line); }
+  header b { font-size: 16px; }
+  header .who { margin-left: auto; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 12px; }
+  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 10px; padding: 8px 14px; }
+  button:hover { border-color: var(--muted); }
+  button.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); font-weight: 600; }
+  button:disabled { opacity: .5; cursor: default; }
+  main { max-width: 860px; margin: 0 auto; padding: 28px 20px 80px; }
+  .gate { text-align: center; padding: 72px 0; }
+  .gate h1 { font-size: 30px; letter-spacing: -.02em; margin: 0 0 10px; }
+  .gate p { color: var(--muted); margin: 0 0 26px; }
+  .gate .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .gate .note { margin-top: 18px; font-size: 13px; }
+  .bar { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+  .bar h1 { font-size: 22px; margin: 0 auto 0 0; letter-spacing: -.02em; }
+  .tabs button { border-radius: 99px; padding: 5px 12px; font-size: 13px; }
+  .tabs button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+  .item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+  .meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+  .meta time { color: var(--fg); font-weight: 600; }
+  .tag { border-radius: 99px; padding: 1px 8px; font-size: 11.5px; font-weight: 600; border: 1px solid var(--line); }
+  .tag.crash { color: var(--red); border-color: color-mix(in srgb, var(--red) 45%, transparent); }
+  .tag.dev { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
+  .meta a { color: var(--blue); text-decoration: none; }
+  .text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 15px; }
+  details summary { cursor: pointer; font-size: 14px; }
+  details pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft); border-radius: 10px; padding: 10px 12px; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 480px; overflow: auto; }
+  .contact { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .shots { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .shots a { display: block; }
+  .shots img { max-height: 160px; max-width: 260px; border-radius: 8px; border: 1px solid var(--line); background: var(--soft); }
+  .empty, .msg { color: var(--muted); text-align: center; padding: 40px 0; }
+  .more { display: block; margin: 20px auto 0; }
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../"><img src="../icon.svg" alt=""><b>Acci</b></a>
+  <div class="who" id="who" hidden><span id="whoName"></span><button id="signOut"></button></div>
+</header>
+<main id="main"></main>
+<script>
+(function () {
+  'use strict';
+  var API = 'https://acci-api.woo.moi';
+  var KEY = 'acci-feedback-token', NAME = 'acci-feedback-name';
+  var ko = /^ko\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || '');
+  document.documentElement.lang = ko ? 'ko' : 'en';
+  var T = function (en, k) { return ko ? k : en; };
+  var main = document.getElementById('main');
+  var state = { kind: '', offset: 0, items: [] };
+
+  function el(tag, attrs, kids) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) { if (k === 'text') e.textContent = attrs[k]; else if (k === 'on') { for (var ev in attrs.on) e.addEventListener(ev, attrs.on[ev]); } else e.setAttribute(k, attrs[k]); }
+    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return e;
+  }
+  function token() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(NAME); } catch (e) {} }
+  function api(path, opts) {
+    opts = opts || {};
+    var h = opts.headers || {};
+    if (opts.auth !== false && token()) h.Authorization = 'Bearer ' + token();
+    if (opts.body) h['Content-Type'] = 'application/json';
+    return fetch(API + path, { method: opts.method || (opts.body ? 'POST' : 'GET'), headers: h, body: opts.body ? JSON.stringify(opts.body) : undefined, credentials: 'omit' });
+  }
+  function secret() { var a = new Uint8Array(24); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); }
+
+  // ---------- sign-in ----------
+  function gate(note) {
+    document.getElementById('who').hidden = true;
+    main.replaceChildren();
+    var buttons = el('div', { class: 'buttons' });
+    var box = el('div', { class: 'gate' }, [
+      el('h1', { text: T('Acci feedback', 'Acci 피드백') }),
+      el('p', { text: T('Sign in with the Acci developer account to see what people sent.', 'Acci 개발자 계정으로 로그인하면 들어온 피드백을 볼 수 있어요.') }),
+      buttons, note ? el('p', { class: 'note', text: note }) : null]);
+    main.appendChild(box);
+    api('/health', { auth: false }).then(function (r) { return r.json(); }).then(function (h) {
+      var names = { google: T('Sign in with Google', 'Google로 로그인'), apple: T('Sign in with Apple', 'Apple로 로그인'), dev: 'Test' };
+      Object.keys(names).forEach(function (p) {
+        if (!h.providers || !h.providers[p]) return;
+        buttons.appendChild(el('button', { class: 'primary', text: names[p], on: { click: function () { signIn(p, buttons); } } }));
+      });
+      if (!buttons.children.length) buttons.appendChild(el('p', { class: 'msg', text: T('Sign-in is not available right now.', '지금은 로그인할 수 없어요.') }));
+    }).catch(function () { buttons.appendChild(el('p', { class: 'msg', text: T("Couldn't reach the Acci server. Try again in a moment.", 'Acci 서버에 닿지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
+  }
+  function signIn(provider, buttons) {
+    var win = window.open('', 'acci-sign-in', 'width=520,height=720');   // opened on the click, so it isn't blocked as a pop-up
+    Array.prototype.forEach.call(buttons.children, function (b) { b.disabled = true; });
+    var s = secret(), started = Date.now();
+    var wait = el('p', { class: 'note', text: T('Finish signing in in the new window…', '새 창에서 로그인을 마쳐 주세요…') });
+    buttons.after(wait);
+    api('/v1/auth/start', { auth: false, body: { provider: provider, secret: s, scope: 'feedback' } }).then(function (r) { return r.json(); }).then(function (st) {
+      if (!st.url) throw new Error('start');
+      if (win && !win.closed) win.location.href = st.url; else window.location.href = st.url;   // no window: go there in this tab, come back after
+      (function poll() {
+        api('/v1/auth/poll', { auth: false, body: { id: st.id, secret: s } }).then(function (r) { return r.ok ? r.json() : { state: 'failed' }; }).then(function (w) {
+          if (w.state === 'done') {
+            try { localStorage.setItem(KEY, w.token); if (w.name) localStorage.setItem(NAME, w.name); } catch (e) {}
+            try { win && win.close(); } catch (e) {}
+            return load(true);
+          }
+          if (w.state === 'failed') return gate(w.error === 'woo' ? T("That account can't open Acci feedback. Only the Acci developer account can.", '이 계정은 Acci 피드백을 볼 수 없어요. Acci 개발자 계정만 볼 수 있어요.') : T('Sign-in stopped. Try again.', '로그인이 멈췄어요. 다시 해 주세요.'));
+          if (w.state === 'expired' || Date.now() - started > 10 * 60 * 1000) return gate(T('Sign-in timed out. Try again.', '로그인 시간이 지났어요. 다시 해 주세요.'));
+          setTimeout(poll, 2000);
+        }).catch(function () { setTimeout(poll, 4000); });
+      })();
+    }).catch(function () { try { win && win.close(); } catch (e) {} gate(T("Couldn't start sign-in. Try again in a moment.", '로그인을 시작하지 못했어요. 잠시 뒤에 다시 해 주세요.')); });
+  }
+  document.getElementById('signOut').textContent = T('Sign out', '로그아웃');
+  document.getElementById('signOut').addEventListener('click', function () {
+    api('/v1/logout', { method: 'POST', body: {} }).catch(function () {}).then(function () { forget(); gate(); });
+  });
+
+  // ---------- list ----------
+  function when(ms) {
+    return new Date(ms).toLocaleString(ko ? 'ko-KR' : 'en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+  function shot(id, n) {
+    var img = el('img', { alt: T('Screenshot ', '스크린샷 ') + n, loading: 'lazy' }), a = el('a', { target: '_blank', rel: 'noopener' }, [img]);
+    api('/v1/feedback/' + id + '/' + n).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
+      .then(function (b) { var u = URL.createObjectURL(b); img.src = u; a.href = u; }).catch(function () { img.alt = T('(image missing)', '(그림 없음)'); });
+    return a;
+  }
+  function card(f) {
+    var app = f.app || {}, src = f.source || {};
+    var meta = el('div', { class: 'meta' }, [
+      el('time', { text: when(f.at) }),
+      f.kind === 'crash' ? el('span', { class: 'tag crash', text: T('Crash', '멈춤 보고') }) : null,
+      app.flavor === 'dev' ? el('span', { class: 'tag dev', text: 'Dev' }) : null,
+      el('span', { text: ['Acci', app.version, app.build && app.build !== '-' ? '(' + app.build + ')' : ''].filter(Boolean).join(' ') }),
+      el('span', { text: [src.platform, f.os, f.model].filter(Boolean).join(' · ') }),
+      src.via || src.channel ? el('span', { text: [src.via, src.channel].filter(Boolean).join(' · ') }) : null,
+      f.issue ? el('a', { href: 'https://github.com/chikacho90/acci/issues/' + f.issue, target: '_blank', rel: 'noopener', text: '#' + f.issue }) : null]);
+    var body;
+    if (f.kind === 'crash' && f.text.length > 400) {
+      var first = f.text.split('\n')[0];
+      body = el('details', {}, [el('summary', { text: first }), el('pre', { text: f.text })]);
+    } else body = el('p', { class: 'text', text: f.text || T('(no text)', '(글 없음)') });
+    var shots = el('div', { class: 'shots' });
+    for (var n = 1; n <= (f.images || 0); n++) shots.appendChild(shot(f.id, n));
+    return el('article', { class: 'item' }, [meta, body,
+      f.contact ? el('div', { class: 'contact', text: T('Contact: ', '연락처: ') + f.contact }) : null,
+      f.images ? shots : null]);
+  }
+  function load(reset) {
+    if (!token()) return gate();
+    if (reset) { state.offset = 0; state.items = []; }
+    var q = '?limit=50&offset=' + state.offset + (state.kind ? '&kind=' + state.kind : '');
+    api('/v1/feedback' + q).then(function (r) {
+      if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
+      if (r.status === 403) { forget(); return gate(T("That account can't open Acci feedback.", '이 계정은 Acci 피드백을 볼 수 없어요.')); }
+      if (!r.ok) throw 0;
+      return r.json().then(function (d) { state.items = state.items.concat(d.items); state.offset += d.items.length; render(d); });
+    }).catch(function () { main.replaceChildren(el('p', { class: 'msg', text: T("Couldn't load feedback. Try again in a moment.", '피드백을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
+  }
+  function render(d) {
+    var name = ''; try { name = localStorage.getItem(NAME) || ''; } catch (e) {}
+    document.getElementById('whoName').textContent = name;
+    document.getElementById('who').hidden = false;
+    var c = d.counts || { feedback: 0, crash: 0 };
+    var tabs = el('div', { class: 'tabs bar' });
+    [['', T('All', '전체') + ' ' + (c.feedback + c.crash)], ['feedback', T('Feedback', '피드백') + ' ' + c.feedback], ['crash', T('Crashes', '멈춤 보고') + ' ' + c.crash]].forEach(function (t) {
+      tabs.appendChild(el('button', { 'aria-pressed': String(state.kind === t[0]), text: t[1], on: { click: function () { state.kind = t[0]; load(true); } } }));
+    });
+    var list = el('div');
+    state.items.forEach(function (f) { list.appendChild(card(f)); });
+    if (!state.items.length) list.appendChild(el('p', { class: 'empty', text: T('Nothing here yet.', '아직 없어요.') }));
+    main.replaceChildren(el('div', { class: 'bar' }, [el('h1', { text: T('Feedback', '피드백') }),
+      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { load(true); } } })]), tabs, list);
+    if (d.more) main.appendChild(el('button', { class: 'more', text: T('Show more', '더 보기'), on: { click: function () { load(false); } } }));
+  }
+  load(true);
+})();
+</script>
+</body>
+</html>
