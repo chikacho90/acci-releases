@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.1",
+   "date": "2026-12-17T11:12:12Z",
+   "note": "Right-click menus now read in your system language.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.dmg",
+    "AcciDev-0.5.250.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.zip"
+   }
+  },
+  {
    "v": "0.5.249.15",
    "date": "2026-12-17T10:49:50Z",
    "note": "The empty search field always shows a plain search hint.",
@@ -1217,18 +1232,6 @@
     "AcciDev-0.5.216.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.dmg",
     "AcciDev-0.5.216.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.zip"
    }
-  },
-  {
-   "v": "0.5.215",
-   "date": "2026-12-16T08:50:10Z",
-   "note": "Nest Island keeps a nest spot for every egg",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {}
   }
  ]
 }
