@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.8",
-  "name": "Acci Dev 0.5.249.8",
+  "tag_name": "v0.5.249.10",
+  "name": "Acci Dev 0.5.249.10",
   "draft": false,
   "prerelease": false,
-  "body": "When you play with your bird, its spin is now a real turn in 3D.\n\n- The bird turns round once on the spot, showing its side and back, instead of flattening like a card flipping\n- It starts and ends facing the way it stood\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.8",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.8.zip",
-    "size": 14553832,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.8/AcciDev-0.5.249.8.zip"
+    "name": "AcciDev-0.5.249.10.zip",
+    "size": 14559491,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.zip"
    },
    {
-    "name": "AcciDev-0.5.249.8.dmg",
-    "size": 18268562,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.8/AcciDev-0.5.249.8.dmg"
+    "name": "AcciDev-0.5.249.10.dmg",
+    "size": 18275812,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.dmg"
    }
   ]
  },
