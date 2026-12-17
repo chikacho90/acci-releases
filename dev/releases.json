@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.5",
-  "name": "Acci Dev 0.5.249.5",
+  "tag_name": "v0.5.249.6",
+  "name": "Acci Dev 0.5.249.6",
   "draft": false,
   "prerelease": false,
-  "body": "Launcher Home set to Off now really shows only the logo.\n\n- Launcher Home › Off no longer shows first-use or tip lines in the empty search field; tips stay in the pill on the right.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.5",
+  "body": "You can now delete extensions you made with AI and their projects.\n\n- Press ⌘K (Ctrl+K on Windows) on an extension project or a made extension's command in the launcher and choose Delete. It asks once.\n- Settings › the extension's page has Delete Extension too.\n- If you already put it in the Store, take it out of the Store first (Unpublish from Store), then delete it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.5.dmg",
-    "size": 18234388,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.dmg"
+    "name": "AcciDev-0.5.249.6.zip",
+    "size": 14532982,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.zip"
    },
    {
-    "name": "AcciDev-0.5.249.5.zip",
-    "size": 14520109,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.zip"
+    "name": "AcciDev-0.5.249.6.dmg",
+    "size": 18252333,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.dmg"
    }
   ]
  },
