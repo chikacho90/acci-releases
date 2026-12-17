@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.1",
-  "name": "Acci Dev 0.5.248.1",
+  "tag_name": "v0.5.248.2",
+  "name": "Acci Dev 0.5.248.2",
   "draft": false,
   "prerelease": false,
-  "body": "Every permission now says, in one friendly line, what it's for.\n\n- [Mac] The onboarding permissions step, Settings › Permissions, Diagnostics and the permissions tip show one line per permission saying which feature needs it, like \"Needed to find files in Desktop, Documents and Downloads from the launcher.\"\n- [Mac] The macOS permission prompts for App Control and the Desktop, Documents and Downloads folders use the same lines, in English or Korean to match your Mac.\n- [Mac] Settings › Permissions now has a Files and Folders row, and a permission whose extensions are all off says it isn't needed for now and is left out of onboarding and the tip.\n- [Windows] Start with Windows and the Windows Search index say why they're needed too.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.1",
+  "body": "Set Brightness and Set Volume open their own step, and search puts commands named like what you typed first.\n\n- Typing \"bri\" shows one Set Brightness row instead of a list of percents. Press Enter, then type 40 and Enter, or pick a step with the arrow keys. Esc goes back.\n- Set Volume works the same way (\"vol\", Enter, then a percent or a step). \"brightness 40\" and \"volume 30\" still set it at once.\n- Commands whose own name matches what you typed come before ones found only by their extension's name (\"bird\" shows Bird Status and Bird Settings first). Among those, the ones you use most come first, and a command you use far more often can rise above a closer name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.1.zip",
-    "size": 14446645,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.zip"
+    "name": "AcciDev-0.5.248.2.zip",
+    "size": 14462298,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.zip"
    },
    {
-    "name": "AcciDev-0.5.248.1.dmg",
-    "size": 18145996,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.dmg"
+    "name": "AcciDev-0.5.248.2.dmg",
+    "size": 18167256,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.dmg"
    }
   ]
  },
