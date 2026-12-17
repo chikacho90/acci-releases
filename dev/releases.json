@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.246.1",
-  "name": "Acci Dev 0.5.246.1",
+  "tag_name": "v0.5.246.2",
+  "name": "Acci Dev 0.5.246.2",
   "draft": false,
   "prerelease": false,
-  "body": "The What's New pill stays until you have actually read the notes.\n\n- Opening the What's New card no longer counts as reading it. The notes count as read once the card has been on screen for a moment, or when you use it (Try It, Next, Close, Esc).\n- If the launcher closes right after opening, the pill beside the field is still there next time, so you don't miss the notes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.246.1",
+  "body": "Developer tools: the real Acci can install the newest Acci Dev.\n\n- [Mac] Developer only: \"Install Acci Dev\" in the real Acci downloads the newest Acci Dev, checks its signature, quits the running Acci Dev, puts the new one in Applications (its data and sign-in stay) and opens it. It shows on the developer's Macs and wherever the signed-in account is the developer's.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.246.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.246.1.dmg",
-    "size": 17023057,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.dmg"
+    "name": "AcciDev-0.5.246.2.zip",
+    "size": 13340932,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.zip"
    },
    {
-    "name": "AcciDev-0.5.246.1.zip",
-    "size": 13315957,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.zip"
+    "name": "AcciDev-0.5.246.2.dmg",
+    "size": 17051039,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.dmg"
    }
   ]
  },
