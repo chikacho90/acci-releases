@@ -1,6 +1,20 @@
 {
  "versions": [
   {
+   "v": "0.5.246.5",
+   "date": "2026-12-17T06:08:45Z",
+   "note": "Every account now has its own name, and birds with the same name get a number to tell them apart.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.246.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.5/AcciDev-0.5.246.5.zip"
+   }
+  },
+  {
    "v": "0.5.246.3",
    "date": "2026-12-17T06:01:13Z",
    "note": "\"Show my bird on Nest Island\" is now one setting for your whole account.",
@@ -1247,18 +1261,6 @@
     "AcciDev-0.5.181.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.dmg",
     "AcciDev-0.5.181.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.181/AcciDev-0.5.181.zip"
    }
-  },
-  {
-   "v": "0.5.180",
-   "date": "2026-12-14T11:48:33Z",
-   "note": "The download page no longer goes back to an older copy and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {}
   }
  ]
 }
