@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.6",
+   "date": "2026-12-17T02:16:48Z",
+   "note": "Claude usage now shows the 5-hour and model limits again.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.dmg",
+    "AcciDev-0.5.245.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.zip"
+   }
+  },
+  {
    "v": "0.5.245.5",
    "date": "2026-12-17T02:09:30Z",
    "note": "An app typed in full comes first, even when an extension's list matches too.",
@@ -1327,27 +1342,6 @@
     "acci-dev-0.5.157-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/acci-dev-0.5.157-win-x64.zip",
     "Acci-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/Acci-Setup-0.5.157.exe",
     "AcciDev-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/AcciDev-Setup-0.5.157.exe"
-   }
-  },
-  {
-   "v": "0.5.156",
-   "date": "2026-12-14T04:06:31Z",
-   "note": "Poops no longer pile up on one spot.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.156.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.dmg",
-    "Acci-0.5.156.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/Acci-0.5.156.zip",
-    "AcciDev-0.5.156.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.dmg",
-    "AcciDev-0.5.156.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.156/AcciDev-0.5.156.zip",
-    "acci-0.5.156-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/acci-0.5.156-win-x64.zip",
-    "acci-dev-0.5.156-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/acci-dev-0.5.156-win-x64.zip",
-    "Acci-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/Acci-Setup-0.5.156.exe",
-    "AcciDev-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/AcciDev-Setup-0.5.156.exe"
    }
   }
  ]
