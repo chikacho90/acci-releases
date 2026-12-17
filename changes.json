@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.245",
+   "date": "2026-12-17",
+   "title": "Friends and 2 more",
+   "items": [
+    "Friends",
+    "Nest Island is smoother and lets you watch any bird",
+    "Shoo the bothering bird with the keyboard",
+    "Plus 28 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "친구 외 2가지",
+    "items": [
+     "친구",
+     "둥지섬이 부드러워지고 아무 새나 따라가 볼 수 있어요",
+     "괴롭히는 새를 키보드로 쫓아요",
+     "그 밖에 작은 개선과 버그 수정 28가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.199",
    "date": "2026-12-15",
    "title": "Pick your bird once, on every device",
