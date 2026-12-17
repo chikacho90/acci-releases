@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.3",
-  "name": "Acci Dev 0.5.250.3",
+  "tag_name": "v0.5.250.4",
+  "name": "Acci Dev 0.5.250.4",
   "draft": false,
   "prerelease": false,
-  "body": "The empty search field asks what to fetch.\n\n- With Launcher home turned off, the empty search field now reads \"What should I fetch?\".\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.3",
+  "body": "Bird eyes sit flatter, and the shine stays on the eye.\n\n- Bird eyes no longer stick far out of the head; every species and every mood now has a nearly flat eye.\n- The white shine sits right on the black of the eye instead of floating at a different depth.\n- Nest Island birds get the same flatter eyes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.3.dmg",
-    "size": 18324076,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.dmg"
+    "name": "AcciDev-0.5.250.4.zip",
+    "size": 14635544,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.4/AcciDev-0.5.250.4.zip"
    },
    {
-    "name": "AcciDev-0.5.250.3.zip",
-    "size": 14636159,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.zip"
+    "name": "AcciDev-0.5.250.4.dmg",
+    "size": 18323359,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.4/AcciDev-0.5.250.4.dmg"
    }
   ]
  },
