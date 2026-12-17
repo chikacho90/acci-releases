@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.14",
-  "name": "Acci Dev 0.5.245.14",
+  "tag_name": "v0.5.245.15",
+  "name": "Acci Dev 0.5.245.15",
   "draft": false,
   "prerelease": false,
-  "body": "Google and Apple sign-ins are separate accounts.\n\n- Signing in with Google and with Apple now makes two separate accounts with their own birds, even when both use the same email.\n- Signing in on a computer whose bird belongs to another account no longer signs you out: an account with no bird starts with its own egg, and the other bird comes back when you sign in with its account.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.14",
+  "body": "Acci no longer quits a second after it opens.\n\n- [Mac] Fixed a crash at launch: on a fresh start the launcher could draw while Acci was still reading its sign-in from the Keychain, and the app stopped. It hit Acci Dev on every launch once a tip was waiting.\n- [Mac] Every build is now opened with the launcher showing before it ships, so a launch crash can't go out again.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.14.dmg",
-    "size": 16688513,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.dmg"
+    "name": "AcciDev-0.5.245.15.zip",
+    "size": 13251810,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.15/AcciDev-0.5.245.15.zip"
    },
    {
-    "name": "AcciDev-0.5.245.14.zip",
-    "size": 13250718,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.zip"
+    "name": "AcciDev-0.5.245.15.dmg",
+    "size": 16689212,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.15/AcciDev-0.5.245.15.dmg"
    }
   ]
  },
