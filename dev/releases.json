@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.12",
-  "name": "Acci Dev 0.5.245.12",
+  "tag_name": "v0.5.245.14",
+  "name": "Acci Dev 0.5.245.14",
   "draft": false,
   "prerelease": false,
-  "body": "The Windows setup wizard has a new hand-painted picture.\n\n- [Windows] The setup wizard now shows the same painting as the Mac installer: a magpie carrying Acci over a snowy hanok yard while a house cat that thinks it's a tiger watches.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.12",
+  "body": "Google and Apple sign-ins are separate accounts.\n\n- Signing in with Google and with Apple now makes two separate accounts with their own birds, even when both use the same email.\n- Signing in on a computer whose bird belongs to another account no longer signs you out: an account with no bird starts with its own egg, and the other bird comes back when you sign in with its account.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.14",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.12.zip",
-    "size": 13248660,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.zip"
+    "name": "AcciDev-0.5.245.14.zip",
+    "size": 13250718,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.zip"
    },
    {
-    "name": "AcciDev-0.5.245.12.dmg",
-    "size": 16687028,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.dmg"
+    "name": "AcciDev-0.5.245.14.dmg",
+    "size": 16688513,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.dmg"
    }
   ]
  },
