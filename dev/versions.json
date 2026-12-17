@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.17",
+   "date": "2026-12-17T03:38:16Z",
+   "note": "Bird picking shows which bird you're raising for now",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.dmg",
+    "AcciDev-0.5.245.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.zip"
+   }
+  },
+  {
    "v": "0.5.245.16",
    "date": "2026-12-17T03:31:10Z",
    "note": "The daily anonymous signal now carries the previous day's launcher numbers.",
@@ -1273,27 +1288,6 @@
     "acci-dev-0.5.166-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/acci-dev-0.5.166-win-x64.zip",
     "Acci-Setup-0.5.166.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/Acci-Setup-0.5.166.exe",
     "AcciDev-Setup-0.5.166.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.166/AcciDev-Setup-0.5.166.exe"
-   }
-  },
-  {
-   "v": "0.5.165",
-   "date": "2026-12-14T06:44:26Z",
-   "note": "↑ and ↓ now pass through the empty launcher before switching sides.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.165.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.dmg",
-    "Acci-0.5.165.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/Acci-0.5.165.zip",
-    "AcciDev-0.5.165.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.dmg",
-    "AcciDev-0.5.165.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.165/AcciDev-0.5.165.zip",
-    "acci-0.5.165-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/acci-0.5.165-win-x64.zip",
-    "acci-dev-0.5.165-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/acci-dev-0.5.165-win-x64.zip",
-    "Acci-Setup-0.5.165.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/Acci-Setup-0.5.165.exe",
-    "AcciDev-Setup-0.5.165.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.165/AcciDev-Setup-0.5.165.exe"
    }
   }
  ]
