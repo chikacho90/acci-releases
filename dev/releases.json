@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.247.13",
-  "name": "Acci Dev 0.5.247.13",
+  "tag_name": "v0.5.248.1",
+  "name": "Acci Dev 0.5.248.1",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher's bottom bar and actions panel now work like Raycast's.\n\n- Bottom bar: the round menu button on the left, and on the right what ↩ does and Actions ⌘K, right where the actions panel opens. Both are buttons too. The esc hint that only went back is gone.\n- Actions panel (⌘K): headed by the selected item's name, actions in groups with their shortcuts as keycaps, and a \"Search for actions…\" field at the bottom. On macOS 26 it and the round button's menu use Liquid Glass.\n- Per-item actions like Raycast's: apps get Show in Finder ⌘↩, Show Info in Finder ⌘I, Show Package Contents ⌥⌘I and Copy Path ⇧⌘C; extension commands get Configure Command ⇧⌘,, Reset Ranking and Disable Command ⌃⇧⌘D; the update row gets Install Update and Install Manually ⌘↩.\n- Shortcuts work with the panel closed too, on the selected row.\n- The round button's menu opens with ⇧⌘K and adds Check for Updates.\n- [Windows] The bottom bar has Enter and Actions Ctrl+K buttons on the right, Ctrl+K works on every row (Show in File Explorer, Copy Path, Configure Command, Reset Ranking, Disable Command), and Ctrl+Shift+K opens the round button's menu.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.13",
+  "body": "Every permission now says, in one friendly line, what it's for.\n\n- [Mac] The onboarding permissions step, Settings › Permissions, Diagnostics and the permissions tip show one line per permission saying which feature needs it, like \"Needed to find files in Desktop, Documents and Downloads from the launcher.\"\n- [Mac] The macOS permission prompts for App Control and the Desktop, Documents and Downloads folders use the same lines, in English or Korean to match your Mac.\n- [Mac] Settings › Permissions now has a Files and Folders row, and a permission whose extensions are all off says it isn't needed for now and is left out of onboarding and the tip.\n- [Windows] Start with Windows and the Windows Search index say why they're needed too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.247.13.dmg",
-    "size": 18140903,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.dmg"
+    "name": "AcciDev-0.5.248.1.zip",
+    "size": 14446645,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.zip"
    },
    {
-    "name": "AcciDev-0.5.247.13.zip",
-    "size": 14437699,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.zip"
+    "name": "AcciDev-0.5.248.1.dmg",
+    "size": 18145996,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.dmg"
    }
   ]
  },
