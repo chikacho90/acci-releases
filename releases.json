@@ -1,64 +1,68 @@
 [
  {
-  "tag_name": "v0.5.239",
-  "name": "Acci 0.5.239",
+  "tag_name": "v0.5.199",
+  "name": "Acci 0.5.199",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can't start programs any more and 21 more\n\n- An extension's open (a row's `open`, `acci.open`) opens links (https, http, mailto), files and folders. A program, script or installer is never run: its folder opens instead. On Windows, a bare program name or another link type did run before.\n- When your account has more than one bird, they now sit side by side as small tiles, with the bird you're raising first and marked with a green check.\n- Tap a tile to see that one bird's details below, instead of every bird's full card repeated down the page.\n- eval, Function and the other ways to turn text into code are switched off inside the extension engine on Mac and Windows, so tricks that slip past the check no longer work.\n- [Mac] A call that runs longer than 15 seconds is stopped, as on Windows, so a stuck extension no longer freezes the others.\n- acci.json gets \"hosts\": with the network permission, acci.fetch reaches only the listed hosts and follows redirects only to them. The extension maker writes the list, and the check asks for it.\n- An extension you build by talking with Claude or Codex stays as a project. Type `projects` in the launcher to open one again days later: the chat is as you left it, and the AI picks up in the same session.\n- `create extension` alone also lists your three latest projects.\n- `delete project <name>` removes a project and its chat (an extension it installed stays). On Mac, ⌘K in the chat has Delete Project and Show Project Folder too.\n- Projects no longer disappear after a week.\n- First Flight: a bird that isn't a young bird yet is called by its stage (still an egg, a chick, a stubby chick) or its name, never by its species.\n- [Windows] Typing `games` or opening the Game Store no longer cuts the window off: the list, the game preview and the status bar all fit, as on the Mac.\n- Fixed: in Closer Look, turning the bird to its other side showed only one eye for many species and stages (mostly chicks). The eye on that side sat inside the body; it now matches the first eye.\n- If you're signed in, your bird is on Nest Island even when none of your devices are on. While you're still picking which bird to keep, the older one shows there.\n- Signing in with another account on a device no longer takes your other account's bird off the island.\n- When the island can't be reached, your bird's new stage is sent again 10 minutes later instead of 6 hours.\n- The visiting bird pecks harder, lunges at your egg or chick and stares it down, with a red angry mark over its head.\n- Your egg or chick cowers and trembles while it's there, with a yellow warning sign and nervous sweat.\n- [Mac] Waving the cursor now shoos the bird even over your own bird or other Acci windows, and waving near your egg or chick counts too.\n- [Windows] Waving the cursor near your egg or chick now shoos the bird too.\n- The account server can now hold extensions people make, with private, testers and everyone stages. The app moves to it in a later update.\n- [Mac] Window keys (next display, maximize, halves and the rest) move Acci's own windows (Nest Island, Games, Settings) through the app itself instead of through Accessibility, which closed the app.\n- Nests now sit on the big tree's boughs, and there are as many as the eggs and hatchlings need, so eggs no longer pile on top of each other.\n- Nests grow bigger as more eggs arrive, with one empty nest kept for the next newcomer.\n- Leaves over the nests are cleared, so Find my egg shows your egg instead of the canopy.\n- The island's first stage now holds up to 8 birds before it grows.\n- Type `confetti` (or 꽃가루) and press Enter: two confetti cannons fire from the bottom corners of every screen.\n- Clicks go through the confetti, and it never takes the keyboard from what you're doing.\n- On the last onboarding step, pressing your launcher shortcut now opens the launcher right away, with confetti. The button below becomes a quiet Skip for when the shortcut is taken by another app.\n- More effects will be added to Screen Effects as commands of their own.\n- After first-run setup, Acci just opens the launcher. You can adopt an egg any time from Bird settings or the \"Adopt a Bird\" tip.\n- When you adopt, the magpie carries the very egg that will sit on your desktop, at its real size, and sets it down right where it stays. No more giant stand-in egg overlapping your egg.\n- When it's hungry, lonely or grubby, a little thought bubble pops up over its head (a food bowl, an empty heart, soap bubbles), and it acts it out: pecking at the empty floor, drooping toward your cursor, shaking its feathers.\n- When it only wants a little, it just acts it out now and then; when all is well, it hops with a happy note.\n- Rest the cursor on your bird for a moment to see everything it wants in one bubble, or a heart if it's all good.\n- Every onboarding headline, sentence and permission description now wraps into lines of similar length instead of one long line and a short leftover.\n- The first screen's main button reads \"Start without Signing In\" when sign-in is offered, so it's clear Enter skips signing in. After you sign in it reads \"Continue\".\n- The sign-in sentence on the first screen is shorter.\n- On smaller Mac screens the command keycap no longer splits its label across two lines.\n- Pressing ↩ on Egg Dash before you have a bird shows the reason right under the row. Typing, moving or esc clears it.\n- The store shows the same reason under Egg Dash.\n- Inside a command, store or any inner screen, the back mark is now a bare chevron where the logo sits, with no button box behind it. Hovering only brightens it.\n- Two or more levels deep, a small plain number beside it still shows how many esc presses lead home.\n- The game window's back to Games uses the same bare chevron.\n- Egg Dash without an egg, and bird commands without a bird, say what they need on the row, and Enter gets you an egg.\n- Getting an egg while signed out first offers to sign in, so a bird you raised on another device comes here. Getting a new egg is right below it.\n- Game Store games that need an egg send you to get one instead of stopping.\n- [Windows] Clipboard History is here, as on the Mac: text, images, links and files you copy are kept (the last 200, on this PC only).\n- [Windows] Open it with Alt+` (Alt+₩ on a Korean keyboard) from any app or ‘Search Clipboard History’ in the launcher. Type to search, Tab picks a kind, Enter pastes into the app you were in.\n- [Windows] The right side shows the selected entry with its source app, size and when you copied it. Copies password managers mark as private are left out.\n- The Tips extension icon is now a simple white light bulb on yellow.\n- [Mac] The row the pointer moves onto becomes the selected row, as on Windows and in Raycast: Enter and ⌘K act on it.\n- [Mac] The ⌘K actions menu lights up the action under the pointer too.\n- [Mac] Only a real mouse move picks a row: typing or scrolling under a resting pointer keeps your keyboard selection.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.239",
+  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.199",
   "assets": [
    {
-    "name": "Acci-0.5.239.dmg",
-    "size": 13893506,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.239/Acci-0.5.239.dmg"
+    "name": "Acci-0.5.199.dmg",
+    "size": 13636584,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.dmg"
    },
    {
-    "name": "Acci-0.5.239.zip",
-    "size": 13148423,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.239/Acci-0.5.239.zip"
+    "name": "Acci-0.5.199.zip",
+    "size": 12863793,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/Acci-0.5.199.zip"
    },
    {
-    "name": "AcciDev-0.5.239.dmg",
-    "size": 13952898,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.239/AcciDev-0.5.239.dmg"
+    "name": "AcciDev-0.5.199.dmg",
+    "size": 13699546,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.dmg"
    },
    {
-    "name": "AcciDev-0.5.239.zip",
-    "size": 13129252,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.239/AcciDev-0.5.239.zip"
+    "name": "AcciDev-0.5.199.zip",
+    "size": 12850509,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.199/AcciDev-0.5.199.zip"
    }
   ],
-  "pulled": []
+  "pulled": [
+   "0.5.239"
+  ]
  },
  {
-  "tag_name": "win-v0.5.239",
-  "name": "Windows 0.5.239",
+  "tag_name": "win-v0.5.199",
+  "name": "Windows 0.5.199",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can't start programs any more and 21 more\n\n- An extension's open (a row's `open`, `acci.open`) opens links (https, http, mailto), files and folders. A program, script or installer is never run: its folder opens instead. On Windows, a bare program name or another link type did run before.\n- When your account has more than one bird, they now sit side by side as small tiles, with the bird you're raising first and marked with a green check.\n- Tap a tile to see that one bird's details below, instead of every bird's full card repeated down the page.\n- eval, Function and the other ways to turn text into code are switched off inside the extension engine on Mac and Windows, so tricks that slip past the check no longer work.\n- [Mac] A call that runs longer than 15 seconds is stopped, as on Windows, so a stuck extension no longer freezes the others.\n- acci.json gets \"hosts\": with the network permission, acci.fetch reaches only the listed hosts and follows redirects only to them. The extension maker writes the list, and the check asks for it.\n- An extension you build by talking with Claude or Codex stays as a project. Type `projects` in the launcher to open one again days later: the chat is as you left it, and the AI picks up in the same session.\n- `create extension` alone also lists your three latest projects.\n- `delete project <name>` removes a project and its chat (an extension it installed stays). On Mac, ⌘K in the chat has Delete Project and Show Project Folder too.\n- Projects no longer disappear after a week.\n- First Flight: a bird that isn't a young bird yet is called by its stage (still an egg, a chick, a stubby chick) or its name, never by its species.\n- [Windows] Typing `games` or opening the Game Store no longer cuts the window off: the list, the game preview and the status bar all fit, as on the Mac.\n- Fixed: in Closer Look, turning the bird to its other side showed only one eye for many species and stages (mostly chicks). The eye on that side sat inside the body; it now matches the first eye.\n- If you're signed in, your bird is on Nest Island even when none of your devices are on. While you're still picking which bird to keep, the older one shows there.\n- Signing in with another account on a device no longer takes your other account's bird off the island.\n- When the island can't be reached, your bird's new stage is sent again 10 minutes later instead of 6 hours.\n- The visiting bird pecks harder, lunges at your egg or chick and stares it down, with a red angry mark over its head.\n- Your egg or chick cowers and trembles while it's there, with a yellow warning sign and nervous sweat.\n- [Mac] Waving the cursor now shoos the bird even over your own bird or other Acci windows, and waving near your egg or chick counts too.\n- [Windows] Waving the cursor near your egg or chick now shoos the bird too.\n- The account server can now hold extensions people make, with private, testers and everyone stages. The app moves to it in a later update.\n- [Mac] Window keys (next display, maximize, halves and the rest) move Acci's own windows (Nest Island, Games, Settings) through the app itself instead of through Accessibility, which closed the app.\n- Nests now sit on the big tree's boughs, and there are as many as the eggs and hatchlings need, so eggs no longer pile on top of each other.\n- Nests grow bigger as more eggs arrive, with one empty nest kept for the next newcomer.\n- Leaves over the nests are cleared, so Find my egg shows your egg instead of the canopy.\n- The island's first stage now holds up to 8 birds before it grows.\n- Type `confetti` (or 꽃가루) and press Enter: two confetti cannons fire from the bottom corners of every screen.\n- Clicks go through the confetti, and it never takes the keyboard from what you're doing.\n- On the last onboarding step, pressing your launcher shortcut now opens the launcher right away, with confetti. The button below becomes a quiet Skip for when the shortcut is taken by another app.\n- More effects will be added to Screen Effects as commands of their own.\n- After first-run setup, Acci just opens the launcher. You can adopt an egg any time from Bird settings or the \"Adopt a Bird\" tip.\n- When you adopt, the magpie carries the very egg that will sit on your desktop, at its real size, and sets it down right where it stays. No more giant stand-in egg overlapping your egg.\n- When it's hungry, lonely or grubby, a little thought bubble pops up over its head (a food bowl, an empty heart, soap bubbles), and it acts it out: pecking at the empty floor, drooping toward your cursor, shaking its feathers.\n- When it only wants a little, it just acts it out now and then; when all is well, it hops with a happy note.\n- Rest the cursor on your bird for a moment to see everything it wants in one bubble, or a heart if it's all good.\n- Every onboarding headline, sentence and permission description now wraps into lines of similar length instead of one long line and a short leftover.\n- The first screen's main button reads \"Start without Signing In\" when sign-in is offered, so it's clear Enter skips signing in. After you sign in it reads \"Continue\".\n- The sign-in sentence on the first screen is shorter.\n- On smaller Mac screens the command keycap no longer splits its label across two lines.\n- Pressing ↩ on Egg Dash before you have a bird shows the reason right under the row. Typing, moving or esc clears it.\n- The store shows the same reason under Egg Dash.\n- Inside a command, store or any inner screen, the back mark is now a bare chevron where the logo sits, with no button box behind it. Hovering only brightens it.\n- Two or more levels deep, a small plain number beside it still shows how many esc presses lead home.\n- The game window's back to Games uses the same bare chevron.\n- Egg Dash without an egg, and bird commands without a bird, say what they need on the row, and Enter gets you an egg.\n- Getting an egg while signed out first offers to sign in, so a bird you raised on another device comes here. Getting a new egg is right below it.\n- Game Store games that need an egg send you to get one instead of stopping.\n- [Windows] Clipboard History is here, as on the Mac: text, images, links and files you copy are kept (the last 200, on this PC only).\n- [Windows] Open it with Alt+` (Alt+₩ on a Korean keyboard) from any app or ‘Search Clipboard History’ in the launcher. Type to search, Tab picks a kind, Enter pastes into the app you were in.\n- [Windows] The right side shows the selected entry with its source app, size and when you copied it. Copies password managers mark as private are left out.\n- The Tips extension icon is now a simple white light bulb on yellow.\n- [Mac] The row the pointer moves onto becomes the selected row, as on Windows and in Raycast: Enter and ⌘K act on it.\n- [Mac] The ⌘K actions menu lights up the action under the pointer too.\n- [Mac] Only a real mouse move picks a row: typing or scrolling under a resting pointer keeps your keyboard selection.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.239",
+  "body": "Command names now stay in one language and 3 more\n\n- Command, extension and settings names are English everywhere in the launcher, including the gray extension name beside a result and the Bird care commands. They switch to Korean only when you fix launcher input to Korean.\n- [Windows] Stroke, Feed, Wash, Play and Clean Up Poop no longer show in Korean next to English Bird commands.\n- Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).\n- Acci Dev sends its bird to the Nest Island and its mini game scores to the ranking, like the real Acci. The once-a-day usage count still skips Acci Dev.\n- When your account has two or more birds, you pick one. Until you do, every device raises the older bird, and you can look at both in Bird settings.\n- You have a week to pick. If you don't, the older bird is kept for you. Either way the others are set free on the other island, and their records stay in your account.\n- The \"Switch to This Bird\" button is gone. When another device picks, this one switches on its next sync and tells you why in one line.\n- If the bird on this device belongs to a different Acci account, Acci now says so instead of getting stuck.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.199",
   "assets": [
    {
-    "name": "acci-0.5.239-win-x64.zip",
-    "size": 104491554,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/acci-0.5.239-win-x64.zip"
+    "name": "acci-0.5.199-win-x64.zip",
+    "size": 104282870,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-0.5.199-win-x64.zip"
    },
    {
-    "name": "acci-dev-0.5.239-win-x64.zip",
-    "size": 104506328,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/acci-dev-0.5.239-win-x64.zip"
+    "name": "acci-dev-0.5.199-win-x64.zip",
+    "size": 104297644,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/acci-dev-0.5.199-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.239.exe",
-    "size": 74819528,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/Acci-Setup-0.5.239.exe"
+    "name": "Acci-Setup-0.5.199.exe",
+    "size": 74625310,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/Acci-Setup-0.5.199.exe"
    },
    {
-    "name": "AcciDev-Setup-0.5.239.exe",
-    "size": 74862391,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/AcciDev-Setup-0.5.239.exe"
+    "name": "AcciDev-Setup-0.5.199.exe",
+    "size": 74683340,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.199/AcciDev-Setup-0.5.199.exe"
    }
   ],
-  "pulled": []
+  "pulled": [
+   "0.5.239"
+  ]
  }
 ]
