@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.15",
-  "name": "Acci Dev 0.5.249.15",
+  "tag_name": "v0.5.250.1",
+  "name": "Acci Dev 0.5.250.1",
   "draft": false,
   "prerelease": false,
-  "body": "The empty search field always shows a plain search hint.\n\n- With Launcher home turned off, the empty search field now reads \"Search apps and commands…\" instead of staying blank.\n- The same hint stays when a first-use note or tip line finishes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.15",
+  "body": "Right-click menus now read in your system language.\n\n- The bird's right-click menu shows every item in your system language, including care actions (Stroke, Feed, Wash, Clean Up Poop), Acci Run, Control My Bird and Follow the Cursor. Launcher command names stay as they were.\n- \"Bird Settings…\" in that menu reads \"새 설정…\" in Korean.\n- [Windows] The tray menu's Usage item follows the system language too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.15.dmg",
-    "size": 18322676,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.dmg"
+    "name": "AcciDev-0.5.250.1.zip",
+    "size": 14635520,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.zip"
    },
    {
-    "name": "AcciDev-0.5.249.15.zip",
-    "size": 14634672,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.zip"
+    "name": "AcciDev-0.5.250.1.dmg",
+    "size": 18323578,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.dmg"
    }
   ]
  },
