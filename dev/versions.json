@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.246.1",
+   "date": "2026-12-17T05:41:55Z",
+   "note": "The What's New pill stays until you have actually read the notes.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.246.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.dmg",
+    "AcciDev-0.5.246.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.zip"
+   }
+  },
+  {
    "v": "0.5.245.26",
    "date": "2026-12-17T05:25:37Z",
    "note": "Birds on Nest Island no longer flicker or show striped noise.",
@@ -1241,23 +1256,6 @@
    "files": {
     "AcciDev-0.5.177.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.dmg",
     "AcciDev-0.5.177.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.zip"
-   }
-  },
-  {
-   "v": "0.5.176",
-   "date": "2026-12-14T11:08:07Z",
-   "note": "Tips is a real extension now, with its own icon on every tip.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.176-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/acci-dev-0.5.176-win-x64.zip",
-    "AcciDev-Setup-0.5.176.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/AcciDev-Setup-0.5.176.exe",
-    "AcciDev-0.5.176.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.dmg",
-    "AcciDev-0.5.176.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.zip"
    }
   }
  ]
