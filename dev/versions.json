@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.3",
+   "date": "2026-12-17T11:19:20Z",
+   "note": "The empty search field asks what to fetch.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.dmg",
+    "AcciDev-0.5.250.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.zip"
+   }
+  },
+  {
    "v": "0.5.250.1",
    "date": "2026-12-17T11:12:12Z",
    "note": "Right-click menus now read in your system language.",
@@ -1214,23 +1229,6 @@
    "files": {
     "AcciDev-0.5.218.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.dmg",
     "AcciDev-0.5.218.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.218/AcciDev-0.5.218.zip"
-   }
-  },
-  {
-   "v": "0.5.216",
-   "date": "2026-12-16T08:55:53Z",
-   "note": "New built-in extension Screen Effects, starting with confetti.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.216-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.216/acci-dev-0.5.216-win-x64.zip",
-    "AcciDev-Setup-0.5.216.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.216/AcciDev-Setup-0.5.216.exe",
-    "AcciDev-0.5.216.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.dmg",
-    "AcciDev-0.5.216.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.216/AcciDev-0.5.216.zip"
    }
   }
  ]
