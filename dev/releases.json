@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.249.11",
-  "name": "Acci Dev 0.5.249.11",
+  "tag_name": "v0.5.249.12",
+  "name": "Acci Dev 0.5.249.12",
   "draft": false,
   "prerelease": false,
-  "body": "What's New can take you straight to the setting or feature it describes.\n\n- When an update note is about a setting or a feature, the What's New card's first row (Enter) opens that setting or runs that command, like \"Change Launcher Size\". Close moves below it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.11",
+  "body": "Naming your bird is one simple step now, and Nest Island tells you who you're watching.\n\n- Name your bird any time, even as an egg. There's no \"temporary\" name anymore, and you can change it whenever you like. Before you name it, it shows as \"Unnamed bird\".\n- Your bird's name is shown to others by default. Turn off \"Show my bird's name to others\" in Bird settings and others see an anonymous bird on Nest Island and in the ranking.\n- On Nest Island, watching another bird now shows its name (or anonymous / unnamed), how many days old it is, and the kind of bird its owner has found out so far, like Passeriformes. A species its owner hasn't found out yet is never shown.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.11.dmg",
-    "size": 18279799,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.dmg"
+    "name": "AcciDev-0.5.249.12.zip",
+    "size": 14568516,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.12/AcciDev-0.5.249.12.zip"
    },
    {
-    "name": "AcciDev-0.5.249.11.zip",
-    "size": 14561363,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.zip"
+    "name": "AcciDev-0.5.249.12.dmg",
+    "size": 18290528,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.12/AcciDev-0.5.249.12.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.248.1",
-  "name": "Acci Dev Windows 0.5.248.1",
+  "tag_name": "win-v0.5.249.10",
+  "name": "Acci Dev Windows 0.5.249.10",
   "draft": false,
   "prerelease": false,
-  "body": "Every permission now says, in one friendly line, what it's for.\r\n\r\n- [Mac] The onboarding permissions step, Settings › Permissions, Diagnostics and the permissions tip show one line per permission saying which feature needs it, like \"Needed to find files in Desktop, Documents and Downloads from the launcher.\"\r\n- [Mac] The macOS permission prompts for App Control and the Desktop, Documents and Downloads folders use the same lines, in English or Korean to match your Mac.\r\n- [Mac] Settings › Permissions now has a Files and Folders row, and a permission whose extensions are all off says it isn't needed for now and is left out of onboarding and the tip.\r\n- [Windows] Start with Windows and the Windows Search index say why they're needed too.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.248.1",
+  "body": "Stability fixes. Nothing changes for you.\r\n\r\n- Small fixes under the hood.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.249.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.248.1-win-x64.zip",
-    "size": 104714767,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/acci-dev-0.5.248.1-win-x64.zip"
+    "name": "acci-dev-0.5.249.10-win-x64.zip",
+    "size": 104743324,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.10/acci-dev-0.5.249.10-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.248.1.exe",
-    "size": 76159193,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/AcciDev-Setup-0.5.248.1.exe"
+    "name": "AcciDev-Setup-0.5.249.10.exe",
+    "size": 76166342,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.10/AcciDev-Setup-0.5.249.10.exe"
    }
   ]
  }
