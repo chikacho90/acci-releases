@@ -1,16 +1,21 @@
 [
  {
-  "tag_name": "v0.5.246.5",
-  "name": "Acci Dev 0.5.246.5",
+  "tag_name": "v0.5.247.1",
+  "name": "Acci Dev 0.5.247.1",
   "draft": false,
   "prerelease": false,
-  "body": "Every account now has its own name, and birds with the same name get a number to tell them apart.\n\n- No two people share an account name. New accounts take their sign-in name, with a number after it if someone already has it.\n- If a name is taken, the name field stays open so you can type another and press Enter.\n- Bird names can repeat. Each bird has a 4-digit number that shows after its name, like \"Kongi #4821\", on friends' birds and in the rankings.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.246.5",
+  "body": "Nest Island opens cleanly behind a short cloud reveal and shows how big the island has grown.\n\n- Nest Island no longer flashes English text and a different layout before switching: it opens in your language under a short cloud cover that parts once everything is ready.\n- In Korean the window and the island are titled 둥지섬 instead of Nest Island.\n- The island's stage is shown next to the title (Lv 1 to 5, with five pips), with what each stage adds and how many more birds the next stage needs.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.246.5.zip",
-    "size": 13368179,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.5/AcciDev-0.5.246.5.zip"
+    "name": "AcciDev-0.5.247.1.zip",
+    "size": 13372561,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.zip"
+   },
+   {
+    "name": "AcciDev-0.5.247.1.dmg",
+    "size": 17084501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.dmg"
    }
   ]
  },
