@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.248.5",
+   "date": "2026-12-17T08:35:55Z",
+   "note": "New here and want a bird? A starter guide now waits under ↓ until you decide.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.248.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.5/AcciDev-0.5.248.5.dmg",
+    "AcciDev-0.5.248.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.5/AcciDev-0.5.248.5.zip"
+   }
+  },
+  {
    "v": "0.5.248.4",
    "date": "2026-12-17T08:28:21Z",
    "note": "The launcher no longer opens and closes right away when another app uses the same shortcut.",
@@ -1224,23 +1239,6 @@
     "AcciDev-Setup-0.5.198.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.198/AcciDev-Setup-0.5.198.exe",
     "AcciDev-0.5.198.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.198/AcciDev-0.5.198.dmg",
     "AcciDev-0.5.198.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.198/AcciDev-0.5.198.zip"
-   }
-  },
-  {
-   "v": "0.5.197",
-   "date": "2026-12-14T17:47:49Z",
-   "note": "Site copy: one copy at a time on the server Mac, full history fetch (fixes the stalled 10-minute copy).",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.197-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.197/acci-dev-0.5.197-win-x64.zip",
-    "AcciDev-Setup-0.5.197.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.197/AcciDev-Setup-0.5.197.exe",
-    "AcciDev-0.5.197.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.dmg",
-    "AcciDev-0.5.197.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.zip"
    }
   }
  ]
