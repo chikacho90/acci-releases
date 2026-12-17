@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.18",
-  "name": "Acci Dev 0.5.245.18",
+  "tag_name": "v0.5.245.19",
+  "name": "Acci Dev 0.5.245.19",
   "draft": false,
   "prerelease": false,
-  "body": "The bird no longer stands in mid-air next to a small Dock.\n\n- [Mac] Without Accessibility permission, the bird worked out the Dock's width as half the screen, so beside a small Dock it stood at the Dock's height with nothing under it. It now counts the Dock's icons from the Dock's settings and stands on the screen's bottom right beside the Dock.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.18",
+  "body": "Installer disks no longer pile up on the desktop when you reinstall.\n\n- [Mac] When you open Acci again while it's running, or open a newer installer, the older Acci installer disks are ejected.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.19",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.18.dmg",
-    "size": 16712628,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.18/AcciDev-0.5.245.18.dmg"
+    "name": "AcciDev-0.5.245.19.zip",
+    "size": 13300627,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.zip"
    },
    {
-    "name": "AcciDev-0.5.245.18.zip",
-    "size": 13297667,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.18/AcciDev-0.5.245.18.zip"
+    "name": "AcciDev-0.5.245.19.dmg",
+    "size": 16714515,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.dmg"
    }
   ]
  },
