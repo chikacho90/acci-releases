@@ -363,6 +363,23 @@
    }
   },
   {
+   "v": "0.5.245",
+   "date": "2026-12-17T05:26:20Z",
+   "note": "Friends and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.245.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.dmg",
+    "Acci-0.5.245.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.zip",
+    "acci-0.5.245-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/acci-0.5.245-win-x64.zip",
+    "Acci-Setup-0.5.245.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/Acci-Setup-0.5.245.exe"
+   }
+  },
+  {
    "v": "0.5.244",
    "date": "2026-12-16T12:08:23Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1241,23 +1258,6 @@
     "AcciDev-Setup-0.5.176.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.176/AcciDev-Setup-0.5.176.exe",
     "AcciDev-0.5.176.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.dmg",
     "AcciDev-0.5.176.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.176/AcciDev-0.5.176.zip"
-   }
-  },
-  {
-   "v": "0.5.175",
-   "date": "2026-12-14T10:57:57Z",
-   "note": "Eggs and birds stay sharp at any size",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.175-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/acci-dev-0.5.175-win-x64.zip",
-    "AcciDev-Setup-0.5.175.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/AcciDev-Setup-0.5.175.exe",
-    "AcciDev-0.5.175.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.dmg",
-    "AcciDev-0.5.175.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.zip"
    }
   }
  ]
