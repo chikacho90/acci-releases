@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.247.10",
-   "date": "2026-12-17T07:15:10Z",
-   "note": "New Appearance settings page: hide the menu bar icon.",
+   "v": "0.5.247.11",
+   "date": "2026-12-17T07:30:08Z",
+   "note": "Feedback and crash reports now go to Acci's own inbox.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,6 +11,23 @@
     "win": false
    },
    "files": {
+    "AcciDev-0.5.247.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.dmg",
+    "AcciDev-0.5.247.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.zip"
+   }
+  },
+  {
+   "v": "0.5.247.10",
+   "date": "2026-12-17T07:15:10Z",
+   "note": "New Appearance settings page: hide the menu bar icon.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.247.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/acci-dev-0.5.247.10-win-x64.zip",
+    "AcciDev-Setup-0.5.247.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/AcciDev-Setup-0.5.247.10.exe",
     "AcciDev-0.5.247.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.dmg",
     "AcciDev-0.5.247.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.zip"
    }
@@ -1242,21 +1259,6 @@
     "AcciDev-Setup-0.5.190.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.190/AcciDev-Setup-0.5.190.exe",
     "AcciDev-0.5.190.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.dmg",
     "AcciDev-0.5.190.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.190/AcciDev-0.5.190.zip"
-   }
-  },
-  {
-   "v": "0.5.189",
-   "date": "2026-12-14T12:42:49Z",
-   "note": "Windows: signing in no longer spins forever after the browser says you're in.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.189-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/acci-dev-0.5.189-win-x64.zip",
-    "AcciDev-Setup-0.5.189.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.189/AcciDev-Setup-0.5.189.exe"
    }
   }
  ]
