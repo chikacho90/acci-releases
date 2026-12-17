@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.247.10",
-  "name": "Acci Dev 0.5.247.10",
+  "tag_name": "v0.5.247.11",
+  "name": "Acci Dev 0.5.247.11",
   "draft": false,
   "prerelease": false,
-  "body": "New Appearance settings page: hide the menu bar icon.\n\n- [Mac] Settings has a new Appearance page. You can hide the menu bar icon there; the launcher shortcut still opens Acci, and opening Acci again from Spotlight or Finder brings up the launcher.\n- [Windows] Settings has a new Appearance page. You can hide the icon in the notification area; the launcher shortcut still opens Acci, and opening Acci again from the Start menu brings up the launcher.\n- \"Show launcher on\" moved from Launcher to Appearance.\n- [Mac] The on/off switch at the top of an extension's settings page is no longer cut off.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.10",
+  "body": "Feedback and crash reports now go to Acci's own inbox.\n\n- Send Feedback and crash reports go to Acci's account server. If it can't be reached, they still go through the old address.\n- Crash reports are marked as crash reports, and each report says whether it came from Acci or Acci Dev.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.247.10.dmg",
-    "size": 17116888,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.dmg"
+    "name": "AcciDev-0.5.247.11.zip",
+    "size": 13413335,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.zip"
    },
    {
-    "name": "AcciDev-0.5.247.10.zip",
-    "size": 13411942,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.10/AcciDev-0.5.247.10.zip"
+    "name": "AcciDev-0.5.247.11.dmg",
+    "size": 17121297,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.246.3",
-  "name": "Acci Dev Windows 0.5.246.3",
+  "tag_name": "win-v0.5.247.10",
+  "name": "Acci Dev Windows 0.5.247.10",
   "draft": false,
   "prerelease": false,
-  "body": "\"Show my bird on Nest Island\" is now one setting for your whole account.\r\n\r\n- Turning \"Show my bird on Nest Island\" on or off on one device now changes it for your account, and every signed-in device follows.\r\n- A device that still has it off no longer takes your bird off Nest Island just by syncing.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.246.3",
+  "body": "New Appearance settings page: hide the menu bar icon.\r\n\r\n- [Mac] Settings has a new Appearance page. You can hide the menu bar icon there; the launcher shortcut still opens Acci, and opening Acci again from Spotlight or Finder brings up the launcher.\r\n- [Windows] Settings has a new Appearance page. You can hide the icon in the notification area; the launcher shortcut still opens Acci, and opening Acci again from the Start menu brings up the launcher.\r\n- \"Show launcher on\" moved from Launcher to Appearance.\r\n- [Mac] The on/off switch at the top of an extension's settings page is no longer cut off.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.247.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.246.3-win-x64.zip",
-    "size": 104586582,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/acci-dev-0.5.246.3-win-x64.zip"
+    "name": "acci-dev-0.5.247.10-win-x64.zip",
+    "size": 104604652,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/acci-dev-0.5.247.10-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.246.3.exe",
-    "size": 76018987,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/AcciDev-Setup-0.5.246.3.exe"
+    "name": "AcciDev-Setup-0.5.247.10.exe",
+    "size": 76045598,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/AcciDev-Setup-0.5.247.10.exe"
    }
   ]
  }
