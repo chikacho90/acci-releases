@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.248.4",
+   "date": "2026-12-17T08:28:21Z",
+   "note": "The launcher no longer opens and closes right away when another app uses the same shortcut.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.248.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.4/AcciDev-0.5.248.4.dmg",
+    "AcciDev-0.5.248.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.4/AcciDev-0.5.248.4.zip"
+   }
+  },
+  {
    "v": "0.5.248.3",
    "date": "2026-12-17T08:19:46Z",
    "note": "Nest Island has its own key for the whole island, esc no longer leaves full screen while you follow a bird, and the bird you watch gets an a",
@@ -1226,23 +1241,6 @@
     "AcciDev-Setup-0.5.197.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.197/AcciDev-Setup-0.5.197.exe",
     "AcciDev-0.5.197.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.dmg",
     "AcciDev-0.5.197.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.197/AcciDev-0.5.197.zip"
-   }
-  },
-  {
-   "v": "0.5.196",
-   "date": "2026-12-14T16:55:13Z",
-   "note": "Command names now stay in one language.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.196-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/acci-dev-0.5.196-win-x64.zip",
-    "AcciDev-Setup-0.5.196.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.196/AcciDev-Setup-0.5.196.exe",
-    "AcciDev-0.5.196.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.dmg",
-    "AcciDev-0.5.196.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.196/AcciDev-0.5.196.zip"
    }
   }
  ]
