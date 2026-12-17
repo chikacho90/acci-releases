@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.7",
-  "name": "Acci Dev 0.5.248.7",
+  "tag_name": "v0.5.248.8",
+  "name": "Acci Dev 0.5.248.8",
   "draft": false,
   "prerelease": false,
-  "body": "Every built-in extension, Bird and AI included, can be turned off, and Weather is built in again.\n\n- Bird, AI, System Actions, Window Management, Games and Weather now have an on/off switch on their page in Acci Settings, like the other extensions.\n- A turned-off extension leaves the launcher completely: its commands, rows, tips, menu items and shortcuts are gone until you turn it back on.\n- Turning Bird off hides the bird on the desktop and pauses its egg, tips and Nest Island updates. Your bird and its records are kept, and it comes back as it was when you turn Bird on again.\n- Turning AI off removes the ask rows, Tab's AI mode and Alt+Enter (⌥↩ on Mac). Your sign-ins stay as they are.\n- Weather is a built-in extension again, so you no longer need to get it from the Store. It uses Open-Meteo, which is free and needs no key.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.7",
+  "body": "Window Management now helps when Raycast or another app already holds its shortcuts.\n\n- [Mac] When another app holds some window shortcuts, Settings › Window Management says how many, opens that app with the exact steps to turn them off (Raycast: Settings › Extensions › Window Management), or moves Acci's keys to ⌃⌥⌘ in one click.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.7.dmg",
-    "size": 18216579,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.dmg"
+    "name": "AcciDev-0.5.248.8.zip",
+    "size": 14509807,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.zip"
    },
    {
-    "name": "AcciDev-0.5.248.7.zip",
-    "size": 14500631,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.zip"
+    "name": "AcciDev-0.5.248.8.dmg",
+    "size": 18225933,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.dmg"
    }
   ]
  },
