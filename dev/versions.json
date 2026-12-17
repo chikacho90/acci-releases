@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.13",
+   "date": "2026-12-17T18:31:34Z",
+   "note": "Acci Dev is counted apart from Acci",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.13/AcciDev-0.5.250.13.dmg",
+    "AcciDev-0.5.250.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.13/AcciDev-0.5.250.13.zip"
+   }
+  },
+  {
    "v": "0.5.250.12",
    "date": "2026-12-17T15:47:37Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1212,23 +1227,6 @@
    "files": {
     "acci-dev-0.5.234-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/acci-dev-0.5.234-win-x64.zip",
     "AcciDev-Setup-0.5.234.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/AcciDev-Setup-0.5.234.exe"
-   }
-  },
-  {
-   "v": "0.5.233",
-   "date": "2026-12-16T11:05:27Z",
-   "note": "Clipboard history on Windows",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.233-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.233/acci-dev-0.5.233-win-x64.zip",
-    "AcciDev-Setup-0.5.233.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.233/AcciDev-Setup-0.5.233.exe",
-    "AcciDev-0.5.233.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.233/AcciDev-0.5.233.dmg",
-    "AcciDev-0.5.233.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.233/AcciDev-0.5.233.zip"
    }
   }
  ]
