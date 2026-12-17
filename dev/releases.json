@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.247.11",
-  "name": "Acci Dev 0.5.247.11",
+  "tag_name": "v0.5.247.12",
+  "name": "Acci Dev 0.5.247.12",
   "draft": false,
   "prerelease": false,
-  "body": "Feedback and crash reports now go to Acci's own inbox.\n\n- Send Feedback and crash reports go to Acci's account server. If it can't be reached, they still go through the old address.\n- Crash reports are marked as crash reports, and each report says whether it came from Acci or Acci Dev.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.11",
+  "body": "Nest Island and Acci Games now open as apps of their own, with their own name and icon in ⌘Tab, the Dock and the taskbar.\n\n- [Mac] Nest Island opens as its own small app: it shows in ⌘Tab, the Dock and Mission Control as Nest Island with the island icon, apart from the launcher and Settings.\n- [Mac] The games window opens as Acci Games, its own app in ⌘Tab and the Dock with a game pad icon.\n- [Windows] Nest Island and the games window each get their own taskbar button and icon instead of joining Acci's.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.247.11.dmg",
-    "size": 17121297,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.dmg"
+    "name": "AcciDev-0.5.247.12.zip",
+    "size": 14401564,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.12/AcciDev-0.5.247.12.zip"
    },
    {
-    "name": "AcciDev-0.5.247.11.zip",
-    "size": 13413335,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.11/AcciDev-0.5.247.11.zip"
+    "name": "AcciDev-0.5.247.12.dmg",
+    "size": 18103612,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.12/AcciDev-0.5.247.12.dmg"
    }
   ]
  },
