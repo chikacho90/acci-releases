@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.9",
-  "name": "Acci Dev 0.5.250.9",
+  "tag_name": "v0.5.250.10",
+  "name": "Acci Dev 0.5.250.10",
   "draft": false,
   "prerelease": false,
-  "body": "\"What should I fetch?\" now shows up in the launcher home mix too.\n\n- With Launcher home on, \"What should I fetch?\" now and then takes its turn among the Questions to start lines.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.9",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.9.dmg",
-    "size": 18333991,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.9/AcciDev-0.5.250.9.dmg"
+    "name": "AcciDev-0.5.250.10.zip",
+    "size": 14651172,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.10/AcciDev-0.5.250.10.zip"
    },
    {
-    "name": "AcciDev-0.5.250.9.zip",
-    "size": 14649896,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.9/AcciDev-0.5.250.9.zip"
+    "name": "AcciDev-0.5.250.10.dmg",
+    "size": 18335197,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.10/AcciDev-0.5.250.10.dmg"
    }
   ]
  },
