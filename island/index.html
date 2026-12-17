@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://acci-api.woo.moi; base-uri 'none'; form-action 'none'">
+<meta name="acci-web" content="https://acci-api.woo.moi/api/flock">
+<title>Nest Island</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+// The first paint is already in the app's language, with the panel where it stays and the clouds in the sky's light
+// (우 12-17 "처음 진입할 때 영어로 보이고 … 갑자기 화면 튀면서 박스크기도 바뀌고 한글로 바뀌는"): the app puts lang, title,
+// top and hour in the address, so nothing waits for the data to know them.
+(function () {
+  var q = new URLSearchParams(location.search), d = document.documentElement;
+  d.lang = q.get('lang') || (/^ko/.test(navigator.language || '') ? 'ko' : 'en');
+  document.title = q.get('title') || (d.lang === 'ko' ? '둥지섬' : 'Nest Island');
+  if (+q.get('top')) d.style.setProperty('--top', +q.get('top') + 'px');
+  var h = q.has('hour') ? +q.get('hour') : new Date().getHours() + new Date().getMinutes() / 60;
+  d.className = h >= 19.5 || h < 5 ? 'veil-night' : h >= 17.5 || h < 7 ? 'veil-dusk' : 'veil-day';
+  // the clouds part when the island is drawn (reveal below); if something breaks or the app never answers, they part anyway
+  var shown = false;
+  window.revealIsland = function () {
+    if (shown || !document.body) return; shown = true;
+    document.body.classList.add('ready');
+    var v = document.getElementById('veil');
+    if (v) { v.classList.add('open'); setTimeout(function () { v.remove(); }, 1800); }
+  };
+  addEventListener('error', function () { revealIsland(); });
+  addEventListener('unhandledrejection', function () { revealIsland(); });
+  setTimeout(function () { revealIsland(); }, 9000);
+})();
+</script>
+<style>
+  :root { --ink: #1d2433; --soft: rgba(29,36,51,.62); --glass: rgba(255,255,255,.72); --line: rgba(29,36,51,.1); --gold: #f2b01e; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); user-select: none; -webkit-user-select: none; }
+  #sky { position: fixed; inset: 0; transition: background 1.2s ease; }
+  #stars { position: fixed; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
+  #flash { position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+  canvas#c:active { cursor: grabbing; }
+  .panel { position: fixed; background: var(--glass); border: 1px solid rgba(255,255,255,.6); border-radius: 16px; box-shadow: 0 8px 30px rgba(20,30,60,.14); }
+  body.dark .panel { background: rgba(20,26,48,.66); border-color: rgba(255,255,255,.12); color: #eef2ff; }
+  body.dark { --soft: rgba(230,236,255,.66); --line: rgba(255,255,255,.12); }
+  /* the window's title bar sits over the page on a Mac, so the panel starts below its buttons */
+  #top { left: 18px; top: var(--top, 18px); padding: 12px 14px; max-width: calc(100vw - 36px); display: flex; align-items: center; gap: 14px; }
+  h1 { margin: 0; font-size: 18px; letter-spacing: -.01em; }
+  .lines { display: flex; flex-direction: column; gap: 2px; font-size: 12.5px; font-weight: 600; color: var(--soft); }
+  #top { flex-wrap: wrap; }
+  .cams { display: flex; gap: 6px; flex-wrap: wrap; }
+  .cams button { all: unset; cursor: pointer; padding: 7px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap;
+    background: rgba(29,36,51,.07); color: inherit; }
+  body.dark .cams button { background: rgba(255,255,255,.1); }
+  .cams button:hover { background: rgba(29,36,51,.13); }
+  body.dark .cams button:hover { background: rgba(255,255,255,.18); }
+  .cams button[aria-pressed="true"] { background: var(--gold); color: #3a2800; }
+  .cams button:disabled { cursor: default; opacity: .45; }
+  .cams button:focus-visible { box-shadow: 0 0 0 2px var(--gold); }
+  .cams svg { width: 12px; height: 12px; }
+  .cams kbd { font: inherit; font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 5px; background: rgba(29,36,51,.1); opacity: .8; }
+  body.dark .cams kbd { background: rgba(255,255,255,.14); }
+  .cams button[aria-pressed="true"] kbd { background: rgba(58,40,0,.14); }
+  /* the panel keeps one size whatever the camera is on (우 12-17 "ui가 갑자기 커지고 작아지고 하는게 거슬려"): the text column has a fixed width,
+     every line is one line (a long one ends in …, the whole line in its tooltip), and the watching line is always there */
+  #top .info { width: 220px; flex: none; }
+  .lines span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #feed { left: 18px; bottom: 18px; width: min(360px, calc(100vw - 36px)); padding: 10px 14px; }
+  #feed ol { list-style: none; margin: 0; padding: 0; }
+  #feed li { font-size: 13.5px; line-height: 1.35; padding: 5px 0; border-top: 1px solid var(--line); }
+  #feed li:first-child { border-top: 0; }
+  #feed li.new { animation: pop .5s ease; }
+  @keyframes pop { from { transform: translateY(6px); opacity: 0; } }
+  #hint { right: 18px; bottom: 18px; padding: 8px 12px; font-size: 12.5px; color: var(--soft); }
+  #err { position: fixed; inset: 0; display: none; place-items: center; font-size: 15px; padding: 30px; text-align: center; z-index: 60; }
+  /* the island's level (우 12-17 "지금 둥지섬 레벨? 진화단계? 이런게 표현되도록 해줘. 모두가 알 수 있도록"): 1-5, from how many
+     birds and eggs live on it (the app's FlockIsland.stage / Flock.IslandStage), beside the title, five pips, and the next step below */
+  .head { display: flex; align-items: center; gap: 8px; min-width: 0; }
+  .head h1 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .lvl { flex: none; display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px 2px 6px; border-radius: 999px; font-size: 11.5px; font-weight: 800;
+    background: rgba(242,176,30,.2); color: #8a5a00; cursor: default; }
+  body.dark .lvl { background: rgba(242,176,30,.24); color: #ffd36b; }
+  .pips { display: inline-flex; gap: 2px; }
+  .pips i { width: 5px; height: 5px; border-radius: 1.5px; background: currentColor; opacity: .25; }
+  .pips i.on { opacity: 1; }
+
+  /* ---- opening: clouds over the island until it is drawn, then they part (우 12-17 "준비 시간이 필요하다면 차라리 로딩같은게
+     짧게 … 구름에 가려있다가 구름이 걷혀진다거나") ---- the panels stay hidden until then, so nothing on them changes in view */
+  body:not(.ready) .panel { opacity: 0; }
+  body.regrow { opacity: 0; transition: opacity .45s ease; }
+  body.ready .panel { transition: opacity .45s ease .5s; }
+  #veil { position: fixed; inset: 0; z-index: 50; overflow: hidden; background: linear-gradient(180deg, var(--v1) 0%, var(--v2) 100%); transition: opacity .7s ease .45s; }
+  .veil-day { --v1: #74bdee; --v2: #cbe7f8; --c: #ffffff; --c2: #dfeaf6; }
+  .veil-dusk { --v1: #e8977c; --v2: #f7d2a8; --c: #fff1e6; --c2: #efc6b4; }
+  .veil-night { --v1: #141c3a; --v2: #2f3b68; --c: #4c5888; --c2: #3a446f; }
+  #veil.open { opacity: 0; pointer-events: none; }
+  /* a blocky cloud (the island's clouds are voxel too): one cell, the rest of its cells drawn as shadows of it */
+  .cl { position: absolute; width: var(--u); height: var(--u); transition: transform 1.15s cubic-bezier(.55,0,.25,1), opacity .9s ease .25s; }
+  .cl i { position: absolute; inset: 0; animation: drift 3.2s ease-in-out infinite alternate; }
+  .cl i::before { content: ''; position: absolute; inset: 0;
+    box-shadow:
+      calc(var(--u)*2) 0 0 1px var(--c), calc(var(--u)*3) 0 0 1px var(--c), calc(var(--u)*4) 0 0 1px var(--c),
+      var(--u) var(--u) 0 1px var(--c), calc(var(--u)*2) var(--u) 0 1px var(--c), calc(var(--u)*3) var(--u) 0 1px var(--c), calc(var(--u)*4) var(--u) 0 1px var(--c), calc(var(--u)*5) var(--u) 0 1px var(--c),
+      0 calc(var(--u)*2) 0 1px var(--c2), var(--u) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*2) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*3) calc(var(--u)*2) 0 1px var(--c2),
+      calc(var(--u)*4) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*5) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*6) calc(var(--u)*2) 0 1px var(--c2); }
+  .cl.b i { animation-delay: -1.6s; }
+  @keyframes drift { from { transform: translateX(calc(var(--u) * -.25)); } to { transform: translateX(calc(var(--u) * .25)); } }
+  #veil.open .cl.l { transform: translateX(-75vw) scale(1.15); opacity: 0; }
+  #veil.open .cl.r { transform: translateX(75vw) scale(1.15); opacity: 0; }
+  @media (prefers-reduced-motion: reduce) { .cl i { animation: none; } .cl { transition: opacity .4s ease; } #veil.open .cl.l, #veil.open .cl.r { transform: none; } }
+  @media (max-width: 720px) { #hint { display: none; } }
+</style>
+</head>
+<body>
+<div id="veil" aria-hidden="true">
+  <span class="cl l" style="--u: 7vmin; left: -8vmin; top: 4vh"><i></i></span>
+  <span class="cl r b" style="--u: 8vmin; left: 52vw; top: -3vh"><i></i></span>
+  <span class="cl l b" style="--u: 9vmin; left: 6vw; top: 26vh"><i></i></span>
+  <span class="cl r" style="--u: 7vmin; left: 62vw; top: 24vh"><i></i></span>
+  <span class="cl l" style="--u: 10vmin; left: -14vmin; top: 50vh"><i></i></span>
+  <span class="cl r b" style="--u: 9vmin; left: 44vw; top: 46vh"><i></i></span>
+  <span class="cl l b" style="--u: 8vmin; left: 14vw; top: 72vh"><i></i></span>
+  <span class="cl r" style="--u: 10vmin; left: 58vw; top: 70vh"><i></i></span>
+  <span class="cl l" style="--u: 6vmin; left: 30vw; top: 10vh"><i></i></span>
+  <span class="cl r b" style="--u: 6vmin; left: 80vw; top: 88vh"><i></i></span>
+</div>
+<div id="sky"></div>
+<canvas id="stars"></canvas>
+<canvas id="c" aria-label="A voxel island in the sky with birds living on it"></canvas>
+<div id="flash"></div>
+
+<div class="panel" id="top">
+  <div class="info"><div class="head"><h1 id="title"></h1><span class="lvl" id="level"><b id="levelText"></b><span class="pips"><i></i><i></i><i></i><i></i><i></i></span></span></div><div class="lines"><span id="count"></span><span id="next"></span><span id="day"></span><span id="watching"></span><span id="about"></span></div></div>
+  <!-- what the camera watches (우 12-17): my bird, another bird at random (a different one each press), or the whole island -->
+  <div class="cams" role="group">
+    <button id="mine" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M1 2h10L6 10z" fill="currentColor"/></svg><span></span><kbd>F</kbd></button>
+    <button id="other" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M2 3h6V1l3 3-3 3V5H2zM10 9H4v2L1 8l3-3v2h6z" fill="currentColor"/></svg><span></span><kbd>R</kbd></button>
+    <button id="whole" aria-pressed="true"><svg viewBox="0 0 12 12"><path d="M1 8l5-6 5 6-2 2H3z" fill="currentColor"/></svg><span></span><kbd>I</kbd></button>
+  </div>
+</div>
+<div class="panel" id="feed"><ol id="log"></ol></div>
+<div class="panel" id="hint"></div>
+<div id="err"></div>
+
+<script type="module">
+import * as THREE from './three.module.min.js';
+import { createWorld } from './sim.js';
+
+const $ = (id) => document.getElementById(id);
+// In a browser at acci-api.woo.moi/island/ (cloud/islandweb.mjs, 우 12-17 "둥지섬을 웹에서도 볼 수 있게"): the server marks the page
+// with <meta name="acci-web" content="/api/flock">, and the page reads everyone's birds from there itself. No bird of mine there.
+const WEB = document.querySelector('meta[name="acci-web"]')?.content || null;
+const birdsJson = fetch(WEB ? 'birds.json' : '/birds.json').then(r => r.json());
+
+// ---- the app (window.webkit on a Mac, chrome.webview on Windows); a browser gets a sample ----
+let seq = 0; const waiting = new Map();
+if (window.chrome?.webview) window.chrome.webview.addEventListener('message', (e) => {
+  const m = e.data; const w = waiting.get(m?.reply); if (!w) return; waiting.delete(m.reply); w(m.value);
+});
+function call(op, arg) {
+  if (window.webkit?.messageHandlers?.acci) return window.webkit.messageHandlers.acci.postMessage({ op, arg });
+  if (window.chrome?.webview) return new Promise((ok) => { const id = ++seq; waiting.set(id, ok); window.chrome.webview.postMessage({ id, op, arg }); });
+  if (WEB) return op === 'data' ? webData() : Promise.resolve(null);
+  return Promise.resolve(op === 'data' ? sample() : null);
+}
+// A browser test can ask for a crowd: /island/?eggs=30&birds=10&my=0 (eggs, other birds, my bird's stage or 'none').
+function sample() {
+  const ko0 = document.documentElement.lang === 'ko';
+  const q = new URLSearchParams(location.search), num = (k, d) => (q.has(k) ? Math.max(0, +q.get(k) || 0) : d);
+  const sp = ['magpie', 'sparrow', 'duck', 'parrot', 'pigeon', 'kestrel', 'quail', 'rook', 'cockatiel', 'penguin'];
+  const nEggs = num('eggs', -1), nBirds = num('birds', -1);
+  const birds = nEggs < 0 && nBirds < 0
+    ? Array.from({ length: 18 }, (_, i) => ({ species: sp[i % sp.length], stage: i % 6, known: i % 6 > 0 && i % 4 !== 1, days: i * 2,
+        ...(i % 3 === 0 ? { name: ['Kongi', '콩이', 'Archie'][i % 9 / 3 | 0], tag: String(1000 + i * 271) } : i % 3 === 1 ? { anon: true } : {}),
+        ...(i % 6 > 0 && i % 4 === 1 ? { group: ko0 ? '참새목' : 'Passeriformes' } : {}) }))
+    : [...Array.from({ length: Math.max(0, nEggs) }, (_, i) => ({ species: sp[(i * 3) % sp.length], stage: i % 4 === 3 ? 1 : 0, known: false })),
+       ...Array.from({ length: Math.max(0, nBirds) }, (_, i) => ({ species: sp[i % sp.length], stage: 2 + (i % 4), known: i % 3 !== 1 }))];
+  const my = q.get('my'), mine = my === 'none' ? null : { species: 'magpie', stage: my != null ? +my : 2, known: true, days: 6, name: 'Archie', tag: '4821' };
+  const total = birds.length + (mine ? 1 : 0), eggs = birds.filter(b => b.stage === 0).length + (mine && mine.stage === 0 ? 1 : 0);
+  const stage = q.has('stage') ? +q.get('stage') : total <= 8 ? 1 : total <= 19 ? 2 : total <= 34 ? 3 : total < 60 ? 4 : 5;
+  const next = [9, 20, 35, 60][stage - 1] ?? null;   // the app's FlockIsland.next / Flock.IslandNext
+  const ko = document.documentElement.lang === 'ko';
+  return { birds, mine, counts: { total, eggs, chicks: 0 }, stage, hour: q.has('hour') ? +q.get('hour') : new Date().getHours() + new Date().getMinutes() / 60,
+    weather: { kind: q.get('wx') || 'clear', temp: 12, place: ko ? '서울' : 'Seoul' }, top: 18, lang: ko ? 'ko' : 'en', title: ko ? '둥지섬' : 'Nest Island', next };
+}
+
+// ---- the web page's data: GET /api/flock (cloud/flock.mjs list) in the shape the app gives (IslandWindow.payload) ----
+// A species its owner hasn't found out comes as `look` (the species hashed, cloud/flock.mjs lookOf): found in birds.json the way the
+// app finds it (Flock.species(look:)). The kind found out is said as the app says it (Flock.kindText), English names from groups-en.json
+// (the app's BirdEN.groups).
+let looks = null, groupsEN = null;
+async function lookOf(id) {
+  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('acci-look-v1:' + id));
+  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 12);
+}
+function kindText(k, ko) {
+  if (!k) return null;
+  if (k.genus) { const w = k.genus.split(' '); return ko ? w[0] : w[w.length - 1]; }
+  for (const g of [k.family, k.order]) if (g) return ko ? g : (groupsEN?.[g] || g);
+  return null;
+}
+const islandStage = (total) => total <= 8 ? 1 : total <= 19 ? 2 : total <= 34 ? 3 : total < 60 ? 4 : 5;   // FlockIsland.stage
+async function webData() {
+  const ko = document.documentElement.lang === 'ko';
+  const base = { mine: null, hour: new Date().getHours() + new Date().getMinutes() / 60, top: 18, lang: ko ? 'ko' : 'en', title: ko ? '둥지섬' : 'Nest Island' };
+  try {
+    if (!looks) {
+      const M = await birdsJson;
+      looks = new Map(await Promise.all((M.species || []).map(async (s) => [await lookOf(s.id), s.id])));
+    }
+    if (!ko && !groupsEN) groupsEN = await fetch('groups-en.json').then((r) => r.json()).catch(() => ({}));
+    const r = await fetch(WEB + '?limit=60', { cache: 'no-store' });
+    if (!r.ok) throw new Error('flock ' + r.status);
+    const o = await r.json();
+    const birds = (o.birds || []).map((b) => {
+      const species = b.species || looks.get(b.look);
+      if (!species) return null;
+      const d = { species, stage: b.stage | 0, known: b.known === true, days: b.days };
+      if (b.name) { d.name = b.name; if (b.tag) d.tag = b.tag; } else if (b.anon) d.anon = true;
+      const g = kindText(b.kind, ko); if (g) d.group = g;
+      return d;
+    }).filter(Boolean);
+    const total = o.total | 0, stage = islandStage(total);
+    return { ...base, birds, counts: { total, eggs: o.eggs | 0, chicks: o.chicks | 0 }, stage, next: [9, 20, 35, 60][stage - 1] ?? null };
+  } catch {
+    return { ...base, birds: [], failed: true, stage: 1 };
+  }
+}
+
+const KIND = ['egg', 'hatch', 'chick', 'stubby', 'young', 'adult'];
+const kindOf = (b) => KIND[Math.max(0, Math.min(5, b.stage | 0))] + '.' + b.species;
+// what the panel says of a bird the camera is on (우 12-17): its name as its owner shows it, its age, the kind its owner found out
+const infoOf = (b) => b ? { name: b.name || null, tag: b.tag || null, anon: b.anon === true, days: Number.isFinite(b.days) ? b.days : null, group: b.group || null } : null;
+// Sentences and the title follow the app's language (lang and title come in the address, and again in the data)
+let ko = document.documentElement.lang === 'ko';
+const T = (en, k) => ko ? k : en;
+const WX = { clear: ['Clear', '맑음'], cloudy: ['Cloudy', '흐림'], fog: ['Fog', '안개'], rain: ['Rain', '비'], snow: ['Snow', '눈'], storm: ['Storm', '뇌우'] };
+const PLACES = { '서울': 'Seoul', '부산': 'Busan', '인천': 'Incheon', '대구': 'Daegu', '대전': 'Daejeon', '광주': 'Gwangju', '울산': 'Ulsan', '제주': 'Jeju', '도쿄': 'Tokyo', '오사카': 'Osaka', '뉴욕': 'New York', '런던': 'London', '파리': 'Paris', '베를린': 'Berlin', '로스앤젤레스': 'Los Angeles', '샌프란시스코': 'San Francisco', '시드니': 'Sydney', '싱가포르': 'Singapore', '홍콩': 'Hong Kong', '타이베이': 'Taipei', '베이징': 'Beijing', '상하이': 'Shanghai', '방콕': 'Bangkok', '하노이': 'Hanoi', '호치민': 'Ho Chi Minh City', '토론토': 'Toronto', '밴쿠버': 'Vancouver', '시애틀': 'Seattle', '시카고': 'Chicago' };
+const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many);
+// everyone on the island, eggs too: the server's count covers the whole flock, which can be more than the birds it sent
+function islandTotal(d) {
+  const bs = d.birds || [];
+  return Math.max(bs.length + (d.mine ? 1 : 0), d.counts?.total || 0);
+}
+function countLine(d) {
+  const bs = d.birds || [];
+  const all = bs.length + (d.mine ? 1 : 0);
+  const eggs = bs.filter(b => (b.stage | 0) === 0).length + (d.mine && (d.mine.stage | 0) === 0 ? 1 : 0);
+  // the server's counts cover the whole flock, which can be more than the birds it sent
+  const total = Math.max(all, d.counts?.total || 0), egg = Math.max(eggs, d.counts?.eggs || 0);
+  const birds = total - egg;
+  if (!total) return T('No birds yet', '아직 새가 없어요');
+  if (!birds) return T(plural(egg, 'egg', 'eggs') + ' in the nests', '둥지에 알 ' + egg + '개');
+  // just birds and eggs, no stage breakdown (우 12-12 "1 bird만 나오면 되지 괄호하고 1 chick 이런건 안나와도 될 듯"); same words as Flock.countLine
+  return T(plural(birds, 'bird', 'birds') + (egg ? ' · ' + plural(egg, 'egg', 'eggs') : ''), '새 ' + birds + '마리' + (egg ? ' · 알 ' + egg + '개' : ''));
+}
+const asleep = (h) => h >= 21.5 || h < 4.5;
+function dayLine(d, hour) {
+  const w = d.weather; const bits = [];
+  if (w) {
+    const place = ko ? w.place : (PLACES[w.place] || w.place), wx = WX[w.kind] || WX.clear;
+    bits.push((place ? place + ' · ' : '') + T(wx[0], wx[1]) + (w.temp != null ? ' ' + Math.round(w.temp) + '°' : ''));
+  }
+  if (asleep(hour)) bits.push(T('the birds are asleep', '새들이 자는 시간'));
+  return bits.join(' · ');
+}
+
+// ---- scene ----
+// Speed (우 12-17 "왜이렇게 버벅거려"): the page drew every frame of a 120 Hz display at twice the window's points with
+// 4x antialiasing and redrew the whole island's soft shadows each frame. Now: at most 60 frames a second, no extra
+// antialiasing on a Retina screen (twice the pixels already smooth the edges), the island's shadows
+// redrawn only when the light changes (the island does not move; birds have soft shadows of their own), and if frames
+// still come slowly the page draws fewer pixels.
+const canvas = $('c');
+const dpr = devicePixelRatio || 1;
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: dpr < 2, alpha: true, powerPreference: 'high-performance' });
+} catch (e) {
+  $('err').style.display = 'grid'; $('err').textContent = T('Nest Island needs 3D graphics (WebGL), which is turned off here.', '둥지섬은 3D 그래픽(WebGL)이 필요한데 여기서는 꺼져 있어요.');
+  $('veil').remove();
+  throw e;
+}
+let ratio = Math.min(dpr, 2);
+renderer.setPixelRatio(ratio);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = true;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.setClearColor(0x000000, 0);
+
+let [M, D] = await Promise.all([birdsJson, call('data').then(d => d || sample())]);
+if (D.lang) ko = D.lang === 'ko';
+document.documentElement.lang = ko ? 'ko' : 'en';
+if (D.top) document.documentElement.style.setProperty('--top', D.top + 'px');
+const title = D.title || T('Nest Island', '둥지섬');
+document.title = title; $('title').textContent = $('title').title = title;
+// the island's level (1-5) and how many more birds or eggs grow it to the next; painted again when the flock changes
+function paintLevel(D) {
+  const level = Math.max(1, Math.min(5, D.stage || 1));
+  $('levelText').textContent = T('Lv ' + level, level + '단계');
+  $('level').querySelectorAll('.pips i').forEach((p, i) => p.classList.toggle('on', i < level));
+  $('level').title = T(`Nest Island is at level ${level} of 5. It grows as more birds live on it (eggs count too): a pond at 2, a stream and waterfall at 3, a second hill at 4, a huge tree at 5.`,
+    `둥지섬은 지금 5단계 중 ${level}단계예요. 새가 많이 모일수록 섬이 자라요(알도 세요): 2단계 연못, 3단계 시내와 폭포, 4단계 언덕 하나 더, 5단계 아주 큰 나무.`);
+  const need = D.next && !D.failed ? D.next - islandTotal(D) : null;
+  $('next').textContent = $('next').title = level >= 5 ? T('The island is as big as it gets', '가장 크게 자란 섬이에요')
+    : need > 0 ? T(`${plural(need, 'more bird', 'more birds')} to Lv ${level + 1}`, `${need}마리 더 모이면 ${level + 1}단계`)
+    : T('Grows as more birds come', '새가 더 모이면 자라요');
+}
+paintLevel(D);
+canvas.setAttribute('aria-label', T('A voxel island in the sky with birds living on it', '새들이 사는 하늘의 복셀 섬'));
+const opened = performance.now(), hour0 = D.hour ?? 12;
+const hourNow = () => (hour0 + (performance.now() - opened) / 3600000) % 24;
+
+const world = createWorld(THREE, M, {
+  stage: Math.max(1, Math.min(5, D.stage || 1)), W: innerWidth, H: innerHeight, seed: 11 + (D.stage || 1),
+  pop: (D.birds || []).map(kindOf),
+  // whose owner has not found out the species yet: drawn as they are, never named (우 12-17 "오픈된 정보가 아니면 알려지면 안돼")
+  known: (D.birds || []).map((b) => b.known === true),
+  mine: D.mine ? kindOf(D.mine) : null,
+  mineKnown: D.mine ? D.mine.known !== false : true,
+  info: (D.birds || []).map(infoOf),
+  mineInfo: infoOf(D.mine),
+  hour: hourNow(),
+  weather: D.weather?.kind && D.weather.kind !== 'clear' ? D.weather.kind : null,
+  welcome: D.failed ? (WEB ? T('Could not reach the birds just now. Try again in a moment', '지금은 새들을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요')
+    : T('Could not reach the other birds, so only yours is here', '다른 새들을 불러오지 못해서 내 새만 있어요')) : null,
+  lang: ko ? 'ko' : 'en',
+});
+world.resize(innerWidth, innerHeight);
+if (!window.webkit?.messageHandlers?.acci && !window.chrome?.webview) window.island = world;   // a browser test can reach the world
+const paintCount = (D) => { $('count').textContent = $('count').title = D.failed ? (WEB ? T('Could not reach the birds', '새들을 불러오지 못했어요') : T('Only your bird for now', '지금은 내 새만 있어요')) : countLine(D); };
+if (WEB) $('mine').style.display = 'none';   // a browser has no bird of its own
+paintCount(D);
+$('hint').textContent = T('Drag to turn · scroll to zoom · tap a bird', '끌어서 돌리기 · 스크롤로 확대 · 새를 눌러 보세요');
+
+// ---- camera: my bird (F) · another bird at random (R, a different one each press) · the whole island (I) ----
+function paintButtons() {
+  const others = world.birds.filter((b) => !b.me && b.leaving == null).length;
+  $('mine').querySelector('span').textContent = world.me?.kind === 'egg' ? T('My egg', '내 알') : T('My bird', '내 새');
+  $('other').querySelector('span').textContent = T('Another bird', '다른 새');
+  $('whole').querySelector('span').textContent = T('Whole island', '섬 전체');
+  $('mine').disabled = !world.me;
+  $('mine').title = world.me ? T('Follow my bird (F)', '내 새 따라가기 (F)') : T("You don't have a bird yet, so there is none of yours here", '아직 내 새가 없어서 섬에도 없어요');
+  $('other').disabled = !others;
+  $('other').title = others ? T('Watch another bird, a different one each time (R)', '다른 새 구경하기, 누를 때마다 다른 새 (R)') : T('No other birds here yet', '아직 다른 새가 없어요');
+}
+paintButtons();
+$('whole').title = T('Show the whole island (I)', '섬 전체 보기 (I)');
+function paintCams() {
+  const t = world.view.target;
+  $('mine').setAttribute('aria-pressed', String(!!t && t === world.me));
+  $('other').setAttribute('aria-pressed', String(!!t && t !== world.me));
+  $('whole').setAttribute('aria-pressed', String(!t));
+  $('watching').textContent = $('watching').title = world.watchLine(t);
+  // always there (the panel keeps its size): about the bird the camera is on, or the island's own line when it shows the whole island
+  const others = world.birds.some((b) => !b.me && b.leaving == null);
+  const about = t ? world.aboutLine(t) : others ? T('Press R to watch another bird', 'R을 누르면 다른 새를 볼 수 있어요') : '\u00a0';
+  $('about').textContent = $('about').title = about;
+}
+const watchMine = () => { if (!world.me) return; world.watch(world.view.target === world.me ? null : world.me); paintCams(); };
+const watchOther = () => { world.watchOther(); paintCams(); };
+const watchIsland = () => { world.watch(null); paintCams(); };
+$('mine').onclick = watchMine; $('other').onclick = watchOther; $('whole').onclick = watchIsland;
+paintCams();
+
+// drag to turn, scroll to zoom
+let drag = null, hover = null;
+// every input moves view.goal; the world eases the camera toward it each frame, so turning and zooming glide
+const goal = world.view.goal;
+canvas.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, az: goal.az, el: goal.el, moved: false }; canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener('pointermove', (e) => {
+  if (drag) {
+    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) drag.moved = true;
+    if (drag.moved) { goal.az = drag.az - (e.clientX - drag.x) * 0.006; goal.el = Math.max(0.25, Math.min(1.1, drag.el + (e.clientY - drag.y) * 0.004)); world.turned(); }
+    return;
+  }
+  hover = [e.clientX, e.clientY];   // looked up at most 10 times a second, not on every mouse move
+});
+canvas.addEventListener('pointerleave', () => { hover = null; canvas.style.cursor = ''; });
+// a click (not a drag) on a bird or an egg: it answers; a click on mine also brings the camera to it
+canvas.addEventListener('pointerup', (e) => {
+  const was = drag; drag = null;
+  if (!was || was.moved) return;
+  const b = world.pick(e.clientX, e.clientY);
+  if (!b) return;
+  world.poke(b);
+  if (b.me && world.view.target !== b) { world.watch(b); paintCams(); }
+});
+canvas.addEventListener('wheel', (e) => { e.preventDefault(); goal.zoom = Math.max(0.6, Math.min(4, goal.zoom * Math.exp(-e.deltaY * 0.0015))); }, { passive: false });
+// the window fills its screen: the Mac's full screen (or the page's own)
+const fullScreen = () => !!document.fullscreenElement || (Math.abs(innerWidth - screen.width) < 2 && Math.abs(innerHeight - screen.height) < 2);
+addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) { if ((e.metaKey || e.ctrlKey) && e.key === 'w') call('close'); return; }
+  // esc steps back: from a bird to the whole island, then closes the window. In full screen (우 12-17 "전체화면으로 실행중에
+  // 섬 전체를 보려고 esc를 눌렀더니 전체화면도 같이 풀리는"): the step back to the whole island is the page's, so the key
+  // stops here (preventDefault: the Mac window then doesn't take it as "leave full screen"); on the whole island it isn't
+  // the page's, so the window leaves full screen as any app's would, and it doesn't close. I is the whole island in one key.
+  if (e.key === 'Escape') {
+    if (world.view.target) { e.preventDefault(); watchIsland(); }
+    else if (!fullScreen()) { e.preventDefault(); call('close'); }
+  }
+  else if (e.code === 'KeyI') { e.preventDefault(); watchIsland(); }   // by key position, so a Korean keyboard (ㅑ) works too
+  else if (e.code === 'KeyF') watchMine();   // (ㄹ, ㄱ)
+  else if (e.code === 'KeyR') watchOther();
+  else if (e.key === 'ArrowLeft') { goal.az += 0.12; world.turned(); }
+  else if (e.key === 'ArrowRight') { goal.az -= 0.12; world.turned(); }
+  else if (e.key === '=' || e.key === '+') goal.zoom = Math.min(4, goal.zoom * 1.15);
+  else if (e.key === '-') goal.zoom = Math.max(0.6, goal.zoom / 1.15);
+});
+
+// ---- sky ----
+const stars = $('stars'), sctx = stars.getContext('2d');
+function paintStars() {
+  stars.width = innerWidth; stars.height = innerHeight; sctx.clearRect(0, 0, innerWidth, innerHeight);
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 160; i++) { const x = r() * innerWidth, y = r() * innerHeight * 0.75, z = r() < 0.15 ? 3 : 2; sctx.fillStyle = `rgba(255,255,255,${0.35 + r() * 0.6})`; sctx.fillRect(Math.round(x), Math.round(y), z, z); }
+}
+let painted = '';
+function paintSky() {
+  const key = world.sky.join() + world.night.toFixed(2);
+  if (key === painted) return; painted = key;
+  $('sky').style.background = `linear-gradient(180deg, ${world.sky[0]} 0%, ${world.sky[1]} 100%)`;
+  const cloudy = world.weather && world.weather !== 'clear';
+  stars.style.opacity = cloudy ? 0 : Math.max(0, Math.min(1, world.night));
+  document.body.classList.toggle('dark', world.night > 0.45);
+}
+
+// ---- feed ----
+let shown = '';
+function paintFeed() {
+  const ev = world.events; const key = ev.map(e => e.at).join(',');
+  if (key === shown) return; shown = key;
+  $('log').innerHTML = '';
+  ev.slice(0, 4).forEach((e, i) => { const li = document.createElement('li'); li.textContent = e.text; if (!i) li.className = 'new'; li.style.opacity = 1 - i * 0.18; $('log').appendChild(li); });
+}
+
+addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight, false); world.resize(innerWidth, innerHeight); paintStars(); renderer.shadowMap.needsUpdate = true; });
+renderer.setSize(innerWidth, innerHeight, false);
+paintStars();
+
+// ---- keeping up while the window stays open (우 12-17 "이미 틀어놓은 둥지섬에는 반영이 안되나보네? 즉 리프레시가 안되나보네?"):
+// the page used to ask the app for the flock once, when it opened. Now it asks again every 45 seconds while it is on
+// screen, and when it comes back to the front. New birds and eggs pop in, birds that left shrink away, a bird that grew
+// changes in place (world.sync), and the count, level and buttons follow. If the island reached a new stage, its land
+// has to be built again: the page fades and opens once more behind the clouds. ----
+let asking = false, lastAsk = performance.now();
+const sampled = (d) => (d.counts?.total || 0) > (d.birds || []).length + (d.mine ? 1 : 0);   // the server sent a sample of a bigger flock
+const sameCounts = (a, b) => ['total', 'eggs', 'chicks'].every((k) => (a.counts?.[k] || 0) === (b.counts?.[k] || 0));
+function regrow() {
+  const u = new URL(location.href); u.searchParams.set('hour', hourNow().toFixed(2));
+  document.body.classList.add('regrow'); setTimeout(() => location.replace(u.href), 500);
+}
+async function refresh() {
+  if (asking) return;
+  asking = true; lastAsk = performance.now();
+  let d = null;
+  try { d = await call('data'); } catch { d = null; }
+  asking = false;
+  if (!d || d.failed) return;   // can't reach the flock just now: keep what is on screen
+  if ((d.stage || 1) !== (D.stage || 1)) return regrow();
+  // a sample of a bigger flock comes back mixed differently each time: change the birds only when the counts or mine did
+  const mineSame = (d.mine ? kindOf(d.mine) : null) === (D.mine ? kindOf(D.mine) : null) && (d.mine?.known !== false) === (D.mine?.known !== false);
+  if (D.failed || !sampled(d) || !sameCounts(d, D) || !mineSame) {
+    world.sync((d.birds || []).map(kindOf), d.mine ? kindOf(d.mine) : null, d.mine ? d.mine.known !== false : true, (d.birds || []).map((b) => b.known === true),
+      (d.birds || []).map(infoOf), infoOf(d.mine));
+  } else world.setMineInfo(infoOf(d.mine));   // only my bird's name or age may have changed: nothing moves
+  const wxWas = D.weather?.kind || 'clear', wxNow = d.weather?.kind || 'clear';
+  if (wxNow !== wxWas) { world.setWeather(wxNow === 'clear' ? null : wxNow); renderer.shadowMap.needsUpdate = true; }
+  D = { ...d, hour: D.hour };
+  paintLevel(D); paintCount(D); paintButtons(); paintCams();
+  $('day').textContent = $('day').title = dayLine(D, hourNow());
+}
+setInterval(() => { if (!document.hidden) refresh(); }, 45000);
+const comeBack = () => { if (!document.hidden && performance.now() - lastAsk > 10000) refresh(); };
+document.addEventListener('visibilitychange', comeBack); addEventListener('focus', comeBack);
+
+// ---- the loop: at most about 60 frames a second, evenly spaced; the island's shadows drawn only when the light changes
+// (the birds have their own soft shadows), fewer pixels if frames still come slowly ----
+// A fast display (120 Hz and up) asks for a frame every ~8 ms: those draw every other one. Anything near 60 Hz draws
+// every frame it is asked for; the old cap (next frame no sooner than 16.7 ms later) dropped one frame in about thirty
+// on a display running a little over 60 Hz, which read as a hitch while turning the camera.
+let last = performance.now(), lastHour = -1e9, lastHover = 0, flashShown = -1;
+let ask = { prev: performance.now(), avg: 16.7, odd: false };
+let slow = { since: performance.now() + 2500, sum: 0, n: 0 };   // the first moments (building, first draw) don't count
+// the clouds part once the island has been drawn twice (the first frame builds the shaders), with every label already set
+let drawn = 0;
+const reveal = () => window.revealIsland();
+renderer.setAnimationLoop((now) => {
+  const iv = now - ask.prev; ask.prev = now;
+  if (iv > 2 && iv < 50) ask.avg += (iv - ask.avg) * 0.1;
+  if (ask.avg < 11) { ask.odd = !ask.odd; if (ask.odd) return; }
+  const gap = now - last, dt = Math.min(0.1, gap / 1000); last = now;
+  if (now - lastHour > 20000) { lastHour = now; const h = hourNow(); world.setHour(h); $('day').textContent = $('day').title = dayLine(D, h); renderer.shadowMap.needsUpdate = true; }
+  world.update(dt);
+  if (hover && now - lastHover > 100) { lastHover = now; canvas.style.cursor = world.pick(hover[0], hover[1]) ? 'pointer' : ''; hover = null; }
+  renderer.render(world.scene, world.cam);
+  const fl = Math.round((world.flash || 0) * 35) / 100;
+  if (fl !== flashShown) { flashShown = fl; $('flash').style.opacity = fl; }
+  paintSky(); paintFeed();
+  if (drawn < 2 && ++drawn === 2) reveal();
+  // still slow (over 3 seconds the frames average below ~40 a second): draw fewer pixels, down to one per point
+  if (now > slow.since && gap < 250 && !document.hidden) {
+    slow.sum += gap; slow.n++;
+    if (now - slow.since > 3000) {
+      if (slow.sum / slow.n > 25 && ratio > 1) { ratio = Math.max(1, ratio - 0.25); renderer.setPixelRatio(ratio); renderer.setSize(innerWidth, innerHeight, false); }
+      slow = { since: now, sum: 0, n: 0 };
+    }
+  }
+});
+call('ready');
+</script>
+</body>
+</html>
