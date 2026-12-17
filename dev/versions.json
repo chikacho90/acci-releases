@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.247.5",
+   "date": "2026-12-17T06:46:00Z",
+   "note": "Your bird now really plays when you play with it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.247.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.dmg",
+    "AcciDev-0.5.247.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.zip"
+   }
+  },
+  {
    "v": "0.5.247.4",
    "date": "2026-12-17T06:38:45Z",
    "note": "Other people's birds keep their species to themselves until their owner has found it out.",
@@ -1248,21 +1263,6 @@
     "AcciDev-Setup-0.5.186.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.186/AcciDev-Setup-0.5.186.exe",
     "AcciDev-0.5.186.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.dmg",
     "AcciDev-0.5.186.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.186/AcciDev-0.5.186.zip"
-   }
-  },
-  {
-   "v": "0.5.185",
-   "date": "2026-12-14T12:06:53Z",
-   "note": "Acci Dev checks for updates more often.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.185-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.185/acci-dev-0.5.185-win-x64.zip",
-    "AcciDev-Setup-0.5.185.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.185/AcciDev-Setup-0.5.185.exe"
    }
   }
  ]
