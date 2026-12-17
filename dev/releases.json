@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.5",
-  "name": "Acci Dev 0.5.248.5",
+  "tag_name": "v0.5.248.6",
+  "name": "Acci Dev 0.5.248.6",
   "draft": false,
   "prerelease": false,
-  "body": "New here and want a bird? A starter guide now waits under ↓ until you decide.\n\n- Bird starter guide: on an empty launcher, ↓ shows \"Start Raising a Bird\" at the top until you adopt an egg. It explains adoption step by step, with three choices: Adopt a Bird Now, Don't Use Birds (turns Bird off in Settings), or Close (the guide stays under ↓).\n- Opening the guide no longer marks it as read, and it doesn't vanish when tips are off or after a few launches.\n- Typing bird, adopt, egg, guide or 새 brings the guide up first.\n- Picking an egg: big eggs now fit inside the launcher instead of sticking out above it.\n- Bird can now be turned off in Settings › Bird.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.5",
+  "body": "The bird and egg no longer hang in mid-air when the ground under them goes away.\n\n- [Mac] When an app hides or quits, the Dock changes, or you switch Spaces, the bird checks the floor under it again. If its spot on the Dock is gone, it falls (or glides) to the surface below.\n- [Mac] The bird also checks every couple of seconds, so it never stays in mid-air even if no notice comes.\n- When the window it stands on hides, minimizes, closes or goes behind another window, the egg and every bird stage fall or glide straight down to the next window top, the Dock or taskbar, or the screen's bottom, instead of hopping back to an old spot.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.5.dmg",
-    "size": 18208577,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.5/AcciDev-0.5.248.5.dmg"
+    "name": "AcciDev-0.5.248.6.zip",
+    "size": 14499707,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.zip"
    },
    {
-    "name": "AcciDev-0.5.248.5.zip",
-    "size": 14495453,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.5/AcciDev-0.5.248.5.zip"
+    "name": "AcciDev-0.5.248.6.dmg",
+    "size": 18213922,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.dmg"
    }
   ]
  },
