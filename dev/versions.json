@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.5",
+   "date": "2026-12-17T09:44:51Z",
+   "note": "Launcher Home set to Off now really shows only the logo.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.dmg",
+    "AcciDev-0.5.249.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.zip"
+   }
+  },
+  {
    "v": "0.5.249.4",
    "date": "2026-12-17T09:37:05Z",
    "note": "The launcher now grows with your screen.",
@@ -1212,21 +1227,6 @@
     "AcciDev-Setup-0.5.205.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/AcciDev-Setup-0.5.205.exe",
     "AcciDev-0.5.205.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.dmg",
     "AcciDev-0.5.205.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.zip"
-   }
-  },
-  {
-   "v": "0.5.204",
-   "date": "2026-12-16T05:35:38Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.204.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.dmg",
-    "AcciDev-0.5.204.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.204/AcciDev-0.5.204.zip"
    }
   }
  ]
