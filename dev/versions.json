@@ -48,6 +48,23 @@
    }
   },
   {
+   "v": "0.5.246",
+   "date": "2026-12-17T06:07:10Z",
+   "note": "What's New waits until you read it and 1 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.246.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.246/Acci-0.5.246.dmg",
+    "Acci-0.5.246.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.246/Acci-0.5.246.zip",
+    "acci-0.5.246-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/acci-0.5.246-win-x64.zip",
+    "Acci-Setup-0.5.246.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/Acci-Setup-0.5.246.exe"
+   }
+  },
+  {
    "v": "0.5.245.26",
    "date": "2026-12-17T05:25:37Z",
    "note": "Birds on Nest Island no longer flicker or show striped noise.",
@@ -1242,21 +1259,6 @@
     "win": true
    },
    "files": {}
-  },
-  {
-   "v": "0.5.179",
-   "date": "2026-12-14T11:38:29Z",
-   "note": "Egg Dash is now a journey: your egg rolls out into a wild world",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.179-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/acci-dev-0.5.179-win-x64.zip",
-    "AcciDev-Setup-0.5.179.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.179/AcciDev-Setup-0.5.179.exe"
-   }
   }
  ]
 }
