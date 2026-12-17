@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.19",
+   "date": "2026-12-17T04:02:01Z",
+   "note": "Installer disks no longer pile up on the desktop when you reinstall.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.dmg",
+    "AcciDev-0.5.245.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.zip"
+   }
+  },
+  {
    "v": "0.5.245.18",
    "date": "2026-12-17T03:46:30Z",
    "note": "The bird no longer stands in mid-air next to a small Dock.",
@@ -1261,27 +1276,6 @@
     "acci-dev-0.5.168-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/acci-dev-0.5.168-win-x64.zip",
     "Acci-Setup-0.5.168.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/Acci-Setup-0.5.168.exe",
     "AcciDev-Setup-0.5.168.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.168/AcciDev-Setup-0.5.168.exe"
-   }
-  },
-  {
-   "v": "0.5.167",
-   "date": "2026-12-14T07:16:11Z",
-   "note": "Control mode is calmer and smoother.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.167.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.dmg",
-    "Acci-0.5.167.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/Acci-0.5.167.zip",
-    "AcciDev-0.5.167.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.dmg",
-    "AcciDev-0.5.167.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.167/AcciDev-0.5.167.zip",
-    "acci-0.5.167-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-0.5.167-win-x64.zip",
-    "acci-dev-0.5.167-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/acci-dev-0.5.167-win-x64.zip",
-    "Acci-Setup-0.5.167.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/Acci-Setup-0.5.167.exe",
-    "AcciDev-Setup-0.5.167.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.167/AcciDev-Setup-0.5.167.exe"
    }
   }
  ]
