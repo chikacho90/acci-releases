@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.6",
+   "date": "2026-12-17T09:52:51Z",
+   "note": "You can now delete extensions you made with AI and their projects.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.dmg",
+    "AcciDev-0.5.249.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.zip"
+   }
+  },
+  {
    "v": "0.5.249.5",
    "date": "2026-12-17T09:44:51Z",
    "note": "Launcher Home set to Off now really shows only the logo.",
@@ -1210,23 +1225,6 @@
     "AcciDev-Setup-0.5.206.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.206/AcciDev-Setup-0.5.206.exe",
     "AcciDev-0.5.206.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.dmg",
     "AcciDev-0.5.206.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.206/AcciDev-0.5.206.zip"
-   }
-  },
-  {
-   "v": "0.5.205",
-   "date": "2026-12-16T07:40:26Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.205-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/acci-dev-0.5.205-win-x64.zip",
-    "AcciDev-Setup-0.5.205.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.205/AcciDev-Setup-0.5.205.exe",
-    "AcciDev-0.5.205.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.dmg",
-    "AcciDev-0.5.205.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.205/AcciDev-0.5.205.zip"
    }
   }
  ]
