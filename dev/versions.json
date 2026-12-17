@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.246.2",
+   "date": "2026-12-17T05:48:57Z",
+   "note": "Developer tools: the real Acci can install the newest Acci Dev.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.246.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.dmg",
+    "AcciDev-0.5.246.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.zip"
+   }
+  },
+  {
    "v": "0.5.246.1",
    "date": "2026-12-17T05:41:55Z",
    "note": "The What's New pill stays until you have actually read the notes.",
@@ -1241,21 +1256,6 @@
     "AcciDev-Setup-0.5.178.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.178/AcciDev-Setup-0.5.178.exe",
     "AcciDev-0.5.178.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.dmg",
     "AcciDev-0.5.178.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.178/AcciDev-0.5.178.zip"
-   }
-  },
-  {
-   "v": "0.5.177",
-   "date": "2026-12-14T11:15:56Z",
-   "note": "PR merges run on the Windows runner, so they no longer wait behind other Mac builds.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "AcciDev-0.5.177.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.dmg",
-    "AcciDev-0.5.177.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.177/AcciDev-0.5.177.zip"
    }
   }
  ]
