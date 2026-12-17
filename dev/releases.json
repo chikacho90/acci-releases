@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.248.2",
-  "name": "Acci Dev 0.5.248.2",
+  "tag_name": "v0.5.248.3",
+  "name": "Acci Dev 0.5.248.3",
   "draft": false,
   "prerelease": false,
-  "body": "Set Brightness and Set Volume open their own step, and search puts commands named like what you typed first.\n\n- Typing \"bri\" shows one Set Brightness row instead of a list of percents. Press Enter, then type 40 and Enter, or pick a step with the arrow keys. Esc goes back.\n- Set Volume works the same way (\"vol\", Enter, then a percent or a step). \"brightness 40\" and \"volume 30\" still set it at once.\n- Commands whose own name matches what you typed come before ones found only by their extension's name (\"bird\" shows Bird Status and Bird Settings first). Among those, the ones you use most come first, and a command you use far more often can rise above a closer name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.2",
+  "body": "Nest Island has its own key for the whole island, esc no longer leaves full screen while you follow a bird, and the bird you watch gets an arrow over its head.\n\n- Nest Island: I shows the whole island (the button shows I instead of esc).\n- [Mac] In full screen, esc while following a bird goes back to the whole island and keeps full screen; esc on the whole island leaves full screen instead of closing.\n- Nest Island: the other bird you're watching gets a light blue arrow over its head, like the gold one over yours, instead of a ring on the ground.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.2.dmg",
-    "size": 18167256,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.dmg"
+    "name": "AcciDev-0.5.248.3.zip",
+    "size": 14462325,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.zip"
    },
    {
-    "name": "AcciDev-0.5.248.2.zip",
-    "size": 14462298,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.zip"
+    "name": "AcciDev-0.5.248.3.dmg",
+    "size": 18167214,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.247.10",
-  "name": "Acci Dev Windows 0.5.247.10",
+  "tag_name": "win-v0.5.248.1",
+  "name": "Acci Dev Windows 0.5.248.1",
   "draft": false,
   "prerelease": false,
-  "body": "New Appearance settings page: hide the menu bar icon.\r\n\r\n- [Mac] Settings has a new Appearance page. You can hide the menu bar icon there; the launcher shortcut still opens Acci, and opening Acci again from Spotlight or Finder brings up the launcher.\r\n- [Windows] Settings has a new Appearance page. You can hide the icon in the notification area; the launcher shortcut still opens Acci, and opening Acci again from the Start menu brings up the launcher.\r\n- \"Show launcher on\" moved from Launcher to Appearance.\r\n- [Mac] The on/off switch at the top of an extension's settings page is no longer cut off.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.247.10",
+  "body": "Every permission now says, in one friendly line, what it's for.\r\n\r\n- [Mac] The onboarding permissions step, Settings › Permissions, Diagnostics and the permissions tip show one line per permission saying which feature needs it, like \"Needed to find files in Desktop, Documents and Downloads from the launcher.\"\r\n- [Mac] The macOS permission prompts for App Control and the Desktop, Documents and Downloads folders use the same lines, in English or Korean to match your Mac.\r\n- [Mac] Settings › Permissions now has a Files and Folders row, and a permission whose extensions are all off says it isn't needed for now and is left out of onboarding and the tip.\r\n- [Windows] Start with Windows and the Windows Search index say why they're needed too.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.248.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.247.10-win-x64.zip",
-    "size": 104604652,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/acci-dev-0.5.247.10-win-x64.zip"
+    "name": "acci-dev-0.5.248.1-win-x64.zip",
+    "size": 104714767,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/acci-dev-0.5.248.1-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.247.10.exe",
-    "size": 76045598,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.247.10/AcciDev-Setup-0.5.247.10.exe"
+    "name": "AcciDev-Setup-0.5.248.1.exe",
+    "size": 76159193,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/AcciDev-Setup-0.5.248.1.exe"
    }
   ]
  }
