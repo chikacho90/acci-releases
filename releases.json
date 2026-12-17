@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245",
-  "name": "Acci 0.5.245",
+  "tag_name": "v0.5.246",
+  "name": "Acci 0.5.246",
   "draft": false,
   "prerelease": false,
-  "body": "Friends and 2 more\n\n- Friends\n- Nest Island is smoother and lets you watch any bird\n- Shoo the bothering bird with the keyboard\n- Plus 27 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.245",
+  "body": "What's New waits until you read it and 1 more\n\n- What's New waits until you read it\n- Birds on Nest Island draw clean\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.246",
   "assets": [
    {
-    "name": "Acci-0.5.245.dmg",
-    "size": 16958142,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.dmg"
+    "name": "Acci-0.5.246.zip",
+    "size": 13361192,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.246/Acci-0.5.246.zip"
    },
    {
-    "name": "Acci-0.5.245.zip",
-    "size": 13332286,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.zip"
+    "name": "Acci-0.5.246.dmg",
+    "size": 16988774,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.246/Acci-0.5.246.dmg"
    }
   ],
   "pulled": [
@@ -23,22 +23,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.245",
-  "name": "Windows 0.5.245",
+  "tag_name": "win-v0.5.246",
+  "name": "Windows 0.5.246",
   "draft": false,
   "prerelease": false,
-  "body": "Friends and 2 more\n\n- Friends\n- Nest Island is smoother and lets you watch any bird\n- Shoo the bothering bird with the keyboard\n- Plus 27 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.245",
+  "body": "What's New waits until you read it and 1 more\n\n- What's New waits until you read it\n- Birds on Nest Island draw clean\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.246",
   "assets": [
    {
-    "name": "acci-0.5.245-win-x64.zip",
-    "size": 104568014,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/acci-0.5.245-win-x64.zip"
+    "name": "acci-0.5.246-win-x64.zip",
+    "size": 104571037,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/acci-0.5.246-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.245.exe",
-    "size": 75972445,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/Acci-Setup-0.5.245.exe"
+    "name": "Acci-Setup-0.5.246.exe",
+    "size": 75967915,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/Acci-Setup-0.5.246.exe"
    }
   ],
   "pulled": [
