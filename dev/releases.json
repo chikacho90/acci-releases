@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.4",
-  "name": "Acci Dev 0.5.250.4",
+  "tag_name": "v0.5.250.6",
+  "name": "Acci Dev 0.5.250.6",
   "draft": false,
   "prerelease": false,
-  "body": "Bird eyes sit flatter, and the shine stays on the eye.\n\n- Bird eyes no longer stick far out of the head; every species and every mood now has a nearly flat eye.\n- The white shine sits right on the black of the eye instead of floating at a different depth.\n- Nest Island birds get the same flatter eyes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.4",
+  "body": "Nest Island keeps the bird you watch in view.\n\n- When you follow a bird with F or R, the camera now turns on its own, smoothly, to an angle where trees and rocks don't hide it. Turning the view yourself takes over for a few seconds.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.4.dmg",
-    "size": 18323359,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.4/AcciDev-0.5.250.4.dmg"
+    "name": "AcciDev-0.5.250.6.zip",
+    "size": 14649985,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.6/AcciDev-0.5.250.6.zip"
    },
    {
-    "name": "AcciDev-0.5.250.4.zip",
-    "size": 14635544,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.4/AcciDev-0.5.250.4.zip"
+    "name": "AcciDev-0.5.250.6.dmg",
+    "size": 18334197,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.6/AcciDev-0.5.250.6.dmg"
    }
   ]
  },
