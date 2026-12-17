@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.14",
+   "date": "2026-12-17T03:08:33Z",
+   "note": "Google and Apple sign-ins are separate accounts.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.dmg",
+    "AcciDev-0.5.245.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.zip"
+   }
+  },
+  {
    "v": "0.5.245.12",
    "date": "2026-12-17T03:01:39Z",
    "note": "The Windows setup wizard has a new hand-painted picture.",
@@ -1291,27 +1306,6 @@
     "acci-dev-0.5.163-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/acci-dev-0.5.163-win-x64.zip",
     "Acci-Setup-0.5.163.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/Acci-Setup-0.5.163.exe",
     "AcciDev-Setup-0.5.163.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.163/AcciDev-Setup-0.5.163.exe"
-   }
-  },
-  {
-   "v": "0.5.162",
-   "date": "2026-12-14T06:02:11Z",
-   "note": "Eggs on the adoption screen now have names and 1 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.162.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.dmg",
-    "Acci-0.5.162.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/Acci-0.5.162.zip",
-    "AcciDev-0.5.162.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.dmg",
-    "AcciDev-0.5.162.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.162/AcciDev-0.5.162.zip",
-    "acci-0.5.162-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/acci-0.5.162-win-x64.zip",
-    "acci-dev-0.5.162-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/acci-dev-0.5.162-win-x64.zip",
-    "Acci-Setup-0.5.162.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/Acci-Setup-0.5.162.exe",
-    "AcciDev-Setup-0.5.162.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.162/AcciDev-Setup-0.5.162.exe"
    }
   }
  ]
