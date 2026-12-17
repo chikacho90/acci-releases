@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.7",
+   "date": "2026-12-17T02:24:45Z",
+   "note": "Confetti is bigger, brighter and fuller.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.dmg",
+    "AcciDev-0.5.245.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.zip"
+   }
+  },
+  {
    "v": "0.5.245.6",
    "date": "2026-12-17T02:16:48Z",
    "note": "Claude usage now shows the 5-hour and model limits again.",
@@ -1321,27 +1336,6 @@
     "acci-dev-0.5.158-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/acci-dev-0.5.158-win-x64.zip",
     "Acci-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/Acci-Setup-0.5.158.exe",
     "AcciDev-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/AcciDev-Setup-0.5.158.exe"
-   }
-  },
-  {
-   "v": "0.5.157",
-   "date": "2026-12-14T04:31:15Z",
-   "note": "The launcher shows Search or Ask AI on its logo instead of a switch on the right.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.157.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.dmg",
-    "Acci-0.5.157.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/Acci-0.5.157.zip",
-    "AcciDev-0.5.157.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.dmg",
-    "AcciDev-0.5.157.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.157/AcciDev-0.5.157.zip",
-    "acci-0.5.157-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/acci-0.5.157-win-x64.zip",
-    "acci-dev-0.5.157-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/acci-dev-0.5.157-win-x64.zip",
-    "Acci-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/Acci-Setup-0.5.157.exe",
-    "AcciDev-Setup-0.5.157.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.157/AcciDev-Setup-0.5.157.exe"
    }
   }
  ]
