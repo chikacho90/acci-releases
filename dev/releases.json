@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.10",
-  "name": "Acci Dev 0.5.249.10",
+  "tag_name": "v0.5.249.11",
+  "name": "Acci Dev 0.5.249.11",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.10",
+  "body": "What's New can take you straight to the setting or feature it describes.\n\n- When an update note is about a setting or a feature, the What's New card's first row (Enter) opens that setting or runs that command, like \"Change Launcher Size\". Close moves below it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.10.dmg",
-    "size": 18275812,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.dmg"
+    "name": "AcciDev-0.5.249.11.zip",
+    "size": 14561363,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.zip"
    },
    {
-    "name": "AcciDev-0.5.249.10.zip",
-    "size": 14559491,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.zip"
+    "name": "AcciDev-0.5.249.11.dmg",
+    "size": 18279799,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.dmg"
    }
   ]
  },
