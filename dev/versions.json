@@ -10,7 +10,10 @@
     "mac": true,
     "win": false
    },
-   "files": {}
+   "files": {
+    "AcciDev-0.5.248.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.dmg",
+    "AcciDev-0.5.248.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.zip"
+   }
   },
   {
    "v": "0.5.248.6",
