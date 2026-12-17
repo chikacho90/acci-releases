@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.21",
-  "name": "Acci Dev 0.5.245.21",
+  "tag_name": "v0.5.245.22",
+  "name": "Acci Dev 0.5.245.22",
   "draft": false,
   "prerelease": false,
-  "body": "The installer window's picture is no longer covered by Finder's bars.\n\n- [Mac] The disk image window is a little taller and shows the whole painting, so Finder's path bar and status bar no longer cover it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.21",
+  "body": "The installer window shows the whole picture.\n\n- [Mac] The disk image window shows the whole painting above Finder's path and status bars, with nothing cut off.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.22",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.21.dmg",
-    "size": 17112291,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.dmg"
+    "name": "AcciDev-0.5.245.22.zip",
+    "size": 13300427,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.zip"
    },
    {
-    "name": "AcciDev-0.5.245.21.zip",
-    "size": 13300428,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.zip"
+    "name": "AcciDev-0.5.245.22.dmg",
+    "size": 17009167,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.dmg"
    }
   ]
  },
