@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.9",
+   "date": "2026-12-17T02:31:16Z",
+   "note": "woo birds says why the list is empty.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.dmg",
+    "AcciDev-0.5.245.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.zip"
+   }
+  },
+  {
    "v": "0.5.245.7",
    "date": "2026-12-17T02:24:45Z",
    "note": "Confetti is bigger, brighter and fuller.",
@@ -1315,27 +1330,6 @@
     "acci-dev-0.5.159-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/acci-dev-0.5.159-win-x64.zip",
     "Acci-Setup-0.5.159.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/Acci-Setup-0.5.159.exe",
     "AcciDev-Setup-0.5.159.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.159/AcciDev-Setup-0.5.159.exe"
-   }
-  },
-  {
-   "v": "0.5.158",
-   "date": "2026-12-14T04:40:54Z",
-   "note": "On Windows, Win + arrow keys now arrange windows with Acci, and the Ctrl+Alt window keys start empty.",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.158.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/Acci-0.5.158.dmg",
-    "Acci-0.5.158.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/Acci-0.5.158.zip",
-    "AcciDev-0.5.158.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/AcciDev-0.5.158.dmg",
-    "AcciDev-0.5.158.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.158/AcciDev-0.5.158.zip",
-    "acci-0.5.158-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/acci-0.5.158-win-x64.zip",
-    "acci-dev-0.5.158-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/acci-dev-0.5.158-win-x64.zip",
-    "Acci-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/Acci-Setup-0.5.158.exe",
-    "AcciDev-Setup-0.5.158.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.158/AcciDev-Setup-0.5.158.exe"
    }
   }
  ]
