@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.245.25",
-   "date": "2026-12-17T05:15:49Z",
-   "note": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.",
+   "v": "0.5.245.26",
+   "date": "2026-12-17T05:25:37Z",
+   "note": "Birds on Nest Island no longer flicker or show striped noise.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,6 +11,23 @@
     "win": false
    },
    "files": {
+    "AcciDev-0.5.245.26.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.dmg",
+    "AcciDev-0.5.245.26.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.zip"
+   }
+  },
+  {
+   "v": "0.5.245.25",
+   "date": "2026-12-17T05:15:49Z",
+   "note": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.245.25-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.245.25/acci-dev-0.5.245.25-win-x64.zip",
+    "AcciDev-Setup-0.5.245.25.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.245.25/AcciDev-Setup-0.5.245.25.exe",
     "AcciDev-0.5.245.25.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.dmg",
     "AcciDev-0.5.245.25.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.zip"
    }
@@ -1241,23 +1258,6 @@
     "AcciDev-Setup-0.5.175.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.175/AcciDev-Setup-0.5.175.exe",
     "AcciDev-0.5.175.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.dmg",
     "AcciDev-0.5.175.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.175/AcciDev-0.5.175.zip"
-   }
-  },
-  {
-   "v": "0.5.174",
-   "date": "2026-12-14T10:12:41Z",
-   "note": "Record any launcher shortcut, and see when Acci and Acci Dev share one and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.174-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/acci-dev-0.5.174-win-x64.zip",
-    "AcciDev-Setup-0.5.174.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.174/AcciDev-Setup-0.5.174.exe",
-    "AcciDev-0.5.174.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.dmg",
-    "AcciDev-0.5.174.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.174/AcciDev-0.5.174.zip"
    }
   }
  ]
