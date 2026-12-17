@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.9",
-  "name": "Acci Dev 0.5.245.9",
+  "tag_name": "v0.5.245.10",
+  "name": "Acci Dev 0.5.245.10",
   "draft": false,
   "prerelease": false,
-  "body": "woo birds says why the list is empty.\n\n- woo birds shows the reason (not signed in, not on the woo list, no email on the Acci Dev account, server unreachable) instead of \"0 Birds\", with Enter to sign in or try again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.9",
+  "body": "The Mac installer window has a new hand-painted picture.\n\n- [Mac] The disk image window now shows a magpie carrying Acci across a snowy hanok yard to a laptop, with a house cat that thinks it's a tiger watching. Drag Acci along the ink arrow onto Applications to install.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.9.dmg",
-    "size": 14061917,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.dmg"
+    "name": "AcciDev-0.5.245.10.zip",
+    "size": 13243731,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.zip"
    },
    {
-    "name": "AcciDev-0.5.245.9.zip",
-    "size": 13243392,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.zip"
+    "name": "AcciDev-0.5.245.10.dmg",
+    "size": 16675147,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.dmg"
    }
   ]
  },
