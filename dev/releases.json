@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.24",
-  "name": "Acci Dev 0.5.245.24",
+  "tag_name": "v0.5.245.25",
+  "name": "Acci Dev 0.5.245.25",
   "draft": false,
   "prerelease": false,
-  "body": "Your egg or bird can now get on and off the Dock, and arrow keys move it faster.\n\n- [Mac] A new egg starts in the empty bottom-right corner instead of on top of the Dock.\n- [Mac] When it roams all screens, an egg rolls off the Dock edge and tumbles down; chicks step off or hop back up when the Dock is within jump reach.\n- [Mac] Jumping off the Dock lands beside it, and jumping (or double-jumping) toward the Dock lands on top when the jump is high enough.\n- Arrow keys in Control mode now roll the egg smoothly at a steady speed and move chicks and birds farther per step.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.24",
+  "body": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.\n\n- Release to Acci now offers the newest Mac Acci Dev build (it offered 0.5.239, the last one with a Windows Dev build). When that build has no Windows Dev build yet, the row says GitHub builds Windows from the same code during the release.\n- Type \"Release to Acci\" (or \"Acci로 배포\") to open it; `woo ship` is gone.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.25",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.24.dmg",
-    "size": 17018860,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.dmg"
+    "name": "AcciDev-0.5.245.25.zip",
+    "size": 13312165,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.zip"
    },
    {
-    "name": "AcciDev-0.5.245.24.zip",
-    "size": 13311067,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.zip"
+    "name": "AcciDev-0.5.245.25.dmg",
+    "size": 17020108,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.dmg"
    }
   ]
  },
