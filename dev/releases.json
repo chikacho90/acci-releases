@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.247.1",
-  "name": "Acci Dev 0.5.247.1",
+  "tag_name": "v0.5.247.4",
+  "name": "Acci Dev 0.5.247.4",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island opens cleanly behind a short cloud reveal and shows how big the island has grown.\n\n- Nest Island no longer flashes English text and a different layout before switching: it opens in your language under a short cloud cover that parts once everything is ready.\n- In Korean the window and the island are titled 둥지섬 instead of Nest Island.\n- The island's stage is shown next to the title (Lv 1 to 5, with five pips), with what each stage adds and how many more birds the next stage needs.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.1",
+  "body": "Other people's birds keep their species to themselves until their owner has found it out.\n\n- Nest Island no longer names another person's bird by species while it is an egg or its owner hasn't learned what it is; labels and activity lines say \"a hatchling\", \"a chick\" or \"a bird\" instead.\n- Friend and bird cards show a bird's species only after its owner knows it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.247.1.zip",
-    "size": 13372561,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.zip"
+    "name": "AcciDev-0.5.247.4.zip",
+    "size": 13380232,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.zip"
    },
    {
-    "name": "AcciDev-0.5.247.1.dmg",
-    "size": 17084501,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.dmg"
+    "name": "AcciDev-0.5.247.4.dmg",
+    "size": 17093363,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.dmg"
    }
   ]
  },
