@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.249.15",
+   "date": "2026-12-17T10:49:50Z",
+   "note": "The empty search field always shows a plain search hint.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.249.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.dmg",
+    "AcciDev-0.5.249.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.zip"
+   }
+  },
+  {
    "v": "0.5.249.12",
    "date": "2026-12-17T10:36:30Z",
    "note": "Naming your bird is one simple step now, and Nest Island tells you who you're watching.",
@@ -23,9 +38,11 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
+    "acci-dev-0.5.249.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.11/acci-dev-0.5.249.11-win-x64.zip",
+    "AcciDev-Setup-0.5.249.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.11/AcciDev-Setup-0.5.249.11.exe",
     "AcciDev-0.5.249.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.dmg",
     "AcciDev-0.5.249.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.zip"
    }
@@ -1212,23 +1229,6 @@
     "win": true
    },
    "files": {}
-  },
-  {
-   "v": "0.5.214",
-   "date": "2026-12-16T08:41:43Z",
-   "note": "Moving Nest Island or the Games window to another display with a window key no longer closes Acci.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.214-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/acci-dev-0.5.214-win-x64.zip",
-    "AcciDev-Setup-0.5.214.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/AcciDev-Setup-0.5.214.exe",
-    "AcciDev-0.5.214.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.dmg",
-    "AcciDev-0.5.214.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.zip"
-   }
   }
  ]
 }
