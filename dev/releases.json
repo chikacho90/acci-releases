@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.22",
-  "name": "Acci Dev 0.5.245.22",
+  "tag_name": "v0.5.245.23",
+  "name": "Acci Dev 0.5.245.23",
   "draft": false,
   "prerelease": false,
-  "body": "The installer window shows the whole picture.\n\n- [Mac] The disk image window shows the whole painting above Finder's path and status bars, with nothing cut off.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.22",
+  "body": "The Nest Island panel keeps one size whichever bird you watch.\n\n- Nest Island's top-left panel no longer grows and shrinks when you switch cameras: it always shows one line on what you are watching (your bird, another bird, or the whole island), and a long line ends in … with the full text on hover.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.23",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.22.zip",
-    "size": 13300427,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.zip"
+    "name": "AcciDev-0.5.245.23.zip",
+    "size": 13300839,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.zip"
    },
    {
-    "name": "AcciDev-0.5.245.22.dmg",
-    "size": 17009167,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.dmg"
+    "name": "AcciDev-0.5.245.23.dmg",
+    "size": 17009635,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.dmg"
    }
   ]
  },
