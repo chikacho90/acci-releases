@@ -138,6 +138,21 @@
    }
   },
   {
+   "v": "0.5.249",
+   "date": "2026-12-17T10:39:05Z",
+   "note": "A starter guide for adopting your bird and 2 more",
+   "mac": "out",
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.249.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.dmg",
+    "Acci-0.5.249.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.zip"
+   }
+  },
+  {
    "v": "0.5.248.8",
    "date": "2026-12-17T09:21:39Z",
    "note": "Window Management now helps when Raycast or another app already holds its shortcuts.",
@@ -1211,21 +1226,6 @@
     "AcciDev-Setup-0.5.214.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.214/AcciDev-Setup-0.5.214.exe",
     "AcciDev-0.5.214.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.dmg",
     "AcciDev-0.5.214.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.214/AcciDev-0.5.214.zip"
-   }
-  },
-  {
-   "v": "0.5.213",
-   "date": "2026-12-16T08:33:57Z",
-   "note": "Groundwork for sharing extensions you make with Acci.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.213-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/acci-dev-0.5.213-win-x64.zip",
-    "AcciDev-Setup-0.5.213.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.213/AcciDev-Setup-0.5.213.exe"
    }
   }
  ]
