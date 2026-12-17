@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.8",
-  "name": "Acci Dev 0.5.248.8",
+  "tag_name": "v0.5.249.3",
+  "name": "Acci Dev 0.5.249.3",
   "draft": false,
   "prerelease": false,
-  "body": "Window Management now helps when Raycast or another app already holds its shortcuts.\n\n- [Mac] When another app holds some window shortcuts, Settings › Window Management says how many, opens that app with the exact steps to turn them off (Raycast: Settings › Extensions › Window Management), or moves Acci's keys to ⌃⌥⌘ in one click.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.8",
+  "body": "Publishing an extension while signed out now says to sign in instead of \"GitHub 404\".\n\n- \"Publish to Store\" without an Acci account asks you to sign in (Settings › Account) rather than showing a GitHub error.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.8.dmg",
-    "size": 18225933,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.dmg"
+    "name": "AcciDev-0.5.249.3.zip",
+    "size": 14510932,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.zip"
    },
    {
-    "name": "AcciDev-0.5.248.8.zip",
-    "size": 14509807,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.8/AcciDev-0.5.248.8.zip"
+    "name": "AcciDev-0.5.249.3.dmg",
+    "size": 18226147,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.dmg"
    }
   ]
  },
