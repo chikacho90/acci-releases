@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.24",
+   "date": "2026-12-17T05:09:00Z",
+   "note": "Your egg or bird can now get on and off the Dock, and arrow keys move it faster.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.24.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.dmg",
+    "AcciDev-0.5.245.24.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.zip"
+   }
+  },
+  {
    "v": "0.5.245.23",
    "date": "2026-12-17T05:02:01Z",
    "note": "The Nest Island panel keeps one size whichever bird you watch.",
@@ -1245,23 +1260,6 @@
     "AcciDev-Setup-0.5.173.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.173/AcciDev-Setup-0.5.173.exe",
     "AcciDev-0.5.173.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.dmg",
     "AcciDev-0.5.173.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.173/AcciDev-0.5.173.zip"
-   }
-  },
-  {
-   "v": "0.5.172",
-   "date": "2026-12-14T09:46:51Z",
-   "note": "Your bird is now your account picture until you choose a photo and 7 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.172-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/acci-dev-0.5.172-win-x64.zip",
-    "AcciDev-Setup-0.5.172.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.172/AcciDev-Setup-0.5.172.exe",
-    "AcciDev-0.5.172.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.dmg",
-    "AcciDev-0.5.172.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.172/AcciDev-0.5.172.zip"
    }
   }
  ]
