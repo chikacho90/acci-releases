@@ -123,6 +123,21 @@
    }
   },
   {
+   "v": "0.5.247",
+   "date": "2026-12-17T07:41:20Z",
+   "note": "Your bird really plays now and 2 more",
+   "mac": "out",
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.247.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.247/Acci-0.5.247.dmg",
+    "Acci-0.5.247.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.247/Acci-0.5.247.zip"
+   }
+  },
+  {
    "v": "0.5.246.5",
    "date": "2026-12-17T06:08:45Z",
    "note": "Every account now has its own name, and birds with the same name get a number to tell them apart.",
@@ -1240,23 +1255,6 @@
     "AcciDev-Setup-0.5.192.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.192/AcciDev-Setup-0.5.192.exe",
     "AcciDev-0.5.192.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.dmg",
     "AcciDev-0.5.192.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.192/AcciDev-0.5.192.zip"
-   }
-  },
-  {
-   "v": "0.5.191",
-   "date": "2026-12-14T13:01:59Z",
-   "note": "Type define and a word to see its meaning right in the launcher",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.191-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/acci-dev-0.5.191-win-x64.zip",
-    "AcciDev-Setup-0.5.191.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.191/AcciDev-Setup-0.5.191.exe",
-    "AcciDev-0.5.191.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.dmg",
-    "AcciDev-0.5.191.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.191/AcciDev-0.5.191.zip"
    }
   }
  ]
