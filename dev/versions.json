@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.7",
+   "date": "2026-12-17T11:41:19Z",
+   "note": "Bird tips now read \"새 키우기 팁\" in Korean, so they no longer look like \"new tips\".",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.dmg",
+    "AcciDev-0.5.250.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.zip"
+   }
+  },
+  {
    "v": "0.5.250.6",
    "date": "2026-12-17T11:33:48Z",
    "note": "Nest Island keeps the bird you watch in view.",
@@ -1214,21 +1229,6 @@
    "files": {
     "AcciDev-0.5.223.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.dmg",
     "AcciDev-0.5.223.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.223/AcciDev-0.5.223.zip"
-   }
-  },
-  {
-   "v": "0.5.222",
-   "date": "2026-12-16T09:55:05Z",
-   "note": "Onboarding text now breaks into even lines, and the first screen's button says you're starting without signing in.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.222.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.dmg",
-    "AcciDev-0.5.222.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.222/AcciDev-0.5.222.zip"
    }
   }
  ]
