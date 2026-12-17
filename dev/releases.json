@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.3",
-  "name": "Acci Dev 0.5.249.3",
+  "tag_name": "v0.5.249.4",
+  "name": "Acci Dev 0.5.249.4",
   "draft": false,
   "prerelease": false,
-  "body": "Publishing an extension while signed out now says to sign in instead of \"GitHub 404\".\n\n- \"Publish to Store\" without an Acci account asks you to sign in (Settings › Account) rather than showing a GitHub error.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.3",
+  "body": "The launcher now grows with your screen.\n\n- On a big display the launcher is taller and shows more rows; on a laptop it stays as before.\n- New Launcher size setting under Settings › Appearance: Small, Medium or Large.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.3.dmg",
-    "size": 18226147,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.dmg"
+    "name": "AcciDev-0.5.249.4.zip",
+    "size": 14519270,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.zip"
    },
    {
-    "name": "AcciDev-0.5.249.3.zip",
-    "size": 14510932,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.zip"
+    "name": "AcciDev-0.5.249.4.dmg",
+    "size": 18233557,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.dmg"
    }
   ]
  },
