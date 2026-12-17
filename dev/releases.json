@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.6",
-  "name": "Acci Dev 0.5.245.6",
+  "tag_name": "v0.5.245.7",
+  "name": "Acci Dev 0.5.245.7",
   "draft": false,
   "prerelease": false,
-  "body": "Claude usage now shows the 5-hour and model limits again.\n\n- Claude's 5-hour limit shows even when no session has started yet (\"Not started\" instead of a missing row).\n- Model-specific weekly limits such as Fable are read from Claude's new limits list and get their own bars.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.6",
+  "body": "Confetti is bigger, brighter and fuller.\n\n- Confetti now bursts with more, larger pieces in five bright colors (red, yellow, green, blue, purple).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.6.dmg",
-    "size": 14062033,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.dmg"
+    "name": "AcciDev-0.5.245.7.zip",
+    "size": 13242528,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.zip"
    },
    {
-    "name": "AcciDev-0.5.245.6.zip",
-    "size": 13242349,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.zip"
+    "name": "AcciDev-0.5.245.7.dmg",
+    "size": 14062210,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.dmg"
    }
   ]
  },
