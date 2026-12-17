@@ -26,7 +26,7 @@
    "title": "Every permission says what it's for and 2 more",
    "items": [
     "Every permission says what it's for",
-    "The launcher's bottom bar and actions panel work like Raycast's",
+    "The launcher gets a new bottom bar and actions panel",
     "Nest Island and Games in their own windows",
     "Plus one smaller improvement or bug fix."
    ],
@@ -34,7 +34,7 @@
     "title": "권한마다 왜 필요한지 알려 줘요 외 2가지",
     "items": [
      "권한마다 왜 필요한지 알려 줘요",
-     "런처 아래 바와 동작 메뉴가 Raycast처럼 바뀌었어요",
+     "런처에 새 아래 바와 동작 메뉴가 생겼어요",
      "둥지섬과 게임 창이 따로 떠요",
      "그 밖에 작은 개선과 버그 수정 1가지가 들어 있어요."
     ]
@@ -590,7 +590,7 @@
     "Control My Bird and Follow the Cursor are in the bird's right-click menu",
     "Eggs get Keep the Egg Warm and Egg Dash there too",
     "Visibility, Reacts to Touch and Nest Island options are in the menu as well",
-    "The System extension is now called System Actions, like Raycast. Typing ‘system’ still lists all of its commands.",
+    "The System extension is now called System Actions. Typing ‘system’ still lists all of its commands.",
     "Set Brightness moved into System Actions. Settings no longer has a separate Brightness extension.",
     "‘brightness 40’ still sets every screen at once, and external monitors still change through DDC/CI."
    ],
@@ -600,7 +600,7 @@
      "새 오른쪽 클릭 메뉴에 내 새 조작하기·커서 따라오기가 생겼어요",
      "알이면 알 품기·데굴데굴 달리기도 거기서 해요",
      "보이기·만지면 반응하기·둥지섬 설정도 메뉴에 있어요",
-     "System 확장 이름이 Raycast처럼 System Actions가 됐어요. ‘system’을 치면 그대로 명령이 다 나와요.",
+     "System 확장 이름이 System Actions가 됐어요. ‘system’을 치면 그대로 명령이 다 나와요.",
      "Set Brightness가 System Actions 안으로 들어갔어요. 설정에 따로 된 Brightness 확장은 없어요.",
      "‘brightness 40’은 그대로 모든 화면 밝기를 한 번에 맞추고, 바깥 모니터도 그대로 DDC/CI로 바꿔요."
     ]
