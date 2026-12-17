@@ -394,8 +394,8 @@
    "v": "0.5.239",
    "date": "2026-12-16T11:27:12Z",
    "note": "Extensions can't start programs any more and 21 more",
-   "mac": "out",
-   "win": "out",
+   "mac": "pulled",
+   "win": "pulled",
    "dev": {
     "mac": true,
     "win": true
