@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.248.6",
-  "name": "Acci Dev 0.5.248.6",
+  "tag_name": "v0.5.248.7",
+  "name": "Acci Dev 0.5.248.7",
   "draft": false,
   "prerelease": false,
-  "body": "The bird and egg no longer hang in mid-air when the ground under them goes away.\n\n- [Mac] When an app hides or quits, the Dock changes, or you switch Spaces, the bird checks the floor under it again. If its spot on the Dock is gone, it falls (or glides) to the surface below.\n- [Mac] The bird also checks every couple of seconds, so it never stays in mid-air even if no notice comes.\n- When the window it stands on hides, minimizes, closes or goes behind another window, the egg and every bird stage fall or glide straight down to the next window top, the Dock or taskbar, or the screen's bottom, instead of hopping back to an old spot.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.6",
+  "body": "Every built-in extension, Bird and AI included, can be turned off, and Weather is built in again.\n\n- Bird, AI, System Actions, Window Management, Games and Weather now have an on/off switch on their page in Acci Settings, like the other extensions.\n- A turned-off extension leaves the launcher completely: its commands, rows, tips, menu items and shortcuts are gone until you turn it back on.\n- Turning Bird off hides the bird on the desktop and pauses its egg, tips and Nest Island updates. Your bird and its records are kept, and it comes back as it was when you turn Bird on again.\n- Turning AI off removes the ask rows, Tab's AI mode and Alt+Enter (⌥↩ on Mac). Your sign-ins stay as they are.\n- Weather is a built-in extension again, so you no longer need to get it from the Store. It uses Open-Meteo, which is free and needs no key.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.248.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.248.6.dmg",
-    "size": 18213922,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.dmg"
+    "name": "AcciDev-0.5.248.7.zip",
+    "size": 14500631,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.zip"
    },
    {
-    "name": "AcciDev-0.5.248.6.zip",
-    "size": 14499707,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.zip"
+    "name": "AcciDev-0.5.248.7.dmg",
+    "size": 18216579,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.dmg"
    }
   ]
  },
