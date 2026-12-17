@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.5",
-  "name": "Acci Dev 0.5.245.5",
+  "tag_name": "v0.5.245.6",
+  "name": "Acci Dev 0.5.245.6",
   "draft": false,
   "prerelease": false,
-  "body": "An app typed in full comes first, even when an extension's list matches too.\n\n- Typing a full name like \"acci dev\" puts the Acci Dev app first; the extension's developer commands (and \"acci …\" commands) come under it instead of replacing it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.5",
+  "body": "Claude usage now shows the 5-hour and model limits again.\n\n- Claude's 5-hour limit shows even when no session has started yet (\"Not started\" instead of a missing row).\n- Model-specific weekly limits such as Fable are read from Claude's new limits list and get their own bars.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.5.zip",
-    "size": 13236434,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.5/AcciDev-0.5.245.5.zip"
+    "name": "AcciDev-0.5.245.6.zip",
+    "size": 13242349,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.zip"
    },
    {
-    "name": "AcciDev-0.5.245.5.dmg",
-    "size": 14058815,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.5/AcciDev-0.5.245.5.dmg"
+    "name": "AcciDev-0.5.245.6.dmg",
+    "size": 14062033,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.dmg"
    }
   ]
  },
