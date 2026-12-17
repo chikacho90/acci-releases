@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.7",
-  "name": "Acci Dev 0.5.245.7",
+  "tag_name": "v0.5.245.9",
+  "name": "Acci Dev 0.5.245.9",
   "draft": false,
   "prerelease": false,
-  "body": "Confetti is bigger, brighter and fuller.\n\n- Confetti now bursts with more, larger pieces in five bright colors (red, yellow, green, blue, purple).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.7",
+  "body": "woo birds says why the list is empty.\n\n- woo birds shows the reason (not signed in, not on the woo list, no email on the Acci Dev account, server unreachable) instead of \"0 Birds\", with Enter to sign in or try again.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.9",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.7.dmg",
-    "size": 14062210,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.dmg"
+    "name": "AcciDev-0.5.245.9.zip",
+    "size": 13243392,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.zip"
    },
    {
-    "name": "AcciDev-0.5.245.7.zip",
-    "size": 13242528,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.zip"
+    "name": "AcciDev-0.5.245.9.dmg",
+    "size": 14061917,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.9/AcciDev-0.5.245.9.dmg"
    }
   ]
  },
