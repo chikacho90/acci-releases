@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.245.5",
+   "date": "2026-12-17T02:09:30Z",
+   "note": "An app typed in full comes first, even when an extension's list matches too.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.245.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.5/AcciDev-0.5.245.5.dmg",
+    "AcciDev-0.5.245.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.5/AcciDev-0.5.245.5.zip"
+   }
+  },
+  {
    "v": "0.5.245.4",
    "date": "2026-12-16T17:59:26Z",
    "note": "Friends: add other Acci users as friends. One sends a request, the other accepts.",
@@ -1333,27 +1348,6 @@
     "acci-dev-0.5.156-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/acci-dev-0.5.156-win-x64.zip",
     "Acci-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/Acci-Setup-0.5.156.exe",
     "AcciDev-Setup-0.5.156.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.156/AcciDev-Setup-0.5.156.exe"
-   }
-  },
-  {
-   "v": "0.5.155",
-   "date": "2026-12-14T03:58:46Z",
-   "note": "The launcher keeps your place",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.155.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.dmg",
-    "Acci-0.5.155.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/Acci-0.5.155.zip",
-    "AcciDev-0.5.155.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.dmg",
-    "AcciDev-0.5.155.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.155/AcciDev-0.5.155.zip",
-    "acci-0.5.155-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/acci-0.5.155-win-x64.zip",
-    "acci-dev-0.5.155-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/acci-dev-0.5.155-win-x64.zip",
-    "Acci-Setup-0.5.155.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/Acci-Setup-0.5.155.exe",
-    "AcciDev-Setup-0.5.155.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.155/AcciDev-Setup-0.5.155.exe"
    }
   }
  ]
