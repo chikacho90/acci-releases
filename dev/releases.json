@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.245.16",
-  "name": "Acci Dev 0.5.245.16",
+  "tag_name": "v0.5.245.17",
+  "name": "Acci Dev 0.5.245.17",
   "draft": false,
   "prerelease": false,
-  "body": "The daily anonymous signal now carries the previous day's launcher numbers.\n\n- It counts how often the launcher was opened, runs by kind, Acci's own commands, AI questions, open and search times, and the names of the 10 apps you opened most from the launcher. Search text, files, window titles, AI chats and clipboard contents are never sent. The privacy policy says what is sent.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.16",
+  "body": "Bird picking shows which bird you're raising for now\n\n- When your account has more than one bird and you haven't picked yet, the bird you're raising for now has a green check, comes first, and is named in the notice above the list. Its details say it's only for now, until you pick.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.17",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.16.dmg",
-    "size": 16703546,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.dmg"
+    "name": "AcciDev-0.5.245.17.zip",
+    "size": 13291222,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.zip"
    },
    {
-    "name": "AcciDev-0.5.245.16.zip",
-    "size": 13290086,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.zip"
+    "name": "AcciDev-0.5.245.17.dmg",
+    "size": 16707583,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.dmg"
    }
   ]
  },
