@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.10",
+   "date": "2026-12-17T14:52:53Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.10/AcciDev-0.5.250.10.dmg",
+    "AcciDev-0.5.250.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.10/AcciDev-0.5.250.10.zip"
+   }
+  },
+  {
    "v": "0.5.250.9",
    "date": "2026-12-17T14:45:12Z",
    "note": "\"What should I fetch?\" now shows up in the launcher home mix too.",
@@ -1214,21 +1229,6 @@
    "files": {
     "AcciDev-0.5.231.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.dmg",
     "AcciDev-0.5.231.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.231/AcciDev-0.5.231.zip"
-   }
-  },
-  {
-   "v": "0.5.227",
-   "date": "2026-12-16T10:44:12Z",
-   "note": "A cleaner way back inside the launcher.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.227.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.227/AcciDev-0.5.227.dmg",
-    "AcciDev-0.5.227.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.227/AcciDev-0.5.227.zip"
    }
   }
  ]
