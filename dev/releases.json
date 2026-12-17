@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249.7",
-  "name": "Acci Dev 0.5.249.7",
+  "tag_name": "v0.5.249.8",
+  "name": "Acci Dev 0.5.249.8",
   "draft": false,
   "prerelease": false,
-  "body": "New here and want a bird? A starter guide now waits under ↓ until you decide and 1 more\n\n- Bird starter guide: on an empty launcher, ↓ shows \"Start Raising a Bird\" at the top until you adopt an egg. It explains adoption step by step, with three choices: Adopt a Bird Now, Don't Use Birds (turns Bird off in Settings), or Close (the guide stays under ↓).\n- Opening the guide no longer marks it as read, and it doesn't vanish when tips are off or after a few launches.\n- Typing bird, adopt, egg, guide or 새 brings the guide up first.\n- Picking an egg: big eggs now fit inside the launcher instead of sticking out above it.\n- Bird can now be turned off in Settings › Bird.\n- Bird tips: once you have an egg, ↓ on an empty launcher shows the next thing to try with your bird: keep the egg warm, name it, attach a name tag, look closer, take care of it, play Acci Run, let it follow the cursor, visit Nest Island, control it, choose where it plays, see how it's doing. Each tip's button takes you straight to that feature, and a tip goes away once you've tried it.\n- Every bird tip has Not Now, Don't Show This Bird Tip Again and Don't Show Bird Tips Anymore. Type bird tips to see them all or turn them back on.\n- Tips leave the ↓ list once you've done what they suggest (for example, opened AI Settings from Connect Another AI) or chosen Not Now. Type tips to see them again.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.7",
+  "body": "When you play with your bird, its spin is now a real turn in 3D.\n\n- The bird turns round once on the spot, showing its side and back, instead of flattening like a card flipping\n- It starts and ends facing the way it stood\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.249.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.249.7.dmg",
-    "size": 18261806,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.7/AcciDev-0.5.249.7.dmg"
+    "name": "AcciDev-0.5.249.8.zip",
+    "size": 14553832,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.8/AcciDev-0.5.249.8.zip"
    },
    {
-    "name": "AcciDev-0.5.249.7.zip",
-    "size": 14548345,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.7/AcciDev-0.5.249.7.zip"
+    "name": "AcciDev-0.5.249.8.dmg",
+    "size": 18268562,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.8/AcciDev-0.5.249.8.dmg"
    }
   ]
  },
