@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.247.5",
-  "name": "Acci Dev 0.5.247.5",
+  "tag_name": "v0.5.247.7",
+  "name": "Acci Dev 0.5.247.7",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird now really plays when you play with it.\n\n- Play makes the bird light up: wide eyes and a \"!\", three happy hops with its wings up and music notes, a spin in place, a big jump with stars, then a landing with smiling eyes and hearts.\n- It always says a little something while you play.\n- Pat, feed, play and wash from the launcher now wait for the bird to land at its spot, so it no longer freezes in mid-air and its reaction isn't cut off.\n- [Windows] Care from the launcher used to do nothing while the bird flew back down. It now happens once it lands.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.5",
+  "body": "Nest Island keeps up with the flock while it's open, moves more smoothly, and the bird you're watching is easy to spot.\n\n- An open Nest Island now picks up new birds and eggs, birds that grew, and the island's count and level, without closing it.\n- When you watch another bird, a light blue ring of blocks circles its feet, so you can tell it from your own bird's gold arrow.\n- Dragging, scrolling and the arrow keys now glide the camera instead of jumping.\n- The island no longer skips frames now and then while you turn it.\n- Birds have soft round shadows under them.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.247.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.247.5.dmg",
-    "size": 17099941,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.dmg"
+    "name": "AcciDev-0.5.247.7.zip",
+    "size": 13403833,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.zip"
    },
    {
-    "name": "AcciDev-0.5.247.5.zip",
-    "size": 13388989,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.zip"
+    "name": "AcciDev-0.5.247.7.dmg",
+    "size": 17109466,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.dmg"
    }
   ]
  },
