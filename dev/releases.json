@@ -1,41 +1,41 @@
 [
  {
-  "tag_name": "v0.5.245.25",
-  "name": "Acci Dev 0.5.245.25",
+  "tag_name": "v0.5.245.26",
+  "name": "Acci Dev 0.5.245.26",
   "draft": false,
   "prerelease": false,
-  "body": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.\n\n- Release to Acci now offers the newest Mac Acci Dev build (it offered 0.5.239, the last one with a Windows Dev build). When that build has no Windows Dev build yet, the row says GitHub builds Windows from the same code during the release.\n- Type \"Release to Acci\" (or \"Acci로 배포\") to open it; `woo ship` is gone.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.25",
+  "body": "Birds on Nest Island no longer flicker or show striped noise.\n\n- Patterned patches on a bird (a magpie's white belly, an egg's spots) sat in the same plane as the body under them and fought over the screen; the patch now sits a hair above, so each bird draws clean at any zoom and angle.\n- Birds still cast shadows on the island but no longer take speckled shadows on their own bodies.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.245.26",
   "assets": [
    {
-    "name": "AcciDev-0.5.245.25.dmg",
-    "size": 17020108,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.dmg"
+    "name": "AcciDev-0.5.245.26.zip",
+    "size": 13313360,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.zip"
    },
    {
-    "name": "AcciDev-0.5.245.25.zip",
-    "size": 13312165,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.zip"
+    "name": "AcciDev-0.5.245.26.dmg",
+    "size": 17021141,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.dmg"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.240",
-  "name": "Acci Dev Windows 0.5.240",
+  "tag_name": "win-v0.5.245.25",
+  "name": "Acci Dev Windows 0.5.245.25",
   "draft": false,
   "prerelease": false,
-  "body": "Changes you make while a sync is running are no longer undone\r\n\r\n- If you renamed your bird or swapped its species while Acci was syncing with your account, the server's older copy could overwrite the change. Acci now keeps the change and sends it on the next sync.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.240",
+  "body": "Release to Acci offers the newest Acci Dev build again, and is typed by its own name.\r\n\r\n- Release to Acci now offers the newest Mac Acci Dev build (it offered 0.5.239, the last one with a Windows Dev build). When that build has no Windows Dev build yet, the row says GitHub builds Windows from the same code during the release.\r\n- Type \"Release to Acci\" (or \"Acci로 배포\") to open it; `woo ship` is gone.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.245.25",
   "assets": [
    {
-    "name": "acci-dev-0.5.240-win-x64.zip",
-    "size": 104505914,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/acci-dev-0.5.240-win-x64.zip"
+    "name": "acci-dev-0.5.245.25-win-x64.zip",
+    "size": 104582898,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.245.25/acci-dev-0.5.245.25-win-x64.zip"
    },
    {
-    "name": "AcciDev-Setup-0.5.240.exe",
-    "size": 74841790,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/AcciDev-Setup-0.5.240.exe"
+    "name": "AcciDev-Setup-0.5.245.25.exe",
+    "size": 75994033,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.245.25/AcciDev-Setup-0.5.245.25.exe"
    }
   ]
  }
