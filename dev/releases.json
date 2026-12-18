@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.252.3",
-  "name": "Acci Dev 0.5.252.3",
+  "tag_name": "v0.5.252.4",
+  "name": "Acci Dev 0.5.252.4",
   "draft": false,
   "prerelease": false,
-  "body": "- The privacy page now describes usage statistics in one short line.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.3",
+  "body": "Fixes a crash while checking an extension made with AI.\n\n- [Mac] The extension check no longer crashes when it runs without a screen (for example inside the AI's own workspace).\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.252.3.zip",
-    "size": 14717611,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.zip",
-    "sha256": "675b62972d75fd9b3f430ff5389b11b24cd9ca72f6efcfec089dba44461c54ff"
+    "name": "AcciDev-0.5.252.4.zip",
+    "size": 14718256,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.zip",
+    "sha256": "094645bc3c16497730ea9342ecc1155e98389084f8a1622f0f08e79697315e56"
    },
    {
-    "name": "AcciDev-0.5.252.3.dmg",
-    "size": 18402826,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.dmg",
-    "sha256": "7dc46d67b0fbb5d0c757f33e26a65129b0bf7405ae1f2ed79bd00e1d2828fe30"
+    "name": "AcciDev-0.5.252.4.dmg",
+    "size": 18403087,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.dmg",
+    "sha256": "2fcffd366389acb39c6f053ee569efa7c4712149553318e94d9c99ba970339a0"
    }
   ]
  },
