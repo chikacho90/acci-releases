@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.15",
+   "date": "2026-12-18T17:50:27Z",
+   "note": "Acci opens again on every macOS it supports.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.dmg",
+    "AcciDev-0.5.253.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.zip"
+   }
+  },
+  {
    "v": "0.5.253.14",
    "date": "2026-12-18T10:06:47Z",
    "note": "Your bird no longer grows up while you're chasing off another bird, and you find out what bird it is by taking a closer look.",
@@ -1218,21 +1233,6 @@
     "AcciDev-Setup-0.5.245.25.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.245.25/AcciDev-Setup-0.5.245.25.exe",
     "AcciDev-0.5.245.25.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.dmg",
     "AcciDev-0.5.245.25.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.25/AcciDev-0.5.245.25.zip"
-   }
-  },
-  {
-   "v": "0.5.245.24",
-   "date": "2026-12-17T05:09:00Z",
-   "note": "Your egg or bird can now get on and off the Dock, and arrow keys move it faster.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.24.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.dmg",
-    "AcciDev-0.5.245.24.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.24/AcciDev-0.5.245.24.zip"
    }
   }
  ]
