@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.16",
+   "date": "2026-12-18T04:21:15Z",
+   "note": "Publishing from the maker chat now asks once before sending, and goes to you only unless you say otherwise.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.dmg",
+    "AcciDev-0.5.250.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.zip"
+   }
+  },
+  {
    "v": "0.5.250.15",
    "date": "2026-12-18T04:14:12Z",
    "note": "Create Extension and Create Game keep the AI inside the project folder",
@@ -1212,21 +1227,6 @@
     "acci-dev-0.5.239-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/acci-dev-0.5.239-win-x64.zip",
     "Acci-Setup-0.5.239.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/Acci-Setup-0.5.239.exe",
     "AcciDev-Setup-0.5.239.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.239/AcciDev-Setup-0.5.239.exe"
-   }
-  },
-  {
-   "v": "0.5.238",
-   "date": "2026-12-16T11:23:45Z",
-   "note": "Moving the mouse over the launcher now lights up the row under the pointer.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.238.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.dmg",
-    "AcciDev-0.5.238.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.238/AcciDev-0.5.238.zip"
    }
   }
  ]
