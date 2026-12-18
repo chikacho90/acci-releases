@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.252.2",
+   "date": "2026-12-18T06:46:48Z",
+   "note": "Birds on Nest Island no longer get stuck inside rocks, trees or the ground.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.252.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.dmg",
+    "AcciDev-0.5.252.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.zip"
+   }
+  },
+  {
    "v": "0.5.252.1",
    "date": "2026-12-18T06:36:30Z",
    "note": "Typing in the launcher no longer waits on an app lookup.",
@@ -1214,21 +1229,6 @@
    "files": {
     "AcciDev-0.5.245.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.dmg",
     "AcciDev-0.5.245.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.7/AcciDev-0.5.245.7.zip"
-   }
-  },
-  {
-   "v": "0.5.245.6",
-   "date": "2026-12-17T02:16:48Z",
-   "note": "Claude usage now shows the 5-hour and model limits again.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.dmg",
-    "AcciDev-0.5.245.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.6/AcciDev-0.5.245.6.zip"
    }
   }
  ]
