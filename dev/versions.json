@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.10",
+   "date": "2026-12-18T09:33:23Z",
+   "note": "A grubby bird now looks grubby in one of five ways instead of square smudges on its face.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.dmg",
+    "AcciDev-0.5.253.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.zip"
+   }
+  },
+  {
    "v": "0.5.253.8",
    "date": "2026-12-18T09:24:42Z",
    "note": "Nest Island stays open while Acci updates.",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.dmg",
     "AcciDev-0.5.245.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.zip"
-   }
-  },
-  {
-   "v": "0.5.245.19",
-   "date": "2026-12-17T04:02:01Z",
-   "note": "Installer disks no longer pile up on the desktop when you reinstall.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.dmg",
-    "AcciDev-0.5.245.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.19/AcciDev-0.5.245.19.zip"
    }
   }
  ]
