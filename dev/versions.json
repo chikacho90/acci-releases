@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.7",
+   "date": "2026-12-18T08:30:46Z",
+   "note": "The launcher home can now show design principles.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.dmg",
+    "AcciDev-0.5.253.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.zip"
+   }
+  },
+  {
    "v": "0.5.253.3",
    "date": "2026-12-18T08:21:08Z",
    "note": "Status now shows inside the launcher.",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.18.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.18/AcciDev-0.5.245.18.dmg",
     "AcciDev-0.5.245.18.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.18/AcciDev-0.5.245.18.zip"
-   }
-  },
-  {
-   "v": "0.5.245.17",
-   "date": "2026-12-17T03:38:16Z",
-   "note": "Bird picking shows which bird you're raising for now",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.dmg",
-    "AcciDev-0.5.245.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.zip"
    }
   }
  ]
