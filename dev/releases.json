@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.15",
-  "name": "Acci Dev 0.5.253.15",
+  "tag_name": "v0.5.253.16",
+  "name": "Acci Dev 0.5.253.16",
   "draft": false,
   "prerelease": false,
-  "body": "Acci opens again on every macOS it supports.\n\n- [Mac] A Dev build was marked as needing a newer macOS than it does, so macOS refused to open it. The app now always asks for macOS 26 or later.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.15",
+  "body": "Acci no longer shows as always using the Dock\n\n- [Mac] The bird checks where the Dock is only when the Dock may have changed (an app opened or closed, the Dock or screens changed), instead of every two seconds. macOS's privacy list in the menu bar no longer keeps Acci listed as using the Dock.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.16",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.15.dmg",
-    "size": 18383862,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.dmg",
-    "sha256": "0496088124b6075aeac4748c2b3436cba16b05b81e5567bd2c3b31949e73b5ff"
+    "name": "AcciDev-0.5.253.16.zip",
+    "size": 14747854,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.16/AcciDev-0.5.253.16.zip",
+    "sha256": "37ceb5e1ba667c61c5d5a240931fd162d6e895a392b5eb306fecebae14fb71fb"
    },
    {
-    "name": "AcciDev-0.5.253.15.zip",
-    "size": 14747255,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.zip",
-    "sha256": "523fe2f463550712b33cd64acb4973afc06f7bb5153be26567655aa58d2d2733"
+    "name": "AcciDev-0.5.253.16.dmg",
+    "size": 18385841,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.16/AcciDev-0.5.253.16.dmg",
+    "sha256": "0a6c31cca9a903bd337d437fcb65cbd995c123b3425779fc366793ec21363428"
    }
   ]
  },
