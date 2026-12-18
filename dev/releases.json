@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.16",
-  "name": "Acci Dev 0.5.250.16",
+  "tag_name": "v0.5.250.17",
+  "name": "Acci Dev 0.5.250.17",
   "draft": false,
   "prerelease": false,
-  "body": "Publishing from the maker chat now asks once before sending, and goes to you only unless you say otherwise.\n\n- When you say \"publish it to the store\" while making an extension or a game, Acci shows one line with the name, the version and who gets it, and waits: Enter (or the Publish button) sends it, Esc (or Cancel) drops it.\n- When you name nobody, it is published for you only. Say \"publish to testers\", add tester emails, or say \"publish to everyone\" to share it wider.\n- Requests to build something that happen to contain the word, like \"add a publish button\", now go to the AI instead of uploading.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.16",
+  "body": "The status shelf is bigger and easier to see.\n\n- Typing status shows the shelf at one clear size, whatever size your bird is.\n- A soft shadow around the shelf keeps it readable on light and dark desktops.\n- The shelf stays over your bird's head while it moves.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.17",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.16.dmg",
-    "size": 18366323,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.dmg"
+    "name": "AcciDev-0.5.250.17.zip",
+    "size": 14676845,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.zip"
    },
    {
-    "name": "AcciDev-0.5.250.16.zip",
-    "size": 14677306,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.zip"
+    "name": "AcciDev-0.5.250.17.dmg",
+    "size": 18367010,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.dmg"
    }
   ]
  },
