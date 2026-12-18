@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.19",
-  "name": "Acci Dev 0.5.253.19",
+  "tag_name": "v0.5.253.20",
+  "name": "Acci Dev 0.5.253.20",
   "draft": false,
   "prerelease": false,
-  "body": "The shortcut check in About and General now agree, and both say what the launcher shortcut clashes with.\n\n- [Mac] About › Diagnostics no longer warns about a macOS shortcut that Acci already turned off, so it matches General.\n- [Mac] When the launcher shortcut does clash, About and General name what it clashes with, and Fix opens the sheet that moves the other key.\n- [Windows] About › Diagnostics names the app or the other Acci using the launcher shortcut, the same way General does.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.19",
+  "body": "The launcher's list shows the results for what you typed again.\n\n- [Mac] After typing a word such as \"version\", the list could keep showing the apps that matched its first letter while Enter already went to the right result. The list now always draws the current results.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.20",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.19.dmg",
-    "size": 18401803,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.dmg",
-    "sha256": "8acaf1d4e74984aa32c4983564700e0687662a2cd2f6d333abc4bf3b48d63d74"
+    "name": "AcciDev-0.5.253.20.zip",
+    "size": 14757445,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.zip",
+    "sha256": "f9039b7345e303fa8f4828435379252ec656ea77cd9d3a999122fcbe6c71715d"
    },
    {
-    "name": "AcciDev-0.5.253.19.zip",
-    "size": 14758025,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.zip",
-    "sha256": "eff7c5c105520f1991a50256ec5306e1f027088a6d066ee262e4a4f8eb34b05a"
+    "name": "AcciDev-0.5.253.20.dmg",
+    "size": 18401955,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.dmg",
+    "sha256": "431ba9debd45b47aa0114a9ad240b280c57ebd0a3e2072c2e4e45fd87b19f5e4"
    }
   ]
  },
