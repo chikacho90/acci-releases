@@ -449,10 +449,19 @@ function buildBird(THREE, M, id, mats) {
   const pal = (k) => parseInt((M.pal[k] || SHARED[k] || '#ff00ff').slice(1), 16);
   const root = new THREE.Group(), pose = new THREE.Group(), inner = new THREE.Group();
   root.add(pose); pose.add(inner);
-  let y1 = 0, x0 = 0, x1 = 0;
-  for (const p of ch.parts) for (const b of p.b) { y1 = Math.max(y1, b[4]); x0 = Math.min(x0, b[0]); x1 = Math.max(x1, b[3]); }
+  let y1 = 0, x0 = 0, x1 = 0, rad = 0, reach = 0;
+  const wing = { x: 0, z: 0, l: 0, th: 0 }, tail = { lo: Infinity, hi: 0 };   // the wing hangs from its shoulder; how high the tail sits
+  for (const p of ch.parts) for (const b of p.b) {
+    y1 = Math.max(y1, b[4]); x0 = Math.min(x0, b[0]); x1 = Math.max(x1, b[3]);
+    // how far the bird reaches out from the point it stands on, whichever way it faces: the body (head, beak, wings,
+    // legs) and, with the tail, the whole bird. The island keeps every block that far from it (우 12-18 "구조물에 낑겨있는 새")
+    const far = Math.hypot(Math.max(-b[0], b[3]), Math.max(-b[2], b[5]));
+    reach = Math.max(reach, far); if (p.n !== 'tail') rad = Math.max(rad, far);
+    if (p.n === 'wingL') { wing.z = Math.abs(p.piv[2]); wing.l = Math.max(wing.l, p.piv[1] - b[1]); wing.th = Math.max(wing.th, Math.max(Math.abs(b[2]), Math.abs(b[5])) - wing.z); wing.x = Math.max(wing.x, -b[0], b[3]); }
+    if (p.n === 'tail') { tail.lo = Math.min(tail.lo, b[1]); tail.hi = Math.max(tail.hi, b[4]); }
+  }
   const hc = y1 * 0.5; pose.position.y = hc; inner.position.y = -hc;
-  const parts = {};
+  const parts = {}, probes = [];
   // every box of the bird in model space, in the model's order (glints right after their eye)
   const all = ch.parts.map((p) => {
     const bx = [];
@@ -479,9 +488,13 @@ function buildBird(THREE, M, id, mats) {
     // now drawn only when the light changes, and each bird has a soft shadow of its own under it (blobs, in the world).
     const m = new THREE.Mesh(boxGeo(THREE, bx, 1.06, 0.86), mats.bird); m.castShadow = false; m.receiveShadow = false;
     g.add(m); parts[p.n] = g;
+    // the corners of the part, to keep it out of the island's blocks as it moves (우 12-18 "구조물에 낑겨있는 새")
+    m.geometry.computeBoundingBox(); const bb = m.geometry.boundingBox;
+    for (const x of [bb.min.x, bb.max.x]) for (const y of [bb.min.y, bb.max.y]) for (const z of [bb.min.z, bb.max.z]) probes.push([m, new THREE.Vector3(x, y, z)]);
   });
   root.scale.setScalar(SC);
-  return { root, pose, parts, h: y1 * SC, hc, len: (x1 - x0) * SC, fly: ch.fly };
+  return { root, pose, parts, probes, h: y1 * SC, hc, len: (x1 - x0) * SC, rad: rad * SC, reach: reach * SC, fly: ch.fly,
+    wing: wing.l ? { x: wing.x * SC, z: wing.z * SC, l: wing.l * SC, th: wing.th * SC } : null, tail: tail.hi ? { lo: tail.lo * SC, hi: tail.hi * SC } : null };
 }
 
 // ---------------- the world ----------------
@@ -667,6 +680,206 @@ export function createWorld(THREE, M, opts = {}) {
   const walkable = (x, z) => I.walkSet.has(Math.floor(x) + ',' + Math.floor(z));
   const swimmable = (x, z) => I.waterSet.has(Math.floor(x) + ',' + Math.floor(z));
   const birds = [];
+
+  // ---- room for a bird's body (우 12-18 "둥지섬에서 이렇게 구조물에 낑겨있는 새가 보이네. 이러면 안되는거아니야?") ----
+  // Birds used to be points: a spot was fine when the block right on that ground cell was empty, so a bird stood with its
+  // body in the next cell's rock, trunk, bush or higher ground, landed half inside a crown, and a bird resting in a tree
+  // slid down through it to the grass. Now every bird is a round body (a.rb across, a.hb tall) and it only stands, walks,
+  // swims or lands where no block and no solid decoration (mushroom, hanging vine, stream rock) is inside that body.
+  // It stands on the highest ground under its feet, so walking onto a step lifts it up the step instead of into it.
+  const blockers = new Map();   // decorations big enough to bump into, by ground cell
+  for (const d of I.deco) {
+    const s = d.s ?? 1, sy = d.sy ?? s;
+    if (s < 0.34 || sy < 0.18) continue;   // flowers, grass, reeds, moss and lily pads are walked through
+    const b = { x0: d.x - s / 2, x1: d.x + s / 2, z0: d.z - s / 2, z1: d.z + s / 2, y0: d.y, y1: d.y + sy };
+    for (let i = Math.floor(b.x0); i <= Math.floor(b.x1); i++) for (let j = Math.floor(b.z0); j <= Math.floor(b.z1); j++) {
+      const k = i + ',' + j; if (!blockers.has(k)) blockers.set(k, []); blockers.get(k).push(b);
+    }
+  }
+  // the solid blocks (not water, not a waterfall) in a flat grid: how tall each is, 0 for none. Looked up many times a frame
+  const G = { x0: Infinity, y0: Infinity, z0: Infinity, x1: -Infinity, y1: -Infinity, z1: -Infinity };
+  for (const v of I.vox.values()) { G.x0 = Math.min(G.x0, v.x); G.x1 = Math.max(G.x1, v.x); G.y0 = Math.min(G.y0, v.y); G.y1 = Math.max(G.y1, v.y); G.z0 = Math.min(G.z0, v.z); G.z1 = Math.max(G.z1, v.z); }
+  G.nx = G.x1 - G.x0 + 1; G.ny = G.y1 - G.y0 + 1; G.nz = G.z1 - G.z0 + 1;
+  const solid = new Float32Array(Math.max(0, G.nx * G.ny * G.nz));
+  for (const v of I.vox.values()) if (v.kind !== 'water' && v.kind !== 'fall') solid[((v.x - G.x0) * G.ny + (v.y - G.y0)) * G.nz + (v.z - G.z0)] = v.sy ?? 1;
+  const wetG = new Uint8Array(Math.max(0, G.nx * G.nz));
+  for (const k in top) if (top[k].water) { const [x, z] = k.split(',').map(Number); if (x >= G.x0 && x <= G.x1 && z >= G.z0 && z <= G.z1) wetG[(x - G.x0) * G.nz + (z - G.z0)] = 1; }
+  const wetAt = (i, j) => i >= G.x0 && i <= G.x1 && j >= G.z0 && j <= G.z1 && wetG[(i - G.x0) * G.nz + (j - G.z0)] === 1;
+  const blockH = (i, k, j) => (i < G.x0 || i > G.x1 || k < G.y0 || k > G.y1 || j < G.z0 || j > G.z1) ? 0 : solid[((i - G.x0) * G.ny + (k - G.y0)) * G.nz + (j - G.z0)];
+  // nothing solid inside the upright round body r across around (x, z), from y0 up to y1
+  function fits(x, y0, z, r, y1) {
+    const a0 = y0 + 0.02, a1 = y1 - 0.02;
+    for (let i = Math.floor(x - r); i <= Math.floor(x + r); i++) for (let j = Math.floor(z - r); j <= Math.floor(z + r); j++) {
+      const ex = x - clamp(x, i, i + 1), ez = z - clamp(z, j, j + 1);
+      if (ex * ex + ez * ez >= r * r) continue;
+      const wet = wetAt(i, j);
+      for (let k = Math.floor(a0); k <= Math.floor(a1); k++) {
+        if (wet && k < 0) continue;   // the pond's floor, under the water
+        const sy = blockH(i, k, j); if (!sy) continue;
+        if (k + sy > a0 && k < a1) return false;
+      }
+      const bs = blockers.get(i + ',' + j);
+      if (bs) for (const b of bs) {
+        if (b.y1 <= a0 || b.y0 >= a1) continue;
+        const fx = x - clamp(x, b.x0, b.x1), fz = z - clamp(z, b.z0, b.z1);
+        if (fx * fx + fz * fz < r * r) return false;
+      }
+    }
+    return true;
+  }
+  // is the point inside a block or a decoration it would bump into
+  function solidAt(x, y, z) {
+    const i = Math.floor(x), k = Math.floor(y), j = Math.floor(z);
+    if (!(k < 0 && wetAt(i, j))) { const sy = blockH(i, k, j); if (sy && y < k + sy) return true; }
+    const bs = blockers.get(i + ',' + j);
+    if (bs) for (const b of bs) if (x > b.x0 && x < b.x1 && z > b.z0 && z < b.z1 && y > b.y0 && y < b.y1) return true;
+    return false;
+  }
+  // a long tail sticks out behind, past the round body: facing h, is the space behind clear for it
+  function tailOk(a, h, px = a.pos.x, py = a.pos.y, pz = a.pos.z) {
+    const tl = a.m.tail, far = a.m.reach + 0.12;   // and a little more as it sways
+    if (!tl || far <= a.rb) return true;
+    for (const dh of [0, 0.15, -0.15]) {
+      const cx = Math.cos(h + dh), cz = Math.sin(h + dh);
+      for (let d = a.rb, last = false; !last; d += 0.2) {
+        if (d >= far) { d = far; last = true; }
+        for (const y of [tl.lo - 0.3, tl.lo, (tl.lo + tl.hi) / 2, tl.hi, tl.hi + 0.25, tl.hi + 0.45])   // dipped as it leans up to sing, cocked up to dance or run
+          if (solidAt(px - cx * d, py + y, pz - cz * d)) return false;
+      }
+    }
+    return true;
+  }
+  // how far out a wing reaches, raised by w and stretched by s
+  const wingOut = (a, w, s) => { const g = a.m.wing; return g ? Math.hypot(g.x * (s > 1 ? 1 + (s - 1) * 0.35 : 1), g.z + g.th + g.l * s * Math.sin(Math.min(Math.abs(w), Math.PI / 2))) : 0; };
+  // the room around a bird where it stands, as wide as the clear circle around its body (up to a full wingspan)
+  function roomAt(a) {
+    const key = Math.round(a.pos.x * 20) + ',' + Math.round(a.pos.y * 20) + ',' + Math.round(a.pos.z * 20);
+    if (a.roomKey === key) return a.room;
+    const x = a.pos.x, y = a.pos.y + 0.05, z = a.pos.z, y1 = a.pos.y + a.hb;
+    let lo = a.m.rad, hi = a.full;
+    if (fits(x, y, z, hi, y1)) lo = hi;
+    else if (!fits(x, y, z, lo, y1)) lo = 0;
+    else for (let n = 0; n < 6; n++) { const m = (lo + hi) / 2; if (fits(x, y, z, m, y1)) lo = m; else hi = m; }
+    a.roomKey = key; a.room = lo;
+    return lo;
+  }
+  // a bird on its feet in a tight spot keeps its wings in and its feathers down, and turns its tail away from what's behind it
+  function mind(a, dt) {
+    if (a.on === 'air' || a.state === 'fly' || a.state === 'circle') return;
+    const an = a.an, room = roomAt(a) - 0.06 - (a.lunge || 0);
+    if (wingOut(a, an.wing, an.span) > room) {
+      an.span = 1;
+      const g = a.m.wing;
+      if (g && wingOut(a, an.wing, an.span) > room) an.wing = Math.sign(an.wing || 1) * Math.asin(clamp((Math.sqrt(Math.max(0, room * room - g.x * g.x)) - g.z - g.th) / g.l, 0, 1));
+    }
+    if (a.m.rad * (an.puff || 1) > room) an.puff = Math.max(1, room / a.m.rad);
+    // leaning (pecking, singing, waddling) swings the head out: only as far as there's room
+    const lean = room > a.m.rad ? Math.asin(clamp((room - a.m.rad) / (a.m.h * 0.5), 0, 1)) : 0;
+    an.pitch = clamp(an.pitch || 0, -lean, lean); an.roll = clamp(an.roll || 0, -lean, lean);
+    if (!tailOk(a, a.head)) {
+      if (a.on === 'ground') an.tail = Math.max(an.tail || 0, 0.8);   // tail up, over the step it's coming down
+      for (let n = 1; n <= 12; n++) for (const sg of [1, -1]) {
+        const h = a.head + sg * n * Math.PI / 12;
+        if (tailOk(a, h)) { a.head += angDiff(a.head, h) * Math.min(1, dt * 8); return; }
+      }
+    }
+  }
+  // the last word, after posing: if any corner of the bird is inside a block above its feet, it calms the move down
+  // (tail, then wings and feathers, then leaning and hopping) until it's clear
+  const cv = new THREE.Vector3();
+  function clipped(a) {
+    a.m.root.updateMatrixWorld(true);
+    const foot = a.pos.y + 0.04;
+    for (const [o, q] of a.m.probes) { cv.copy(q).applyMatrix4(o.matrixWorld); if (cv.y > foot && solidAt(cv.x, cv.y, cv.z)) return true; }
+    return false;
+  }
+  const CALM = [(an) => { an.tail = 0; an.wag = 0; }, (an) => { an.wing = 0; an.span = 1; an.puff = 1; }, (an, a) => { an.pitch = 0; an.roll = 0; an.look = 0; an.bob = Math.min(an.bob, 0); a.lunge = 0; }];
+  function unclip(a) {
+    if (a.nested || a.on === 'air' || a.state === 'fly' || a.state === 'circle' || roomAt(a) >= a.full || !clipped(a)) return;   // in the open nothing can reach a block
+    for (const f of CALM) { f(a.an, a); pose(a); if (!clipped(a)) return; }
+  }
+  // the ground cells under a round body
+  function under(x, z, r, f) {
+    for (let i = Math.floor(x - r); i <= Math.floor(x + r); i++) for (let j = Math.floor(z - r); j <= Math.floor(z + r); j++) {
+      const ex = x - clamp(x, i, i + 1), ez = z - clamp(z, j, j + 1);
+      if (ex * ex + ez * ez < r * r) f(i, j);
+    }
+  }
+  // the highest ground (or water) under a body r across: where its feet are
+  function floorAt(x, z, r) {
+    let y = null;
+    under(x, z, r, (i, j) => { const c = top[i + ',' + j]; if (c) y = Math.max(y ?? -9, c.water ? 0.62 : c.h + 1); });
+    return y;
+  }
+  const AFLOAT = 0.63;   // feet at or below this are on the water, and the body sits a third of its height low in it
+  // where bird a can stand at (x, z) on the island's ground (and, with wet, on the water): the height of its feet, or null
+  function footY(a, x, z, wet) {
+    const c = top[Math.floor(x) + ',' + Math.floor(z)];
+    if (!c || (c.water ? !(wet && c.r < 0.9) : !walkable(x, z))) return null;
+    const y = floorAt(x, z, a.rb); if (y == null) return null;
+    return fits(x, y <= AFLOAT ? y - a.m.h * 0.35 : y, z, a.rb, y + a.hb) ? y : null;
+  }
+  // where bird a can sit on top of something (a crown, a rock, a log, a nest's rim) at (x, z), with its feet between ylo
+  // and yhi: the height of its feet, or null. The point right under it has to hold it up.
+  function perchY(a, x, z, ylo, yhi) {
+    let y = null, held = false;
+    const ci = Math.floor(x), cj = Math.floor(z);
+    under(x, z, a.rb, (i, j) => {
+      for (let k = Math.floor(yhi); k >= Math.floor(ylo) - 1; k--) {
+        const sy = blockH(i, k, j); if (!sy) continue;
+        const t = k + sy;
+        if (t >= ylo && t <= yhi) { y = Math.max(y ?? -99, t); if (i === ci && j === cj) held = true; }
+        break;
+      }
+    });
+    if (!held || y == null || !fits(x, y, z, a.rb, y + a.hb)) return null;
+    return y;
+  }
+  // another bird (not flying) already standing there
+  const crowded = (a, x, y, z) => birds.some((b) => b !== a && b.on !== 'air' && !b.leaving && Math.abs(b.pos.y - y) < 1.2 && Math.hypot(b.pos.x - x, b.pos.z - z) < (a.rb + b.rb) * 0.85);
+  const shuffled = (list) => { const s = list.slice(); for (let i = s.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [s[i], s[j]] = [s[j], s[i]]; } return s; };
+  // a free spot on the grass for bird a, near (cx, cz) when given: [x, y, z], or null
+  function groundSpot(a, cx, cz, r) {
+    let spare = null;
+    for (const [gx, gz] of shuffled(cx == null ? I.walk : I.walk.filter(([x, z]) => Math.hypot(x - cx, z - cz) < r))) {
+      for (const [ox, oz] of [[0, 0], [(R() - 0.5) * 0.6, (R() - 0.5) * 0.6]]) {
+        const x = gx + ox, z = gz + oz, y = footY(a, x, z, false);
+        if (y == null) continue;
+        const ok = tailOk(a, Math.atan2(z - a.pos.z, x - a.pos.x), x, y, z);   // its tail clear, the way it walks or flies in
+        if (ok && !crowded(a, x, y, z)) return [x, y, z];
+        if (ok || !spare) spare = [x, y, z];
+      }
+    }
+    return spare;
+  }
+  // a free spot on open water for bird a: [x, y, z], or null
+  function waterSpot(a, near) {
+    let list = I.water;
+    if (near) list = list.slice().sort((p, q) => Math.hypot(p[0] - near.x, p[1] - near.z) - Math.hypot(q[0] - near.x, q[1] - near.z)).slice(0, 12);
+    for (const [x, z] of shuffled(list)) { const y = footY(a, x, z, true); if (y != null && y <= AFLOAT && !crowded(a, x, y, z)) return [x, y, z]; }
+    return null;
+  }
+  // a spot on top of perch p (a crown, a tree, a rock, a log, an islet) where bird a fits: {x, y, z, perch}, or null
+  function perchSpot(a, p) {
+    const offs = [];
+    for (let dx = -1.5; dx <= 1.5; dx += 0.5) for (let dz = -1.5; dz <= 1.5; dz += 0.5) if (dx * dx + dz * dz <= 2.4) offs.push([dx, dz]);
+    for (const [dx, dz] of shuffled(offs)) {
+      const x = p.x + dx, z = p.z + dz, y = perchY(a, x, z, p.y - 0.6, p.y + 0.6);
+      if (y != null && !crowded(a, x, y, z) && tailOk(a, Math.atan2(z - a.pos.z, x - a.pos.x), x, y, z)) return { x, y, z, perch: p.kind };   // lands facing the way it flew in
+    }
+    return null;
+  }
+  // a spot by nest n, on its rim or the bough beside it, clear of the eggs in it
+  function nestSpot(a, n) {
+    const reachN = n.s / 2 + 1.5, eggs = birds.filter((b) => b.slot && b.slot.n === n);
+    for (let k = 0; k < 40; k++) {
+      const ang = R() * TAU, d = R() * reachN, x = n.x + Math.cos(ang) * d, z = n.z + Math.sin(ang) * d;
+      if (eggs.some((e) => Math.hypot(e.pos.x - x, e.pos.z - z) < a.rb + e.rb + 0.1)) continue;
+      const y = perchY(a, x, z, n.y - 1.4, n.y + 0.5);
+      if (y != null && !crowded(a, x, y, z) && tailOk(a, Math.atan2(z - a.pos.z, x - a.pos.x), x, y, z)) return { x, y, z, perch: 'nest' };
+    }
+    return null;
+  }
   // Who lives here: opts.pop is a list of 'kind.species' ids (kind egg, hatch, chick, stubby, young or adult);
   // opts.mine is my bird's id, or null when I have none. Without them the mockup's sample flock shows.
   const pop = opts.pop ? opts.pop.slice() : population(stage);
@@ -696,22 +909,35 @@ export function createWorld(THREE, M, opts = {}) {
     a.nested = kind === 'egg' || kind === 'hatch';
     a.canFly = mdl.fly && (kind === 'adult' || kind === 'young');
     a.swimmer = SWIM.has(sp) && (kind === 'adult' || kind === 'young');
+    // its round body: wide enough for the head, beak and wings whichever way it turns, and a little of a long tail;
+    // tall enough for a hop or a little dance
+    a.rb = mdl.rad * 1.14 + Math.min(0.2, mdl.reach - mdl.rad) + 0.04; a.hb = mdl.h + 0.3;   // 1.14: puffed up for a fight
+    a.full = Math.max(mdl.reach + 0.12, wingOut(a, Math.PI / 2, 1.6), mdl.rad * 1.14) + 0.06;   // everything it can stretch out on its feet
+    // a spot on the grass, near a point when given; only if the whole island is full does it take any walkable cell
+    const onGround = (cx, cz, r) => {
+      const g = (cx != null && groundSpot(a, cx, cz, r)) || groundSpot(a);
+      if (g) a.pos.set(g[0], g[1], g[2]); else { const [x, z] = pick(I.walk); a.pos.set(x, surf(x, z), z); }
+      a.on = 'ground';
+    };
+    let p;
     if (a.nested) {
       const q = o.slot && !o.slot.a ? o.slot : (a.me && front && !front.a && front) || slots.find(q => !q.a);
       if (q) { const n = q.n; q.a = a; a.slot = q; if (!n.egg) n.egg = a; a.pos.set(q.x, n.y, q.z); n.eggs++; a.on = 'nest'; }
-      else { const [x, z] = pick(I.walk); a.pos.set(x, surf(x, z), z); a.on = 'ground'; }
+      else onGround();
       a.state = 'egg';
     } else if (o.near) {
-      const cand = I.walk.filter(([x, z]) => Math.hypot(x - o.near.x, z - o.near.z) < 3.5);
-      const [x, z] = pick(cand.length ? cand : I.walk); a.pos.set(x, surf(x, z), z);
-    } else if (a.swimmer && I.water.length && R() > 0.3) {
-      const [x, z] = pick(I.water); a.pos.set(x, 0.62, z); a.on = 'water'; a.state = 'swim';
-    } else if (a.canFly && kind === 'adult' && R() > 0.5) {
-      const p = pick(I.perches); a.pos.set(p.x, p.y, p.z); a.on = 'perch';
+      onGround(o.near.x, o.near.z, 3.5);
+    } else if (a.swimmer && I.water.length && R() > 0.3 && (p = waterSpot(a))) {
+      a.pos.set(p[0], p[1], p[2]); a.on = 'water'; a.state = 'swim';
+    } else if (a.canFly && kind === 'adult' && R() > 0.5 && (p = shuffled(I.perches).slice(0, 6).map((q) => perchSpot(a, q)).find(Boolean))) {
+      a.pos.set(p.x, p.y, p.z); a.on = 'perch';
     } else {
-      const near = I.nests[i % Math.max(1, I.nests.length)];
-      const cand = I.walk.filter(([x, z]) => !near || Math.hypot(x - near.x, z - near.z) < (kind === 'chick' ? 5 : 9));
-      const [x, z] = pick(cand.length ? cand : I.walk); a.pos.set(x, surf(x, z), z);
+      const n = I.nests[i % Math.max(1, I.nests.length)];
+      onGround(n?.x, n?.z, kind === 'chick' ? 5 : 9);
+    }
+    if (!a.nested && !tailOk(a, a.head)) {   // facing so its tail is clear: the way the spot was picked for, or any way that is
+      const h0 = Math.atan2(a.pos.z, a.pos.x);
+      for (let n = 0; n < 24; n++) { const h = h0 + n * TAU / 24; if (tailOk(a, h)) { a.head = h; break; } }
     }
     scene.add(mdl.root); birds.push(a);
     if (birdOf) birdOf.set(mdl.root, a);
@@ -793,12 +1019,14 @@ export function createWorld(THREE, M, opts = {}) {
   // ---- behaviour ----
   const near = (a, f, d = 6) => birds.filter(b => b !== a && f(b) && b.pos.distanceTo(a.pos) < d).sort((x, y) => x.pos.distanceTo(a.pos) - y.pos.distanceTo(a.pos));
   const free = (b) => ['idle', 'walk', 'peck', 'preen', 'look'].includes(b.state) && b.on !== 'air';
+  // a point on the grass within r where the bird fits all the way there (no step up of more than a block): [x, z, y]
   const groundTarget = (a, r) => {
     for (let k = 0; k < 24; k++) {
       const x = a.pos.x + (R() - 0.5) * 2 * r, z = a.pos.z + (R() - 0.5) * 2 * r;
-      if (!walkable(x, z)) continue;
-      let ok = true; for (let s = 1; s < 5; s++) if (!walkable(lerp(a.pos.x, x, s / 5), lerp(a.pos.z, z, s / 5))) { ok = false; break; }
-      if (ok) return [x, z];
+      const y = footY(a, x, z, false); if (y == null) continue;
+      let ok = true, was = a.pos.y;
+      for (let s = 1; s < 8 && ok; s++) { const ys = footY(a, lerp(a.pos.x, x, s / 8), lerp(a.pos.z, z, s / 8), false); if (ys == null || ys - was > 1.1) ok = false; else was = ys; }
+      if (ok && !crowded(a, x, y, z)) return [x, z, y];
     }
     return null;
   };
@@ -851,7 +1079,7 @@ export function createWorld(THREE, M, opts = {}) {
         say(RAPTOR.has(a.sp) ? tr(L(a) + ' soars high over the island', ga(L(a)) + ' 섬 위를 높이 맴돌아요') : tr(L(a) + ' takes a lap around the island', ga(L(a)) + ' 섬을 한 바퀴 날아요'));
         return true;
       }
-      case 'flutter': { const t = groundTarget(a, 5); if (!t) return false; return flyTo(a, { x: t[0], y: surf(t[0], t[1]), z: t[1] }, true); }
+      case 'flutter': { const t = groundTarget(a, 5); if (!t) return false; return flyTo(a, { x: t[0], y: t[2], z: t[1] }, true); }
       case 'flap': go(a, 'flap', 1 + R()); quiet(tr(L(a) + ' practises flapping', ga(L(a)) + ' 날갯짓을 연습해요')); return true;
       case 'tumble': go(a, 'tumble', 1.6); if (R() > 0.5) say(tr(L(a) + ' trips over and gets back up', ga(L(a)) + ' 넘어졌다가 다시 일어나요')); return true;
       case 'peep': go(a, 'peep', 2 + R()); quiet(tr(L(a) + ' peeps for attention', ga(L(a)) + ' 봐 달라고 삐약거려요')); return true;
@@ -865,13 +1093,13 @@ export function createWorld(THREE, M, opts = {}) {
         const p = near(a, b => (b.kind === 'chick' || b.kind === 'stubby' || b.kind === 'young') && free(b) && b.on === 'ground', 6)[0];
         if (!p) return false;
         const c = { x: (a.pos.x + p.pos.x) / 2, z: (a.pos.z + p.pos.z) / 2 }, r = clamp(a.pos.distanceTo(p.pos) / 2, 0.6, 1.4);
-        if (!walkable(c.x, c.z)) return false;
+        if (footY(a, c.x, c.z, false) == null) return false;
         const d = 5 + R() * 3, a0 = Math.atan2(a.pos.z - c.z, a.pos.x - c.x);
         go(a, 'chase', d, { c, r, a0, lead: true }); go(p, 'chase', d, { c, r, a0: a0 + 1.2, lead: false });
         say(tr(L(a) + ' and ' + label(p) + ' play tag', wa(L(a)) + ' ' + ga(label(p)) + ' 술래잡기를 해요')); return true;
       }
       case 'court': {
-        const p = near(a, b => b.sp === a.sp && b.kind === 'adult' && free(b) && b.on === a.on, 10)[0];
+        const p = near(a, b => b.sp === a.sp && b.kind === 'adult' && free(b) && b.on === a.on && (a.on !== 'perch' || b.pos.distanceTo(a.pos) < (a.m.len + b.m.len) * 0.6), 10)[0];
         if (!p) return false;
         go(a, 'approach', 4, { who: p, then: ['court', 5, { who: p, role: 'lead' }] }); go(p, 'wait', 6, { who: a });
         say(a.known && p.known ? tr('Two ' + nameOf(a.sp) + 's are courting', nameOf(a.sp) + ' 두 마리가 서로 구애해요') : tr('Two birds are courting', '새 두 마리가 서로 구애해요')); return true;
@@ -885,31 +1113,34 @@ export function createWorld(THREE, M, opts = {}) {
       case 'nestvisit': {
         const n = I.nests.filter(n => n.egg).sort(() => R() - 0.5)[0];
         if (!n || !a.canFly) return false;
-        flyTo(a, { x: n.x + 0.7, y: n.y + 0.05, z: n.z + 0.4 });
+        const at = nestSpot(a, n); if (!at) return false;
+        flyTo(a, at);
         a.q.push(['guard', 3 + R() * 2, { n }]);
         say(tr(L(a) + ' checks on ' + label(n.egg), ga(L(a)) + ' ' + eul(label(n.egg)) + ' 살펴봐요')); return true;
       }
       case 'water': {
         if (!I.water.length) return false;
-        const w = I.water.slice().sort((p, q) => Math.hypot(p[0] - a.pos.x, p[1] - a.pos.z) - Math.hypot(q[0] - a.pos.x, q[1] - a.pos.z))[Math.floor(R() * 3)] || I.water[0];
-        if (a.canFly && (a.on === 'perch' || Math.hypot(w[0] - a.pos.x, w[1] - a.pos.z) > 6)) { flyTo(a, { x: w[0], y: 0.62, z: w[1], water: true }); }
-        else go(a, 'walk', 0, { to: w, into: true });
+        const w = waterSpot(a, a.pos); if (!w) return false;
+        if (a.canFly && (a.on === 'perch' || Math.hypot(w[0] - a.pos.x, w[2] - a.pos.z) > 6)) { flyTo(a, { x: w[0], y: w[1], z: w[2], water: true }); }
+        else if (a.on === 'perch') return false;
+        else go(a, 'walk', 0, { to: [w[0], w[2]], into: true });
         if (a.swimmer) say(tr(L(a) + ' heads for the water', ga(L(a)) + ' 물로 향해요')); else say(tr(L(a) + ' stops by the water for a bath', ga(L(a)) + ' 물가에 들러 목욕해요'));
         if (!a.swimmer) a.q.push(['bathe', 2.5, {}]);
         return true;
       }
-      case 'shore': { const t = I.walk.slice().sort((p, q) => Math.hypot(p[0] - a.pos.x, p[1] - a.pos.z) - Math.hypot(q[0] - a.pos.x, q[1] - a.pos.z))[0]; if (!t) return false; go(a, 'walk', 0, { to: t, out: true }); a.on = 'ground'; return true; }
-      case 'swim': { const w = pick(I.water); go(a, 'swim', 0, { to: w }); return true; }
+      case 'shore': { const t = groundSpot(a, a.pos.x, a.pos.z, 4) || groundSpot(a); if (!t) return false; go(a, 'walk', 0, { to: [t[0], t[2]], out: true }); return true; }
+      case 'swim': { const w = waterSpot(a); if (!w) return false; go(a, 'swim', 0, { to: [w[0], w[2]] }); return true; }
       case 'dabble': go(a, 'dabble', 1.8); return true;
       case 'paddle': go(a, 'paddle', 2 + R() * 2); return true;
     }
     return false;
   }
+  // where a flight ends: on top of a perch, on open water or on the grass, always somewhere the bird fits
   function pickLanding(a) {
     const r = R();
-    if (r < 0.45 && I.perches.length) { const p = pick(I.perches); return { x: p.x + (R() - 0.5) * 0.6, y: p.y, z: p.z + (R() - 0.5) * 0.6, perch: p.kind }; }
-    if (r < 0.55 && a.swimmer && I.water.length) { const [x, z] = pick(I.water); return { x, y: 0.62, z, water: true }; }
-    const [x, z] = pick(I.walk); return { x, y: surf(x, z), z };
+    if (r < 0.45 && I.perches.length) { const p = shuffled(I.perches).slice(0, 6).map((q) => perchSpot(a, q)).find(Boolean); if (p) return p; }
+    if (r < 0.55 && a.swimmer && I.water.length) { const w = waterSpot(a); if (w) return { x: w[0], y: w[1], z: w[2], water: true }; }
+    const g = groundSpot(a); return g ? { x: g[0], y: g[1], z: g[2] } : null;
   }
   function flyTo(a, to, low = false) {
     if (!a.canFly || !to) return false;
@@ -928,15 +1159,33 @@ export function createWorld(THREE, M, opts = {}) {
   const bez = (P, s, out) => { const u = 1 - s; return out.set(0, 0, 0).addScaledVector(P[0], u * u * u).addScaledVector(P[1], 3 * u * u * s).addScaledVector(P[2], 3 * u * s * s).addScaledVector(P[3], s * s * s); };
   const tmp = new THREE.Vector3(), tmp2 = new THREE.Vector3();
 
-  function face(a, x, z, dt, rate = 8) { const h = Math.atan2(z - a.pos.z, x - a.pos.x); a.head += angDiff(a.head, h) * Math.min(1, dt * rate); }
-  function stepTo(a, x, z, speed, dt) {
+  function face(a, x, z, dt, rate = 8) {
+    const h = Math.atan2(z - a.pos.z, x - a.pos.x), nh = a.head + angDiff(a.head, h) * Math.min(1, dt * rate);
+    if (a.on !== 'air' && !tailOk(a, nh)) return;   // not if that swings its tail into a tree or a rock
+    a.head = nh;
+  }
+  // one step toward (x, z), only to where the bird's body fits: on the grass ('ground'), on open water ('water'), or
+  // either, as on the way into or out of the pond ('any'). A step up of more than a block, or into a block, stops it:
+  // that returns 'stuck', and the bird does something else.
+  function stepTo(a, x, z, speed, dt, on = a.on === 'water' ? 'water' : 'ground') {
     const dx = x - a.pos.x, dz = z - a.pos.z, d = Math.hypot(dx, dz);
     if (d < 0.05) return true;
     face(a, x, z, dt, 10);
-    const st = Math.min(d, speed * dt); a.pos.x += dx / d * st; a.pos.z += dz / d * st;
+    const st = Math.min(d, speed * dt), nx = a.pos.x + dx / d * st, nz = a.pos.z + dz / d * st;
+    const y = footY(a, nx, nz, on !== 'ground');
+    if (y == null || (on === 'water' && y > AFLOAT) || (y > AFLOAT && y - a.pos.y > 1.1)) return 'stuck';
+    const ox = a.pos.x, oz = a.pos.z, level = Math.abs(y - a.pos.y) < 0.05;
+    a.pos.x = nx; a.pos.z = nz;
+    if (level && !tailOk(a, a.head)) { a.pos.x = ox; a.pos.z = oz; return 'stuck'; }   // on the level, its tail would back into something
+    if (y <= AFLOAT) { a.on = 'water'; a.pos.y = y; } else if (a.on === 'water') { a.on = 'ground'; a.pos.y = y; }
     return d - st < 0.05;
   }
-  function groundY(a, dt) { const y = surf(a.pos.x, a.pos.z); if (y != null) a.pos.y += (y - a.pos.y) * Math.min(1, dt * 14); }
+  // a bird on the grass stands on the highest ground under it: up a step at once, down one gently
+  function groundY(a, dt) {
+    if (a.on !== 'ground') return;
+    const y = floorAt(a.pos.x, a.pos.z, a.rb); if (y == null) return;
+    a.pos.y = y > a.pos.y ? y : a.pos.y + (y - a.pos.y) * Math.min(1, dt * 14);
+  }
 
   // per-frame posing (all in model units except pos)
   function resetAn(a) { Object.assign(a.an, { pitch: 0, roll: 0, bob: 0, leg: 0, legsUp: 0, wing: 0, span: 1, tail: 0, wag: 0, puff: 1, look: 0, sink: 0 }); }
@@ -969,8 +1218,8 @@ export function createWorld(THREE, M, opts = {}) {
         const run = a.state === 'run', g = d.hop ? 'hop' : gait(a), sp = speedOf(a) * (run ? 2.3 : 1) * (g === 'hop' ? 1.2 : 1);
         a.ph = (a.ph || 0) + dt * (g === 'hop' ? 9 : run ? 16 : g === 'waddle' ? 9 : 10);
         walkAnim(a, a.ph, g); if (run) { an.pitch -= 0.2; an.wing = 0.5 + Math.abs(Math.sin(a.ph)) * 0.3; an.leg *= 1.3; }
-        const done = stepTo(a, d.to[0], d.to[1], sp, dt);
-        if (d.into && swimmable(a.pos.x, a.pos.z)) { a.on = 'water'; a.pos.y = 0.62; spawn('drop', a.pos.clone(), { v: new THREE.Vector3(0, 1.2, 0), g: 4, max: 0.6 }); return true; }
+        const wasOn = a.on, done = stepTo(a, d.to[0], d.to[1], sp, dt, d.into || d.out || a.on === 'water' ? 'any' : 'ground');
+        if (d.into && a.on === 'water') { if (wasOn !== 'water') spawn('drop', a.pos.clone(), { v: new THREE.Vector3(0, 1.2, 0), g: 4, max: 0.6 }); return true; }
         groundY(a, dt);
         if (done || t > 12) return true;
         break;
@@ -979,7 +1228,7 @@ export function createWorld(THREE, M, opts = {}) {
         const p = d.who; if (!p || p.on !== 'ground') return true;
         const back = tmp.set(p.pos.x - Math.cos(p.head) * 0.7, 0, p.pos.z - Math.sin(p.head) * 0.7);
         const dist = Math.hypot(back.x - a.pos.x, back.z - a.pos.z);
-        if (dist > 0.15) { a.ph = (a.ph || 0) + dt * 11; walkAnim(a, a.ph, 'waddle'); if (walkable(back.x, back.z)) stepTo(a, back.x, back.z, speedOf(a) * 1.6, dt); }
+        if (dist > 0.15) { a.ph = (a.ph || 0) + dt * 11; walkAnim(a, a.ph, 'waddle'); stepTo(a, back.x, back.z, speedOf(a) * 1.6, dt); }
         else { face(a, p.pos.x, p.pos.z, dt); an.look = Math.sin(t * 2) * 0.3; }
         groundY(a, dt); break;
       }
@@ -987,7 +1236,7 @@ export function createWorld(THREE, M, opts = {}) {
         const sp = d.lead ? 1.5 : 1.75; d.a0 += dt * sp / d.r * (d.lead ? 1 : 1);
         const x = d.c.x + Math.cos(d.a0) * d.r, z = d.c.z + Math.sin(d.a0) * d.r;
         a.ph = (a.ph || 0) + dt * 14; walkAnim(a, a.ph, gait(a)); an.wing = 0.4 + Math.abs(Math.sin(a.ph)) * 0.4;
-        if (walkable(x, z)) stepTo(a, x, z, 3, dt);
+        stepTo(a, x, z, 3, dt);
         groundY(a, dt);
         if ((t % 1.1) < dt && R() > 0.5) spawn('spark', tmp.copy(a.pos).setY(a.pos.y + a.m.h), { v: new THREE.Vector3(0, 0.6, 0), max: 0.8 });
         break;
@@ -999,14 +1248,14 @@ export function createWorld(THREE, M, opts = {}) {
       case 'sing': { an.pitch = 0.35 + Math.sin(t * 5) * 0.08; an.tail = 0.2; an.wag = Math.sin(t * 5) * 0.2; an.puff = 1.05; if ((t % 0.55) < dt) spawn('note', tmp.copy(a.pos).add(tmp2.set(Math.cos(a.head) * 0.4, a.m.h * 0.95 + 0.15, Math.sin(a.head) * 0.4)), { v: new THREE.Vector3((R() - 0.5) * 0.3, 0.7, (R() - 0.5) * 0.3), max: 1.8, wob: 0.6 }); if (a.on !== 'perch') groundY(a, dt); break; }
       case 'dance': {
         const beat = t * 4; an.bob = Math.abs(Math.sin(beat * Math.PI / 2)) * 2.2; an.wing = 0.4 + Math.abs(Math.sin(beat * Math.PI)) * 1.1; an.span = 1.25; an.tail = 0.4;
-        an.roll = Math.sin(beat * Math.PI / 2) * 0.18; if (Math.floor(beat) % 4 === 3) a.head += dt * 7;
+        an.roll = Math.sin(beat * Math.PI / 2) * 0.18; if (Math.floor(beat) % 4 === 3 && tailOk(a, a.head + dt * 7)) a.head += dt * 7;   // a twirl, where its tail has room
         if ((t % 0.6) < dt) spawn('spark', tmp.copy(a.pos).add(tmp2.set((R() - 0.5) * 0.6, a.m.h + 0.2, (R() - 0.5) * 0.6)), { v: new THREE.Vector3(0, 0.5, 0), max: 0.9 });
         if (a.on !== 'perch') groundY(a, dt); break;
       }
       case 'approach': {
         const p = d.who; if (!p || p.on === 'air') return true;
         const dist = Math.hypot(p.pos.x - a.pos.x, p.pos.z - a.pos.z), stop = (a.m.len + p.m.len) * 0.42;
-        if (dist > stop) { a.ph = (a.ph || 0) + dt * 10; walkAnim(a, a.ph, gait(a)); if (a.on === 'water') stepTo(a, p.pos.x, p.pos.z, 0.9, dt); else { const nx = a.pos.x + (p.pos.x - a.pos.x) / dist * 0.2, nz = a.pos.z + (p.pos.z - a.pos.z) / dist * 0.2; if (walkable(nx, nz) || a.on === 'perch') stepTo(a, p.pos.x, p.pos.z, speedOf(a) * 1.3, dt); else return true; } }
+        if (dist > stop) { a.ph = (a.ph || 0) + dt * 10; walkAnim(a, a.ph, gait(a)); if (a.on === 'perch') { a.q.unshift(d.then); return true; } if (stepTo(a, p.pos.x, p.pos.z, a.on === 'water' ? 0.9 : speedOf(a) * 1.3, dt) === 'stuck') { if (p.state === 'wait') p.t = p.dur; return true; } }
         else { a.q.unshift(d.then); return true; }
         if (a.on === 'ground') groundY(a, dt);
         if (t > 4) { if (p.state === 'wait') p.t = p.dur; return true; }
@@ -1046,8 +1295,8 @@ export function createWorld(THREE, M, opts = {}) {
       case 'bathe': { an.bob = -0.8 + Math.abs(Math.sin(t * 10)) * 0.6; an.wing = 1 + Math.sin(t * 26) * 0.8; an.span = 1.2; an.pitch = -0.2; if ((t % 0.2) < dt) spawn('drop', tmp.copy(a.pos).add(tmp2.set(0, 0.2, 0)), { v: new THREE.Vector3((R() - 0.5) * 1.6, 1.6, (R() - 0.5) * 1.6), g: 5, max: 0.6 }); break; }
       case 'swim': case 'paddle': {
         an.bob = Math.sin(world.time * 2 + a.i) * 0.15; an.sink = 1; an.tail = 0.15;
-        if (a.state === 'swim') { const done = stepTo(a, d.to[0], d.to[1], 0.55, dt); if (!swimmable(a.pos.x, a.pos.z)) return true; if (done || t > 14) return true; }
-        else { a.head += Math.sin(t) * dt * 0.6; }
+        if (a.state === 'swim') { const done = stepTo(a, d.to[0], d.to[1], 0.55, dt, 'water'); if (done || t > 14) return true; }
+        else { const h = a.head + Math.sin(t) * dt * 0.6; if (tailOk(a, h)) a.head = h; }
         a.pos.y = 0.62;
         if ((t % 0.5) < dt) for (let j = 0; j < 4; j++) { const ang = a.head + Math.PI + (j - 1.5) * 0.5; spawn('drop', tmp.set(a.pos.x - Math.cos(a.head) * a.m.len * 0.4, 0.8, a.pos.z - Math.sin(a.head) * a.m.len * 0.4), { v: new THREE.Vector3(Math.cos(ang) * 0.4, 0, Math.sin(ang) * 0.4), max: 0.9, scale: 0.7 }); }
         break;
@@ -1477,7 +1726,8 @@ export function createWorld(THREE, M, opts = {}) {
         const r = tick(a, dt);
         if (r === true) next(a);
         if (a.poke > 0) { a.poke -= dt; poked(a); }
-        pose(a);
+        mind(a, dt);
+        pose(a); unclip(a);
       }
       // marker above my bird
       if (me) {
