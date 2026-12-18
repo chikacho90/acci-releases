@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.2",
+   "date": "2026-12-18T08:10:54Z",
+   "note": "The Usage page shows the Claude plan you have now",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.dmg",
+    "AcciDev-0.5.253.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.zip"
+   }
+  },
+  {
    "v": "0.5.253.1",
    "date": "2026-12-18T07:36:16Z",
    "note": "The bird now hides by itself during video calls and presentations, and comes back when they end.",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.dmg",
     "AcciDev-0.5.245.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.zip"
-   }
-  },
-  {
-   "v": "0.5.245.15",
-   "date": "2026-12-17T03:15:26Z",
-   "note": "Acci no longer quits a second after it opens.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.15/AcciDev-0.5.245.15.dmg",
-    "AcciDev-0.5.245.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.15/AcciDev-0.5.245.15.zip"
    }
   }
  ]
