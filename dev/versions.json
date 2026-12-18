@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.19",
+   "date": "2026-12-18T18:49:59Z",
+   "note": "The shortcut check in About and General now agree, and both say what the launcher shortcut clashes with.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.dmg",
+    "AcciDev-0.5.253.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.zip"
+   }
+  },
+  {
    "v": "0.5.253.18",
    "date": "2026-12-18T18:36:25Z",
    "note": "Build checks stay out of your way.",
@@ -1214,21 +1229,6 @@
     "AcciDev-Setup-0.5.246.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.2/AcciDev-Setup-0.5.246.2.exe",
     "AcciDev-0.5.246.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.dmg",
     "AcciDev-0.5.246.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.zip"
-   }
-  },
-  {
-   "v": "0.5.246.1",
-   "date": "2026-12-17T05:41:55Z",
-   "note": "The What's New pill stays until you have actually read the notes.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.246.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.dmg",
-    "AcciDev-0.5.246.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.1/AcciDev-0.5.246.1.zip"
    }
   }
  ]
