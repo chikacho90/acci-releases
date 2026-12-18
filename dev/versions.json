@@ -93,6 +93,23 @@
    }
   },
   {
+   "v": "0.5.252",
+   "date": "2026-12-18T07:21:06Z",
+   "note": "Birds stay clear of rocks and trees on Nest Island and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.252.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.252/Acci-0.5.252.dmg",
+    "Acci-0.5.252.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.252/Acci-0.5.252.zip",
+    "acci-0.5.252-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/acci-0.5.252-win-x64.zip",
+    "Acci-Setup-0.5.252.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/Acci-Setup-0.5.252.exe"
+   }
+  },
+  {
    "v": "0.5.251.11",
    "date": "2026-12-18T06:23:29Z",
    "note": "The Acci icon no longer shows twice in the menu bar.",
@@ -1216,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.dmg",
     "AcciDev-0.5.245.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.14/AcciDev-0.5.245.14.zip"
-   }
-  },
-  {
-   "v": "0.5.245.12",
-   "date": "2026-12-17T03:01:39Z",
-   "note": "The Windows setup wizard has a new hand-painted picture.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.dmg",
-    "AcciDev-0.5.245.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.zip"
    }
   }
  ]
