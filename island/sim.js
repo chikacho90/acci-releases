@@ -1429,8 +1429,34 @@ export function createWorld(THREE, M, opts = {}) {
     }
   }
 
+  // ---- name tags over the birds whose owners named them (우 12-18 "이름 있는 새마다 머리 위에"): the page draws them as
+  // small labels; here only where each one goes on the screen. A bird with no name (or whose owner hides it) gets none.
+  // A tag sits over the bird's arrow when it has one (mine, the watched one), dims when the island hides the bird,
+  // and fades in and out with it (arriving, leaving). Hidden checks run a few birds a frame, not all of them every frame.
+  const tagAt = new THREE.Vector3();
+  let occAt = 0;
+  function tags() {
+    const out = [];
+    const named = birds.filter((b) => !b.gone && b.info && b.info.name);
+    if (named.length) {
+      const k = Math.max(1, Math.ceil(named.length / 8));   // every bird looked at about every half second
+      for (let n = 0; n < k; n++) { const b = named[(occAt++) % named.length]; b._occ = hidden(b, view.az, view.el, 1) > 0; }
+    }
+    for (const b of named) {
+      const arrow = (b === me && marker.visible) || (b === view.target && watchMark.visible);
+      const y = b.m.root.position.y + b.m.h * (b.an && b.an.bob ? 1.05 : 1) + (arrow ? 0.85 : 0.18);
+      tagAt.set(b.pos.x, y, b.pos.z).project(cam);
+      if (tagAt.x < -1.1 || tagAt.x > 1.1 || tagAt.y < -1.1 || tagAt.y > 1.2) continue;
+      const fade = b.leaving != null ? 0 : Math.min(1, Math.max(0, (b.grow ?? 1) * 1.2 - 0.2));
+      if (fade <= 0.02) continue;
+      out.push({ bird: b, text: b.info.name, tag: b.info.tag || '', me: !!b.me, watched: b === view.target,
+        x: (tagAt.x + 1) / 2 * view.W, y: (1 - tagAt.y) / 2 * view.H, depth: tagAt.z, hidden: !!b._occ, fade });
+    }
+    return out;
+  }
+
   const world = {
-    pick: birdAt, poke, watch, watchOther, sync,
+    pick: birdAt, poke, watch, watchOther, sync, tags,
     // a drag or an arrow key turned the camera: the hand has it for a few seconds, and an angle the camera was gliding to is dropped
     turned() { aim.hand = aim.clock; aim.az = aim.el = null; },
     // a line for the panel: what the camera is on (my bird, another bird, or the whole island), always one line so the panel keeps its size (우 12-17)
