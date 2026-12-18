@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.251.6",
-  "name": "Acci Dev 0.5.251.6",
+  "tag_name": "v0.5.251.7",
+  "name": "Acci Dev 0.5.251.7",
   "draft": false,
   "prerelease": false,
-  "body": "Status is a small four-row card again.\n\n- Typing status shows a white card over your bird's head with Belly, Mood, Clean and Energy, four hearts or squares each.\n- Under a dotted line the card shows how close you two are, with small hearts.\n- An egg's card shows only its warmth.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.6",
+  "body": "Named birds wear their name on Nest Island.\n\n- Every bird whose owner named it now shows a small name tag over its head, so you can see who is who without following each bird. Your bird's tag is gold, the one you're watching is blue.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.6.dmg",
-    "size": 18390260,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.6/AcciDev-0.5.251.6.dmg"
+    "name": "AcciDev-0.5.251.7.zip",
+    "size": 14703944,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip"
    },
    {
-    "name": "AcciDev-0.5.251.6.zip",
-    "size": 14702243,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.6/AcciDev-0.5.251.6.zip"
+    "name": "AcciDev-0.5.251.7.dmg",
+    "size": 18392969,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg"
    }
   ]
  },
