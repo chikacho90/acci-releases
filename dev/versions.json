@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.3",
+   "date": "2026-12-18T08:21:08Z",
+   "note": "Status now shows inside the launcher.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.dmg",
+    "AcciDev-0.5.253.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.zip"
+   }
+  },
+  {
    "v": "0.5.253.2",
    "date": "2026-12-18T08:10:54Z",
    "note": "The Usage page shows the Claude plan you have now",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.dmg",
     "AcciDev-0.5.245.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.17/AcciDev-0.5.245.17.zip"
-   }
-  },
-  {
-   "v": "0.5.245.16",
-   "date": "2026-12-17T03:31:10Z",
-   "note": "The daily anonymous signal now carries the previous day's launcher numbers.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.dmg",
-    "AcciDev-0.5.245.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.16/AcciDev-0.5.245.16.zip"
    }
   }
  ]
