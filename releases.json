@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.249",
-  "name": "Acci 0.5.249",
+  "tag_name": "v0.5.250",
+  "name": "Acci 0.5.250",
   "draft": false,
   "prerelease": false,
-  "body": "A starter guide for adopting your bird and 2 more\n\n- A starter guide for adopting your bird\n- Bird tips that guide you along\n- Turn off any built-in extension, Bird and AI too\n- Plus 15 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.249",
+  "body": "Name your bird any time, and see who's who on Nest Island and 2 more\n\n- Name your bird any time, and see who's who on Nest Island\n- The status shelf is bigger and easier to see\n- Publishing asks first, and starts private\n- Plus 20 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.250",
   "assets": [
    {
-    "name": "Acci-0.5.249.dmg",
-    "size": 18182073,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.dmg"
+    "name": "Acci-0.5.250.zip",
+    "size": 14698613,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip"
    },
    {
-    "name": "Acci-0.5.249.zip",
-    "size": 14581139,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.249/Acci-0.5.249.zip"
+    "name": "Acci-0.5.250.dmg",
+    "size": 18301915,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.dmg"
    }
   ],
   "pulled": [
@@ -23,22 +23,22 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.249",
-  "name": "Windows 0.5.249",
+  "tag_name": "win-v0.5.250",
+  "name": "Windows 0.5.250",
   "draft": false,
   "prerelease": false,
-  "body": "A starter guide for adopting your bird and 2 more\n\n- A starter guide for adopting your bird\n- Bird tips that guide you along\n- Turn off any built-in extension, Bird and AI too\n- Plus 15 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.249",
+  "body": "Name your bird any time, and see who's who on Nest Island and 2 more\n\n- Name your bird any time, and see who's who on Nest Island\n- The status shelf is bigger and easier to see\n- Publishing asks first, and starts private\n- Plus 20 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.250",
   "assets": [
    {
-    "name": "acci-0.5.249-win-x64.zip",
-    "size": 104728438,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.249/acci-0.5.249-win-x64.zip"
+    "name": "acci-0.5.250-win-x64.zip",
+    "size": 104759439,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip"
    },
    {
-    "name": "Acci-Setup-0.5.249.exe",
-    "size": 76087394,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.249/Acci-Setup-0.5.249.exe"
+    "name": "Acci-Setup-0.5.250.exe",
+    "size": 76127569,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe"
    }
   ],
   "pulled": [
