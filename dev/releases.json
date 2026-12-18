@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.12",
-  "name": "Acci Dev 0.5.253.12",
+  "tag_name": "v0.5.253.13",
+  "name": "Acci Dev 0.5.253.13",
   "draft": false,
   "prerelease": false,
-  "body": "In Nest Island you can now see the bird you follow through the tree and rocks in front of it.\n\n- While you follow a bird (F, R, or your egg), the leaves, trunk, nests and rocks between it and the camera fade to faint glass, and come back once the way is clear.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.12",
+  "body": "Move the launcher up or down: drag it into place, or nudge it with the arrow keys.\n\n- New command Edit Launcher Position (also in Settings › Appearance › Launcher position): drag the launcher or press ↑ ↓ (⇧ for bigger steps), Enter saves, Esc cancels, Backspace goes back to the default spot.\n- While you edit, the launcher opens and closes every couple of seconds so you can see where the full list ends.\n- It stays centered and only goes as low as the open launcher still fits on the screen. This replaces the old Upper and Center choices.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.13",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.12.zip",
-    "size": 14876505,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.zip",
-    "sha256": "312bd82d93c8b799bd5928528fa8fab3da30fb6ca85e5038c86db755e30dbd41"
+    "name": "AcciDev-0.5.253.13.zip",
+    "size": 14914384,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.zip",
+    "sha256": "98405650da5442a82c28bfa92f62a3d6e33e825860d2f9f6d9f266daf61ba8c1"
    },
    {
-    "name": "AcciDev-0.5.253.12.dmg",
-    "size": 18517917,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.dmg",
-    "sha256": "564b0ca93f6f89aa4c72569bd57ccab1edc7159793adea8f6eab03f8de89d097"
+    "name": "AcciDev-0.5.253.13.dmg",
+    "size": 18569809,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.dmg",
+    "sha256": "fbe0ffdfca9e5d68750051c72d611d7ce5787d49dc5055e111c522e9b28aed40"
    }
   ]
  },
