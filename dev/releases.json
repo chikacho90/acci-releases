@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.252.2",
-  "name": "Acci Dev 0.5.252.2",
+  "tag_name": "v0.5.252.3",
+  "name": "Acci Dev 0.5.252.3",
   "draft": false,
   "prerelease": false,
-  "body": "Birds on Nest Island no longer get stuck inside rocks, trees or the ground.\n\n- Birds on Nest Island now keep their whole body clear of the island: they pick spots, walk, land on branches and visit nests with room for their size, tails and wings included.\n- In a tight spot a bird keeps its wings in, turns its tail away from what's behind it and settles its moves, instead of poking into a rock or the leaves.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.2",
+  "body": "- The privacy page now describes usage statistics in one short line.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.252.2.dmg",
-    "size": 18402787,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.dmg",
-    "sha256": "2eab7fa64bb1fef8336562e24e883d4e7276fe05928a1d911d1f254f5f163628"
+    "name": "AcciDev-0.5.252.3.zip",
+    "size": 14717611,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.zip",
+    "sha256": "675b62972d75fd9b3f430ff5389b11b24cd9ca72f6efcfec089dba44461c54ff"
    },
    {
-    "name": "AcciDev-0.5.252.2.zip",
-    "size": 14717603,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.zip",
-    "sha256": "117d0288677a478813f96670ae0e6bdc1c8e3ac3e570ef4189b3453b5b4567f7"
+    "name": "AcciDev-0.5.252.3.dmg",
+    "size": 18402826,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.dmg",
+    "sha256": "7dc46d67b0fbb5d0c757f33e26a65129b0bf7405ae1f2ed79bd00e1d2828fe30"
    }
   ]
  },
