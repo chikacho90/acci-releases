@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.17",
+   "date": "2026-12-18T18:12:21Z",
+   "note": "The desktop bird steps aside while you watch a video or play a game full screen.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.17/AcciDev-0.5.253.17.dmg",
+    "AcciDev-0.5.253.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.17/AcciDev-0.5.253.17.zip"
+   }
+  },
+  {
    "v": "0.5.253.16",
    "date": "2026-12-18T17:57:41Z",
    "note": "Acci no longer shows as always using the Dock",
@@ -1216,21 +1231,6 @@
     "Acci-0.5.246.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.246/Acci-0.5.246.zip",
     "acci-0.5.246-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/acci-0.5.246-win-x64.zip",
     "Acci-Setup-0.5.246.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.246/Acci-Setup-0.5.246.exe"
-   }
-  },
-  {
-   "v": "0.5.245.26",
-   "date": "2026-12-17T05:25:37Z",
-   "note": "Birds on Nest Island no longer flicker or show striped noise.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.26.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.dmg",
-    "AcciDev-0.5.245.26.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.26/AcciDev-0.5.245.26.zip"
    }
   }
  ]
