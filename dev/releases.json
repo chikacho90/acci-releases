@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.251.10",
-  "name": "Acci Dev 0.5.251.10",
+  "tag_name": "v0.5.251.11",
+  "name": "Acci Dev 0.5.251.11",
   "draft": false,
   "prerelease": false,
-  "body": "Poop you haven't cleaned up stays on the desktop after an update or restart.\n\n- Uncleaned poop is back where it was as soon as Acci starts again, instead of after a minute or not at all.\n- It stays put while your bird flies off to fetch an update and comes back with it.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.10",
+  "body": "The Acci icon no longer shows twice in the menu bar.\n\n- [Mac] When Acci restarted (after an update, or when you opened it again while it was running), the old icon could stay in the menu bar next to the new one for a while. Acci now takes its icon away first when it quits, and a newer Acci makes sure the older one is gone.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.10.dmg",
-    "size": 18392372,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.dmg",
-    "sha256": "5919627ce24f74ded2e5eecfbb9d7820b99ce04de113c10907f37f7861392c19"
+    "name": "AcciDev-0.5.251.11.zip",
+    "size": 14708517,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.zip",
+    "sha256": "8d286e8cb8fa4f0892f4c20325aa80fe21b615df7a77c37fc1f79988d0e88e5e"
    },
    {
-    "name": "AcciDev-0.5.251.10.zip",
-    "size": 14705238,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.zip",
-    "sha256": "0dc56f7c241fb41f5208bf52585f5cbc3219fda33da2adfbf1f7b226b888c914"
+    "name": "AcciDev-0.5.251.11.dmg",
+    "size": 18394589,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.dmg",
+    "sha256": "90923b70a30a75eefac90961ae46b715d58e877dadacea80d9346e63b2779d22"
    }
   ]
  },
