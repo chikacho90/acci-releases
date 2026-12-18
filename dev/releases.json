@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.14",
-  "name": "Acci Dev 0.5.250.14",
+  "tag_name": "v0.5.250.15",
+  "name": "Acci Dev 0.5.250.15",
   "draft": false,
   "prerelease": false,
-  "body": "First-run setup no longer stops at the Accessibility permission, and picks up where you left it.\n\n- [Mac] The permission step has a Later choice and Continue always works, so a Mac that can't allow Accessibility is no longer stuck there.\n- [Mac] Without that permission, window commands now say they need it and open the setting to turn it on, instead of doing nothing.\n- Closing the setup window before the end no longer skips the rest for good: it comes back at the same step the next time Acci starts, up to two more times.\n- The permission step has a new title, \"Let your bird reach your apps\".\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.14",
+  "body": "Create Extension and Create Game keep the AI inside the project folder\n\n- With Claude, the AI that builds an extension or a game with you now reads and writes files only in that project's folder: its file tools refuse every other path, your own MCP servers aren't loaded for the build, and the usual places of keys and tokens stay unread.\n- With ChatGPT (Codex), the build's commands run with no network, whatever your own Codex settings say.\n- The checker the AI runs on its draft (`--ext-check`, `--ext-try`, `--game-check`) now does only that check: any other option on the same command line is ignored, and a checker option that isn't first is refused.\n- [Windows] The checker prints its answer to standard output only and no longer takes `--out`.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.14.dmg",
-    "size": 18339190,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.dmg"
+    "name": "AcciDev-0.5.250.15.zip",
+    "size": 14663006,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.zip"
    },
    {
-    "name": "AcciDev-0.5.250.14.zip",
-    "size": 14654570,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.zip"
+    "name": "AcciDev-0.5.250.15.dmg",
+    "size": 18348220,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.dmg"
    }
   ]
  },
