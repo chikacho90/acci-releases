@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.251.7",
+   "date": "2026-12-18T06:06:12Z",
+   "note": "Named birds wear their name on Nest Island.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.251.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg",
+    "AcciDev-0.5.251.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip"
+   }
+  },
+  {
    "v": "0.5.251.6",
    "date": "2026-12-18T05:58:33Z",
    "note": "Status is a small four-row card again.",
@@ -1208,21 +1223,6 @@
    "files": {
     "AcciDev-0.5.245.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.2/AcciDev-0.5.245.2.dmg",
     "AcciDev-0.5.245.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.2/AcciDev-0.5.245.2.zip"
-   }
-  },
-  {
-   "v": "0.5.245.1",
-   "date": "2026-12-16T16:55:40Z",
-   "note": "Acci Dev builds are now numbered after the next Acci release.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.dmg",
-    "AcciDev-0.5.245.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.1/AcciDev-0.5.245.1.zip"
    }
   }
  ]
