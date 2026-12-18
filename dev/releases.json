@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.252.8",
-  "name": "Acci Dev 0.5.252.8",
+  "tag_name": "v0.5.253.1",
+  "name": "Acci Dev 0.5.253.1",
   "draft": false,
   "prerelease": false,
-  "body": "Controlling your bird feels quicker and smoother.\n\n- Holding an arrow key now keeps your bird going in one smooth walk, with no stop and turn every few steps.\n- Letting go stops it right where it is, and pressing the other way turns it around at once.\n- An egg rolls on without a jump between turns, and a Space pressed mid-roll or mid-jump is no longer dropped.\n- After landing from a jump, your bird moves again right away.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.8",
+  "body": "The bird now hides by itself during video calls and presentations, and comes back when they end.\n\n- New Bird setting \"Hide in meetings\", on by default: the bird, its poop and its speech balloons leave the desktop while a call or a presentation is going on, and return as they were about ten seconds after it ends.\n- [Mac] It counts as a meeting while an app is using the camera or the microphone, or while a slideshow or presentation fills the screen. No new permission is asked for.\n- [Windows] It counts as a meeting while Windows is in presentation mode or an app is full screen.\n- [Windows] New Bird setting \"Hide from screen sharing\", on by default: the bird and its poop stay out of screen sharing, recordings and screenshots even when they are on your screen.\n- While it is hidden this way, the poop and grime clocks stop and the bird does not get hungrier or lonelier, so a long meeting does not end with a mess or a nagging bird. Time together still counts toward growing.\n- A bird you hid yourself with Hide Bird stays hidden when the meeting ends. If you choose Show Bird during a meeting, it shows for that meeting and hides again by itself at the next one.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.252.8.dmg",
-    "size": 18438620,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.dmg",
-    "sha256": "eb3de58d995e4f49f63520e3f2419f6d4f7757096da3281695a438c271771e6b"
+    "name": "AcciDev-0.5.253.1.zip",
+    "size": 14759517,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.1/AcciDev-0.5.253.1.zip",
+    "sha256": "b586a2871d04afb9c1a55fe6d3b00bc6373d2897f8348c494e4ffe6602b993a9"
    },
    {
-    "name": "AcciDev-0.5.252.8.zip",
-    "size": 14739979,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.zip",
-    "sha256": "7959164c59b87b45ceaa333f14cd8e4a6f0d9a0bd249565f7677aed78d164770"
+    "name": "AcciDev-0.5.253.1.dmg",
+    "size": 18457106,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.1/AcciDev-0.5.253.1.dmg",
+    "sha256": "0914bc4235085e1f17bbc0a923f43b8d436caa7e32386867ad2a027699aecf7c"
    }
   ]
  },
