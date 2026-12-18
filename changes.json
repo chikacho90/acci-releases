@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.250",
+   "date": "2026-12-18",
+   "title": "Name your bird any time, and see who's who on Nest Island and 2 more",
+   "items": [
+    "Name your bird any time, and see who's who on Nest Island",
+    "The status shelf is bigger and easier to see",
+    "Publishing asks first, and starts private",
+    "Plus 20 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "새 이름은 언제든, 둥지섬에선 누가 누군지 보여요 외 2가지",
+    "items": [
+     "새 이름은 언제든, 둥지섬에선 누가 누군지 보여요",
+     "상태 선반이 커지고 잘 보여요",
+     "올리기 전에 한 번 물어보고, 처음엔 나만 받아요",
+     "그 밖에 작은 개선과 버그 수정 20가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.249",
    "date": "2026-12-17",
    "title": "A starter guide for adopting your bird and 2 more",
