@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.250.14",
+   "date": "2026-12-18T04:06:38Z",
+   "note": "First-run setup no longer stops at the Accessibility permission, and picks up where you left it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.250.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.dmg",
+    "AcciDev-0.5.250.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.zip"
+   }
+  },
+  {
    "v": "0.5.250.13",
    "date": "2026-12-17T18:31:34Z",
    "note": "Acci Dev is counted apart from Acci",
@@ -1212,21 +1227,6 @@
    "files": {
     "AcciDev-0.5.236.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.236/AcciDev-0.5.236.dmg",
     "AcciDev-0.5.236.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.236/AcciDev-0.5.236.zip"
-   }
-  },
-  {
-   "v": "0.5.234",
-   "date": "2026-12-16T11:10:40Z",
-   "note": "Cleaner Tips icon",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.234-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/acci-dev-0.5.234-win-x64.zip",
-    "AcciDev-Setup-0.5.234.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.234/AcciDev-Setup-0.5.234.exe"
    }
   }
  ]
