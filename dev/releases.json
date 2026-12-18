@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.251.7",
-  "name": "Acci Dev 0.5.251.7",
+  "tag_name": "v0.5.251.10",
+  "name": "Acci Dev 0.5.251.10",
   "draft": false,
   "prerelease": false,
-  "body": "Named birds wear their name on Nest Island.\n\n- Every bird whose owner named it now shows a small name tag over its head, so you can see who is who without following each bird. Your bird's tag is gold, the one you're watching is blue.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.7",
+  "body": "Poop you haven't cleaned up stays on the desktop after an update or restart.\n\n- Uncleaned poop is back where it was as soon as Acci starts again, instead of after a minute or not at all.\n- It stays put while your bird flies off to fetch an update and comes back with it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.7.dmg",
-    "size": 18392969,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg",
-    "sha256": "96782fa78a6e056625baabd4a05a0f0350762e839798268b65efac1e19465bb8"
+    "name": "AcciDev-0.5.251.10.zip",
+    "size": 14705238,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.zip",
+    "sha256": "0dc56f7c241fb41f5208bf52585f5cbc3219fda33da2adfbf1f7b226b888c914"
    },
    {
-    "name": "AcciDev-0.5.251.7.zip",
-    "size": 14703944,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip",
-    "sha256": "6bbff63d74de4036826046b1fd6bacd4c6ee555bf94b02ee0c0c8792d91c7406"
+    "name": "AcciDev-0.5.251.10.dmg",
+    "size": 18392372,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.dmg",
+    "sha256": "5919627ce24f74ded2e5eecfbb9d7820b99ce04de113c10907f37f7861392c19"
    }
   ]
  },
