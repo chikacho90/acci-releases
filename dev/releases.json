@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.14",
-  "name": "Acci Dev 0.5.253.14",
+  "tag_name": "v0.5.253.15",
+  "name": "Acci Dev 0.5.253.15",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird no longer grows up while you're chasing off another bird, and you find out what bird it is by taking a closer look.\n\n- A bird that's ready to grow waits while another bird is bothering it. After you chase that bird off, yours glows and wiggles again so you can see the moment it grows.\n- Birds don't come to bother a bird that's ready to grow.\n- A newly hatched bird no longer shows its order right away. Open Closer Look to find out what kind of bird it is.\n- The empty launcher's bird facts no longer say how many days a real bird's egg takes to hatch, so it isn't mistaken for your own egg.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.14",
+  "body": "Acci opens again on every macOS it supports.\n\n- [Mac] A Dev build was marked as needing a newer macOS than it does, so macOS refused to open it. The app now always asks for macOS 26 or later.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.14.dmg",
-    "size": 18573712,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.14/AcciDev-0.5.253.14.dmg",
-    "sha256": "8fcfd78f33548f9a1cded03fd71a3751430b01cd46189ddb554b6363bdfa9340"
+    "name": "AcciDev-0.5.253.15.zip",
+    "size": 14747255,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.zip",
+    "sha256": "523fe2f463550712b33cd64acb4973afc06f7bb5153be26567655aa58d2d2733"
    },
    {
-    "name": "AcciDev-0.5.253.14.zip",
-    "size": 14915738,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.14/AcciDev-0.5.253.14.zip",
-    "sha256": "277340e26f3b7fed3e9dd421a219d2e85fd561dd7292df12a01f1ad7cb7a7473"
+    "name": "AcciDev-0.5.253.15.dmg",
+    "size": 18383862,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.dmg",
+    "sha256": "0496088124b6075aeac4748c2b3436cba16b05b81e5567bd2c3b31949e73b5ff"
    }
   ]
  },
