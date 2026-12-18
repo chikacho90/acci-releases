@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.20",
+   "date": "2026-12-18T18:57:07Z",
+   "note": "The launcher's list shows the results for what you typed again.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.dmg",
+    "AcciDev-0.5.253.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.zip"
+   }
+  },
+  {
    "v": "0.5.253.19",
    "date": "2026-12-18T18:49:59Z",
    "note": "The shortcut check in About and General now agree, and both say what the launcher shortcut clashes with.",
@@ -1212,23 +1227,6 @@
     "AcciDev-Setup-0.5.246.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/AcciDev-Setup-0.5.246.3.exe",
     "AcciDev-0.5.246.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.3/AcciDev-0.5.246.3.dmg",
     "AcciDev-0.5.246.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.3/AcciDev-0.5.246.3.zip"
-   }
-  },
-  {
-   "v": "0.5.246.2",
-   "date": "2026-12-17T05:48:57Z",
-   "note": "Developer tools: the real Acci can install the newest Acci Dev.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.246.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.2/acci-dev-0.5.246.2-win-x64.zip",
-    "AcciDev-Setup-0.5.246.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.2/AcciDev-Setup-0.5.246.2.exe",
-    "AcciDev-0.5.246.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.dmg",
-    "AcciDev-0.5.246.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.2/AcciDev-0.5.246.2.zip"
    }
   }
  ]
