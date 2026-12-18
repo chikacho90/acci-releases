@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.252.8",
+   "date": "2026-12-18T07:18:06Z",
+   "note": "Controlling your bird feels quicker and smoother.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.252.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.dmg",
+    "AcciDev-0.5.252.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.zip"
+   }
+  },
+  {
    "v": "0.5.252.6",
    "date": "2026-12-18T07:10:23Z",
    "note": "Launcher size now changes the whole launcher, and you can choose where it opens.",
@@ -23,9 +38,11 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
+    "acci-dev-0.5.252.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/acci-dev-0.5.252.4-win-x64.zip",
+    "AcciDev-Setup-0.5.252.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/AcciDev-Setup-0.5.252.4.exe",
     "AcciDev-0.5.252.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.dmg",
     "AcciDev-0.5.252.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.zip"
    }
@@ -1214,21 +1231,6 @@
    "files": {
     "AcciDev-0.5.245.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.dmg",
     "AcciDev-0.5.245.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.12/AcciDev-0.5.245.12.zip"
-   }
-  },
-  {
-   "v": "0.5.245.11",
-   "date": "2026-12-17T02:54:53Z",
-   "note": "Nest Island runs smoothly, speaks your language, and lets you follow your bird or watch a random one.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.dmg",
-    "AcciDev-0.5.245.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.zip"
    }
   }
  ]
