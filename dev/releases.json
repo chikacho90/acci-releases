@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.10",
-  "name": "Acci Dev 0.5.253.10",
+  "tag_name": "v0.5.253.11",
+  "name": "Acci Dev 0.5.253.11",
   "draft": false,
   "prerelease": false,
-  "body": "A grubby bird now looks grubby in one of five ways instead of square smudges on its face.\n\n- The small squares that showed on a dirty bird's face and beak are gone.\n- Each time the bird gets dirty it picks one of five looks, kept until its next wash: wavy smell lines, flies circling its head, ruffled feathers sticking up, mud on its lower body, or dull dusty feathers.\n- Smell lines rise with every look, and the dirtier the bird, the more lines, flies, feathers and mud, and the more often they show.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.10",
+  "body": "Your bird can run now.\n\n- In Control My Bird, hold Shift while you move and your bird runs faster. An egg rolls faster too.\n- Fixed your bird flashing to another spot for a moment while you move it left and right.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.10.dmg",
-    "size": 18515264,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.dmg",
-    "sha256": "e757e2f22cdfb4b65febf66b10c2d7b21674308ad1b7555c36a441c0314c1e94"
+    "name": "AcciDev-0.5.253.11.zip",
+    "size": 14874305,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.zip",
+    "sha256": "7d2028afcbdde8a240546a99182c45cd9ad94984bb9523a700f582eda2e6c120"
    },
    {
-    "name": "AcciDev-0.5.253.10.zip",
-    "size": 14873761,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.zip",
-    "sha256": "4735f375f43ededb20c24ebee4d54add945c4fceedb0bd5f2a68bda3871cfaae"
+    "name": "AcciDev-0.5.253.11.dmg",
+    "size": 18515643,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.dmg",
+    "sha256": "84df65ab8f7cc93d5d947eea8b22e6e83354c16ccace92ddc531e37d010e55be"
    }
   ]
  },
