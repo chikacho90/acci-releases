@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.252.4",
-  "name": "Acci Dev 0.5.252.4",
+  "tag_name": "v0.5.252.6",
+  "name": "Acci Dev 0.5.252.6",
   "draft": false,
   "prerelease": false,
-  "body": "Fixes a crash while checking an extension made with AI.\n\n- [Mac] The extension check no longer crashes when it runs without a screen (for example inside the AI's own workspace).\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.4",
+  "body": "Launcher size now changes the whole launcher, and you can choose where it opens.\n\n- On a big display the launcher is wider as well as taller; on a laptop it keeps its width.\n- Small, Medium and Large in Settings › Appearance › Launcher size now change the launcher's width too, not only how tall the list is.\n- [Mac] Small, Medium and Large also scale the text and the rows together: icons, names and spacing.\n- [Mac] The text you type in the launcher is a little smaller.\n- New Launcher position setting in Settings › Appearance: Upper opens the launcher a fifth of the way down the screen as before, Center puts the open launcher in the middle of the screen.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.252.4.dmg",
-    "size": 18403087,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.dmg",
-    "sha256": "2fcffd366389acb39c6f053ee569efa7c4712149553318e94d9c99ba970339a0"
+    "name": "AcciDev-0.5.252.6.zip",
+    "size": 14738821,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.zip",
+    "sha256": "9b110cd28b7e001a636666c9c5e99d4f09e7f8a4e34506428df2e33cdcae75a4"
    },
    {
-    "name": "AcciDev-0.5.252.4.zip",
-    "size": 14718256,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.zip",
-    "sha256": "094645bc3c16497730ea9342ecc1155e98389084f8a1622f0f08e79697315e56"
+    "name": "AcciDev-0.5.252.6.dmg",
+    "size": 18437614,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.dmg",
+    "sha256": "e598ce9df5e71d7abcff3e7767cb83c196ef109db7fcf9ff1a0abe15c2f0fa3a"
    }
   ]
  },
