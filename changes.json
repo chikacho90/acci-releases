@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.252",
+   "date": "2026-12-18",
+   "title": "Controlling your bird feels quicker and 2 more",
+   "items": [
+    "Controlling your bird feels quicker",
+    "Launcher size changes the whole launcher",
+    "Your bird nags less, poops less, and can grow up from the launcher",
+    "Plus 9 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "내 새 조작이 더 빠르고 부드러워졌어요 외 2가지",
+    "items": [
+     "내 새 조작이 더 빠르고 부드러워졌어요",
+     "런처 크기가 런처 전체를 바꿔요",
+     "새가 덜 조르고, 똥을 덜 싸고, 런처에서도 자라요",
+     "그 밖에 작은 개선과 버그 수정 9가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.251",
    "date": "2026-12-18",
    "title": "Status is a small four-row card again and 2 more",
