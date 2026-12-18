@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.250.17",
-  "name": "Acci Dev 0.5.250.17",
+  "tag_name": "v0.5.251.1",
+  "name": "Acci Dev 0.5.251.1",
   "draft": false,
   "prerelease": false,
-  "body": "The status shelf is bigger and easier to see.\n\n- Typing status shows the shelf at one clear size, whatever size your bird is.\n- A soft shadow around the shelf keeps it readable on light and dark desktops.\n- The shelf stays over your bird's head while it moves.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.250.17",
+  "body": "Typing in the launcher stays smooth.\n\n- [Mac] Acci Dev no longer keeps the processor busy while it sits idle: its menu bar icon was being drawn over and over, which made typing in the launcher stutter.\n- Searching no longer rereads every extension project from disk on each key, so typing keeps up when you have many projects.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.250.17.dmg",
-    "size": 18367010,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.dmg"
+    "name": "AcciDev-0.5.251.1.zip",
+    "size": 14678386,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.zip"
    },
    {
-    "name": "AcciDev-0.5.250.17.zip",
-    "size": 14676845,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.zip"
+    "name": "AcciDev-0.5.251.1.dmg",
+    "size": 18367232,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.dmg"
    }
   ]
  },
