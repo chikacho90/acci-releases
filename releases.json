@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.250",
-  "name": "Acci 0.5.250",
+  "tag_name": "v0.5.251",
+  "name": "Acci 0.5.251",
   "draft": false,
   "prerelease": false,
-  "body": "Name your bird any time, and see who's who on Nest Island and 2 more\n\n- Name your bird any time, and see who's who on Nest Island\n- The status shelf is bigger and easier to see\n- Publishing asks first, and starts private\n- Plus 20 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.250",
+  "body": "Status is a small four-row card again and 2 more\n\n- Status is a small four-row card again\n- Name tags on Nest Island\n- [Mac] Acci notes why the launcher closed\n- Plus 4 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.251",
   "assets": [
    {
-    "name": "Acci-0.5.250.dmg",
-    "size": 18301915,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.dmg",
-    "sha256": "12b62ddd8d3aca405625032f79dd9bd58121651abf8979bd841d6058de5224b8"
+    "name": "Acci-0.5.251.zip",
+    "size": 14725882,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.251/Acci-0.5.251.zip",
+    "sha256": "94b55c7e818bae873eaae596c3ca08001c9b08e054c78006ae3c2375335e97f6"
    },
    {
-    "name": "Acci-0.5.250.zip",
-    "size": 14698613,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip",
-    "sha256": "9fe4b9a114db095e0115091d5722871059b0b532ebb9dbb455c33f7b6872872f"
+    "name": "Acci-0.5.251.dmg",
+    "size": 18330485,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.251/Acci-0.5.251.dmg",
+    "sha256": "d35825de030612bca20e217e9332e486e8fe925f857c84f75808454d6d32ebf7"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.250",
-  "name": "Windows 0.5.250",
+  "tag_name": "win-v0.5.251",
+  "name": "Windows 0.5.251",
   "draft": false,
   "prerelease": false,
-  "body": "Name your bird any time, and see who's who on Nest Island and 2 more\n\n- Name your bird any time, and see who's who on Nest Island\n- The status shelf is bigger and easier to see\n- Publishing asks first, and starts private\n- Plus 20 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.250",
+  "body": "Status is a small four-row card again and 2 more\n\n- Status is a small four-row card again\n- Name tags on Nest Island\n- [Mac] Acci notes why the launcher closed\n- Plus 4 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.251",
   "assets": [
    {
-    "name": "acci-0.5.250-win-x64.zip",
-    "size": 104759439,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip",
-    "sha256": "1aadaccc125b1bc93256854f68e05b814e090ee6742ef2ee2cfa2d5d99a7ecee"
+    "name": "acci-0.5.251-win-x64.zip",
+    "size": 104769820,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/acci-0.5.251-win-x64.zip",
+    "sha256": "734f274e226cd29fce980c57ef8e4585266c06b1582ed6437d7b125fa659c8a8"
    },
    {
-    "name": "Acci-Setup-0.5.250.exe",
-    "size": 76127569,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe",
-    "sha256": "861f0c9d22fdd5b1ddc889ac44e0caf00be7327e888f7e536a8d86ac8e04329f"
+    "name": "Acci-Setup-0.5.251.exe",
+    "size": 76145664,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/Acci-Setup-0.5.251.exe",
+    "sha256": "6d629008abfdde8d3caf5a78407f486aeb0002afa6a88fd2af23a64a76aff7d2"
    }
   ],
   "pulled": [
