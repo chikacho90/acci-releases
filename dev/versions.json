@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.251.3",
+   "date": "2026-12-18T05:43:36Z",
+   "note": "The marks over the egg and the straw around it are voxel blocks now, like the bird and the egg.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.251.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.dmg",
+    "AcciDev-0.5.251.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.zip"
+   }
+  },
+  {
    "v": "0.5.251.2",
    "date": "2026-12-18T05:24:58Z",
    "note": "App search finds apps kept inside folders and apps typed by the first letters of their words.",
@@ -1210,21 +1225,6 @@
    "files": {
     "AcciDev-0.5.244.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.dmg",
     "AcciDev-0.5.244.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.zip"
-   }
-  },
-  {
-   "v": "0.5.243",
-   "date": "2026-12-16T11:50:54Z",
-   "note": "Bird Run is now called Acci Run.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.243.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.dmg",
-    "AcciDev-0.5.243.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.zip"
    }
   }
  ]
