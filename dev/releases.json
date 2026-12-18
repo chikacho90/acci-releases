@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.11",
-  "name": "Acci Dev 0.5.253.11",
+  "tag_name": "v0.5.253.12",
+  "name": "Acci Dev 0.5.253.12",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird can run now.\n\n- In Control My Bird, hold Shift while you move and your bird runs faster. An egg rolls faster too.\n- Fixed your bird flashing to another spot for a moment while you move it left and right.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.11",
+  "body": "In Nest Island you can now see the bird you follow through the tree and rocks in front of it.\n\n- While you follow a bird (F, R, or your egg), the leaves, trunk, nests and rocks between it and the camera fade to faint glass, and come back once the way is clear.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.11.dmg",
-    "size": 18515643,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.dmg",
-    "sha256": "84df65ab8f7cc93d5d947eea8b22e6e83354c16ccace92ddc531e37d010e55be"
+    "name": "AcciDev-0.5.253.12.zip",
+    "size": 14876505,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.zip",
+    "sha256": "312bd82d93c8b799bd5928528fa8fab3da30fb6ca85e5038c86db755e30dbd41"
    },
    {
-    "name": "AcciDev-0.5.253.11.zip",
-    "size": 14874305,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.zip",
-    "sha256": "7d2028afcbdde8a240546a99182c45cd9ad94984bb9523a700f582eda2e6c120"
+    "name": "AcciDev-0.5.253.12.dmg",
+    "size": 18517917,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.dmg",
+    "sha256": "564b0ca93f6f89aa4c72569bd57ccab1edc7159793adea8f6eab03f8de89d097"
    }
   ]
  },
