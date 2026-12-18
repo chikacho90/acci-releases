@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.252.6",
+   "date": "2026-12-18T07:10:23Z",
+   "note": "Launcher size now changes the whole launcher, and you can choose where it opens.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.252.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.dmg",
+    "AcciDev-0.5.252.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.zip"
+   }
+  },
+  {
    "v": "0.5.252.4",
    "date": "2026-12-18T07:02:42Z",
    "note": "Fixes a crash while checking an extension made with AI.",
@@ -1214,21 +1229,6 @@
    "files": {
     "AcciDev-0.5.245.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.dmg",
     "AcciDev-0.5.245.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.11/AcciDev-0.5.245.11.zip"
-   }
-  },
-  {
-   "v": "0.5.245.10",
-   "date": "2026-12-17T02:46:40Z",
-   "note": "The Mac installer window has a new hand-painted picture.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.dmg",
-    "AcciDev-0.5.245.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.10/AcciDev-0.5.245.10.zip"
    }
   }
  ]
