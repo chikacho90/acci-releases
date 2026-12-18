@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.251.11",
+   "date": "2026-12-18T06:23:29Z",
+   "note": "The Acci icon no longer shows twice in the menu bar.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.251.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.dmg",
+    "AcciDev-0.5.251.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.zip"
+   }
+  },
+  {
    "v": "0.5.251.10",
    "date": "2026-12-18T06:13:38Z",
    "note": "Poop you haven't cleaned up stays on the desktop after an update or restart.",
@@ -1210,21 +1225,6 @@
    "files": {
     "AcciDev-0.5.245.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.4/AcciDev-0.5.245.4.dmg",
     "AcciDev-0.5.245.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.4/AcciDev-0.5.245.4.zip"
-   }
-  },
-  {
-   "v": "0.5.245.3",
-   "date": "2026-12-16T17:52:48Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.3/AcciDev-0.5.245.3.dmg",
-    "AcciDev-0.5.245.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.3/AcciDev-0.5.245.3.zip"
    }
   }
  ]
