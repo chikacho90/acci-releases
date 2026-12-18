@@ -1,4 +1,4 @@
-# Acci for Windows installer (alpha). Run in PowerShell:
+# Acci for Windows installer (beta). Run in PowerShell:
 #   irm https://acci.woo.moi/install.ps1 | iex
 # Downloads the newest win-v* release of github.com/chikacho90/acci-releases (copied there by site/publish.mjs), installs it for this user into
 # %LOCALAPPDATA%\Programs\Acci (no admin rights), adds a Start menu shortcut and starts it. Running it again updates.
