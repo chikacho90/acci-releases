@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.17",
-  "name": "Acci Dev 0.5.253.17",
+  "tag_name": "v0.5.253.18",
+  "name": "Acci Dev 0.5.253.18",
   "draft": false,
   "prerelease": false,
-  "body": "The desktop bird steps aside while you watch a video or play a game full screen.\n\n- The bird, its poop and its balloons hide while a full-screen app, video or game covers the screen the bird is on, and come back when you leave full screen. Other screens keep their bird.\n- While it's hidden its poop and dirt clocks pause, hunger and mood don't run down, and no other birds come to visit.\n- Turn it off with 'Hide over full screen' in Bird settings, next to 'Hide in meetings'.\n- [Windows] 'Hide in meetings' now covers presentations only; full screen has its own switch.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.17",
+  "body": "Build checks stay out of your way.\n\n- [Mac] The automatic launch check no longer brings a test copy of Acci forward, takes the keyboard or switches the input source.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.17.dmg",
-    "size": 18394115,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.17/AcciDev-0.5.253.17.dmg",
-    "sha256": "88402a818ba42f9257487d964c1e5fb94c64b198a7b8ff160336715ea524d00a"
+    "name": "AcciDev-0.5.253.18.zip",
+    "size": 14756237,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.18/AcciDev-0.5.253.18.zip",
+    "sha256": "ea03efc6929a0b7cfa17878ea7535445cecdad44997bd78c5248ef30a9bac397"
    },
    {
-    "name": "AcciDev-0.5.253.17.zip",
-    "size": 14755012,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.17/AcciDev-0.5.253.17.zip",
-    "sha256": "48a4a8da95296f556787edcdaeca9683b53d73b5fb6384f233e98c754dea4961"
+    "name": "AcciDev-0.5.253.18.dmg",
+    "size": 18396736,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.18/AcciDev-0.5.253.18.dmg",
+    "sha256": "45e35d9ec6ef42e711844d641fcdbeacb50ce65ccf3eb0df938041103ca0b328"
    }
   ]
  },
