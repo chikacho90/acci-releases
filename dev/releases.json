@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.251.11",
-  "name": "Acci Dev 0.5.251.11",
+  "tag_name": "v0.5.252.1",
+  "name": "Acci Dev 0.5.252.1",
   "draft": false,
   "prerelease": false,
-  "body": "The Acci icon no longer shows twice in the menu bar.\n\n- [Mac] When Acci restarted (after an update, or when you opened it again while it was running), the old icon could stay in the menu bar next to the new one for a while. Acci now takes its icon away first when it quits, and a newer Acci makes sure the older one is gone.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.11",
+  "body": "Typing in the launcher no longer waits on an app lookup.\n\n- [Mac] On the developer's own Mac, typing in the launcher could stop for a few seconds; a check for the other Acci app now runs in the background.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.252.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.11.dmg",
-    "size": 18394589,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.dmg",
-    "sha256": "90923b70a30a75eefac90961ae46b715d58e877dadacea80d9346e63b2779d22"
+    "name": "AcciDev-0.5.252.1.zip",
+    "size": 14711836,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.1/AcciDev-0.5.252.1.zip",
+    "sha256": "f5c08dc48149301e149b76a7013ae949f5a41d4a9af83af5515b5d3b91eff352"
    },
    {
-    "name": "AcciDev-0.5.251.11.zip",
-    "size": 14708517,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.zip",
-    "sha256": "8d286e8cb8fa4f0892f4c20325aa80fe21b615df7a77c37fc1f79988d0e88e5e"
+    "name": "AcciDev-0.5.252.1.dmg",
+    "size": 18396628,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.1/AcciDev-0.5.252.1.dmg",
+    "sha256": "0556d9e4f6d697bd93c9495e72e3589117bf084ee0f6e6523ecb9b0bb791a03f"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.251.7",
-  "name": "Acci Dev Windows 0.5.251.7",
+  "tag_name": "win-v0.5.251.10",
+  "name": "Acci Dev Windows 0.5.251.10",
   "draft": false,
   "prerelease": false,
-  "body": "Named birds wear their name on Nest Island.\r\n\r\n- Every bird whose owner named it now shows a small name tag over its head, so you can see who is who without following each bird. Your bird's tag is gold, the one you're watching is blue.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.251.7",
+  "body": "Poop you haven't cleaned up stays on the desktop after an update or restart.\r\n\r\n- Uncleaned poop is back where it was as soon as Acci starts again, instead of after a minute or not at all.\r\n- It stays put while your bird flies off to fetch an update and comes back with it.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.251.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.251.7-win-x64.zip",
-    "size": 104784705,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/acci-dev-0.5.251.7-win-x64.zip",
-    "sha256": "11f71d18dfd81a348c768d3734be66442dfa89ea02db4f5bc1d01c407d33fde1"
+    "name": "acci-dev-0.5.251.10-win-x64.zip",
+    "size": 104786053,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.10/acci-dev-0.5.251.10-win-x64.zip",
+    "sha256": "af2e136a9f4cc16eb98b15dab1bb0e99892d48e7f6aea7d36d0e996eaaeff272"
    },
    {
-    "name": "AcciDev-Setup-0.5.251.7.exe",
-    "size": 76178857,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/AcciDev-Setup-0.5.251.7.exe",
-    "sha256": "ddf2b82f756cb1d860c6e2d7e52cd07c990817ee7eb6dd975fcb57554a601b82"
+    "name": "AcciDev-Setup-0.5.251.10.exe",
+    "size": 76188475,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.10/AcciDev-Setup-0.5.251.10.exe",
+    "sha256": "662c6b0b24dcbff22eba43cb6a6fa97e6ca046189d70c137745ea78f2f9d9c99"
    }
   ]
  }
