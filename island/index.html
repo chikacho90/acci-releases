@@ -39,6 +39,18 @@
   #flash { position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
   canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
   canvas#c:active { cursor: grabbing; }
+  /* name tags over named birds (우 12-18): small pills, under the panels, never in the way of a click */
+  #tags { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+  #tags .tag { position: absolute; left: 0; top: 0; padding: 2px 7px; border-radius: 9px; font-size: 11.5px; font-weight: 600; line-height: 1.35;
+    white-space: nowrap; color: #2b3550; background: rgba(255,255,255,.82); box-shadow: 0 2px 8px rgba(20,30,60,.16); transition: opacity .25s ease; will-change: transform; }
+  #tags .tag small { font-weight: 500; font-size: 10px; color: rgba(43,53,80,.55); margin-left: 3px; }
+  #tags .tag.me { background: #ffe9a6; color: #5a4300; }
+  #tags .tag.me small { color: rgba(90,67,0,.6); }
+  #tags .tag.watched { background: #d6f1ff; color: #123c56; }
+  body.dark #tags .tag { background: rgba(20,26,48,.72); color: #eef2ff; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+  body.dark #tags .tag small { color: rgba(238,242,255,.55); }
+  body.dark #tags .tag.me { background: rgba(255,201,60,.85); color: #2b2100; }
+  body.dark #tags .tag.watched { background: rgba(143,216,255,.85); color: #0c2a3d; }
   .panel { position: fixed; background: var(--glass); border: 1px solid rgba(255,255,255,.6); border-radius: 16px; box-shadow: 0 8px 30px rgba(20,30,60,.14); }
   body.dark .panel { background: rgba(20,26,48,.66); border-color: rgba(255,255,255,.12); color: #eef2ff; }
   body.dark { --soft: rgba(230,236,255,.66); --line: rgba(255,255,255,.12); }
@@ -134,6 +146,7 @@
 <div id="sky"></div>
 <canvas id="stars"></canvas>
 <canvas id="c" aria-label="A voxel island in the sky with birds living on it"></canvas>
+<div id="tags" aria-hidden="true"></div>
 <div id="flash"></div>
 
 <div class="panel" id="top">
@@ -505,6 +518,33 @@ setInterval(() => { if (!document.hidden) refresh(); }, 45000);
 const comeBack = () => { if (!document.hidden && performance.now() - lastAsk > 10000) refresh(); };
 document.addEventListener('visibilitychange', comeBack); addEventListener('focus', comeBack);
 
+// ---- name tags over named birds (우 12-18 "이름 있는 새마다 머리 위에"): sim.js says where, this keeps one small label per bird.
+// Mine and the watched bird first, then the nearer ones; a tag that would land on one already placed is left out this frame.
+const tagLayer = $('tags'), tagEls = new Map();
+function paintTags() {
+  const list = world.tags ? world.tags() : [];
+  list.sort((a, b) => (b.me - a.me) || (b.watched - a.watched) || (a.depth - b.depth));
+  const placed = [], seen = new Set();
+  for (const t of list) {
+    let el = tagEls.get(t.bird);
+    if (!el) { el = document.createElement('div'); el.className = 'tag'; tagLayer.appendChild(el); el._w = 0; tagEls.set(t.bird, el); }
+    const html = t.tag ? escapeTag(t.text) + '<small>#' + escapeTag(t.tag) + '</small>' : escapeTag(t.text);
+    if (el._html !== html) { el.innerHTML = html; el._html = html; el._w = el.offsetWidth; el._h = el.offsetHeight; }
+    el.classList.toggle('me', t.me); el.classList.toggle('watched', t.watched && !t.me);
+    const w = el._w || 60, h = el._h || 18, x = Math.round(t.x - w / 2), y = Math.round(t.y - h - 2);
+    const box = [x - 2, y - 1, x + w + 2, y + h + 1];
+    const clash = !t.me && !t.watched && placed.some((p) => box[0] < p[2] && box[2] > p[0] && box[1] < p[3] && box[3] > p[1]);
+    seen.add(t.bird);
+    const op = clash ? 0 : (t.hidden && !t.me && !t.watched ? 0.4 : 1) * t.fade;
+    if (!clash) placed.push(box);
+    if (el._x !== x || el._y !== y) { el.style.transform = 'translate(' + x + 'px,' + y + 'px)'; el._x = x; el._y = y; }
+    const o = op.toFixed(2);
+    if (el._o !== o) { el.style.opacity = o; el._o = o; }
+  }
+  for (const [b, el] of tagEls) if (!seen.has(b)) { el.remove(); tagEls.delete(b); }
+}
+const escapeTag = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
 // ---- the loop: at most about 60 frames a second, evenly spaced; the island's shadows drawn only when the light changes
 // (the birds have their own soft shadows), fewer pixels if frames still come slowly ----
 // A fast display (120 Hz and up) asks for a frame every ~8 ms: those draw every other one. Anything near 60 Hz draws
@@ -525,6 +565,7 @@ renderer.setAnimationLoop((now) => {
   world.update(dt);
   if (hover && now - lastHover > 100) { lastHover = now; canvas.style.cursor = world.pick(hover[0], hover[1]) ? 'pointer' : ''; hover = null; }
   renderer.render(world.scene, world.cam);
+  paintTags();
   const fl = Math.round((world.flash || 0) * 35) / 100;
   if (fl !== flashShown) { flashShown = fl; $('flash').style.opacity = fl; }
   paintSky(); paintFeed();
