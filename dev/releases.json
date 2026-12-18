@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.18",
-  "name": "Acci Dev 0.5.253.18",
+  "tag_name": "v0.5.253.19",
+  "name": "Acci Dev 0.5.253.19",
   "draft": false,
   "prerelease": false,
-  "body": "Build checks stay out of your way.\n\n- [Mac] The automatic launch check no longer brings a test copy of Acci forward, takes the keyboard or switches the input source.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.18",
+  "body": "The shortcut check in About and General now agree, and both say what the launcher shortcut clashes with.\n\n- [Mac] About › Diagnostics no longer warns about a macOS shortcut that Acci already turned off, so it matches General.\n- [Mac] When the launcher shortcut does clash, About and General name what it clashes with, and Fix opens the sheet that moves the other key.\n- [Windows] About › Diagnostics names the app or the other Acci using the launcher shortcut, the same way General does.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.19",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.18.dmg",
-    "size": 18396736,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.18/AcciDev-0.5.253.18.dmg",
-    "sha256": "45e35d9ec6ef42e711844d641fcdbeacb50ce65ccf3eb0df938041103ca0b328"
+    "name": "AcciDev-0.5.253.19.zip",
+    "size": 14758025,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.zip",
+    "sha256": "eff7c5c105520f1991a50256ec5306e1f027088a6d066ee262e4a4f8eb34b05a"
    },
    {
-    "name": "AcciDev-0.5.253.18.zip",
-    "size": 14756237,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.18/AcciDev-0.5.253.18.zip",
-    "sha256": "ea03efc6929a0b7cfa17878ea7535445cecdad44997bd78c5248ef30a9bac397"
+    "name": "AcciDev-0.5.253.19.dmg",
+    "size": 18401803,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.dmg",
+    "sha256": "8acaf1d4e74984aa32c4983564700e0687662a2cd2f6d333abc4bf3b48d63d74"
    }
   ]
  },
