@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.251.4",
+   "date": "2026-12-18T05:51:06Z",
+   "note": "When the launcher closes by itself, Acci now writes down why.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.251.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.4/AcciDev-0.5.251.4.dmg",
+    "AcciDev-0.5.251.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.4/AcciDev-0.5.251.4.zip"
+   }
+  },
+  {
    "v": "0.5.251.3",
    "date": "2026-12-18T05:43:36Z",
    "note": "The marks over the egg and the straw around it are voxel blocks now, like the bird and the egg.",
@@ -1210,21 +1225,6 @@
     "Acci-0.5.245.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.245/Acci-0.5.245.zip",
     "acci-0.5.245-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/acci-0.5.245-win-x64.zip",
     "Acci-Setup-0.5.245.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.245/Acci-Setup-0.5.245.exe"
-   }
-  },
-  {
-   "v": "0.5.244",
-   "date": "2026-12-16T12:08:23Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.244.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.dmg",
-    "AcciDev-0.5.244.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.244/AcciDev-0.5.244.zip"
    }
   }
  ]
