@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.3",
-  "name": "Acci Dev 0.5.253.3",
+  "tag_name": "v0.5.253.7",
+  "name": "Acci Dev 0.5.253.7",
   "draft": false,
   "prerelease": false,
-  "body": "Status now shows inside the launcher.\n\n- Type status and press ↩: a card in the launcher shows Belly, Mood, Clean and Energy, each with the same lit icon and four blocks.\n- How close you two are and what your bird would say sit under the rows; ↩ refreshes the card and esc goes back.\n- An egg's card shows only its warmth. Egg · Nest, the bird's card in Settings and its tip open the same card.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.3",
+  "body": "The launcher home can now show design principles.\n\n- New launcher home source \"Design principles\": 66 short lines from classic design and usability principles, each with who said it (Dieter Rams, Jakob Nielsen, Don Norman, Ben Shneiderman, the Gestalt laws, Laws of UX and more).\n- It joins the mix by default. Turn it off, or show it alone, in Settings › Launcher › Launcher home.\n- Bird lines on the launcher home now say who: \"You've spent 14 hours with Bori\", or \"your bird\" before it has a name.\n- In Acci Dev, the launcher logo with its DEV badge now sits on the same center line as the text beside it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.3.dmg",
-    "size": 18471584,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.dmg",
-    "sha256": "8166a255b36e8ab06b7bac6f53059f070f4482535d1b9f7c620f18cff578e994"
+    "name": "AcciDev-0.5.253.7.zip",
+    "size": 14786996,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.zip",
+    "sha256": "06b41dbb80bfc2c8f37d1466b5e71539940337165b7621e3fb8605bbc034a88f"
    },
    {
-    "name": "AcciDev-0.5.253.3.zip",
-    "size": 14771305,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.zip",
-    "sha256": "1f662585788fa447e1aa5ffe8227fb997632aef895ab4a989272d3d3c96f41d2"
+    "name": "AcciDev-0.5.253.7.dmg",
+    "size": 18485809,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.dmg",
+    "sha256": "a7757b32c9ebcbd948cbcb31f1669514985f93cfe061a54b2de1bcf72b188c1d"
    }
   ]
  },
