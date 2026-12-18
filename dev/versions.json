@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.251.2",
+   "date": "2026-12-18T05:24:58Z",
+   "note": "App search finds apps kept inside folders and apps typed by the first letters of their words.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.251.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.dmg",
+    "AcciDev-0.5.251.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.zip"
+   }
+  },
+  {
    "v": "0.5.251.1",
    "date": "2026-12-18T05:17:23Z",
    "note": "Typing in the launcher stays smooth.",
@@ -1210,21 +1225,6 @@
    "files": {
     "AcciDev-0.5.243.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.dmg",
     "AcciDev-0.5.243.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.243/AcciDev-0.5.243.zip"
-   }
-  },
-  {
-   "v": "0.5.242",
-   "date": "2026-12-16T11:44:17Z",
-   "note": "The first setup screen now says what Acci does.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.242.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.dmg",
-    "AcciDev-0.5.242.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.242/AcciDev-0.5.242.zip"
    }
   }
  ]
