@@ -228,6 +228,23 @@
    }
   },
   {
+   "v": "0.5.250",
+   "date": "2026-12-18T05:06:44Z",
+   "note": "Name your bird any time, and see who's who on Nest Island and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.250.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.dmg",
+    "Acci-0.5.250.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip",
+    "acci-0.5.250-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip",
+    "Acci-Setup-0.5.250.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe"
+   }
+  },
+  {
    "v": "0.5.249.15",
    "date": "2026-12-17T10:49:50Z",
    "note": "The empty search field always shows a plain search hint.",
@@ -1208,21 +1225,6 @@
    "files": {
     "AcciDev-0.5.241.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.dmg",
     "AcciDev-0.5.241.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.241/AcciDev-0.5.241.zip"
-   }
-  },
-  {
-   "v": "0.5.240",
-   "date": "2026-12-16T11:34:03Z",
-   "note": "Changes you make while a sync is running are no longer undone",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.240-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/acci-dev-0.5.240-win-x64.zip",
-    "AcciDev-Setup-0.5.240.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.240/AcciDev-Setup-0.5.240.exe"
    }
   }
  ]
