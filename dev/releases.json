@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.10.zip",
-    "size": 14705238,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.zip",
-    "sha256": "0dc56f7c241fb41f5208bf52585f5cbc3219fda33da2adfbf1f7b226b888c914"
-   },
-   {
     "name": "AcciDev-0.5.251.10.dmg",
     "size": 18392372,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.dmg",
     "sha256": "5919627ce24f74ded2e5eecfbb9d7820b99ce04de113c10907f37f7861392c19"
+   },
+   {
+    "name": "AcciDev-0.5.251.10.zip",
+    "size": 14705238,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.zip",
+    "sha256": "0dc56f7c241fb41f5208bf52585f5cbc3219fda33da2adfbf1f7b226b888c914"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.250.17",
-  "name": "Acci Dev Windows 0.5.250.17",
+  "tag_name": "win-v0.5.251.7",
+  "name": "Acci Dev Windows 0.5.251.7",
   "draft": false,
   "prerelease": false,
-  "body": "The status shelf is bigger and easier to see.\r\n\r\n- Typing status shows the shelf at one clear size, whatever size your bird is.\r\n- A soft shadow around the shelf keeps it readable on light and dark desktops.\r\n- The shelf stays over your bird's head while it moves.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.250.17",
+  "body": "Named birds wear their name on Nest Island.\r\n\r\n- Every bird whose owner named it now shows a small name tag over its head, so you can see who is who without following each bird. Your bird's tag is gold, the one you're watching is blue.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.251.7",
   "assets": [
    {
-    "name": "acci-dev-0.5.250.17-win-x64.zip",
-    "size": 104774325,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/acci-dev-0.5.250.17-win-x64.zip",
-    "sha256": "58ccec856c87a8686e23cf2179eac380fae7ffe55005f5a02f800532ccbf99d8"
+    "name": "acci-dev-0.5.251.7-win-x64.zip",
+    "size": 104784705,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/acci-dev-0.5.251.7-win-x64.zip",
+    "sha256": "11f71d18dfd81a348c768d3734be66442dfa89ea02db4f5bc1d01c407d33fde1"
    },
    {
-    "name": "AcciDev-Setup-0.5.250.17.exe",
-    "size": 76201153,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/AcciDev-Setup-0.5.250.17.exe",
-    "sha256": "06730932fb803294f148e633b00f9ba680d08052b5e820fb09e18c7af3bbc92f"
+    "name": "AcciDev-Setup-0.5.251.7.exe",
+    "size": 76178857,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/AcciDev-Setup-0.5.251.7.exe",
+    "sha256": "ddf2b82f756cb1d860c6e2d7e52cd07c990817ee7eb6dd975fcb57554a601b82"
    }
   ]
  }
