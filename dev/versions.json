@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.11",
+   "date": "2026-12-18T09:41:32Z",
+   "note": "Your bird can run now.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.dmg",
+    "AcciDev-0.5.253.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.zip"
+   }
+  },
+  {
    "v": "0.5.253.10",
    "date": "2026-12-18T09:33:23Z",
    "note": "A grubby bird now looks grubby in one of five ways instead of square smudges on its face.",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.dmg",
     "AcciDev-0.5.245.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.21/AcciDev-0.5.245.21.zip"
-   }
-  },
-  {
-   "v": "0.5.245.20",
-   "date": "2026-12-17T04:08:46Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.dmg",
-    "AcciDev-0.5.245.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.20/AcciDev-0.5.245.20.zip"
    }
   }
  ]
