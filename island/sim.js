@@ -578,7 +578,7 @@ export function createWorld(THREE, M, opts = {}) {
   addSet(all.filter(v => v.kind === 'water'), mats.water, false);
   addSet(all.filter(v => v.kind === 'fall' && (v.alpha ?? 1) > 0.5), mats.fall, false);
   addSet(all.filter(v => v.kind === 'fall' && (v.alpha ?? 1) <= 0.5 && (v.alpha ?? 1) > 0.05), mats.fall2, false);
-  addSet(I.deco, mats.solid);
+  const decoMesh = addSet(I.deco, mats.solid);
 
   // voxel clouds drifting by
   const clouds = [];
@@ -1519,6 +1519,97 @@ export function createWorld(THREE, M, opts = {}) {
       if (Math.abs(aim.az - G.az) < 0.004 && Math.abs(aim.el - G.el) < 0.004) aim.az = aim.el = null;
     }
   }
+  // ---- see-through (우 12-18 "카메라와 새 사이 오브젝트들을 투명하게 해서 새가 가려져있어도 보이도록"): while the camera follows
+  // a bird (F, R, my egg), the island's blocks and decorations between it and the camera turn to faint glass, and go back
+  // when the way is clear. A block that fades leaves the island's mesh (its matrix set to nothing) for a small pool of
+  // see-through copies with a fade per copy, so the island itself stays one opaque mesh and nothing new is made per frame.
+  // The rays run ten times a second from the bird's middle and edges toward the camera through a lookup of the island's
+  // cells; the copies cast the same shadow, so a light change while they show leaves the shadows as they were.
+  const GHOSTS = 700, GLASS = 0.28;
+  const ghostMat = mats.solid.clone();
+  ghostMat.transparent = true; ghostMat.depthWrite = false;
+  ghostMat.onBeforeCompile = (sh) => {
+    sh.vertexShader = 'attribute float fade;\nvarying float vFade;\n' + sh.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n  vFade = fade;');
+    sh.fragmentShader = 'varying float vFade;\n' + sh.fragmentShader.replace('#include <color_fragment>', '#include <color_fragment>\n  diffuseColor.a *= vFade;');
+  };
+  mats.ghost = ghostMat;
+  const ghostGeo = box.clone(), fadeOf = new THREE.InstancedBufferAttribute(new Float32Array(GHOSTS).fill(1), 1);
+  fadeOf.setUsage(THREE.DynamicDrawUsage); ghostGeo.setAttribute('fade', fadeOf);
+  const ghost = new THREE.InstancedMesh(ghostGeo, ghostMat, GHOSTS);
+  ghost.count = 0; ghost.castShadow = true; ghost.receiveShadow = true; ghost.frustumCulled = false;
+  ghost.setColorAt(0, new THREE.Color()); ghost.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+  scene.add(ghost);
+  // which instances of the two opaque meshes sit in each cell of the island
+  const srcs = [solidMesh, decoMesh], cellKey = (x, y, z) => ((x + 300) * 600 + (y + 300)) * 600 + (z + 300);
+  const inCell = new Map(), bounds = [1e9, 1e9, 1e9, -1e9, -1e9, -1e9];
+  const lay = (m, i, x, y, z) => {
+    const k = cellKey(Math.floor(x), Math.floor(y), Math.floor(z));
+    let l = inCell.get(k); if (!l) inCell.set(k, l = []); l.push(m * 1e6 + i);
+    bounds[0] = Math.min(bounds[0], x); bounds[1] = Math.min(bounds[1], y); bounds[2] = Math.min(bounds[2], z);
+    bounds[3] = Math.max(bounds[3], x); bounds[4] = Math.max(bounds[4], y); bounds[5] = Math.max(bounds[5], z);
+  };
+  all.filter(v => v.kind !== 'water' && v.kind !== 'fall').forEach((v, i) => lay(0, i, v.x, v.y, v.z));
+  I.deco.forEach((d, i) => lay(1, i, d.x, d.y + (d.sy ?? d.s ?? 1) / 2, d.z));
+  const slot = { id: new Float64Array(GHOSTS), f: new Float32Array(GHOSTS), to: new Float32Array(GHOSTS), at: new Map() };
+  const keep = Array.from({ length: GHOSTS }, () => new THREE.Matrix4()), none = new THREE.Matrix4().makeScale(0, 0, 0);
+  const gm = new THREE.Matrix4(), gc = new THREE.Color(), want = new Set();
+  const seer = { next: 0, of: null }, sDir = new THREE.Vector3(), sRight = new THREE.Vector3(), sUp = new THREE.Vector3(), sP = new THREE.Vector3();
+  function lookThrough(T) {
+    want.clear();
+    sDir.copy(cam.position).sub(focus).normalize();
+    sRight.set(-sDir.z, 0, sDir.x).normalize(); sUp.crossVectors(sRight, sDir).normalize();
+    const y0 = T.m.root.position.y, h = Math.max(T.m.h, 0.3), w = clamp(Math.max(T.m.len || 0, h) * 0.55 + 0.12, 0.3, 1.1);
+    const [x0, yb, z0, x1, yt, z1] = bounds;
+    for (const [ox, oy] of [[0, 0], [1, 0], [-1, 0], [0, 1], [0, -1], [0.7, 0.7], [-0.7, 0.7], [0.7, -0.7], [-0.7, -0.7]]) {
+      sP.set(T.pos.x, y0 + h * 0.5, T.pos.z).addScaledVector(sRight, ox * w).addScaledVector(sUp, oy * Math.max(w, h * 0.55));
+      if (sP.y < y0 + 0.05) sP.y = y0 + 0.05;   // never through what it stands on
+      for (let t = 0.3; t < 160; t += 0.3) {
+        const x = sP.x + sDir.x * t, y = sP.y + sDir.y * t, z = sP.z + sDir.z * t;
+        if (y > yt + 1 || x < x0 - 1 || x > x1 + 1 || z < z0 - 1 || z > z1 + 1) break;
+        const l = inCell.get(cellKey(Math.floor(x), Math.floor(y), Math.floor(z)));
+        if (l) for (const id of l) want.add(id);
+      }
+    }
+  }
+  function letGo(s) {
+    const id = slot.id[s], m = srcs[Math.floor(id / 1e6)];
+    m.setMatrixAt(id % 1e6, keep[s]); m.instanceMatrix.needsUpdate = true;
+    slot.at.delete(id);
+    const last = --ghost.count;
+    if (s !== last) {   // the last copy takes this place
+      const lid = slot.id[last];
+      slot.id[s] = lid; slot.f[s] = slot.f[last]; slot.to[s] = slot.to[last]; keep[s].copy(keep[last]); slot.at.set(lid, s);
+      ghost.getMatrixAt(last, gm); ghost.setMatrixAt(s, gm); ghost.getColorAt(last, gc); ghost.setColorAt(s, gc);
+    }
+  }
+  function seeThrough(dt) {
+    const T = view.target && !view.target.gone ? view.target : null;
+    seer.next -= dt;
+    if (T !== seer.of || seer.next <= 0) {
+      seer.next = 0.1; seer.of = T;
+      if (T) lookThrough(T); else want.clear();
+      for (const id of want) {
+        if (slot.at.has(id) || ghost.count >= GHOSTS) continue;
+        const s = ghost.count++, m = srcs[Math.floor(id / 1e6)], i = id % 1e6;
+        m.getMatrixAt(i, keep[s]); m.getColorAt(i, gc);
+        ghost.setMatrixAt(s, keep[s]); ghost.setColorAt(s, gc);
+        m.setMatrixAt(i, none); m.instanceMatrix.needsUpdate = true;
+        slot.id[s] = id; slot.f[s] = 1; slot.at.set(id, s);
+        ghost.instanceMatrix.needsUpdate = true; ghost.instanceColor.needsUpdate = true;
+      }
+      for (let s = 0; s < ghost.count; s++) slot.to[s] = want.has(slot.id[s]) ? GLASS : 1;
+    }
+    if (!ghost.count) return;
+    let moved = false;
+    for (let s = ghost.count - 1; s >= 0; s--) {
+      const f = slot.f[s], to = slot.to[s];
+      if (f === to && to < 1) continue;
+      slot.f[s] = to < f ? Math.max(to, f - dt * 3.6) : Math.min(to, f + dt * 2.4);
+      moved = true;
+      if (slot.f[s] >= 1 && to >= 1) { letGo(s); ghost.instanceMatrix.needsUpdate = true; ghost.instanceColor.needsUpdate = true; }
+    }
+    if (moved) { fadeOf.array.set(slot.f.subarray(0, ghost.count)); fadeOf.needsUpdate = true; }
+  }
   function place(dt) {
     keepInSight(dt);
     const G = view.goal, ek = 1 - Math.exp(-dt * 14), near = (a, b) => Math.abs(a - b) < 1e-4;
@@ -1532,6 +1623,7 @@ export function createWorld(THREE, M, opts = {}) {
     focus.lerp(want, Math.min(1, dt * 3));
     cam.position.set(focus.x + Math.sin(az) * Math.cos(el) * dist, focus.y + Math.sin(el) * dist, focus.z + Math.cos(az) * Math.cos(el) * dist);
     cam.lookAt(focus); cam.updateMatrixWorld();
+    seeThrough(dt);
     // following: the bird fills about a sixth of the window's height, whatever its size (an egg is tiny)
     const close = T ? Math.min(base.hw, Math.max(T.m.h, 0.35) * 3 * view.W / view.H) / view.zoom : base.hw / view.zoom;
     view._hw = view._hw ? lerp(view._hw, close, Math.min(1, dt * 3)) : close;
@@ -1699,7 +1791,7 @@ export function createWorld(THREE, M, opts = {}) {
       const fade = b.leaving != null ? 0 : Math.min(1, Math.max(0, (b.grow ?? 1) * 1.2 - 0.2));
       if (fade <= 0.02) continue;
       out.push({ bird: b, text: b.info.name, tag: b.info.tag || '', me: !!b.me, watched: b === view.target,
-        x: (tagAt.x + 1) / 2 * view.W, y: (1 - tagAt.y) / 2 * view.H, depth: tagAt.z, hidden: !!b._occ, fade });
+        x: (tagAt.x + 1) / 2 * view.W, y: (1 - tagAt.y) / 2 * view.H, depth: tagAt.z, hidden: !!b._occ && b !== view.target, fade });
     }
     return out;
   }
