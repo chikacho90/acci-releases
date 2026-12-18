@@ -10,12 +10,14 @@
    {
     "name": "Acci-0.5.250.dmg",
     "size": 18301915,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.dmg"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.dmg",
+    "sha256": "12b62ddd8d3aca405625032f79dd9bd58121651abf8979bd841d6058de5224b8"
    },
    {
     "name": "Acci-0.5.250.zip",
     "size": 14698613,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip",
+    "sha256": "9fe4b9a114db095e0115091d5722871059b0b532ebb9dbb455c33f7b6872872f"
    }
   ],
   "pulled": [
@@ -33,12 +35,14 @@
    {
     "name": "acci-0.5.250-win-x64.zip",
     "size": 104759439,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip",
+    "sha256": "1aadaccc125b1bc93256854f68e05b814e090ee6742ef2ee2cfa2d5d99a7ecee"
    },
    {
     "name": "Acci-Setup-0.5.250.exe",
     "size": 76127569,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe",
+    "sha256": "861f0c9d22fdd5b1ddc889ac44e0caf00be7327e888f7e536a8d86ac8e04329f"
    }
   ],
   "pulled": [
