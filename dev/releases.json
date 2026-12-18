@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.251.3",
-  "name": "Acci Dev 0.5.251.3",
+  "tag_name": "v0.5.251.4",
+  "name": "Acci Dev 0.5.251.4",
   "draft": false,
   "prerelease": false,
-  "body": "The marks over the egg and the straw around it are voxel blocks now, like the bird and the egg.\n\n- The yellow \"!\" over an egg or chick that another bird is bothering, the red mark over that bird, and the red \"!\" when you chase it off are drawn as lit blocks with the same camera and light as the bird.\n- Egg covers (straw, feathers, blanket, scarf) and the nest under the egg are blocks too. The straw is thin sticks standing around the egg instead of a flat picture stretched over it.\n- The heart that pops up when you pet the bird is the same block heart as on the status shelf.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.3",
+  "body": "When the launcher closes by itself, Acci now writes down why.\n\n- [Mac] Each time the launcher closes on its own or on its shortcut, one line goes to a log file with the reason, so a launcher that closes right after opening can be tracked down.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.3.dmg",
-    "size": 18376756,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.dmg"
+    "name": "AcciDev-0.5.251.4.zip",
+    "size": 14696288,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.4/AcciDev-0.5.251.4.zip"
    },
    {
-    "name": "AcciDev-0.5.251.3.zip",
-    "size": 14692073,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.zip"
+    "name": "AcciDev-0.5.251.4.dmg",
+    "size": 18384993,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.4/AcciDev-0.5.251.4.dmg"
    }
   ]
  },
