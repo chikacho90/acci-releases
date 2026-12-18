@@ -8,14 +8,16 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.7.zip",
-    "size": 14703944,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip"
-   },
-   {
     "name": "AcciDev-0.5.251.7.dmg",
     "size": 18392969,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg",
+    "sha256": "96782fa78a6e056625baabd4a05a0f0350762e839798268b65efac1e19465bb8"
+   },
+   {
+    "name": "AcciDev-0.5.251.7.zip",
+    "size": 14703944,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip",
+    "sha256": "6bbff63d74de4036826046b1fd6bacd4c6ee555bf94b02ee0c0c8792d91c7406"
    }
   ]
  },
@@ -30,12 +32,14 @@
    {
     "name": "acci-dev-0.5.250.17-win-x64.zip",
     "size": 104774325,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/acci-dev-0.5.250.17-win-x64.zip"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/acci-dev-0.5.250.17-win-x64.zip",
+    "sha256": "58ccec856c87a8686e23cf2179eac380fae7ffe55005f5a02f800532ccbf99d8"
    },
    {
     "name": "AcciDev-Setup-0.5.250.17.exe",
     "size": 76201153,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/AcciDev-Setup-0.5.250.17.exe"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/AcciDev-Setup-0.5.250.17.exe",
+    "sha256": "06730932fb803294f148e633b00f9ba680d08052b5e820fb09e18c7af3bbc92f"
    }
   ]
  }
