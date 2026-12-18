@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.251",
+   "date": "2026-12-18",
+   "title": "Status is a small four-row card again and 2 more",
+   "items": [
+    "Status is a small four-row card again",
+    "Name tags on Nest Island",
+    "[Mac] Acci notes why the launcher closed",
+    "Plus 4 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "상태가 다시 작은 네 줄 카드로 보여요 외 2가지",
+    "items": [
+     "상태가 다시 작은 네 줄 카드로 보여요",
+     "둥지섬에 이름표가 생겼어요",
+     "[맥] 런처가 닫힌 까닭을 남겨요",
+     "그 밖에 작은 개선과 버그 수정 4가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.250",
    "date": "2026-12-18",
    "title": "Name your bird any time, and see who's who on Nest Island and 2 more",
