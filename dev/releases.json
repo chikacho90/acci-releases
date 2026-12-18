@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.2",
-  "name": "Acci Dev 0.5.253.2",
+  "tag_name": "v0.5.253.3",
+  "name": "Acci Dev 0.5.253.3",
   "draft": false,
   "prerelease": false,
-  "body": "The Usage page shows the Claude plan you have now\n\n- The plan badge next to Claude on the Usage page and in Settings › AI now follows your current plan, including Ultra. It used to keep the plan from the day you signed in to Claude Code.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.2",
+  "body": "Status now shows inside the launcher.\n\n- Type status and press ↩: a card in the launcher shows Belly, Mood, Clean and Energy, each with the same lit icon and four blocks.\n- How close you two are and what your bird would say sit under the rows; ↩ refreshes the card and esc goes back.\n- An egg's card shows only its warmth. Egg · Nest, the bird's card in Settings and its tip open the same card.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.2.dmg",
-    "size": 18459695,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.dmg",
-    "sha256": "43305774457ded7ec6536947a70d41ada36594c9fe1c09743038ed6e50416801"
+    "name": "AcciDev-0.5.253.3.zip",
+    "size": 14771305,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.zip",
+    "sha256": "1f662585788fa447e1aa5ffe8227fb997632aef895ab4a989272d3d3c96f41d2"
    },
    {
-    "name": "AcciDev-0.5.253.2.zip",
-    "size": 14761507,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.zip",
-    "sha256": "3d7a23f094017646cabe0438bc63500c2aa980aeb945fc801a90fab42b4cdc77"
+    "name": "AcciDev-0.5.253.3.dmg",
+    "size": 18471584,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.3/AcciDev-0.5.253.3.dmg",
+    "sha256": "8166a255b36e8ab06b7bac6f53059f070f4482535d1b9f7c620f18cff578e994"
    }
   ]
  },
