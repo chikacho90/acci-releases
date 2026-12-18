@@ -1,21 +1,21 @@
 [
  {
-  "tag_name": "v0.5.251.2",
-  "name": "Acci Dev 0.5.251.2",
+  "tag_name": "v0.5.251.3",
+  "name": "Acci Dev 0.5.251.3",
   "draft": false,
   "prerelease": false,
-  "body": "App search finds apps kept inside folders and apps typed by the first letters of their words.\n\n- [Mac] Apps inside folders of the Applications folder show up in search now, up to two folders down: the ones in Utilities, in a folder a suite of apps installs into, or in a folder of your own Applications folder.\n- Type the first letters of each word of an app's name to find it: three letters are enough for a name of three words. More letters of a word, a word left out, and names written as one word with a capital in the middle work too.\n- A name that starts with what you typed still comes first, and the apps you open often keep their place.\n- Apps whose name only has your letters in order, starting at a word, are offered too, a few at a time and under the names that start with them.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.2",
+  "body": "The marks over the egg and the straw around it are voxel blocks now, like the bird and the egg.\n\n- The yellow \"!\" over an egg or chick that another bird is bothering, the red mark over that bird, and the red \"!\" when you chase it off are drawn as lit blocks with the same camera and light as the bird.\n- Egg covers (straw, feathers, blanket, scarf) and the nest under the egg are blocks too. The straw is thin sticks standing around the egg instead of a flat picture stretched over it.\n- The heart that pops up when you pet the bird is the same block heart as on the status shelf.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.251.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.251.2.dmg",
-    "size": 18373348,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.dmg"
+    "name": "AcciDev-0.5.251.3.zip",
+    "size": 14692073,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.zip"
    },
    {
-    "name": "AcciDev-0.5.251.2.zip",
-    "size": 14689063,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.zip"
+    "name": "AcciDev-0.5.251.3.dmg",
+    "size": 18376756,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.dmg"
    }
   ]
  },
