@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.13",
+   "date": "2026-12-18T09:59:03Z",
+   "note": "Move the launcher up or down: drag it into place, or nudge it with the arrow keys.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.dmg",
+    "AcciDev-0.5.253.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.zip"
+   }
+  },
+  {
    "v": "0.5.253.12",
    "date": "2026-12-18T09:49:22Z",
    "note": "In Nest Island you can now see the bird you follow through the tree and rocks in front of it.",
@@ -1218,21 +1233,6 @@
    "files": {
     "AcciDev-0.5.245.23.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.dmg",
     "AcciDev-0.5.245.23.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.23/AcciDev-0.5.245.23.zip"
-   }
-  },
-  {
-   "v": "0.5.245.22",
-   "date": "2026-12-17T04:52:38Z",
-   "note": "The installer window shows the whole picture.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.245.22.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.dmg",
-    "AcciDev-0.5.245.22.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.245.22/AcciDev-0.5.245.22.zip"
    }
   }
  ]
