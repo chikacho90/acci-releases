@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.21",
+   "date": "2026-12-19T16:22:58Z",
+   "note": "Nest Island's lines now say a bird's name when its owner shows it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.21/AcciDev-0.5.253.21.dmg",
+    "AcciDev-0.5.253.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.21/AcciDev-0.5.253.21.zip"
+   }
+  },
+  {
    "v": "0.5.253.20",
    "date": "2026-12-18T18:57:07Z",
    "note": "The launcher's list shows the results for what you typed again.",
@@ -1210,23 +1225,6 @@
    },
    "files": {
     "AcciDev-0.5.246.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.5/AcciDev-0.5.246.5.zip"
-   }
-  },
-  {
-   "v": "0.5.246.3",
-   "date": "2026-12-17T06:01:13Z",
-   "note": "\"Show my bird on Nest Island\" is now one setting for your whole account.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.246.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/acci-dev-0.5.246.3-win-x64.zip",
-    "AcciDev-Setup-0.5.246.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.246.3/AcciDev-Setup-0.5.246.3.exe",
-    "AcciDev-0.5.246.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.3/AcciDev-0.5.246.3.dmg",
-    "AcciDev-0.5.246.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.3/AcciDev-0.5.246.3.zip"
    }
   }
  ]
