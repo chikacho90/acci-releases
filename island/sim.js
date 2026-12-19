@@ -53,8 +53,13 @@ export const NAMES = {
 let KO = {};   // Korean names from birds.json (species[].name), filled by createWorld
 let LANG = 'en';
 const nameOf = (sp) => LANG === 'ko' ? (KO[sp] || '새') : (NAMES[sp] || 'bird');
-// Korean particles after a word: 이/가, 을/를, 와/과 by whether the last syllable has a final consonant
-const batchim = (w) => { const c = (w || '').charCodeAt(w.length - 1); return c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28 !== 0; };
+// Korean particles after a word: 이/가, 을/를, 와/과 by whether the last syllable has a final consonant. A bird's own name can
+// end in a digit (its #tag) or a Latin letter: digits as they're read (영·일·삼·육·칠·팔 have one), and L, M, N as 엘·엠·엔.
+const batchim = (w) => {
+  const t = (w || '').trim(), ch = t.slice(-1), c = ch.charCodeAt(0);
+  if (c >= 0xac00 && c <= 0xd7a3) return (c - 0xac00) % 28 !== 0;
+  return /[013678lmnLMN]/.test(ch);
+};
 const ga = (w) => w + (batchim(w) ? '이' : '가'), eul = (w) => w + (batchim(w) ? '을' : '를'), wa = (w) => w + (batchim(w) ? '과' : '와');
 // What each kind of bird likes, by its order in birds.json (the same groups as the app's FlockIsland.habit).
 let ORDER = {};
@@ -980,22 +985,31 @@ export function createWorld(THREE, M, opts = {}) {
   const events = []; let lastEvent = -9;
   const an_ = (w) => (/^[aeiouAEIOU]/.test(w) ? 'an ' : 'a ') + w;
   const label = (a, cap) => {
-    // a bird keeps its species to itself until its owner has found out what it is: mine, and everyone else's (우 12-17)
-    const n = nameOf(a.sp), known = a.known;
-    let s = a.me ? 'your ' + (a.kind === 'egg' ? 'egg' : a.kind === 'hatch' ? 'hatchling' : a.kind === 'chick' || a.kind === 'stubby' ? 'chick' : !known ? (a.kind === 'young' ? 'young bird' : 'bird') : a.kind === 'young' ? 'young ' + n : n)
-      : !known ? (a.kind === 'egg' ? 'an egg' : a.kind === 'hatch' ? 'a hatchling' : a.kind === 'chick' || a.kind === 'stubby' ? 'a chick' : a.kind === 'young' ? 'a young bird' : 'a bird')
-      : a.kind === 'egg' ? an_(n + ' egg') : a.kind === 'hatch' ? an_(n + ' hatchling') : a.kind === 'chick' || a.kind === 'stubby' ? (DUCK.has(a.sp) ? 'a duckling' : an_(n + ' chick')) : a.kind === 'young' ? 'a young ' + n : an_(n);
+    // a bird keeps its species to itself until its owner has found out what it is: mine, and everyone else's (우 12-17);
+    // once it's known it's said, mine too (우 12-19 "종을 안다면 까치도 나오는거고 종도 모르면 안나오고")
+    const n = nameOf(a.sp), known = a.known, k = a.kind, young = k === 'chick' || k === 'stubby';
     if (ko) {
       // 새는 주인이 종을 알기 전엔 종 이름을 말하지 않는다(내 새도 남의 새도)
-      const kk = a.kind === 'egg' ? '알' : a.kind === 'hatch' ? '갓 깬 새' : a.kind === 'chick' || a.kind === 'stubby' ? '아기 새' : !known ? (a.kind === 'young' ? '어린 새' : '새') : a.kind === 'young' ? '어린 ' + n : n;
-      s = a.me ? '내 ' + kk
-        : !known ? kk
-        : a.kind === 'egg' ? n + ' 알' : a.kind === 'hatch' ? '갓 깬 ' + n : a.kind === 'chick' || a.kind === 'stubby' ? (DUCK.has(a.sp) ? '새끼 ' + n : '아기 ' + n) : a.kind === 'young' ? '어린 ' + n : n;
-      return s;
+      const kk = !known ? (k === 'egg' ? '알' : k === 'hatch' ? '갓 깬 새' : young ? '아기 새' : k === 'young' ? '어린 새' : '새')
+        : k === 'egg' ? n + ' 알' : k === 'hatch' ? '갓 깬 ' + n : young ? (DUCK.has(a.sp) ? '새끼 ' + n : '아기 ' + n) : k === 'young' ? '어린 ' + n : n;
+      return a.me ? '내 ' + kk : kk;
     }
+    const bare = !known ? (k === 'egg' ? 'egg' : k === 'hatch' ? 'hatchling' : young ? 'chick' : k === 'young' ? 'young bird' : 'bird')
+      : k === 'egg' ? n + ' egg' : k === 'hatch' ? n + ' hatchling' : young ? (DUCK.has(a.sp) ? 'duckling' : n + ' chick') : k === 'young' ? 'young ' + n : n;
+    const s = a.me ? 'your ' + bare : k === 'young' ? 'a ' + bare : an_(bare);
     return cap ? s[0].toUpperCase() + s.slice(1) : s;
   };
-  const L = (a) => label(a, true), tr = (en, k) => ko ? k : en;
+  // the bird's own name, as its owner shows it, in the island's lines (우 12-19 "아기 까치가 아니고 아기 까치 아치가 이렇게"):
+  // "아기 까치 아치가 …", "아기 새 아치가 …" while its species is unknown, "Archie the magpie chick …". Only a name the owner
+  // lets others see (info.name; nothing when it's hidden or the bird has none), without the #tag, and never on an egg.
+  const ownName = (a) => (a.kind !== 'egg' && a.info && !a.info.anon && typeof a.info.name === 'string' && a.info.name.trim()) || '';
+  const who = (a, cap) => {
+    const s = label(a, cap), nm = ownName(a);
+    if (!nm) return s;
+    if (ko || a.me) return s + ' ' + nm;   // 아기 까치 아치, 내 아기 새 아치, Your magpie chick Archie
+    return nm + ' the ' + s.replace(/^an? /i, '');   // Archie the magpie chick
+  };
+  const L = (a) => who(a, true), tr = (en, k) => ko ? k : en;
   // a bird's name as its owner shows it (우 12-17): the name with its number, 익명의 새 when the owner hides it, 이름 없는 새 before it has one.
   // Pages without info (the mockup) say what it is instead.
   const nameLine = (a) => {
@@ -1007,7 +1021,7 @@ export function createWorld(THREE, M, opts = {}) {
   const aboutLine = (a) => {
     const i = a.info || {}, k = a.kind;
     const what = !a.known || !nameOf(a.sp) ? (k === 'egg' ? tr('Egg', '알') : k === 'hatch' ? tr('Hatchling', '갓 깬 새') : k === 'chick' || k === 'stubby' ? tr('Chick', '아기 새') : k === 'young' ? tr('Young bird', '어린 새') : tr('Grown bird', '다 자란 새'))
-      : (ko ? label({ ...a, me: false }) : label({ ...a, me: false }, true).replace(/^an? /, '').replace(/^./, (c) => c.toUpperCase()));
+      : (ko ? label({ ...a, me: false }) : label({ ...a, me: false }, true).replace(/^an? /i, '').replace(/^./, (c) => c.toUpperCase()));
     const parts = [what];
     if (Number.isFinite(i.days)) parts.push(tr('Day ' + (i.days + 1), (i.days + 1) + '일째'));
     if (i.group && !a.known) parts.push(i.group);
@@ -1058,7 +1072,7 @@ export function createWorld(THREE, M, opts = {}) {
       case 'look': go(a, 'look', 2 + R() * 2); return true;
       case 'peck': go(a, 'peck', 1.2 + R() * 1.5); quiet(tr(L(a) + ' pecks for seeds in the grass', ga(L(a)) + ' 풀밭에서 씨앗을 쪼아요')); return true;
       case 'preen': go(a, 'preen', 1.5 + R() * 2); quiet(tr(L(a) + ' preens its feathers', ga(L(a)) + ' 깃털을 다듬어요')); return true;
-      case 'rest': case 'sit': go(a, 'rest', (night > 0.5 ? 10 : 3) + R() * 5); if (a.me && R() > 0.5) say(night > 0.5 ? tr('Your bird is fast asleep', '내 새가 곤히 자요') : tr('Your bird takes a little rest', '내 새가 잠깐 쉬어요')); return true;
+      case 'rest': case 'sit': go(a, 'rest', (night > 0.5 ? 10 : 3) + R() * 5); if (a.me && R() > 0.5) say(night > 0.5 ? tr(L(a) + ' is fast asleep', ga(L(a)) + ' 곤히 자요') : tr(L(a) + ' takes a little rest', ga(L(a)) + ' 잠깐 쉬어요')); return true;
       case 'walk': case 'run': case 'hop': {
         if (a.on === 'perch') return start(a, a.canFly ? 'fly' : 'idle');
         const r = a.kind === 'chick' ? 2.5 : a.kind === 'stubby' ? 3.5 : s === 'run' ? 7 : 4.5;
@@ -1087,7 +1101,7 @@ export function createWorld(THREE, M, opts = {}) {
       case 'dance': go(a, 'dance', 3.5 + R() * 2); say(tr(L(a) + ' breaks into a little dance', ga(L(a)) + ' 작은 춤을 춰요')); return true;
       case 'follow': {
         const p = near(a, b => (b.kind === 'adult' || b.kind === 'young') && b.on === 'ground' && (b.sp === a.sp || R() > 0.5), 9)[0];
-        if (!p) return false; go(a, 'follow', 6 + R() * 4, { who: p }); say(tr(L(a) + ' toddles after ' + label(p), ga(L(a)) + ' 아장아장 ' + eul(label(p)) + ' 따라가요')); return true;
+        if (!p) return false; go(a, 'follow', 6 + R() * 4, { who: p }); say(tr(L(a) + ' toddles after ' + who(p), ga(L(a)) + ' 아장아장 ' + eul(who(p)) + ' 따라가요')); return true;
       }
       case 'play': {
         const p = near(a, b => (b.kind === 'chick' || b.kind === 'stubby' || b.kind === 'young') && free(b) && b.on === 'ground', 6)[0];
@@ -1096,7 +1110,7 @@ export function createWorld(THREE, M, opts = {}) {
         if (footY(a, c.x, c.z, false) == null) return false;
         const d = 5 + R() * 3, a0 = Math.atan2(a.pos.z - c.z, a.pos.x - c.x);
         go(a, 'chase', d, { c, r, a0, lead: true }); go(p, 'chase', d, { c, r, a0: a0 + 1.2, lead: false });
-        say(tr(L(a) + ' and ' + label(p) + ' play tag', wa(L(a)) + ' ' + ga(label(p)) + ' 술래잡기를 해요')); return true;
+        say(tr(L(a) + ' and ' + who(p) + ' play tag', wa(L(a)) + ' ' + ga(who(p)) + ' 술래잡기를 해요')); return true;
       }
       case 'court': {
         const p = near(a, b => b.sp === a.sp && b.kind === 'adult' && free(b) && b.on === a.on && (a.on !== 'perch' || b.pos.distanceTo(a.pos) < (a.m.len + b.m.len) * 0.6), 10)[0];
@@ -1108,7 +1122,7 @@ export function createWorld(THREE, M, opts = {}) {
         const p = near(a, b => (b.kind === 'adult' || b.kind === 'young') && free(b) && b.on === 'ground' && a.on === 'ground', 8)[0];
         if (!p) return false;
         go(a, 'approach', 4, { who: p, then: ['fight', 3 + R() * 1.5, { who: p, role: 'a' }] }); go(p, 'wait', 6, { who: a, fight: true });
-        say(p.sp === a.sp ? (a.known && p.known ? tr('Two ' + nameOf(a.sp) + 's squabble', nameOf(a.sp) + ' 두 마리가 티격태격해요') : tr('Two birds squabble', '새 두 마리가 티격태격해요')) : tr(L(a) + ' picks a fight with ' + label(p), ga(L(a)) + ' ' + label(p) + '에게 싸움을 걸어요')); return true;
+        say(p.sp === a.sp ? (a.known && p.known ? tr('Two ' + nameOf(a.sp) + 's squabble', nameOf(a.sp) + ' 두 마리가 티격태격해요') : tr('Two birds squabble', '새 두 마리가 티격태격해요')) : tr(L(a) + ' picks a fight with ' + who(p), ga(L(a)) + ' ' + who(p) + '에게 싸움을 걸어요')); return true;
       }
       case 'nestvisit': {
         const n = I.nests.filter(n => n.egg).sort(() => R() - 0.5)[0];
@@ -1116,7 +1130,7 @@ export function createWorld(THREE, M, opts = {}) {
         const at = nestSpot(a, n); if (!at) return false;
         flyTo(a, at);
         a.q.push(['guard', 3 + R() * 2, { n }]);
-        say(tr(L(a) + ' checks on ' + label(n.egg), ga(L(a)) + ' ' + eul(label(n.egg)) + ' 살펴봐요')); return true;
+        say(tr(L(a) + ' checks on ' + who(n.egg), ga(L(a)) + ' ' + eul(who(n.egg)) + ' 살펴봐요')); return true;
       }
       case 'water': {
         if (!I.water.length) return false;
@@ -1718,7 +1732,7 @@ export function createWorld(THREE, M, opts = {}) {
       const a = mineId ? addBird(mineId, true, old ? { near: at, slot } : {}) : null;
       me = a; marker.visible = !!me;
       if (a) { arrive(a); if (followed) view.target = a; }
-      if (a && old) say(a.kind === 'hatch' ? tr('Your egg hatched!', '내 알이 깨어났어요!') : tr('Your bird grew up a little', '내 새가 조금 자랐어요'), true);
+      if (a && old) say(a.kind === 'hatch' ? tr('Your egg hatched!', '내 알이 깨어났어요!') : tr(L(a) + ' grew up a little', ga(L(a)) + ' 조금 자랐어요'), true);
       out.me = true;
     }
     // the others: keep the ones still listed, match a gone one to a new one of the same species that is a later stage (grew)
@@ -1743,11 +1757,11 @@ export function createWorld(THREE, M, opts = {}) {
         drop(old, true);
         const a = addBird(id, false, { near: old.pos, slot: keepSlot, known, info }); if (!a) continue;
         arrive(a); out.grew++; if (followed) view.target = a;
-        if (lines.length < 2) lines.push(old.kind === 'egg' ? tr(L(old) + ' hatched', ga(label(old)) + ' 깨어났어요') : tr(L(a) + ' grew up a little', ga(label(a)) + ' 조금 자랐어요'));
+        if (lines.length < 2) lines.push(old.kind === 'egg' ? tr(L(old) + ' hatched', ga(who(old)) + ' 깨어났어요') : tr(L(a) + ' grew up a little', ga(who(a)) + ' 조금 자랐어요'));
       } else {
         const a = addBird(id, false, { known, info }); if (!a) continue;
         arrive(a); out.came++;
-        if (lines.length < 2) lines.push(a.kind === 'egg' ? (a.known ? tr('A new egg arrived: ' + L(a), '새 알이 왔어요: ' + label(a)) : tr('A new egg arrived', '새 알이 하나 왔어요')) : tr(L(a) + ' flew in to the island', ga(label(a)) + ' 섬에 날아왔어요'));
+        if (lines.length < 2) lines.push(a.kind === 'egg' ? (a.known ? tr('A new egg arrived: ' + L(a), '새 알이 왔어요: ' + who(a)) : tr('A new egg arrived', '새 알이 하나 왔어요')) : tr(L(a) + ' flew in to the island', ga(who(a)) + ' 섬에 날아왔어요'));
       }
     }
     for (const b of gone) { drop(b, false); out.left++; }
