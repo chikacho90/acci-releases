@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.253.21",
-  "name": "Acci Dev 0.5.253.21",
+  "tag_name": "v0.5.253.22",
+  "name": "Acci Dev 0.5.253.22",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island's lines now say a bird's name when its owner shows it.\n\n- The lines under Nest Island say the bird's name: \"Archie the magpie chick practises flapping\". A bird whose species isn't known yet keeps it to itself (\"Archie the chick …\"), and a hidden or unnamed bird stays nameless.\n- Your own bird's lines say what it is once you know its species, and its name (\"Your magpie chick Archie …\").\n- Korean lines pick the right particle after a name that ends in a number or a Latin letter.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.21",
+  "body": "Windows builds again.\n\n- [Windows] Fixed two names defined twice that stopped the Windows app from building.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.22",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.21.dmg",
-    "size": 18402629,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.21/AcciDev-0.5.253.21.dmg",
-    "sha256": "b6970d4a707c46b4bf8b91bfff9b22fa5cff0644b163bc9107ffc29bb3838c0a"
+    "name": "AcciDev-0.5.253.22.zip",
+    "size": 14758222,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.zip",
+    "sha256": "784d4b291cd5943c11622ea5459f03f5536bb3cd01d9892f0b9c46f14159756d"
    },
    {
-    "name": "AcciDev-0.5.253.21.zip",
-    "size": 14758210,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.21/AcciDev-0.5.253.21.zip",
-    "sha256": "5cdd38bd62e6076ac5bfa20ae78ed99ce305ed0bf21ec3b27106cc894b14de0b"
+    "name": "AcciDev-0.5.253.22.dmg",
+    "size": 18402639,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.dmg",
+    "sha256": "9f54a8bafdf2fab9df19da89351fa639a6fa7545e21622494ca2df5fa071252c"
    }
   ]
  },
