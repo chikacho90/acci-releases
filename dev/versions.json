@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.254.3",
+   "date": "2026-12-20T18:51:58Z",
+   "note": "Launcher size now scales the whole launcher.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.254.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.dmg",
+    "AcciDev-0.5.254.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.zip"
+   }
+  },
+  {
    "v": "0.5.254.2",
    "date": "2026-12-20T18:45:23Z",
    "note": "[Windows] Long notices in Account and AI settings now wrap inside their card instead of being cut off and 1 more",
@@ -1213,21 +1228,6 @@
    "files": {
     "AcciDev-0.5.247.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.dmg",
     "AcciDev-0.5.247.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.zip"
-   }
-  },
-  {
-   "v": "0.5.247.5",
-   "date": "2026-12-17T06:46:00Z",
-   "note": "Your bird now really plays when you play with it.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.247.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.dmg",
-    "AcciDev-0.5.247.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.zip"
    }
   }
  ]
