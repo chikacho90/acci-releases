@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.254.3",
-  "name": "Acci Dev 0.5.254.3",
+  "tag_name": "v0.5.254.4",
+  "name": "Acci Dev 0.5.254.4",
   "draft": false,
   "prerelease": false,
-  "body": "Launcher size now scales the whole launcher.\n\n- Small, Medium and Large in Settings › Appearance › Launcher Size now make everything in the launcher smaller or bigger together: text, icons, rows, spacing and the search field, not just the width.\n- Small is 85% and Large is 120% of Medium, and Medium looks the same as before. The list shows the same number of rows at every size.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.3",
+  "body": "Developer-only: install or reinstall the other Acci app from either one on Windows.\n\n- [Windows] woo commands to install and reinstall Acci Dev from Acci, and Acci from Acci Dev, for the developer account.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.3.dmg",
-    "size": 18466253,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.dmg",
-    "sha256": "59acff7807315d9a84981d26446e2fa835fa67459d131025134d68356d29c2ca"
+    "name": "AcciDev-0.5.254.4.zip",
+    "size": 14812056,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.zip",
+    "sha256": "100db0f784a576dc220a160102889ebfb6c8fade13b56126bd1eb8667c982b65"
    },
    {
-    "name": "AcciDev-0.5.254.3.zip",
-    "size": 14811772,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.zip",
-    "sha256": "e34ba9f85e7de9f9cbe3d97b0832b44430052a411ecdc80b1a378f8dfbe0e7fd"
+    "name": "AcciDev-0.5.254.4.dmg",
+    "size": 18466857,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.dmg",
+    "sha256": "6f56c52f85effe4593182d23eb50251f4d09eea76f8152faa45d2fb4cd7383c0"
    }
   ]
  },
