@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.254.4",
+   "date": "2026-12-20T18:58:38Z",
+   "note": "Developer-only: install or reinstall the other Acci app from either one on Windows.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.254.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.dmg",
+    "AcciDev-0.5.254.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.zip"
+   }
+  },
+  {
    "v": "0.5.254.3",
    "date": "2026-12-20T18:51:58Z",
    "note": "Launcher size now scales the whole launcher.",
@@ -1213,21 +1228,6 @@
    "files": {
     "AcciDev-0.5.247.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.9/AcciDev-0.5.247.9.dmg",
     "AcciDev-0.5.247.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.9/AcciDev-0.5.247.9.zip"
-   }
-  },
-  {
-   "v": "0.5.247.7",
-   "date": "2026-12-17T06:53:10Z",
-   "note": "Nest Island keeps up with the flock while it's open, moves more smoothly, and the bird you're watching is easy to spot.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.247.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.dmg",
-    "AcciDev-0.5.247.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.7/AcciDev-0.5.247.7.zip"
    }
   }
  ]
