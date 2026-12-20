@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.252",
-  "name": "Acci 0.5.252",
+  "tag_name": "v0.5.253",
+  "name": "Acci 0.5.253",
   "draft": false,
   "prerelease": false,
-  "body": "Birds stay clear of rocks and trees on Nest Island and 2 more\n\n- Birds stay clear of rocks and trees on Nest Island\n- [Mac] Typing in the launcher no longer waits on an app lookup\n- [Mac] One Acci icon in the menu bar\n- Plus 5 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.252",
+  "body": "Put the launcher where you like it and 2 more\n\n- Put the launcher where you like it\n- A dirty bird looks dirty in five ways\n- Birds' names in Nest Island's lines\n- Plus 23 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.253",
   "assets": [
    {
-    "name": "Acci-0.5.252.dmg",
-    "size": 18341180,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.252/Acci-0.5.252.dmg",
-    "sha256": "e48ffe386e03e231d426f03d9c05c49ebb0638751f17b1cbbe250f002b252e47"
+    "name": "Acci-0.5.253.zip",
+    "size": 14720743,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.zip",
+    "sha256": "2050e561d5e1e56cbb54d109534a8be59d69e2c594637430bf59accdc386afe8"
    },
    {
-    "name": "Acci-0.5.252.zip",
-    "size": 14740310,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.252/Acci-0.5.252.zip",
-    "sha256": "115ab77e3fc75b60ed2f53b2d5f8a86728479a84be352875a84fd4a4a8ac181e"
+    "name": "Acci-0.5.253.dmg",
+    "size": 18340711,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg",
+    "sha256": "d851b451a333cedc43a3b590c4a0d923677e4689632fd2020711c6d9c28a094a"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.252",
-  "name": "Windows 0.5.252",
+  "tag_name": "win-v0.5.253",
+  "name": "Windows 0.5.253",
   "draft": false,
   "prerelease": false,
-  "body": "Birds stay clear of rocks and trees on Nest Island and 2 more\n\n- Birds stay clear of rocks and trees on Nest Island\n- [Mac] Typing in the launcher no longer waits on an app lookup\n- [Mac] One Acci icon in the menu bar\n- Plus 5 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.252",
+  "body": "Put the launcher where you like it and 2 more\n\n- Put the launcher where you like it\n- A dirty bird looks dirty in five ways\n- Birds' names in Nest Island's lines\n- Plus 23 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.253",
   "assets": [
    {
-    "name": "acci-0.5.252-win-x64.zip",
-    "size": 104777561,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/acci-0.5.252-win-x64.zip",
-    "sha256": "95b305fa077d43bd0883ffd92eec227eca4ba0bc1b4e66c365fa1bc10b1abc93"
+    "name": "acci-0.5.253-win-x64.zip",
+    "size": 104814035,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/acci-0.5.253-win-x64.zip",
+    "sha256": "79b113ceef8c04cba6b3947eceb139031f7417232b5e7cff172268f281b14478"
    },
    {
-    "name": "Acci-Setup-0.5.252.exe",
-    "size": 76131768,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/Acci-Setup-0.5.252.exe",
-    "sha256": "e485ee18c2e3434fde3934cfcb0bb4ff56874f1b58a73818815e9c9a8ceb5636"
+    "name": "Acci-Setup-0.5.253.exe",
+    "size": 76144035,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe",
+    "sha256": "af98c9307d2c6efba92f64fa880962b0a877b5ce00ebc8f825a4310e53c8262c"
    }
   ],
   "pulled": [
