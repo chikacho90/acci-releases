@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.253.22",
+   "date": "2026-12-20T07:01:44Z",
+   "note": "Windows builds again.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.253.22.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.dmg",
+    "AcciDev-0.5.253.22.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.zip"
+   }
+  },
+  {
    "v": "0.5.253.21",
    "date": "2026-12-19T16:22:58Z",
    "note": "Nest Island's lines now say a bird's name when its owner shows it.",
@@ -1211,20 +1226,6 @@
     "Acci-0.5.247.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.247/Acci-0.5.247.zip",
     "acci-0.5.247-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.247/acci-0.5.247-win-x64.zip",
     "Acci-Setup-0.5.247.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.247/Acci-Setup-0.5.247.exe"
-   }
-  },
-  {
-   "v": "0.5.246.5",
-   "date": "2026-12-17T06:08:45Z",
-   "note": "Every account now has its own name, and birds with the same name get a number to tell them apart.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.246.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.246.5/AcciDev-0.5.246.5.zip"
    }
   }
  ]
