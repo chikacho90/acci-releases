@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.4",
-  "name": "Acci Dev 0.5.254.4",
+  "tag_name": "v0.5.254.5",
+  "name": "Acci Dev 0.5.254.5",
   "draft": false,
   "prerelease": false,
-  "body": "Developer-only: install or reinstall the other Acci app from either one on Windows.\n\n- [Windows] woo commands to install and reinstall Acci Dev from Acci, and Acci from Acci Dev, for the developer account.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.4",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.4.zip",
-    "size": 14812056,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.zip",
-    "sha256": "100db0f784a576dc220a160102889ebfb6c8fade13b56126bd1eb8667c982b65"
+    "name": "AcciDev-0.5.254.5.zip",
+    "size": 14812070,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.zip",
+    "sha256": "eb8a810a2bc008620430ad932fa86108b4796780782e3ee445d449cab3121fee"
    },
    {
-    "name": "AcciDev-0.5.254.4.dmg",
-    "size": 18466857,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.dmg",
-    "sha256": "6f56c52f85effe4593182d23eb50251f4d09eea76f8152faa45d2fb4cd7383c0"
+    "name": "AcciDev-0.5.254.5.dmg",
+    "size": 18466781,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.dmg",
+    "sha256": "37f019f119d5852815de7c6df07e0c6d0bbfd6f632ad0732f15d8e50f32e6bfd"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.253.22",
-  "name": "Acci Dev Windows 0.5.253.22",
+  "tag_name": "win-v0.5.254.5",
+  "name": "Acci Dev Windows 0.5.254.5",
   "draft": false,
   "prerelease": false,
-  "body": "Windows builds again.\r\n\r\n- [Windows] Fixed two names defined twice that stopped the Windows app from building.\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.253.22",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.253.22-win-x64.zip",
-    "size": 104828921,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.253.22/acci-dev-0.5.253.22-win-x64.zip",
-    "sha256": "327dc5b390f266c960805261bd0c1dcb86513bfd39dec21a90c6540cd6539325"
+    "name": "acci-dev-0.5.254.5-win-x64.zip",
+    "size": 104772186,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/acci-dev-0.5.254.5-win-x64.zip",
+    "sha256": "93c81e06b6a4d85583ff2493aa35ade39462aae0b91d0750964fd77a57b6aec8"
    },
    {
-    "name": "AcciDev-Setup-0.5.253.22.exe",
-    "size": 76237840,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.253.22/AcciDev-Setup-0.5.253.22.exe",
-    "sha256": "d8f1253a4fadaaf2adfcb12630ad48739972399a5a6eef1c1a03cbb9e4ba1a9d"
+    "name": "AcciDev-Setup-0.5.254.5.exe",
+    "size": 76166090,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/AcciDev-Setup-0.5.254.5.exe",
+    "sha256": "08e49771c67b8775b745502d2631df4d4bd558628c687e7be5739503287660c0"
    }
   ]
  }
