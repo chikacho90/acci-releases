@@ -273,6 +273,23 @@
    }
   },
   {
+   "v": "0.5.253",
+   "date": "2026-12-20T07:08:35Z",
+   "note": "Put the launcher where you like it and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.253.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg",
+    "Acci-0.5.253.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.zip",
+    "acci-0.5.253-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/acci-0.5.253-win-x64.zip",
+    "Acci-Setup-0.5.253.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"
+   }
+  },
+  {
    "v": "0.5.252.8",
    "date": "2026-12-18T07:18:06Z",
    "note": "Controlling your bird feels quicker and smoother.",
@@ -1211,23 +1228,6 @@
    "files": {
     "AcciDev-0.5.247.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.dmg",
     "AcciDev-0.5.247.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.zip"
-   }
-  },
-  {
-   "v": "0.5.247",
-   "date": "2026-12-17T07:41:20Z",
-   "note": "Your bird really plays now and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.247.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.247/Acci-0.5.247.dmg",
-    "Acci-0.5.247.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.247/Acci-0.5.247.zip",
-    "acci-0.5.247-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.247/acci-0.5.247-win-x64.zip",
-    "Acci-Setup-0.5.247.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.247/Acci-Setup-0.5.247.exe"
    }
   }
  ]
