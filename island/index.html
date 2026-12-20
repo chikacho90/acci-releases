@@ -43,12 +43,9 @@
   #tags { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
   #tags .tag { position: absolute; left: 0; top: 0; padding: 2px 7px; border-radius: 9px; font-size: 11.5px; font-weight: 600; line-height: 1.35;
     white-space: nowrap; color: #2b3550; background: rgba(255,255,255,.82); box-shadow: 0 2px 8px rgba(20,30,60,.16); transition: opacity .25s ease; will-change: transform; }
-  #tags .tag small { font-weight: 500; font-size: 10px; color: rgba(43,53,80,.55); margin-left: 3px; }
   #tags .tag.me { background: #ffe9a6; color: #5a4300; }
-  #tags .tag.me small { color: rgba(90,67,0,.6); }
   #tags .tag.watched { background: #d6f1ff; color: #123c56; }
   body.dark #tags .tag { background: rgba(20,26,48,.72); color: #eef2ff; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
-  body.dark #tags .tag small { color: rgba(238,242,255,.55); }
   body.dark #tags .tag.me { background: rgba(255,201,60,.85); color: #2b2100; }
   body.dark #tags .tag.watched { background: rgba(143,216,255,.85); color: #0c2a3d; }
   .panel { position: fixed; background: var(--glass); border: 1px solid rgba(255,255,255,.6); border-radius: 16px; box-shadow: 0 8px 30px rgba(20,30,60,.14); }
@@ -528,7 +525,7 @@ function paintTags() {
   for (const t of list) {
     let el = tagEls.get(t.bird);
     if (!el) { el = document.createElement('div'); el.className = 'tag'; tagLayer.appendChild(el); el._w = 0; tagEls.set(t.bird, el); }
-    const html = t.tag ? escapeTag(t.text) + '<small>#' + escapeTag(t.tag) + '</small>' : escapeTag(t.text);
+    const html = escapeTag(t.text);   // the name alone, no #tag (우 12-20 "태그는 안보이게, 이름만")
     if (el._html !== html) { el.innerHTML = html; el._html = html; el._w = el.offsetWidth; el._h = el.offsetHeight; }
     el.classList.toggle('me', t.me); el.classList.toggle('watched', t.watched && !t.me);
     const w = el._w || 60, h = el._h || 18, x = Math.round(t.x - w / 2), y = Math.round(t.y - h - 2);
