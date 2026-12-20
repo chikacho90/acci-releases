@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.254.2",
+   "date": "2026-12-20T18:45:23Z",
+   "note": "[Windows] Long notices in Account and AI settings now wrap inside their card instead of being cut off and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.254.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.dmg",
+    "AcciDev-0.5.254.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.zip"
+   }
+  },
+  {
    "v": "0.5.254.1",
    "date": "2026-12-20T18:38:49Z",
    "note": "Clipboard History on Windows opens at full height.",
@@ -1213,21 +1228,6 @@
    "files": {
     "AcciDev-0.5.247.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.dmg",
     "AcciDev-0.5.247.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.5/AcciDev-0.5.247.5.zip"
-   }
-  },
-  {
-   "v": "0.5.247.4",
-   "date": "2026-12-17T06:38:45Z",
-   "note": "Other people's birds keep their species to themselves until their owner has found it out.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.247.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.dmg",
-    "AcciDev-0.5.247.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.zip"
    }
   }
  ]
