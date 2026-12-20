@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.254.2",
-  "name": "Acci Dev 0.5.254.2",
+  "tag_name": "v0.5.254.3",
+  "name": "Acci Dev 0.5.254.3",
   "draft": false,
   "prerelease": false,
-  "body": "[Windows] Long notices in Account and AI settings now wrap inside their card instead of being cut off and 1 more\n\n- [Windows] The \"Which bird do you want to keep raising?\" notice and the \"raising now\" line wrap to the next line.\n- [Windows] The status line while connecting an AI wraps instead of running past the window.\n- The label over each named bird on Nest Island shows only its name now, without the #number after it.\n- The \"Watching …\" line at the bottom of Nest Island also uses the name alone.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.2",
+  "body": "Launcher size now scales the whole launcher.\n\n- Small, Medium and Large in Settings › Appearance › Launcher Size now make everything in the launcher smaller or bigger together: text, icons, rows, spacing and the search field, not just the width.\n- Small is 85% and Large is 120% of Medium, and Medium looks the same as before. The list shows the same number of rows at every size.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.2.dmg",
-    "size": 18403937,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.dmg",
-    "sha256": "db54fa4e72957b9667452bf166908bb9b9cd40481bc0793b955d7bc1f3b6c6f3"
+    "name": "AcciDev-0.5.254.3.zip",
+    "size": 14811772,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.zip",
+    "sha256": "e34ba9f85e7de9f9cbe3d97b0832b44430052a411ecdc80b1a378f8dfbe0e7fd"
    },
    {
-    "name": "AcciDev-0.5.254.2.zip",
-    "size": 14759473,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.zip",
-    "sha256": "0e942735854eced69298cfd0d002b88afe368a9191426c31f2eda903fccb48d9"
+    "name": "AcciDev-0.5.254.3.dmg",
+    "size": 18466253,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.dmg",
+    "sha256": "59acff7807315d9a84981d26446e2fa835fa67459d131025134d68356d29c2ca"
    }
   ]
  },
