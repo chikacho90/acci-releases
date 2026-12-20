@@ -1010,12 +1010,12 @@ export function createWorld(THREE, M, opts = {}) {
     return nm + ' the ' + s.replace(/^an? /i, '');   // Archie the magpie chick
   };
   const L = (a) => who(a, true), tr = (en, k) => ko ? k : en;
-  // a bird's name as its owner shows it (우 12-17): the name with its number, 익명의 새 when the owner hides it, 이름 없는 새 before it has one.
+  // a bird's name as its owner shows it (우 12-17): the name alone (no #tag on the island, 우 12-20), 익명의 새 when the owner hides it, 이름 없는 새 before it has one.
   // Pages without info (the mockup) say what it is instead.
   const nameLine = (a) => {
     const i = a.info;
     if (!i) return label(a, !ko);
-    if (i.name) return i.tag ? i.name + ' #' + i.tag : i.name;
+    if (i.name) return i.name;
     return i.anon ? tr('Anonymous bird', '익명의 새') : tr('Unnamed bird', '이름 없는 새');
   };
   const aboutLine = (a) => {
@@ -1785,7 +1785,7 @@ export function createWorld(THREE, M, opts = {}) {
   }
 
   // ---- name tags over the birds whose owners named them (우 12-18 "이름 있는 새마다 머리 위에"): the page draws them as
-  // small labels; here only where each one goes on the screen. A bird with no name (or whose owner hides it) gets none.
+  // small labels with the name only, no #tag (우 12-20); here only where each one goes on the screen. A bird with no name (or whose owner hides it) gets none.
   // A tag sits over the bird's arrow when it has one (mine, the watched one), dims when the island hides the bird,
   // and fades in and out with it (arriving, leaving). Hidden checks run a few birds a frame, not all of them every frame.
   const tagAt = new THREE.Vector3();
@@ -1804,7 +1804,7 @@ export function createWorld(THREE, M, opts = {}) {
       if (tagAt.x < -1.1 || tagAt.x > 1.1 || tagAt.y < -1.1 || tagAt.y > 1.2) continue;
       const fade = b.leaving != null ? 0 : Math.min(1, Math.max(0, (b.grow ?? 1) * 1.2 - 0.2));
       if (fade <= 0.02) continue;
-      out.push({ bird: b, text: b.info.name, tag: b.info.tag || '', me: !!b.me, watched: b === view.target,
+      out.push({ bird: b, text: b.info.name, me: !!b.me, watched: b === view.target,
         x: (tagAt.x + 1) / 2 * view.W, y: (1 - tagAt.y) / 2 * view.H, depth: tagAt.z, hidden: !!b._occ && b !== view.target, fade });
     }
     return out;
