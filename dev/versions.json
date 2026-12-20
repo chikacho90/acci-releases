@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.254.1",
+   "date": "2026-12-20T18:38:49Z",
+   "note": "Clipboard History on Windows opens at full height.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.254.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.1/AcciDev-0.5.254.1.dmg",
+    "AcciDev-0.5.254.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.1/AcciDev-0.5.254.1.zip"
+   }
+  },
+  {
    "v": "0.5.253.22",
    "date": "2026-12-20T07:01:44Z",
    "note": "Windows builds again.",
@@ -1213,21 +1228,6 @@
    "files": {
     "AcciDev-0.5.247.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.dmg",
     "AcciDev-0.5.247.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.4/AcciDev-0.5.247.4.zip"
-   }
-  },
-  {
-   "v": "0.5.247.1",
-   "date": "2026-12-17T06:31:38Z",
-   "note": "Nest Island opens cleanly behind a short cloud reveal and shows how big the island has grown.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.247.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.dmg",
-    "AcciDev-0.5.247.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.1/AcciDev-0.5.247.1.zip"
    }
   }
  ]
