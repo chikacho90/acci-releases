@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.253.22",
   "assets": [
    {
-    "name": "AcciDev-0.5.253.22.zip",
-    "size": 14758222,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.zip",
-    "sha256": "784d4b291cd5943c11622ea5459f03f5536bb3cd01d9892f0b9c46f14159756d"
-   },
-   {
     "name": "AcciDev-0.5.253.22.dmg",
     "size": 18402639,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.dmg",
     "sha256": "9f54a8bafdf2fab9df19da89351fa639a6fa7545e21622494ca2df5fa071252c"
+   },
+   {
+    "name": "AcciDev-0.5.253.22.zip",
+    "size": 14758222,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.22/AcciDev-0.5.253.22.zip",
+    "sha256": "784d4b291cd5943c11622ea5459f03f5536bb3cd01d9892f0b9c46f14159756d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.252.4",
-  "name": "Acci Dev Windows 0.5.252.4",
+  "tag_name": "win-v0.5.253.22",
+  "name": "Acci Dev Windows 0.5.253.22",
   "draft": false,
   "prerelease": false,
-  "body": "Fixes a crash while checking an extension made with AI.\r\n\r\n- [Mac] The extension check no longer crashes when it runs without a screen (for example inside the AI's own workspace).\r\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.252.4",
+  "body": "Windows builds again.\r\n\r\n- [Windows] Fixed two names defined twice that stopped the Windows app from building.\r\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.253.22",
   "assets": [
    {
-    "name": "acci-dev-0.5.252.4-win-x64.zip",
-    "size": 104792446,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/acci-dev-0.5.252.4-win-x64.zip",
-    "sha256": "fabace1fcaf5d46e1d955d2a94d1d6c40cef654e5c22cc216ee8322835bd7eff"
+    "name": "acci-dev-0.5.253.22-win-x64.zip",
+    "size": 104828921,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.253.22/acci-dev-0.5.253.22-win-x64.zip",
+    "sha256": "327dc5b390f266c960805261bd0c1dcb86513bfd39dec21a90c6540cd6539325"
    },
    {
-    "name": "AcciDev-Setup-0.5.252.4.exe",
-    "size": 76191102,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/AcciDev-Setup-0.5.252.4.exe",
-    "sha256": "8796d7ea38cc84a62dab5e79b00b872b5d0789fef10dc94a737ed2a3bb8c1291"
+    "name": "AcciDev-Setup-0.5.253.22.exe",
+    "size": 76237840,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.253.22/AcciDev-Setup-0.5.253.22.exe",
+    "sha256": "d8f1253a4fadaaf2adfcb12630ad48739972399a5a6eef1c1a03cbb9e4ba1a9d"
    }
   ]
  }
