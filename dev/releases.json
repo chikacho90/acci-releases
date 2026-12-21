@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.254.10",
-  "name": "Acci Dev 0.5.254.10",
+  "tag_name": "v0.5.254.11",
+  "name": "Acci Dev 0.5.254.11",
   "draft": false,
   "prerelease": false,
-  "body": "The status card faces you.\n\n- The icons and blocks on the status card are drawn straight on instead of tilted.\n- Belly now shows a bowl of rice, on the card and in the hungry bubble over the bird.\n- Clean now shows in a clear sky blue with a little shine, on the card and in the bath bubble over the bird.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.10",
+  "body": "Clearer status icons.\n\n- Belly is now a green rice bowl with green blocks, so all four rows have their own colour (also in the hungry bubble over the bird).\n- Energy is shown as a lightning bolt instead of a moon.\n- When your bird is sick, a Sick row with a red cross sits on top and says how to help it get better.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.10.dmg",
-    "size": 18474437,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.dmg",
-    "sha256": "3e770f19ab11f0dd0838799896bd0dacc29b76766beb4b58942d96a3b8be6127"
+    "name": "AcciDev-0.5.254.11.zip",
+    "size": 14817644,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.zip",
+    "sha256": "534b5937d24797331c85cb135f594ee5abfc42a53b15b9590e7466606ec4fd95"
    },
    {
-    "name": "AcciDev-0.5.254.10.zip",
-    "size": 14817263,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.zip",
-    "sha256": "90c79537d892bfd5fff38282e4954c59b968134e83f286695a459ac0ec095353"
+    "name": "AcciDev-0.5.254.11.dmg",
+    "size": 18476102,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.dmg",
+    "sha256": "81086fbcbccd7fc7f2122fdebd0416a30c4ed14675d13f2d9f78ada8f12311ef"
    }
   ]
  },
