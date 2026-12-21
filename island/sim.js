@@ -67,7 +67,7 @@ const batchim = (w) => {
 const ga = (w) => w + (batchim(w) ? '이' : '가'), eul = (w) => w + (batchim(w) ? '을' : '를'), wa = (w) => w + (batchim(w) ? '과' : '와');
 // What each kind of bird likes, by its order in birds.json (the same groups as the app's FlockIsland.habit).
 let ORDER = {};
-const SEATS_KEY = 'acci.island.seats';   // where the eggs sat last time (createWorld)
+const SEATS_KEY = 'acci.island.seats.v2';   // where the eggs sat last time (createWorld)
 const inOrder = (sp, list, extra) => list.includes(ORDER[sp]) || extra.includes(sp);
 const SWIM = { has: (sp) => inOrder(sp, ['기러기목', '펭귄목', '도요목', '슴새목'], ['duck', 'mandarin', 'penguin']) };
 const DUCK = { has: (sp) => inOrder(sp, ['기러기목'], ['duck', 'mandarin']) };
@@ -1033,12 +1033,13 @@ export function createWorld(THREE, M, opts = {}) {
   let birdOf = null;
   const rank = (k) => ['egg', 'hatch', 'chick', 'stubby', 'young', 'adult'].indexOf(k);
   // the eggs and hatchlings go into the nests in an order that stays the same every time the island opens: oldest first
-  // (more days on the island), then by stage and species, then name tag. The server sends the birds in a new random
+  // (more days on the island), then by stage, then eggs without a name before named ones (by name tag), then species
+  // (우 12-21: 허니콤보 sat alone in its nest and the three unnamed eggs together). The server sends the birds in a new random
   // order each time, and filling the nests in that order moved eggs from nest to nest between visits (우 12-21 "알이
   // 아직 날지도 못하고 걷지도 못하는데 위치가 바뀔 수 있지?"). A new egg is the youngest, so it takes a free slot and the others stay.
   const nestKey = (n0) => {
     const id = pop[n0], f = infoOf ? infoOf[n0] : null;
-    return [-(f?.days ?? 0), -rank(id.split('.')[0]), id, f?.tag || '', f?.name || ''];
+    return [-(f?.days ?? 0), -rank(id.split('.')[0]), f?.tag || '', id, f?.name || ''];
   };
   const byKey = (p, q) => { const a = nestKey(p), b = nestKey(q); for (let k = 0; k < a.length; k++) if (a[k] !== b[k]) return a[k] < b[k] ? -1 : 1; return p - q; };
   const order = pop.map((_, n0) => n0);
