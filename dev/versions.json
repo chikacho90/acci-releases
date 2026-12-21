@@ -348,6 +348,23 @@
    }
   },
   {
+   "v": "0.5.254",
+   "date": "2026-12-21T08:30:30Z",
+   "note": "Send Feedback has its own page and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.254.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.dmg",
+    "Acci-0.5.254.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.zip",
+    "acci-0.5.254-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/acci-0.5.254-win-x64.zip",
+    "Acci-Setup-0.5.254.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/Acci-Setup-0.5.254.exe"
+   }
+  },
+  {
    "v": "0.5.253.22",
    "date": "2026-12-20T07:01:44Z",
    "note": "Windows builds again.",
@@ -1237,21 +1254,6 @@
    "files": {
     "AcciDev-0.5.249.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.dmg",
     "AcciDev-0.5.249.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.6/AcciDev-0.5.249.6.zip"
-   }
-  },
-  {
-   "v": "0.5.249.5",
-   "date": "2026-12-17T09:44:51Z",
-   "note": "Launcher Home set to Off now really shows only the logo.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.249.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.dmg",
-    "AcciDev-0.5.249.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.5/AcciDev-0.5.249.5.zip"
    }
   }
  ]
