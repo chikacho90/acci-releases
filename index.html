@@ -102,8 +102,6 @@
   .lbar .aico { position: absolute; inset: 0; opacity: 0; transition: opacity .2s; }
   .lbar .aico img { width: 30px; height: 30px; display: block; }
   .lbar .aico i { position: absolute; right: -3px; bottom: -3px; width: 15px; height: 15px; border-radius: 5px; background: #fff center / 13px no-repeat; box-shadow: 0 0 0 1.5px rgba(38,37,42,1); }
-  .lbar.ai .mark, .lbar.ai .badge { opacity: 0; }
-  .lbar.ai .aico { opacity: 1; }
   .lbar.hint .badge { opacity: 1; transform: none; }
   .lbar.hint .mark { background: #f3f2ef; }
   /* the field: typed text, the caret, then the placeholder (the caret sits before the placeholder, as in the app); a long line
@@ -265,8 +263,6 @@
   .glyph { width: 40px; height: 40px; border-radius: 11px; background: var(--soft); display: grid; place-items: center; }
   .glyph svg { width: 22px; height: 22px; }
 
-  #ai .ai { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  @media (max-width: 860px) { #ai .ai { grid-template-columns: 1fr; } }
   .ai .card h3 { margin: 0 0 6px; font-size: 17px; }
   .ai .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
   .brains { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
@@ -432,8 +428,6 @@
     header nav.tabs { display: flex; order: 9; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; padding-bottom: 2px; }
   }
   body.tabbed main > section.on:first-of-type, body.tabbed main > section[data-tab="ai"].on, body.tabbed main > section[data-tab="bird"].on, body.tabbed main > section[data-tab="updates"].on { padding-top: 56px; }
-  .aishot { margin: 0 auto 28px; max-width: 680px; }
-  .aishot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
   main [id] { scroll-margin-top: 72px; }
   .sh p.opt { margin-top: 10px; font-size: 15px; color: var(--muted); }
   .exts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
@@ -467,14 +461,9 @@
   .asks span { font-size: 14px; background: #24232b; border: 1px solid #34333d; border-radius: 99px; padding: 7px 13px; color: #ecebf2; }
   .make .st { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; border: 1px solid var(--line); border-radius: 22px; padding: 24px; background: var(--card, #fff); }
   .make .st img { width: 56px; height: 56px; } .make .st h3 { margin: 4px 0 8px; } .make .st p { margin: 0; color: var(--muted); }
-  .provs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 28px; }
-  .provs span { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; border: 1px solid var(--line); border-radius: 99px; padding: 8px 18px 8px 8px; background: var(--card, #fff); }
-  .provs img { width: 34px; height: 34px; border-radius: 9px; }
-  .provs i { font-style: normal; font-size: 12px; font-weight: 500; color: var(--muted); }
-  .aipts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
-  @media (max-width: 760px) { .aipts { grid-template-columns: 1fr; } }
-  .aipts div { display: flex; flex-direction: column; gap: 4px; text-align: center; }
-  .aipts b { font-size: 15px; } .aipts span { font-size: 13px; color: var(--muted); }
+  .provs { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 40px; margin: 8px 0 30px; }
+  .provs span { display: inline-flex; align-items: center; gap: 12px; font-weight: 600; font-size: 17px; }
+  .provs img { width: 40px; height: 40px; border-radius: 11px; box-shadow: 0 0 0 1px var(--line); }
   .fbbox { border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; background: var(--card, #fff); margin-bottom: 36px; }
   .fbbar { display: flex; align-items: center; gap: 10px; background: #2a292f; color: #f3f2ef; border-radius: 14px; padding: 12px 16px; font-size: 15px; max-width: 560px; }
   .fbbar .mk { width: 20px; height: 20px; border-radius: 5px; flex: none; }
@@ -487,6 +476,25 @@
   .ulist .u h3 { margin: 0 0 6px; font-size: 17px; } .ulist .u ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; } .ulist .u li { margin: 2px 0; }
   .ulist .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 6px; color: var(--muted); }
   .umore { display: flex; align-items: center; gap: 18px; margin-top: 18px; font-size: 14px; }
+  /* 베타·준비 중 표시(우 12-21 "현재 상태 기준으로는 아직 미비한 동작들이야 … 베타 딱지나 커밍순 같은 표시") */
+  .tagb { display: inline-block; vertical-align: middle; font-size: 11px; font-weight: 700; letter-spacing: .02em; line-height: 1; border-radius: 99px; padding: 4px 8px; margin-left: 6px; background: #ffe2a8; color: #6b4300; }
+  .tagb.soon { background: transparent; color: var(--muted); border: 1px solid var(--line); font-weight: 600; }
+  .make .mk .tagb.soon { color: #cfccd8; border-color: #4a4953; }
+  .make .mk .lab .tagb { margin-left: 8px; }
+
+  /* AI 탭 데모(우 12-21 "런처 열리고 탭 눌러서 ai 모드 바꿔서 실제로 ai 사용 하는 것 처럼"): 지금 앱처럼 AI 모드는 마크 위 AI 배지, 오른쪽에 AI·모델 알약 */
+  .aidemo { max-width: 680px; margin: 4px auto 0; }
+  .anote { display: flex; justify-content: center; align-items: center; gap: 10px; height: 44px; font-size: 14.5px; text-align: center; margin-bottom: 14px; }
+  .lbar.ai .mark { background: #f3f2ef; opacity: 1; }
+  .lbar.ai .badge { opacity: 1; transform: none; }
+  .lbar.ai .aico { display: none; }
+  .apills { margin-left: auto; display: none; gap: 6px; flex: none; }
+  .lbar.ai .apills { display: inline-flex; }
+  .apills i { font-style: normal; font-size: 14px; font-weight: 600; background: rgba(255,255,255,.10); border-radius: 99px; padding: 5px 11px; white-space: nowrap; color: #f3f2ef; }
+  .launcher.foot .lbody { height: 32px; }
+  .lfoot .l { display: flex; gap: 14px; white-space: nowrap; }
+  .lfoot .l span { display: inline-flex; align-items: center; gap: 5px; }
+  .lfoot .l b { font-size: 10px; font-weight: 600; background: rgba(255,255,255,.10); border-radius: 4px; padding: 1px 5px; color: inherit; }
 </style>
 </head>
 <body>
@@ -507,7 +515,7 @@
       <div class="eyebrow"><i></i>Closed beta · Mac and Windows</div>
       <h1>One hotkey,<br>everything at hand.</h1>
       <p class="sub">A launcher that grows with you.</p>
-      <p class="lead">Open apps, do math and currency, arrange windows, find files. And when you need something it can’t do yet, describe it and AI builds the extension for you.</p>
+      <p class="lead">Open apps, do math and currency, arrange windows, find files. And when you need something it can’t do yet, describe it and AI builds the extension for you. <span class="tagb">Beta</span></p>
       <div class="cta" id="get">
         <a class="btn" id="mac-btn" href="https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for Mac</a>
         <a class="btn ghost" id="win-btn" href="https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Download for Windows</a>
@@ -616,15 +624,20 @@
     </div>
     <div class="provs">
       <span><img src="ext/ai-claude.webp" alt="">Claude</span>
-      <span><img src="ext/ai-codex.webp" alt="">ChatGPT <i>Codex</i></span>
-      <span><img src="ext/ai-gemini.webp" alt="">Gemini <i>Mac</i></span>
-      <span><img src="ext/ai-ollama.webp" alt="">Ollama <i>Mac</i></span>
+      <span><img src="ext/ai-codex.webp" alt="">ChatGPT</span>
+      <span><img src="ext/ai-gemini.webp" alt="">Gemini</span>
+      <span><img src="ext/ai-ollama.webp" alt="">Ollama</span>
     </div>
-    <div class="aishot"><img src="ai-ask.webp" width="680" height="340" alt="The launcher in AI mode: a request to write a polite email moving a meeting, and the AI’s reply" loading="lazy"></div>
-    <div class="aipts">
-      <div><b><kbd>Tab</kbd> to ask</b><span>From any screen, without opening a browser</span></div>
-      <div><b><kbd>↓</kbd> past chats</b><span>Pick up where you left off</span></div>
-      <div><b><kbd>⌘K</kbd> model</b><span>Switch the model and effort as you go</span></div>
+    <div class="aidemo">
+      <div class="anote"><span class="kp" id="a-kp"></span><span class="hsay" id="a-say" aria-live="polite"></span></div>
+      <div class="lwrap" id="a-wrap"><div class="launcher" id="a-l">
+        <div class="lbar" id="a-bar"><span class="lead"><span class="mark"></span><b class="badge">AI</b></span>
+          <span class="q" id="a-q"><span class="tx" id="a-tx"></span><span class="caret"></span><span class="ph" id="a-ph"></span></span>
+          <span class="apills"><i id="a-prov"></i><i id="a-model"></i></span>
+        </div>
+        <div class="lbody"><div class="chatv"><div class="me" id="a-me"></div><div id="a-ans"></div></div>
+          <div class="lfoot"><span class="menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></span><span class="l" id="a-lk"></span><span class="r" id="a-keys"></span></div></div>
+      </div></div>
     </div>
   </section>
 
@@ -651,9 +664,9 @@
     </div>
     <div class="make">
       <div class="mk">
-        <div class="lab">Create extension</div>
+        <div class="lab">Create extension<span class="tagb">Beta</span></div>
         <h3>Not there yet? Just ask for it.</h3>
-        <p>Type <code>create extension</code> and describe what you want. AI asks what it needs, builds it, checks it and installs it. Like it? Put it in the Store for everyone.</p>
+        <p>Type <code>create extension</code> and describe what you want. AI asks what it needs, builds it, checks it and installs it. Sharing it in the Store for everyone <span class="tagb soon">Coming soon</span></p>
         <div class="asks">
           <span>“Count the characters in what I type”</span>
           <span>“Turn a hex color into RGB”</span>
@@ -665,7 +678,7 @@
           <span>“A random password, 16 characters”</span>
         </div>
       </div>
-      <div class="st"><img src="ext/store.webp" alt=""><div><h3>A Store that keeps filling up</h3><p>Type <code>store</code> to get more extensions. New ones keep coming, including ones other people make.</p></div></div>
+      <div class="st"><img src="ext/store.webp" alt=""><div><h3>A Store that keeps filling up</h3><p>Type <code>store</code> to get more extensions. New ones keep coming. Extensions other people make <span class="tagb soon">Coming soon</span></p></div></div>
     </div>
   </section>
 
@@ -885,6 +898,45 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     top(); requestAnimationFrame(top);   // the browser's own jump to #ai or #bird comes after, so once more
   };
   addEventListener('hashchange', go); go(); addEventListener('load', go);
+})();
+
+// AI 탭 데모: 빈 런처 → ⇥로 AI 모드(마크 위 AI 배지, AI·모델 알약, 아래 검색 ⇥·지난 대화 ↓ / 전송 ↩·모델·노력 ⌘K) → 묻기 → ↩ → 답
+(() => {
+  const A = {"home": "What shall we do today?", "say1": "Press Tab on the empty bar to switch to AI mode.", "say2": "Type your question and press Enter. The answer streams in right there.", "kTab": "AI mode", "kEnter": "Send", "search": "Search", "past": "Past Chats", "send": "Send", "model": "Model & Effort", "answering": "Answering", "stop": "Stop", "copy": "Copy Answer", "newchat": "New Chat", "scenes": [{"prov": "Claude", "ph": "Ask Claude", "model": "Opus 5.5 · Effort medium", "q": "write a polite email moving tomorrow's meeting by 30 minutes", "ans": ["<p>Here’s one you can send:</p>", "<pre>Hi, would it be OK to move tomorrow’s 10:00 meeting to 10:30? My earlier meeting is running long. Thanks for understanding.</pre>", "<p>Just change the name and the time.</p>"]}, {"prov": "Codex", "ph": "Ask Codex", "model": "GPT-6 Astra · Effort medium", "q": "what does =VLOOKUP(A2,B:C,2,FALSE) do?", "ans": ["<p>It looks up the value in <code>A2</code> in column B and returns the matching value from column C.</p>", "<p><code>2</code> means the second column of B:C, and <code>FALSE</code> means it only takes an exact match.</p>"]}]};
+  const $ = id => document.getElementById(id);
+  const W = $('a-wrap'), L = $('a-l'), bar = $('a-bar'), q = $('a-q'), tx = $('a-tx'), ph = $('a-ph'), me = $('a-me'), ans = $('a-ans'), lk = $('a-lk'), keys = $('a-keys'), kp = $('a-kp'), say = $('a-say');
+  L.style.setProperty('--mark', document.getElementById('launcher').style.getPropertyValue('--mark'));
+  const fit = () => { const z = Math.min(1, W.clientWidth / 680); L.style.zoom = z; W.style.height = 520 * z + 'px'; };
+  fit(); addEventListener('resize', fit);
+  const setQ = (t, p) => { tx.textContent = t; ph.textContent = t ? '' : (p || ''); q.scrollLeft = q.scrollWidth; };
+  const hk = list => list.map(([l, k]) => `<span>${l}<b>${k}</b></span>`).join('');
+  const aiMode = s => { bar.className = 'lbar ai'; $('a-prov').textContent = s.prov; $('a-model').textContent = s.model; setQ('', s.ph);
+    L.className = 'launcher foot'; lk.innerHTML = hk([[A.search, '⇥'], [A.past, '↓']]); keys.innerHTML = hk([[A.send, '↩'], [A.model, '⌘K']]); };
+  const empty = () => { L.className = 'launcher'; bar.className = 'lbar'; me.textContent = ''; ans.innerHTML = ''; lk.innerHTML = ''; keys.innerHTML = ''; setQ('', A.home); };
+  const sayIt = t => { say.classList.add('fade'); setTimeout(() => { say.textContent = t; say.classList.remove('fade'); }, 160); };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const s0 = A.scenes[0];
+  if (still) { aiMode(s0); L.className = 'launcher open chatting'; me.textContent = s0.q; ans.innerHTML = s0.ans.join(''); lk.innerHTML = hk([[A.copy, '⌘⇧C'], [A.newchat, 'esc']]); say.textContent = A.say2; return; }
+  const wait = ms => new Promise(ok => setTimeout(ok, ms));
+  const press = async (k, label) => { kp.innerHTML = `<b>${k}</b>${label}`; kp.classList.add('on'); await wait(900); kp.classList.remove('on'); };
+  let seen = false;
+  const io = new IntersectionObserver(es => { seen = es.some(e => e.isIntersecting); }); io.observe(W);
+  (async () => {
+    for (let n = 0; ; n = (n + 1) % A.scenes.length) {
+      const s = A.scenes[n];
+      while (!seen) await wait(300);
+      empty(); sayIt(A.say1); await wait(1200);
+      await press('⇥', A.kTab); aiMode(s); await wait(900);
+      sayIt(A.say2);
+      let t = ''; for (const ch of s.q) { t += ch; setQ(t); await wait(55); }
+      await wait(400); await press('↩', A.kEnter);
+      setQ('', s.ph); me.textContent = s.q; L.className = 'launcher open chatting';
+      lk.innerHTML = ''; keys.innerHTML = hk([[A.answering, '↩'], [A.model, '⌘K'], [A.stop, 'esc']]); await wait(700);
+      for (let i = 1; i <= s.ans.length; i++) { ans.innerHTML = s.ans.slice(0, i).join(''); await wait(i === 1 ? 350 : 500); }
+      lk.innerHTML = hk([[A.copy, '⌘⇧C'], [A.newchat, 'esc']]); keys.innerHTML = hk([[A.send, '↩'], [A.model, '⌘K']]);
+      await wait(4200);
+    }
+  })();
 })();
 </script>
 </body>
