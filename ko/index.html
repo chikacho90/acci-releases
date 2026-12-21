@@ -417,6 +417,71 @@
   footer { color: var(--muted); font-size: 13px; padding: 40px 0 48px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
   footer img { width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
   @media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }
+
+  /* 탭(우 12-21 "홈 개념이 있고 (런쳐), ai 탭, Bird 탭, 업데이트 내역 나오는 탭"): 스크립트가 body.tabbed를 붙이면 지금 탭 칸만 보인다. 스크립트가 없으면 다 보인다. */
+  body.tabbed main > [data-tab]:not(.on) { display: none !important; }
+  header nav.tabs a { padding: 6px 2px; border-bottom: 2px solid transparent; }
+  header nav.tabs a.on { color: var(--fg); font-weight: 600; border-bottom-color: var(--fg); }
+  @media (max-width: 760px) {
+    header .wrap { flex-wrap: wrap; row-gap: 6px; }
+    header nav.tabs { display: flex; order: 9; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; padding-bottom: 2px; }
+  }
+  body.tabbed main > section.on:first-of-type, body.tabbed main > section[data-tab="ai"].on, body.tabbed main > section[data-tab="bird"].on, body.tabbed main > section[data-tab="updates"].on { padding-top: 56px; }
+  .aishot { margin: 0 auto 28px; max-width: 680px; }
+  .aishot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
+  main [id] { scroll-margin-top: 72px; }
+  .sh p.opt { margin-top: 10px; font-size: 15px; color: var(--muted); }
+  .exts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .exts.three { grid-template-columns: repeat(3, 1fr); margin-top: 16px; }
+  @media (max-width: 760px) { .exts, .exts.three { grid-template-columns: 1fr; } }
+  .card.ext { display: block; text-decoration: none; color: inherit; }
+  a.card.ext:hover { border-color: var(--fg); }
+  .card.ext h3 { margin: 10px 0 6px; }
+  .card.ext p { margin: 0; color: var(--muted); }
+  .card.ext .tag { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 99px; padding: 3px 10px; background: var(--accent); color: var(--accent-fg); }
+  .card.ext .tag.plain { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+  .card.ext .go { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; }
+
+  /* 2차 탭 페이지(우 12-21 "확장 … 혹하게", "ai 연동 깔끔하게", "업데이트 … 피드백 적극반영") */
+  .hero .winnote { margin-top: 4px; }
+  .xgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 900px) { .xgrid { grid-template-columns: repeat(2, 1fr); } }
+  .xgrid .x { display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; align-items: center; background: var(--card, #fff); border: 1px solid var(--line); border-radius: 16px; padding: 14px; text-decoration: none; color: inherit; }
+  .xgrid a.x:hover { border-color: var(--fg); }
+  .xgrid .x img { grid-row: span 2; width: 44px; height: 44px; }
+  .xgrid .x b { font-size: 15px; } .xgrid .x b em { font-style: normal; font-size: 11px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-left: 4px; }
+  .xgrid .x span { font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .make { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
+  @media (max-width: 900px) { .make { grid-template-columns: 1fr; } }
+  .make .mk { background: #17161b; color: #f3f2ef; border-radius: 22px; padding: 28px; }
+  .make .mk .lab { color: #b9b6c4; }
+  .make .mk h3 { font-size: 26px; margin: 8px 0 10px; letter-spacing: -.01em; }
+  .make .mk p { color: #cfccd8; margin: 0 0 16px; }
+  .make .mk code { background: #2b2a33; color: #fff; }
+  .asks { display: flex; flex-wrap: wrap; gap: 8px; }
+  .asks span { font-size: 14px; background: #24232b; border: 1px solid #34333d; border-radius: 99px; padding: 7px 13px; color: #ecebf2; }
+  .make .st { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; border: 1px solid var(--line); border-radius: 22px; padding: 24px; background: var(--card, #fff); }
+  .make .st img { width: 56px; height: 56px; } .make .st h3 { margin: 4px 0 8px; } .make .st p { margin: 0; color: var(--muted); }
+  .provs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 28px; }
+  .provs span { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; border: 1px solid var(--line); border-radius: 99px; padding: 8px 18px 8px 8px; background: var(--card, #fff); }
+  .provs img { width: 34px; height: 34px; border-radius: 9px; }
+  .provs i { font-style: normal; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .aipts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
+  @media (max-width: 760px) { .aipts { grid-template-columns: 1fr; } }
+  .aipts div { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+  .aipts b { font-size: 15px; } .aipts span { font-size: 13px; color: var(--muted); }
+  .fbbox { border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; background: var(--card, #fff); margin-bottom: 36px; }
+  .fbbar { display: flex; align-items: center; gap: 10px; background: #2a292f; color: #f3f2ef; border-radius: 14px; padding: 12px 16px; font-size: 15px; max-width: 560px; }
+  .fbbar .mk { width: 20px; height: 20px; border-radius: 5px; flex: none; }
+  .fbbar code { background: #3b3a43; color: #fff; } .fbbar .t { flex: 1; color: #e8e6ee; } .fbbar kbd { background: #3b3a43; color: #fff; border-color: #4a4953; }
+  .fbbox ol { margin: 14px 0 0; padding-left: 20px; color: var(--muted); font-size: 14px; } .fbbox li { margin: 4px 0; }
+  .ulist { display: flex; flex-direction: column; }
+  .ulist .u { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) { .ulist .u { grid-template-columns: 1fr; gap: 6px; } }
+  .ulist .u .m b { display: block; font-size: 15px; } .ulist .u .m span { font-size: 13px; color: var(--muted); }
+  .ulist .u h3 { margin: 0 0 6px; font-size: 17px; } .ulist .u ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; } .ulist .u li { margin: 2px 0; }
+  .ulist .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 6px; color: var(--muted); }
+  .umore { display: flex; align-items: center; gap: 18px; margin-top: 18px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -425,24 +490,25 @@
     <img src="../icon.svg" alt="">
     <b>Acci</b><span class="kr">아치</span>
     <span class="pill">Beta</span>
-    <nav><a href="#how">처음이라면</a><a href="#bird">새 키우기</a><a href="#ai">AI 연동</a><a href="#features">기능</a><a href="#beta">베타 안내</a></nav>
+    <nav class="tabs"><a href="#home" data-go="home">런처</a><a href="#ai" data-go="ai">AI</a><a href="#bird" data-go="bird">Bird</a><a href="#updates" data-go="updates">업데이트</a></nav>
     <a class="lang" href="../" lang="en" onclick="try{localStorage.setItem('acci-lang','en')}catch(e){}">English</a>
-    <a class="get" href="#download">내려받기</a>
+    <a class="get" href="#get">내려받기</a>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="hero">
+  <div class="hero" data-tab="home">
     <div>
       <div class="eyebrow"><i></i>클로즈드 베타 · 맥과 윈도우</div>
-      <h1>필요한 건,<br>새가 물어 와요.</h1>
-      <p class="sub">찾고 싶은 것도, 묻고 싶은 것도. 내 컴퓨터에 사는 작은 새.</p>
-      <p class="lead">Acci(아치)는 단축키 하나로 부르는 검색창이에요. 앱을 열고, 계산하고, AI에게 물어요. 그리고 바탕화면에는 내가 키우는 새 한 마리가 살아요.</p>
-      <div class="cta">
-        <a class="btn" href="#download" id="cta-mac"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>맥용 내려받기</a>
-        <a class="btn ghost" href="#download" id="cta-win"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>윈도우용 내려받기</a>
+      <h1>단축키 한 번,<br>필요한 건 바로.</h1>
+      <p class="sub">쓸수록 나에게 맞춰 자라는 런처.</p>
+      <p class="lead">앱 열기, 계산·환율, 창 정리, 파일 찾기. 아직 없는 기능은 말로 설명하면 AI가 확장으로 만들어 줘요.</p>
+      <div class="cta" id="get">
+        <a class="btn" id="mac-btn" href="https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>맥용 내려받기</a>
+        <a class="btn ghost" id="win-btn" href="https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>윈도우용 내려받기</a>
       </div>
-      <div class="small">무료 · 계정 필요 없음 · AI는 내 구독을 그대로 써요</div>
+      <div class="small">무료 · 계정 필요 없음 · macOS 26 이상 · Windows 10·11</div>
+      <div class="small winnote" id="winnote" hidden>‘Windows의 PC 보호’ 창이 뜨면 추가 정보 › 실행을 누르세요.</div>
     </div>
     <div class="demo-top">
       <div class="rail" id="rail" aria-label="런처 예시 고르기"></div>
@@ -467,7 +533,7 @@
     </div>
   </div>
 
-  <section id="how">
+  <section id="how" data-tab="home">
     <div class="sh">
       <div class="lab">런처가 처음이라면</div>
       <h2>단축키를 누르고, 치고, Enter</h2>
@@ -483,18 +549,18 @@
       <div><span class="was">Dock과 폴더를 뒤지는 대신</span><b>‘캘’ 치고 Enter로 앱 열기</b></div>
       <div><span class="was">계산기 앱을 켜는 대신</span><b><code>12*34+5</code> 치면 바로 413</b></div>
       <div><span class="was">환율을 검색하는 대신</span><b><code>100달러</code> 치면 원화로</b></div>
-      <div><span class="was">브라우저에서 AI를 여는 대신</span><b><kbd>Tab</kbd> 누르고 바로 질문</b></div>
+      <div><span class="was">볼륨 아이콘 찾는 대신</span><b>‘음소거’ 치고 Enter</b></div>
       <div><span class="was">창을 손으로 끌어 맞추는 대신</span><b>‘왼쪽’ 치면 화면 반으로</b></div>
       <div><span class="was">아까 복사한 걸 다시 찾는 대신</span><b>복사 기록에서 골라 붙이기 <span class="os">맥</span></b></div>
     </div>
   </section>
 
 
-  <section id="bird">
+  <section id="bird" data-tab="bird">
     <div class="sh">
-      <div class="lab">새 키우기</div>
-      <h2>바탕화면에 사는, 나만의 새</h2>
-      <p>Acci에는 작은 새 한 마리가 함께 살아요. 어떤 새가 깨어날지는 아무도 몰라요. 내 새는 내 컴퓨터 바탕화면에서 나와 함께 지내며 자라고, 모든 사람의 새는 하늘에 뜬 둥지섬에 모여 살아요. 런처를 쓰지 않고 새만 키워도 돼요.</p>
+      <div class="lab">Bird</div>
+      <h2>런처와 함께 키우는 펫</h2>
+      <p>바탕화면에 작은 복셀 새가 살아요. 일하는 틈틈이 돌봐 주면 함께한 시간만큼 자라요. 어떤 새가 깨어날지는 아무도 몰라요.</p>
     </div>
     <div class="brow">
       <div class="bpic"><img src="adopt-pick.webp" width="1200" height="750" alt="런처 위에 앉은 까치 아치와 알 더미, 런처 안에 놓인 알 세 개" loading="lazy"></div>
@@ -510,7 +576,7 @@
       <div><div class="n">2</div><h3>바탕화면에서 같이 살아요</h3><p>새는 화면 아래와 창 위를 거닐다가, 런처를 부르면 날아와 앉아요. 살아 있는 펫처럼 배·기분·깨끗함·기운이 있어서 밥을 주고, 쓰다듬고, 치워 주며 돌봐요. 오래 꼬질꼬질하게 두면 아프기도 해요. 가끔은 다른 새가 찾아와 알을 노리니 쫓아 줘야 해요.</p></div>
     </div>
     <div class="brow">
-      <div class="bpic growpic"><img src="../grow.webp" width="1183" height="264" alt="알과 갓 깬 새, 그리고 검은 그림자로 가린 다음 모습들" loading="lazy"></div>
+      <div class="bpic growpic"><img src="../grow.webp" width="1004" height="260" alt="까치의 알과 갓 깬 새, 그리고 검은 그림자로 가린 다음 모습들" loading="lazy"></div>
       <div><div class="n">3</div><h3>알에서 어른 새까지 자라요</h3><p>함께 지낸 시간만큼 자라요. 몇 번 모습이 바뀌는지, 어떤 모습이 될지는 직접 키워 봐야 알아요.</p></div>
     </div>
     <div class="brow flip">
@@ -534,165 +600,96 @@
       </ul>
       <div class="crcard"><img src="../rare.webp" width="156" height="185" alt="검은 그림자에 흰 물음표로 가린 새" loading="lazy"><div><b class="t">가장 귀한 새 · 위급 CR</b><p>야생에 아주 조금만 남은 새들이에요. 알 하나에서 이 새를 만날 확률은 <b><!--odds:4-->0.67<!--/odds-->%</b>. 누가 나올지는 직접 깨워 봐야 알아요.</p></div></div>
     </div>
-    <div class="flock"><img src="../flock.webp" width="2404" height="444" alt="앱 속 모습의 복셀 새 여섯 마리와 검은 그림자로 가린 새 여섯 마리" loading="lazy"><p><!--species-->80<!--/species-->종 중 일부. 나머지는 직접 만나 보세요.</p></div>
+    <div class="flock"><img src="../flock.webp" width="2801" height="280" alt="까치 아치와 검은 그림자로 가린 새 열한 마리" loading="lazy"><p><!--species-->80<!--/species-->종 중 일부. 나머지는 직접 만나 보세요.</p></div>
   </section>
 
-  <section id="ai">
+  <section id="ai" data-tab="ai">
     <div class="sh">
-      <div class="lab">AI 연동</div>
-      <h2>내 AI를 켜기 한 번으로</h2>
-      <p>Acci는 AI 요금을 따로 받지 않아요. 이 컴퓨터에 로그인된 AI 도구를 찾아 그대로 쓰고, 질문은 Acci 서버를 거치지 않고 그 회사로 바로 가요.</p>
+      <div class="lab">AI</div>
+      <h2>쓰던 AI를 런처 안으로</h2>
+      <p><kbd>Tab</kbd> 한 번이면 런처에서 바로 물어요. 쓰던 AI에 로그인돼 있으면 연결은 스위치 하나예요.</p>
     </div>
-    <div class="ai">
-      <div class="card">
-        <h3>켜기 한 번이면 연결</h3>
-        <p>쓸 AI는 직접 골라 켜요. Claude Code나 Codex에 로그인돼 있으면 빈 칸에서 <kbd>↓</kbd>를 눌러 나오는 AI 켜기 팁이나 설정 › AI에서 켜기만 누르면 바로 써요. 로그인 전이면 같은 자리에서 로그인 창이 뜨고, 끝나면 켜져요.</p>
-        <div class="brains">
-          <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
-          <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
-          <span class="brain"><i style="background:#4b8bf4"></i>Gemini <span class="os">맥</span></span>
-          <span class="brain"><i style="background:#8d8c94"></i>Ollama (내 컴퓨터 안) <span class="os">맥</span></span>
+    <div class="provs">
+      <span><img src="../ext/ai-claude.webp" alt="">Claude</span>
+      <span><img src="../ext/ai-codex.webp" alt="">ChatGPT <i>Codex</i></span>
+      <span><img src="../ext/ai-gemini.webp" alt="">Gemini <i>맥</i></span>
+      <span><img src="../ext/ai-ollama.webp" alt="">Ollama <i>맥</i></span>
+    </div>
+    <div class="aishot"><img src="ai-ask.webp" width="680" height="340" alt="AI 모드의 런처: 회의를 미루는 메일을 써 달라는 질문과 AI의 답" loading="lazy"></div>
+    <div class="aipts">
+      <div><b><kbd>Tab</kbd> 바로 묻기</b><span>브라우저 없이, 어느 화면에서든</span></div>
+      <div><b><kbd>↓</kbd> 지난 대화</b><span>하던 대화를 그대로 이어 가요</span></div>
+      <div><b><kbd>⌘K</kbd> 모델 바꾸기</b><span>모델과 생각 깊이를 그때그때</span></div>
+    </div>
+  </section>
+
+
+  <section id="ext" data-tab="home">
+    <div class="sh">
+      <div class="lab">확장</div>
+      <h2>처음부터 이만큼, 앞으로 더 많이</h2>
+      <p>아치의 기능은 모두 확장이에요. 이만큼은 기본으로 들어 있고, 스토어에는 계속 새로 올라오고, 필요한 건 직접 만들 수도 있어요.</p>
+    </div>
+    <div class="xgrid">
+      <div class="x"><img src="../ext/calc.webp" alt=""><b>Calculator</b><span>치는 대로 계산, 어느 통화든 환율까지</span></div>
+      <div class="x"><img src="../ext/clipboard.webp" alt=""><b>Clipboard History <em>맥</em></b><span>복사한 글·그림·링크를 다시 꺼내요</span></div>
+      <div class="x"><img src="../ext/windows.webp" alt=""><b>Window Management</b><span>반·4분의 1·최대화, 이름이나 단축키로</span></div>
+      <div class="x"><img src="../ext/files.webp" alt=""><b>Files</b><span>이름 일부만으로 파일 찾기</span></div>
+      <div class="x"><img src="../ext/system.webp" alt=""><b>System Actions</b><span>음소거·잠자기·다크 모드·밝기·휴지통 비우기</span></div>
+      <div class="x"><img src="../ext/dict.webp" alt=""><b>Dictionary</b><span>낱말 뜻을 결과 바로 아래에</span></div>
+      <div class="x"><img src="../ext/emoji.webp" alt=""><b>Emoji <em>맥</em></b><span>이름으로 찾아 붙여 넣기</span></div>
+      <div class="x"><img src="../ext/weather.webp" alt=""><b>Weather</b><span>‘서울 날씨’라고 치면 맨 위에</span></div>
+      <div class="x"><img src="../ext/effects.webp" alt=""><b>Screen Effects</b><span>화면 가득 꽃가루 같은 효과</span></div>
+      <div class="x"><img src="../ext/brightness.webp" alt=""><b>Brightness</b><span><code>brightness 40</code>이면 모든 화면 밝기를 한 번에</span></div>
+      <a class="x" href="#ai"><img src="../ext/ai.webp" alt=""><b>AI</b><span>쓰던 AI에게 Tab으로 바로 묻기</span></a>
+      <a class="x" href="#bird"><img src="../ext/pet.webp" alt=""><b>Bird</b><span>런처와 함께 키우는 펫</span></a>
+    </div>
+    <div class="make">
+      <div class="mk">
+        <div class="lab">Create extension</div>
+        <h3>없으면, 말하면 생겨요</h3>
+        <p><code>create extension</code>이라고 치고 원하는 걸 말하면 AI가 필요한 걸 묻고, 만들고, 검사해서 바로 설치해요. 마음에 들면 스토어에 올려 다른 사람과 나눠요.</p>
+        <div class="asks">
+          <span>“친 글자 수 세 줘”</span>
+          <span>“색 코드를 RGB로 바꿔 줘”</span>
+          <span>“25분 집중 타이머”</span>
+          <span>“점심 메뉴 골라 줘”</span>
+          <span>“사내 위키에서 찾아 줘”</span>
+          <span>“링크로 QR 코드 만들어 줘”</span>
+          <span>“제곱미터를 평으로”</span>
+          <span>“16자리 비밀번호 하나”</span>
         </div>
       </div>
-      <div class="card">
-        <h3>탭으로 묻고, 지난 대화 이어 가기</h3>
-        <p>아무거나 치고 <kbd>Tab</kbd>을 누르면 연결된 AI가 런처 안에서 답해요. 빈 칸에서 <kbd>↓</kbd>를 누르면 지난 대화를 골라 이어 가요. 모델과 생각 깊이는 <kbd>⌘K</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>K</kbd>)로 바꾸고, 기본값은 설정 › AI에서 정해요.</p>
-      </div>
+      <div class="st"><img src="../ext/store.webp" alt=""><div><h3>계속 채워지는 스토어</h3><p><code>store</code>라고 치면 확장을 더 받아요. 새 확장은 계속 늘어나고, 다른 사람들이 만든 확장도 올라와요.</p></div></div>
     </div>
   </section>
 
-  <section id="features">
+
+
+
+  <section id="updates" data-tab="updates">
     <div class="sh">
-      <div class="lab">기능</div>
-      <h2>자주 하는 일은 한 줄로</h2>
-      <p>명령 이름은 영어지만 한글로 쳐도 찾아요. 설명 글은 시스템 언어를 따라요.</p>
+      <div class="lab">업데이트</div>
+      <h2>보내 주신 피드백으로 거의 매일 바뀌어요</h2>
+      <p>클로즈드 베타 동안 받은 피드백은 하나하나 읽고 바로 고쳐서 내보내요. 새 버전은 앱이 알려 주고, Enter 한 번이면 바뀌어요.</p>
     </div>
-    <div class="grid">
-      <div><h4>빠른 실행</h4><p>앱·파일·시스템 설정을 이름 일부나 초성으로. <kbd>↓</kbd>는 추천, <kbd>↑</kbd>는 이전 검색어.</p></div>
-      <div><h4>계산·환율</h4><p><code>12*34</code>, <code>100달러</code>, <code>5만원 엔</code>. Enter로 복사.</p></div>
-      <div><h4>사전</h4><p>낱말 하나를 치면 결과 아래에 뜻이 떠요.</p></div>
-      <div><h4>클립보드 기록 <span class="os">맥</span></h4><p>복사한 글·그림·링크를 다시 꺼내 붙여 넣어요.</p></div>
-      <div><h4>이모지 <span class="os">맥</span></h4><p><code>emoji 하트</code>처럼 한글로 찾아요.</p></div>
-      <div><h4>창 정리</h4><p>맥은 <kbd>⌃⌥</kbd>+방향키로 반·4분의 1·최대화. 윈도우는 <kbd>Win</kbd>+방향키로 반·최대화.</p></div>
-      <div><h4>System Actions</h4><p>볼륨·음소거·잠자기·화면 잠금·다크 모드·휴지통 비우기 등. <code>brightness 40</code>이면 모든 화면 밝기를 한 번에. <code>system</code>을 치면 다 보여요.</p></div>
-      <div><h4>스토어</h4><p><code>store</code>를 치면 런처 안에 확장이 쭉 나와요. 날씨 같은 확장을 받고 지워요.</p></div>
-      <div><h4>게임</h4><p><code>games</code>를 치면 게임 창이 열려요. 홈에서 게임을 받고, 내 새와 하고, 순위를 봐요. 게임에 들어가면 방이 열리고 ‹ 홈으로 돌아와요.</p></div>
-      <div><h4>미니게임</h4><p>런처 창 안에서 바로 하는 짧은 게임이에요. 알일 때는 <code>dash</code>로 데굴데굴 달리기.</p></div>
-      <div style="grid-column:span 2" class="wide"><h4>확장 만들기</h4><p><code>create extension</code> + 원하는 기능을 말하면 AI가 필요한 걸 묻고, 만들고, 검사해서 바로 설치해요. "스토어에 올려 줘"라고 하면 공개돼요.</p></div>
+    <div class="fbbox">
+      <div class="fbbar"><img class="mk" src="../icon.svg" alt=""><code>feedback</code><span class="t">검색 결과 순서가 좀 이상해요</span><kbd>↩</kbd></div>
+      <ol>
+        <li>런처에 <code>feedback</code> 또는 <code>피드백</code>을 치고 이어서 적은 뒤 Enter.</li>
+        <li>스크린샷은 <kbd>⌘V</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>V</kbd>)로 붙여요. 4장까지.</li>
+        <li>긴 글은 결과 아래 ≡ 버튼 › 피드백 보내기에서.</li>
+      </ol>
     </div>
+    <div class="ulist" id="ups"></div>
+    <div class="umore"><button type="button" class="btn ghost" id="more" hidden>더 보기</button><a href="changes.html">전체 내역 한 페이지로 보기 →</a></div>
   </section>
 
 
 
-  <section id="download">
-    <div class="sh">
-      <div class="lab">내려받기</div>
-      <h2>당신의 새가 기다리고 있어요</h2>
-      <p>받아서 열면 바로 단축키 하나로 불러요. 새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요.</p>
-    </div>
-    <div class="dl">
-      <div class="card">
-        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>macOS</h3>
-        <div class="ver" id="mac-ver">macOS 26 이상</div>
-        <a class="btn" id="mac-btn" href="https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>맥용 내려받기</a>
-        <ol>
-          <li>받은 <b>Acci.dmg</b>를 열어요.</li>
-          <li>창에서 <b>Acci</b>를 <b>응용 프로그램</b> 폴더로 끌어다 놓고, 응용 프로그램 폴더(또는 Spotlight)에서 열어요.</li>
-          <li><kbd>⌘</kbd><kbd>Space</kbd>로 불러요. 빈 칸에서 <kbd>↓</kbd>를 누르면 나오는 팁에서 권한 허용, AI 켜기, 새 분양받기를 원할 때 해요.</li>
-        </ol>
-        <p class="note">Apple 공증을 받은 앱이라 경고 없이 열려요.</p>
-      </div>
-      <div class="card">
-        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Windows</h3>
-        <div class="ver" id="win-ver">Windows 10 (2004)·11 · 64비트</div>
-        <a class="btn" id="win-btn" href="https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>윈도우용 내려받기</a>
-        <ol>
-          <li>받은 <b>Acci-Setup.exe</b>를 열어요. (관리자 권한 필요 없어요)</li>
-          <li>설치 마법사에서 <b>설치</b>를 누르면 끝. 시작 메뉴에 Acci가 생기고 바로 켜져요.</li>
-          <li><kbd>Alt</kbd>+<kbd>Space</kbd>로 열어요. 알림 영역(트레이)에 살고, 새 버전이 나오면 알려 줘요.</li>
-        </ol>
-        <p class="note">아직 코드 서명이 없어 처음 열 때 'Windows의 PC 보호' 창이 뜰 수 있어요. <b>추가 정보 › 실행</b>을 누르면 돼요. 지우기는 설정 › 앱에서 Acci.</p>
-        <details class="alt"><summary>PowerShell 명령으로 깔기</summary>
-          <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
-          <button class="btn ghost" style="margin-top:10px" id="copy">설치 명령 복사</button>
-          <p class="note">PowerShell에 붙여 넣고 Enter. 경고 창 없이 같은 자리에 깔려요.</p>
-        </details>
-      </div>
-    </div>
-    <div class="steps">
-      <div><h4>단축키로 열기</h4><p>맥은 <kbd>⌘</kbd><kbd>Space</kbd>(Spotlight 단축키는 팁 하나로 옮겨요), 윈도우는 <kbd>Alt</kbd>+<kbd>Space</kbd>. 설정에서 바꿔요.</p></div>
-      <div><h4>치고, Enter</h4><p>앱 이름, <code>12*34</code>, <code>100달러</code>… 빈 칸에서 <kbd>↓</kbd>를 누르면 해 볼 만한 것들이 나와요.</p></div>
-      <div><h4>모르면 AI에게</h4><p>아무 질문이나 치고 <kbd>Tab</kbd>을 누르면 켜 둔 AI가 답해요. 설명서는 결과 아래 왼쪽 ≡ 버튼에 있어요.</p></div>
-    </div>
-  </section>
-
-  <section id="updates" hidden>
-    <div class="sh">
-      <div class="lab">업데이트 내역</div>
-      <h2>자주 새로워져요</h2>
-      <p>새 버전은 앱이 알아서 알려 주고, Enter 한 번이면 바뀌어요. 최근에 달라진 것들이에요.</p>
-    </div>
-    <div class="ups" id="ups"></div>
-    <a class="more" href="changes.html">전체 업데이트 내역 보기 →</a>
-  </section>
-
-  <section id="beta">
-    <div class="sh">
-      <div class="lab">베타 테스터께</div>
-      <h2>먼저 써 주셔서 고마워요</h2>
-      <p>아직 자주 바뀌고 가끔 멈춰요. 쓰다가 걸리는 게 있으면 그 자리에서 알려 주세요. 하나하나 읽고 고쳐요.</p>
-    </div>
-    <div class="beta">
-      <div class="card fb">
-        <h3>피드백은 런처에서 바로</h3>
-        <ul>
-          <li>런처에 <code>feedback</code> 또는 <code>피드백</code>을 치고 이어서 적은 뒤 Enter.</li>
-          <li>스크린샷은 <kbd>⌘V</kbd>(윈도우 <kbd>Ctrl</kbd>+<kbd>V</kbd>)로 붙여요. 4장까지.</li>
-          <li>긴 글은 결과 아래 왼쪽 ≡ 버튼 › 피드백 보내기 창에서.</li>
-          <li>맥에서는 앱이 갑자기 꺼졌다면 다음에 켤 때 멈춘 기록을 보낼지 물어요.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>특히 봐 주세요</h3>
-        <ul>
-          <li><b>AI 켜기</b>: 팁이나 설정 › AI에서 내 AI를 켜는 게 쉬웠나요?</li>
-          <li><b>검색</b>: 찾는 게 첫 줄에 나오나요? 엉뚱한 게 위에 뜨면 알려 주세요.</li>
-          <li><b>단축키</b>: 다른 앱 단축키와 부딪히지 않나요?</li>
-          <li><b>펫</b>: 화면 아래 펫이 귀여운가요, 거슬리나요?</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>아직 준비 중</h3>
-        <ul>
-          <li>여러 기기에 같은 설정</li>
-          <li>번역·받아쓰기, 스니펫·퀵링크</li>
-          <li>윈도우: 클립보드 기록·이모지</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>지우기</h3>
-        <ul>
-          <li><b>맥</b>: 메뉴 막대에서 종료 후 Acci를 휴지통으로. 설정은 <code>~/.config/acci</code>.</li>
-          <li><b>윈도우</b>: 트레이에서 종료 후 <code>%LOCALAPPDATA%\Programs\Acci</code>와 <code>%APPDATA%\acci</code>를 지워요.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="sh"><div class="lab">자주 묻는 것</div><h2>궁금한 것</h2></div>
-    <details><summary>돈이 드나요?</summary><p>아니요. Acci는 무료예요. AI는 이미 쓰고 있는 Claude·ChatGPT 구독(또는 내 컴퓨터의 Ollama)을 그대로 쓰니 따로 내는 돈이 없어요.</p></details>
-    <details><summary>AI 구독이 없어도 쓸 수 있나요?</summary><p>네. 앱·파일 찾기, 계산·환율, 클립보드, 창 정리, System Actions, 게임, 펫은 AI 없이 돼요. AI 연동만 AI 로그인과 켜기가 필요해요.</p></details>
-    <details><summary>내 질문과 파일은 어디로 가나요?</summary><p>AI 질문은 내 로그인으로 그 AI 회사(Anthropic, OpenAI, Google)에 바로 가요. 파일 찾기는 이 컴퓨터 안에서만 해요. Acci에 오는 건 직접 보낸 피드백, 보낼지 물어본 뒤 보낸 멈춤 기록, 앱 사용 통계뿐이에요. 로그인하면 새 기록이 계정에 저장돼요(<a href="privacy.html">개인정보 처리방침</a>).</p></details>
-    <details><summary>다른 런처와 뭐가 달라요?</summary><p>런처에 AI가 처음부터 붙어 있고, 그 AI가 내 구독이라 추가 요금이 없어요. 맥과 윈도우에서 같은 방식으로 쓰고, 곁에 펫이 있어요. 맥에서는 처음부터 ⌘Space로 열리고, Spotlight 단축키는 팁 하나로 옮겨 줘요.</p></details>
-    <details><summary>업데이트는 어떻게 받나요?</summary><p>앱이 30분마다, 그리고 런처를 열 때 새 버전을 확인해요. 빈 검색창 오른쪽에 'v… 업데이트 ↩'가 뜨면 Enter. 새가 날아가 새 버전을 물어 오고, Acci가 새 버전으로 다시 켜지면 그걸 들고 돌아와요.</p></details>
-  </section>
-
-  <div class="warn"><b>초대받은 분들과 함께하는 클로즈드 베타예요.</b> 함께할 사람이 있으면 피드백으로 알려 주세요.</div>
 
   <footer>
     <span><img src="../icon.svg" alt="">Acci 베타</span>
-    <span>아직 자주 바뀌고 가끔 멈춰요. 알려 주시면 빨리 고칠게요.</span>
     <a href="#top" style="margin-left:auto">맨 위로 ↑</a>
   </footer>
 </main>
@@ -710,23 +707,14 @@
   const told = kind => { try { navigator.sendBeacon('https://acci-api.woo.moi/v1/dl', JSON.stringify({ kind })); } catch {} };
   document.getElementById('mac-btn').addEventListener('click', () => told('mac'));
   document.getElementById('win-btn').addEventListener('click', () => told('windows'));
-  document.getElementById('copy').addEventListener('click', () => told('win-cmd'));
-  document.getElementById('copy').onclick = async (e) => {
-    try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = '복사했어요'; }
-    catch { e.target.textContent = '위 명령을 직접 복사해 주세요'; }
-  };
   const ua = navigator.userAgent;
-  if (/Windows/.test(ua)) document.querySelector('.hero .cta').prepend(document.getElementById('cta-win'));   // this computer's button first
-  const mb = d => d.size ? ` · ${Math.round(d.size / 1e6)} MB` : '';
-  const line = { mac: d => `버전 ${d.v} Beta · macOS 26 이상${mb(d)}`, win: d => `버전 ${d.v} Beta · Windows 10 (2004)·11 · 64비트${mb(d)}` };
+  if (/Windows/.test(ua)) { document.querySelector('.hero .cta').prepend(document.getElementById('win-btn')); document.getElementById('winnote').hidden = false; }   // this computer's button first
   const have = {};
   const show = d => {
     for (const k of ['mac', 'win']) {
       const x = d && d[k];
       if (!x || !/^https:\/\//.test(x.url || '') || !x.v) continue;
       document.getElementById(k + '-btn').href = x.url;
-      document.getElementById('cta-' + k).href = x.url;
-      document.getElementById(k + '-ver').textContent = line[k](x);
       have[k] = true;
     }
   };
@@ -766,7 +754,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // one chip; typing opens the fixed-height list (section, 28pt icon, title, gray owner, type on the right) and the status bar;
 // Tab on a question turns it into AI mode, where the answer streams in.
 (() => {
-  const T = {"home": ["오늘은 무엇을 해 볼까요?", "앱을 열거나, 무엇이든 물어봐요", "100달러처럼 치면 계산기가 바로 바꿔 줘요"], "aiph": "Claude에게 물어보기", "ask": "AI에게 묻기", "act": "동작", "send": "전송", "model": "모델·노력", "search": "검색", "past": "지난 대화", "kTab": "Tab: AI 모드", "kEnter": "Enter: 보내기", "answering": "응답 중", "stop": "중단", "copy": "응답 복사", "newchat": "새 채팅", "scenes": [{"label": "계산", "say": "숫자를 치면 계산기를 켜지 않아도 답이 바로 떠요.", "q": "12*34+5", "enter": "결과 복사", "card": {"sec": "계산기", "l": "12×34+5", "ll": "", "r": "413", "rl": "", "note": ""}}, {"label": "환율", "say": "‘100달러’처럼 치면 오늘 환율로 원화가 바로 나와요.", "q": "100달러", "enter": "결과 복사", "card": {"sec": "계산기", "l": "$100", "ll": "미국 달러", "r": "₩132,679", "rl": "대한민국 원", "note": "오늘 20:00 기준"}}, {"label": "앱 열기", "say": "앱 이름 몇 글자만 치고 Enter. 한글로 쳐도 찾아요.", "q": "캘린", "enter": "열기", "secs": [["앱", [["cal", "캘린더", "", "앱"]]], ["AI", [["ai", "‘캘린’ AI에게 묻기", "", "Tab"]]]]}, {"label": "AI에게 묻기", "say": "Tab을 누르면 내 AI(Claude Code·Codex)가 런처 안에서 답해요.", "q": "내일 회의 30분 미루자는 메일 정중하게 써 줘", "ai": 1, "ans": ["<p>이렇게 보내 보세요.</p>", "<pre>안녕하세요, 내일 10시 회의를 10시 30분으로 미뤄도 괜찮을까요? 앞 일정이 길어져서요. 양해 부탁드려요.</pre>", "<p>받는 분과 시간만 바꿔서 쓰면 돼요.</p>"]}, {"label": "창 정리", "say": "‘왼쪽’만 쳐도 창을 반으로 나누는 명령이 나와요.", "q": "왼쪽", "enter": "실행", "walk": 1, "secs": [["결과", [["windows", "Left Half", "창 관리", "명령"], ["windows", "First Third", "창 관리", "명령"], ["windows", "Top Left Quarter", "창 관리", "명령"], ["windows", "Bottom Left Quarter", "창 관리", "명령"]]]]}, {"label": "사전", "say": "영어 낱말을 치면 뜻이 바로 나와요.", "q": "serendipity", "enter": "사전에서 보기", "secs": [["사전", [["dict", "serendipity", "뜻밖의 행운, 우연히 좋은 것을 찾아내는 일", "사전"]]]]}, {"label": "내 새", "say": "내 새 상태를 보거나, 둥지섬에 놀러 가요.", "q": "bird", "enter": "열기", "walk": 2, "secs": [["결과", [["pet", "Bird Status", "Bird", "명령"], ["pet", "Look Closer", "Bird", "명령"], ["pet", "Nest Island", "Bird", "명령"], ["pet", "Bird Settings", "Bird", "명령"]]]]}]};
+  const T = {"home": ["오늘은 무엇을 해 볼까요?", "앱을 열거나, 무엇이든 물어봐요", "100달러처럼 치면 계산기가 바로 바꿔 줘요"], "aiph": "Claude에게 물어보기", "ask": "AI에게 묻기", "act": "동작", "send": "전송", "model": "모델·노력", "search": "검색", "past": "지난 대화", "kTab": "Tab: AI 모드", "kEnter": "Enter: 보내기", "answering": "응답 중", "stop": "중단", "copy": "응답 복사", "newchat": "새 채팅", "scenes": [{"label": "계산", "say": "숫자를 치면 계산기를 켜지 않아도 답이 바로 떠요.", "q": "12*34+5", "enter": "결과 복사", "card": {"sec": "계산기", "l": "12×34+5", "ll": "", "r": "413", "rl": "", "note": ""}}, {"label": "환율", "say": "‘100달러’처럼 치면 오늘 환율로 원화가 바로 나와요.", "q": "100달러", "enter": "결과 복사", "card": {"sec": "계산기", "l": "$100", "ll": "미국 달러", "r": "₩132,679", "rl": "대한민국 원", "note": "오늘 20:00 기준"}}, {"label": "앱 열기", "say": "앱 이름 몇 글자만 치고 Enter. 한글로 쳐도 찾아요.", "q": "캘린", "enter": "열기", "secs": [["앱", [["cal", "캘린더", "", "앱"]]], ["AI", [["ai", "‘캘린’ AI에게 묻기", "", "Tab"]]]]}, {"label": "창 정리", "say": "‘왼쪽’만 쳐도 창을 반으로 나누는 명령이 나와요.", "q": "왼쪽", "enter": "실행", "walk": 1, "secs": [["결과", [["windows", "Left Half", "창 관리", "명령"], ["windows", "First Third", "창 관리", "명령"], ["windows", "Top Left Quarter", "창 관리", "명령"], ["windows", "Bottom Left Quarter", "창 관리", "명령"]]]]}, {"label": "사전", "say": "영어 낱말을 치면 뜻이 바로 나와요.", "q": "serendipity", "enter": "사전에서 보기", "secs": [["사전", [["dict", "serendipity", "뜻밖의 행운, 우연히 좋은 것을 찾아내는 일", "사전"]]]]}]};
   const I = {"ai": "data:image/webp;base64,UklGRpYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCB4AwAAsBIAnQEqOAA4AD49GIpEIiGhFwklVCADxLIAXwTG/wDm+sZeA/Gvm1+ppC7xLlX8PdRrxDf1H3hn7Jb4B+zPWgeg15VnsZftf6NjRVt9bPC9Q+iZ1gBs1+09FRmlcbKMnghAhx7mAd25D1I4H2xrUmw5EKa/au1FFnOYnIYXiurcif6V9mSrZm4UkqAp7OtpYWGJ34cB+Hq0Ow75XLAA/v3Mg5GXosY+nXNS/jOOIBvapfPDbjXeT9pjJIGJfnWSVc/LxvfXA0PV7iXz32ozD/wnNyLrL26u4h2SPLVZYwN+G1I+99H3K/YjF3fnpv6/adfNoF0Mj6c++LLychTfcRya33rqe93/cA1ydxNcbNpzQN1ff+lc7+pO/vnHFfjx5QlCHalu8i8Sc0/6SuAwyJxJ7t7QKnqPhvJug+DfrbClaIIHwppyi02uUZBaPWNRCW/YAvxAc3tX3ZiU/oUa+gc3jbjGcDNkX076WPBHYBcO+WK3FFV0LeOXcllHcPmebab2wU0q6q/jv1B8UyUnPrDjFd2PD9ZaT0kP6IXzGsR1gZ5Nob2PGJIqMuXf7xT72dt+CuF4thFwCancWq709D/FPckZIx2wdmoIoxLFCClK33jcNUA97s+Nc5zxFZhs6h3FH5AmrjhkCjlsw4R4GDeKTrX9wiekanfqfub8sVkGJy2TihZubrbUw942A5WGZ0TROkgdsnMuGTlhm+PX93sQjGoLU/puFhh5O7HE4XqeeQ3jCvthMjmUt9p45CBw3oDHxxcNDbAe4Jqwu7zy6urO4kIN8ve1gd7/uiYeERVAd1yMhx6/E1Ku7P/9VNwI+7EwqU4+OaXd/3OYiu7Ldp+URv34EovwmJ8+ceul3kAoBPa6/EhyOHP+92/c2nn5/2j0IuzbYX/8sMFfomR47A/l6Ddh5B0iv3yjNlbTAYsZVGL3zd7SHJpzovHK7zWEKD6mPbyRNF6juB16AcCcqIDfj6az4lhJtXH63v/PQps7RBlGf+tK/2apPGfnoy6go/yu3tAyEZdLGphIK+GF/D/ReyVl6mJn2Y1/vJl9gjKtTAVCVuF4TGCuCG8AqP2W5XC6Nz3rX+/yxbZ+hAjDmriH0YMRTCtulkTSr6nEPDXoVkOJ/4ONUxd+s369Zi3G/zFADv1D4wLfgh3T/B3fv/yof8auAAAA", "games": "data:image/webp;base64,UklGRj4FAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPMAAAABgBzbdtvm4dMJNSjtNWomrp3dV64iuwVl7USVIHP1gf+cA7D2TERMAAAI4IdXi8r4x1YtroYeEHwucGcTJjs5dZBPCrTuyRgsBQuRvG+hACDolNTIZKOy7EAgrr6mMmnluu5E5JnKxJXPIjiiMnnlIfzSYnrRlr7PyAwj+zcWcgh2vaTlYFxWzLSyXIz/jlou9pLLy5yWg3F+ZSGHYJddxhwiu35hMb1oc49DanrKfYg8UlNTPkohrlZS01KWNScQtFfUmE5UrtoQAAUat6QFS8GCkbcNFPgowPGIyY6OAcHn4rDXO59t7K9sMzvv7cEJAAAAVlA4ICQEAACQFwCdASo4ADgAPj0ai0MiIaEVCzaIIAPEtgBccNd/M+cQwL1r8dudz4B778x6dTrCyQ+pPb9+YD9jfVv/xX7Ae6/yK+s29Cv9M/Td9j/9tf2k9rq7/fBMNxVfcQGmhxyf7f+Neunn6em/YG/kX9Q/2/Xx8iVBe2S+vWgi7UNQ6ypfnBbIw/7XVnTBRXUFVOZ2kw5jA46p3ufqRwJYTCszNtR1I4DG9W7Iu3i9h0Pa+QCCOgfkc1vOe5VEv1OeSFMQfx288gD+/spq38H4gOKqPiF1uR6FNtdD0/Grco1IZzxxW4sNl74SZYoZ8Pz8NsJwO95PU+f5oAtA7xQ7IC9HW4+2wXVyGCAvm1Y8JsBQPUosmmE4wAzr3KCAAtoeWAOn6+P54t5P9yvXqOrbpsWKkRFenhf97UZd3Ext0STet4+ZttCpd4/saGpHIZTNtlebsWv74jsY5BWJ147i0B6kmCvvDC/WK9V0LM9IgkXrBC6XUKEqB1WRuH6EyzfpeW58pojLUtRPNTWr8aIdrI9SJ9Z9HsSNmsO1TFZ5NG5Lc0nuHPI8gmLwKKMDLrR860sXehVxMARWnlU1yzodwvSYmnG5g7L8mleKRyYwjmubSKWohdbRJ4vkTe143O0WlFZ/uv9b/eqKpP57PKsU8NDESMSWYRW5ellsfN4ynDWt3MyN6ypdcphhQ8vXVhrfiLpKAQb9oqGR87YaL2lwZw2kyt/9RGk/UCINCeQH/vM6PpdhRcA79FzkQ9RYRtP6NN4hK5cz17zNUQy+tMSxaTU9YJebPTmqMD0hOCS0fjR7x4sgJtg+hmaf9rfif/D5ZMBfL5PqWfg/e0HH2sJv++54KbxJ6VP/JPVC/UcgKnkX+cFgaxZZNdv8ARb1WEJIuZSlCUEcomdFyFo1Kf08HWt7Z3JJ6p8zRHok/m425qMWHMSs68vsa0XPv/qD9i1GRgbiSfPiO+EOKcAGfQV+SIVUOreXu5pKpXHdxYmtV6JWB6M/6zc3l3f7QA222Yptdcm+AL4vTvY+nYsTixRgbIZ4zBgt9jGOhNjC/2fJ+U3xfauPZJSCvlbbTFHmz0A/UTpZ3EK/kwr+uEFo5VyyVaW57SsizkeCnMrIiNR2e6eGW0Nowbm3rmAPt3Iu8rX+grdcFMlFm1/P6U0a/nCPXoOAwSg90/098pGWKMABkQ7ds3KPY+Xcd6JnO44mLJM6w7PwVibv1I4LT1KBSc9Y+fU7og5RBOrctraP8BC5jKXvRF64g6VY15BMStz6jQ8CwvbUU4cz07TOz/InOmRLy7lkzYn4pa9kEA+uSSDSQU808kimwxfIJiHRsCGs4Gd5ruADugpTnYU3vo8unIMkCRZb6MOqx1X90LDOISuPffC5n3Z/HY0HmwkSfkROUBUXfSHuhIAA", "ranking": "data:image/webp;base64,UklGRuYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCDIAwAAEBYAnQEqOAA4AD49GIpDoiGhFwpNxCADxLYAX0DQvyvnlLw9V/JDmfOPe9+T/8237L7bvgbzHPM5eoD9rvRr9UHlAdYB6AH6zemP/t/cu/bj9h/aQ//7SBmk8aTbTmd/2k9gr9ROsP6LpGOyPETcBIiYMmiyZAfl0P+HsTMf3dUz5fcYLD/JsB/6h2+ZZjbwBy8UutRxagTrufg0nAKj55CG6H5tWszv92jqhtui3Yoo1hXbDtfeGgAA/v5C8iP/otQdOP0onG08N8haw9n5Chh1qXYJjHCbJto9m0dAXvcf132P8R5RZVpNLYFnUDLeTpFe9JsTzBhhXHs8/a+FBe7nrXRchBHTMMq7UQk0xrzi2/Y5K0KuP8UlZjOHX3nPgjiHurfSSbLqYFJU6uJomn42sGbFYiZWsBZcf8JEPNgc35bh/z2TmN5k+NxBK5SzV7SqBLxcEm95QW0LggvWfKE298iCxAZcwXZNFhO6KLg4My2i4zmj4oQylOy0H/FudX1ODQea7gQWRtJv/gttz5+RvRHUMzyypMQPJJtKyOK/x5NgXdYzZ11tmYLC17vOLFNhSnzbMmD3bReq3tOyOftXuBePmd2e5xjZ3YAFNZ2XUC4ybXeE2wd9AJZziTgWHR7YmkQ91mwo2Z4477L8OcJ9HKapzy4jf5tIoiuZtkVf12j8knF5OUVdRlOP5yT9vXJCSPEUjnUcia+7lLC5HFsBYyS6csMfSdupPagwUfqK1D3hOVBuiydbz11iqvimdZBziQ/t+4MSqexw5H/7cefe9iOSOoGOrGBg1rCHJzu1/7piIcA31vQh8g5Pm2AydiJ//fERPOS9mJkgwN35xs5mpZYwmEmimfcFBti8aFBMydhuMDVvnzW3U5wjGSYaZ8aoGCW/LNSWQU/Qq8xhorm4G0PC9E/ZoZOse0BKNEcnuISfiEiw93H7T7RqsdGmY0yRL9Me4GdAMUa/Kcf9NVWHvAxvHT+r/SuQZNtKe+b9nI+eEJy/1+3EEEg98UDy1YYbnu1uyp07+8oov+a4850wnRmfBA3PEf4sueDIifioXtMyQ5qwVZBsuQD/kMjHJ0qWmqQ0eSUp99j+Jzx13s5307Izt9Z5/TOPd+2vFzt1SAf/SlMpnYssXinlBO8FlJcwWvdEtHvfGiYZIbtxfzTck9+9+Jx/s5dAV6ZO6VbJAqZojK1I8RL9dfyIumf6SjlhB8u3hmJVcARzptgQYScMzNtiyVeOchp4dF8YFksX3nhsj6HNUc0luoHGPH1yBPFiFQYAAAA=", "store": "data:image/webp;base64,UklGRhoFAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCD8AwAAUBUAnQEqOAA4AD45FolDIiEhGPuO2CADhLYAU6bG6y8P/rn5Ofjd8ttZ/un3z39s1vVnOo8wDoAeYD9hvRP/WD3J+gB/Veon9AD9dvTK9kT9xvSVvA/wo7ou9tL45P3REms74B+mZeLuJzklgb/2sX1hYs8tEJdfyMXlUCA5WILlSY/ddbhOAutointzh3EdlieEqca9qjuK0I1sSgSOQGTNaRueaGkzCrG7PTcRWGfyMSAA/v6ZHrTUj4PT9cvp8rZ+J6fugHlT6ETT1ap+/9KrElG46Xni+PYpH1Lp5uMf19dZyDf2t0iJc0Wnc9xMQYHu3cB762VIVKHx+qOLJaLSxnPc7/fQuP/SUbqY90IFobYdBEvLr7LyVUiaLWT/j8UeDjKWIz/0dRIj75tycNUXy4j/6cjYhBgw1ZxBx9K4o6w9ueDh6lQcTNXPtUNYd6tBmfp9mKu5pKtJPosOB/AnHbVo/1LUQhwMsbMSJIqmMmukES9W39X4GfbQg3ApNKIY83NeiSP6kkhQqSwPueaPy5HTuVFr8AKogSvAStiT+bA7GRMN5ZlJl5mv9t4MH/qFr3zu53Mh9SbHVD83Ewsp8K/wJ5+9B2r4/w1EQOkPyAmMWfJK30kegdHSDkPP98CVAnOFjkR/sC26wi6Rmcv1pBlA23TwKsQo1MfEsXYZIqfWZO1Sgwho62EdO+5wVzYo0yBGKFDftcYH6vnOeHwvWkaU74AGLfUe5VyIO0gj2eouc6lVdRVaxRpRtv8Y/QiOr30/ydplX55wH5iTHq40rPitP3so4ChwgkwNCK4SVAz8/xRCjkm5TYFPem4YsGO2A8N+esOU6HQWaqugzER/lFZVWLwr8myZ6RYeZf/nopJIm0TH/p/H9AVBb03BXAn+RTp4ehPJFnupSEvnHnLMh0Z/EP7Nx+vR3FNG0lB/VEL7YW/6MnelkJmxsD39FrkMxrkeTgmaL0nKevHQpSRn6px7frO2p2kNCYOZHCAjMzHay2WBE/knFG21c8Hn+UKlJ8V8Zora+TOzWPpg5TurnjK9QQWe1MkfCEFKuKlDKy0YgCnTwDDNztDfvo0a60TRsXyc9ZyZ+I8sMls5v9K/RIX1TkwbviXOt6CTOob/732IM8JwabF76/h705aC3zdMXZ+0VyXSLv2Wesn7wYwsuNMX/MUjPaZ9TzxYDB8/ylJJJAjTDC1u2RV4jSNAElOWi2A0YccnlgzH04xYbPAAYd8QZFmMeZDzf2QPhcS1jOAdIuDVB6LKuPtErkM/BhdMSStA/vt5bjtURclHqCXmEgBgCBtFC7/jefA22ee8YFvov/dX4Vu9MyUmhNK6Am+nOsFcWViLIAAA", "pet": "data:image/webp;base64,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", "windows": "data:image/webp;base64,UklGRsQEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCCmAwAAEBYAnQEqOAA4AD4tEoVCoaEN/vwMAWJaAC2+4UID7Z8oHWh9KeAOWSMl1T/lPuZ7VfiW/oBvAP0o/WD3hP8B1AH7GdZn6FH6O+mt7KP7Zftj7NbyS8Ovll/PHsE/x7+if7LrjeSqPuBsENry8tvzKsm71o+r21ZQxDzu5hFvjyPvXNLYRs7b0Imid62gBbU7siPzh1qRSp0IsQgxhlCdHWmWfZnnS37eA+QYASzKbh/LUuxKIB3QkwAA/v3PgICiBrTqq9EEo06wJ9Ew3B6ykTCC/H1MsSSC5+gbJhmDFcDQd9+/SxcaAf9r4G0Zt/++kE0OySqT/+Z5i4IrfpWqtcEYpHJC+CtGx/a+7545eOSwofH2A8ADyp7m9Xu/a4yQQP67CcWOEXFpnDnUpwyIoUBw6Pu9LPbbgH/CCaxuLalqiP5ZvNfTSKvQuy6EQb3Xrr772lu/tihsaFlGJ+tu8laUP43fVYO7YQ5wI0M30h79f1sl8d+PQhfyJNcg7jlqHIk6r1mhCJCrgWz/K3Zmb6XUE9em+F2aP97X2LDW2D3Dq3rzI2IpeA7qQmL5VenrPKqbAFSHiUlczCeXiDLLnmbuVx5DQEcuiKpg3/nn2MS/msJ6wHB0U7+qILcYhr245ItvFX3IXdJfl+fTHam9ylqJB7XTatLxYvhgrYRn3xUJB+RfSKFAAdj7ohbytnEIx3av5maf831RY455HkP5lGjmP9s2ce14mhVG2FB7ixKdyYRbeRcK+z50fsIAFmIfgaPYDuI3tcxy/CtoWTxmoaq2rb95Dsz8LZT0GcjFzNZUAFsL8vn4XkL/KZ2JfxzPzg8Tecq0JdPpIfSx6oLX+bHIr3eVsOLS7eRRXNUwJdxDPpykhUXQpC/1fyhiF7axBmVGXUF0oiTmouUmXHAJKeemDEoJV0r5h4AnwHB81VNKp+oRPwVFfXsonqa4aildU50/zcwdzzXijKy5uOKcUm0ZDb+EYkTBAJct8I6D1Y/76HRA//SYRNQkCpCuB/6/pqN+3ClQm5ZUk1xWn0XPLnDN8Yb2EX5K335O6+7U7bveeMlB/seZXzwK/+u1j5bFKoXedvoeSczuZVV12DJTxF2H7YlySYTrVvNT45hVJrfM9aZ2CWXlMqHUtvHXH+YOWrt5CrRMA9vL3TO3JuOibvIMUr8W5BOiC+UZQpBb45h455keOY8rTnpXqvS1vxvGLPo1nd+3opfDF52hFNmeIncBY4AAAA==", "dict": "data:image/webp;base64,UklGRtwEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC+AwAA8BIAnQEqOAA4AD4xFIdCoiEMBQMAEAGCWIAtSFBVd4bfdtmJyFJu9wD9cvVf/QDpAOs89AD9ZvTM9kn9w/2O9no3CDT3efdoseh/9z7gn8l/ov/H4FUjX/dQIWA1ekBM+EyqpxvynHg5NR1IT7/IPG3W+UgEhu4+xJbdre9rLoBmURI1/04yNgDcvL6BchEvl/ZQH9t6bYj0mkbv2p+5wAD+/wf/YzH6x5qJ33p+ifh7mm4Lgw2akeDM8uyC9ucDpxbEAGeKXdW5QHdb/0+F+HAu5NB2EXtoroiS+yf76gc3Zty/4NT55M27JgbsSjz35ALsud1BOXmXH2NibZPF9+U+E7fXiuk752LslGIJbhfjpUcJZPH5Uamv22ca/zqC2i961PDi7eQZ6t/8uH4/3RxvO0Hadtctf90xY/xH0OU8fYG6KKMgx3v8snzmt68fJc8+hrexV0Pd5gC5HLGyjnbdk+Pqb/imrJL35PVAqRMANHv5RUYv20k/LexGaKyc91K42S7oWCsBLY57s66SWGi08gWnYqRfa3Bqb3Pf+f63/DiGBL9PtBiH9FWQuJtdrcfpj/8hwPVFaTh9SXVfmXIw1WoYWYZlx8OJfaoUCgmX2bK/hiMtVD9Eehjw/qS2PGr/xF9d+YIae66e/pn/XKRu2FSllShIAO8HPzoUoqOmmuD/4qYoMW23Z83JSTaeHQPpvxUxPez2MCFeq6jSQb4x87eYWA3SnrzdYAdp/qnzsol25s7zuN+zh+YpaVYdN4uIA/5jgJrns80wFpzHhzSw787kjTqbWDv7Gx+74zFyk812/3j/4Yx3YA9gJ3qGH3a/4R1BoMuN3XdSCGdDXQeA8cE/euNz4pYNB5jdwRGfrq3ElCa/AD4zSoDv+mzeL//1gWzv8swqfjwt64hp7m5KjLEPbEBB5hrO5vrx6XrcjPdm/8Y3Tle8TYFyEbFlD7m01eSXDpxrAFGRPqoq5YEQdCyWTv0awD4739ugMAMAM/VAuPjKnEy/OO2ifJUM/NBBhIXgNOLs8TDQBbqyA+JUPQfke9ar+8Yl0VeqbOXkIPXyz+vXb+A/mvkmaKoE8oRZxmgzT1OLPlB2PPg0Q/PApAy8cAuFL1deAnilOHJDCEvkwpipE6fBfyvQLT4QU6VTlmrYlDvFwADXZzZB4gRiTxEKgalzR6UHz3btpTEL9HojR36nVxPjLd2tbOJ3qDH92Ly+EExmMRDzhtIogeprAff/JvdZ3XAUALWih8f2JJeUKuwQqFZ44gAAAA==", "clipboard": "data:image/webp;base64,UklGRtYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC4AwAA8BMAnQEqOAA4AD4tEIZCoaEOfsaqDAFiWgAsR+ARMevfhX7NFhfsfDcGG6zsZnqM28HmP/Vn9Zvdo6QD9netT9DPyo/21+Ev9svSuNwZx9DP+88/8v3Ct0gH3BaN9rXQ4356m+pBY9OJYTvEkDAjllxN/bsdJYAZC4KEbIf81goCplKxP53riHLG7+gTfk78eaFIU0+eEQlNDfSgHOBh8UNoVq7rptsAAP7+DmvhnyWf4QXxafdaXQBo1hjrex++C3ZRyxasEGMaWVO/G9X49ppu/6Vez7X/aKi87RxO99CIwWf/1GbxRqP241jaO6qI+JZu4oAa8YNqLOFCLSvf98uuvqD/VsC9B9iQoSh1/T3Fg74ux5107mv8WA/IWrUNH/n6iL/TniRo1rC06QQeOeloT3AblU0m5DBW8C2wHJHA/bYv21Nd9ENCDHdEWoIEvQzo0KiRc7sKzyJ68Tq5gwyjB0pQN+jhohjD7deYRb99jb+zVJBeHtf7GCgsf/ptzhkn44q9BXZh5p13N4OVnM9qhKJbVk6ngpnaFU+NsbonAWa/EDZEVacK+MXPvfRZtqzQvGS2JRi/uwRtGdd/jDLVIU8pFdosTTmj5iFwP0dzy3YHnF+JT+PfCP/YiXFcFIumfMNPPC5ldVF2nIfqNEh3tTQIUCcV55P+VO/gW6WiTRYyHn9sMKf8/FKLNYfNrSqI0tGlM2fvxV4R/6xsTl573AP1Ofsg07oWSyAr/uGrs9r1X4YxPECrHjUQO1PnYJ5I3NE+lz3Pvg8GX2TljcXZD4RFF1zfo+AwVIYD6mJk5CEBem4+g+WQtogcM7YBKt0T23IkJqhkZLOZ8Zl/A+8Kp2ve3aa7DvL8QQ364DQ9v6nnj++nKNMRO8Rd2T9bQcg80GEjcav+CsVSqHkZNYKdtNUsFkBH+PKkcj1/ymIKsxomhpTyBFzL72l90Nwizs18mlgVqC4dD5a+NKDClAzkRp77vTaMvb1vw4m4x2PSfkeZqjC6BFESEGrczqRR3wnJvjdTOJfAgnjaNAylDDBvUIni+jcerUlv8Jjm6Nu00OK0VUCe6lQzvegbT85qpyRAzslxbyP4t5xfOiAkpxTp6jtyRnGnpfgJ7y0CbpcYjAOE8P95Mv2DO7WeNOLMRcOyw4TOJb5oQvVY2mHsoX771kS4oBOXkeeBHUdyVydd0iBJUkMJR++uhDBK7BdKL3ABswUeZDO82QKIIc8j8fJXwoTVruFnT5w0t/9Du/n/yof5ccAAAA==", "calc": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%23ff9f0a'/%3E%3Crect x='7' y='6' width='14' height='5' rx='1.5' fill='%23fff'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='9' cy='15.5' r='1.6'/%3E%3Ccircle cx='14' cy='15.5' r='1.6'/%3E%3Ccircle cx='19' cy='15.5' r='1.6'/%3E%3Ccircle cx='9' cy='20.5' r='1.6'/%3E%3Ccircle cx='14' cy='20.5' r='1.6'/%3E%3Ccircle cx='19' cy='20.5' r='1.6'/%3E%3C/g%3E%3C/svg%3E", "sys": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%238e8e93'/%3E%3Cpath d='M8 11h3l4-3.5v13L11 17H8z' fill='%23fff'/%3E%3Cpath d='M18 10.5a5 5 0 0 1 0 7M20.5 8a8.5 8.5 0 0 1 0 12' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E", "cal": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%23fff'/%3E%3Crect x='1' y='1' width='26' height='8' rx='4' fill='%23ff453a'/%3E%3Crect x='1' y='5' width='26' height='4' fill='%23ff453a'/%3E%3Ctext x='14' y='22.5' font-family='-apple-system,Helvetica,Arial' font-size='12' font-weight='600' text-anchor='middle' fill='%23222'%3E21%3C/text%3E%3C/svg%3E"};
   const $ = id => document.getElementById(id);
   const W = $('lwrap'), L = $('launcher'), bar = $('lbar'), q = $('q'), tx = $('tx'), ph = $('ph'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip'), say = $('hsay'), rail = $('rail');
@@ -807,7 +795,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (s.ai) { bar.className = 'lbar ai'; L.classList.add('open', 'chatting'); me.textContent = s.q; ans.innerHTML = s.ans.join(''); setQ('', T.aiph); hints(aiDone); }
     else { setQ(s.q); const li = show(s); li.forEach(x => x.classList.add('in')); }
   };
-  if (still) { still1(S.findIndex(x => x.ai)); btns.forEach((b, i) => b.onclick = () => still1(i)); return; }
+  if (still) { still1(0); btns.forEach((b, i) => b.onclick = () => still1(i)); return; }
   let run = 0;
   const STOP = {};
   const play = async (from) => {
@@ -865,10 +853,33 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const day = d => { const [, m, dd] = d.split('-').map(Number); return m + '월 ' + dd + '일'; };
   fetch('../changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
+    const LOC = e0 => e0.ko ? Object.assign({}, e0, e0.ko) : e0;
     document.getElementById('chipv').textContent = 'v' + es[0].v + ' 새 기능';   // the launcher mock's chip names the newest version
-    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e0 => e0.ko ? Object.assign({}, e0, e0.ko) : e0).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
-    document.getElementById('updates').hidden = false;
+    // 우 12-21 "전체 업데이트보기를 안해도 기본적으로 좀 많이 리스트로 … 더보기를 눌러서": 스무 개씩, 더 보기로 이어서
+    const ups = document.getElementById('ups'), more = document.getElementById('more'); let shown = 0;
+    const one = e => '<div class="u"><div class="m"><b>' + esc(e.v) + '</b><span>' + day(e.date) + '</span></div><div><h3>' + esc(e.title) + '</h3><ul>' + e.items.map(item).join('') + '</ul></div></div>';
+    const page = () => { ups.insertAdjacentHTML('beforeend', es.slice(shown, shown + 20).map(LOC).map(one).join('')); shown += 20; more.hidden = shown >= es.length; };
+    more.onclick = page; page();
   }).catch(() => {});
+})();
+
+// 탭(우 12-21): 홈(런처)·AI·Bird·업데이트. 주소의 #이 탭을 고르고(#ai, #bird, #updates, 그 밖은 그 칸이 든 탭),
+// 지금 탭 칸만 보인다. 한국어/영어 전환 링크도 같은 탭으로.
+(() => {
+  const secs = [...document.querySelectorAll('main > [data-tab]')], tabs = [...document.querySelectorAll('header nav a[data-go]')];
+  const lang = document.querySelector('header .lang');
+  const tabOf = h => { if (tabs.some(a => a.dataset.go === h)) return h; const el = h && document.getElementById(h), s = el && el.closest('[data-tab]'); return s ? s.dataset.tab : 'home'; };
+  const go = () => {
+    const h = decodeURIComponent(location.hash.slice(1)), t = tabOf(h);
+    document.body.classList.add('tabbed');
+    secs.forEach(s => s.classList.toggle('on', s.dataset.tab === t));
+    tabs.forEach(a => a.classList.toggle('on', a.dataset.go === t));
+    if (lang) lang.hash = t === 'home' ? '' : t;
+    const el = h && h !== t && h !== 'home' && h !== 'top' && document.getElementById(h);
+    const top = () => el ? el.scrollIntoView() : scrollTo(0, 0);
+    top(); requestAnimationFrame(top);   // the browser's own jump to #ai or #bird comes after, so once more
+  };
+  addEventListener('hashchange', go); go(); addEventListener('load', go);
 })();
 </script>
 </body>
