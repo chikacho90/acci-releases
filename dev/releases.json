@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.11",
-  "name": "Acci Dev 0.5.254.11",
+  "tag_name": "v0.5.254.12",
+  "name": "Acci Dev 0.5.254.12",
   "draft": false,
   "prerelease": false,
-  "body": "Clearer status icons.\n\n- Belly is now a green rice bowl with green blocks, so all four rows have their own colour (also in the hungry bubble over the bird).\n- Energy is shown as a lightning bolt instead of a moon.\n- When your bird is sick, a Sick row with a red cross sits on top and says how to help it get better.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.11",
+  "body": "Send Feedback now has its own page, and asks once before it sends.\n\n- Type feedback in the launcher and press Enter: Send Feedback opens with an empty field to write in. Paste screenshots with ⌘V (Windows: Ctrl+V).\n- Enter shows \"Send it as it is?\", Enter again sends it, Esc goes back to editing.\n- No more contact field. If you're signed in, your account email goes with the note.\n- The feedback inbox shows which device and roughly where each note came from.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.11.dmg",
-    "size": 18476102,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.dmg",
-    "sha256": "81086fbcbccd7fc7f2122fdebd0416a30c4ed14675d13f2d9f78ada8f12311ef"
+    "name": "AcciDev-0.5.254.12.zip",
+    "size": 14821749,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip",
+    "sha256": "7643797138edfa6ecf874edb27b8a31f004f4b33b7ece1f989f94a63291f3892"
    },
    {
-    "name": "AcciDev-0.5.254.11.zip",
-    "size": 14817644,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.zip",
-    "sha256": "534b5937d24797331c85cb135f594ee5abfc42a53b15b9590e7466606ec4fd95"
+    "name": "AcciDev-0.5.254.12.dmg",
+    "size": 18480867,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.dmg",
+    "sha256": "abf5f1f92ef512160155a33e61fd6df57246ca7d6a879508c31bea4b42e8bcca"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.11",
-  "name": "Acci Dev Windows 0.5.254.11",
+  "tag_name": "win-v0.5.254.12",
+  "name": "Acci Dev Windows 0.5.254.12",
   "draft": false,
   "prerelease": false,
-  "body": "Clearer status icons.\n\n- Belly is now a green rice bowl with green blocks, so all four rows have their own colour (also in the hungry bubble over the bird).\n- Energy is shown as a lightning bolt instead of a moon.\n- When your bird is sick, a Sick row with a red cross sits on top and says how to help it get better.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.11",
+  "body": "Send Feedback now has its own page, and asks once before it sends.\n\n- Type feedback in the launcher and press Enter: Send Feedback opens with an empty field to write in. Paste screenshots with ⌘V (Windows: Ctrl+V).\n- Enter shows \"Send it as it is?\", Enter again sends it, Esc goes back to editing.\n- No more contact field. If you're signed in, your account email goes with the note.\n- The feedback inbox shows which device and roughly where each note came from.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.12",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.11-win-x64.zip",
-    "size": 104778868,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.11/acci-dev-0.5.254.11-win-x64.zip",
-    "sha256": "c1f3eb6aae43ad635523f6308030de3ce9f797aafe717d0b112ab4c118b25dcf"
+    "name": "acci-dev-0.5.254.12-win-x64.zip",
+    "size": 104782637,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/acci-dev-0.5.254.12-win-x64.zip",
+    "sha256": "31ca28ba3d1f3708b8afd8a37029196b3f12662c514bf16689d1326ad26f999b"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.11.exe",
-    "size": 76182086,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.11/AcciDev-Setup-0.5.254.11.exe",
-    "sha256": "32d657a0a357562a8a606c6f58513aa395aaab7e2da4382bc1eaf86a19c5cadd"
+    "name": "AcciDev-Setup-0.5.254.12.exe",
+    "size": 76179480,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/AcciDev-Setup-0.5.254.12.exe",
+    "sha256": "0973c550f8ed22d8042399df3f0859f8d9ef41b3c16f2f1352f53e069653dc03"
    }
   ]
  }
