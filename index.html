@@ -422,6 +422,71 @@
   footer { color: var(--muted); font-size: 13px; padding: 40px 0 48px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
   footer img { width: 22px; height: 22px; border-radius: 6px; vertical-align: middle; margin-right: 6px; }
   @media (prefers-reduced-motion: reduce) { .caret { animation: none; } html { scroll-behavior: auto; } }
+
+  /* 탭(우 12-21 "홈 개념이 있고 (런쳐), ai 탭, Bird 탭, 업데이트 내역 나오는 탭"): 스크립트가 body.tabbed를 붙이면 지금 탭 칸만 보인다. 스크립트가 없으면 다 보인다. */
+  body.tabbed main > [data-tab]:not(.on) { display: none !important; }
+  header nav.tabs a { padding: 6px 2px; border-bottom: 2px solid transparent; }
+  header nav.tabs a.on { color: var(--fg); font-weight: 600; border-bottom-color: var(--fg); }
+  @media (max-width: 760px) {
+    header .wrap { flex-wrap: wrap; row-gap: 6px; }
+    header nav.tabs { display: flex; order: 9; width: 100%; margin-left: 0; gap: 20px; overflow-x: auto; padding-bottom: 2px; }
+  }
+  body.tabbed main > section.on:first-of-type, body.tabbed main > section[data-tab="ai"].on, body.tabbed main > section[data-tab="bird"].on, body.tabbed main > section[data-tab="updates"].on { padding-top: 56px; }
+  .aishot { margin: 0 auto 28px; max-width: 680px; }
+  .aishot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 30px 60px -30px rgba(0,0,0,.45); }
+  main [id] { scroll-margin-top: 72px; }
+  .sh p.opt { margin-top: 10px; font-size: 15px; color: var(--muted); }
+  .exts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .exts.three { grid-template-columns: repeat(3, 1fr); margin-top: 16px; }
+  @media (max-width: 760px) { .exts, .exts.three { grid-template-columns: 1fr; } }
+  .card.ext { display: block; text-decoration: none; color: inherit; }
+  a.card.ext:hover { border-color: var(--fg); }
+  .card.ext h3 { margin: 10px 0 6px; }
+  .card.ext p { margin: 0; color: var(--muted); }
+  .card.ext .tag { display: inline-block; font-size: 12px; font-weight: 600; border-radius: 99px; padding: 3px 10px; background: var(--accent); color: var(--accent-fg); }
+  .card.ext .tag.plain { background: transparent; color: var(--muted); border: 1px solid var(--line); }
+  .card.ext .go { display: inline-block; margin-top: 12px; font-size: 14px; font-weight: 600; }
+
+  /* 2차 탭 페이지(우 12-21 "확장 … 혹하게", "ai 연동 깔끔하게", "업데이트 … 피드백 적극반영") */
+  .hero .winnote { margin-top: 4px; }
+  .xgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 900px) { .xgrid { grid-template-columns: repeat(2, 1fr); } }
+  .xgrid .x { display: grid; grid-template-columns: 44px 1fr; column-gap: 12px; align-items: center; background: var(--card, #fff); border: 1px solid var(--line); border-radius: 16px; padding: 14px; text-decoration: none; color: inherit; }
+  .xgrid a.x:hover { border-color: var(--fg); }
+  .xgrid .x img { grid-row: span 2; width: 44px; height: 44px; }
+  .xgrid .x b { font-size: 15px; } .xgrid .x b em { font-style: normal; font-size: 11px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-left: 4px; }
+  .xgrid .x span { font-size: 13px; color: var(--muted); line-height: 1.45; }
+  .make { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 16px; }
+  @media (max-width: 900px) { .make { grid-template-columns: 1fr; } }
+  .make .mk { background: #17161b; color: #f3f2ef; border-radius: 22px; padding: 28px; }
+  .make .mk .lab { color: #b9b6c4; }
+  .make .mk h3 { font-size: 26px; margin: 8px 0 10px; letter-spacing: -.01em; }
+  .make .mk p { color: #cfccd8; margin: 0 0 16px; }
+  .make .mk code { background: #2b2a33; color: #fff; }
+  .asks { display: flex; flex-wrap: wrap; gap: 8px; }
+  .asks span { font-size: 14px; background: #24232b; border: 1px solid #34333d; border-radius: 99px; padding: 7px 13px; color: #ecebf2; }
+  .make .st { display: grid; grid-template-columns: 56px 1fr; gap: 14px; align-items: start; border: 1px solid var(--line); border-radius: 22px; padding: 24px; background: var(--card, #fff); }
+  .make .st img { width: 56px; height: 56px; } .make .st h3 { margin: 4px 0 8px; } .make .st p { margin: 0; color: var(--muted); }
+  .provs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin: 0 0 28px; }
+  .provs span { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 16px; border: 1px solid var(--line); border-radius: 99px; padding: 8px 18px 8px 8px; background: var(--card, #fff); }
+  .provs img { width: 34px; height: 34px; border-radius: 9px; }
+  .provs i { font-style: normal; font-size: 12px; font-weight: 500; color: var(--muted); }
+  .aipts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
+  @media (max-width: 760px) { .aipts { grid-template-columns: 1fr; } }
+  .aipts div { display: flex; flex-direction: column; gap: 4px; text-align: center; }
+  .aipts b { font-size: 15px; } .aipts span { font-size: 13px; color: var(--muted); }
+  .fbbox { border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; background: var(--card, #fff); margin-bottom: 36px; }
+  .fbbar { display: flex; align-items: center; gap: 10px; background: #2a292f; color: #f3f2ef; border-radius: 14px; padding: 12px 16px; font-size: 15px; max-width: 560px; }
+  .fbbar .mk { width: 20px; height: 20px; border-radius: 5px; flex: none; }
+  .fbbar code { background: #3b3a43; color: #fff; } .fbbar .t { flex: 1; color: #e8e6ee; } .fbbar kbd { background: #3b3a43; color: #fff; border-color: #4a4953; }
+  .fbbox ol { margin: 14px 0 0; padding-left: 20px; color: var(--muted); font-size: 14px; } .fbbox li { margin: 4px 0; }
+  .ulist { display: flex; flex-direction: column; }
+  .ulist .u { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--line); }
+  @media (max-width: 560px) { .ulist .u { grid-template-columns: 1fr; gap: 6px; } }
+  .ulist .u .m b { display: block; font-size: 15px; } .ulist .u .m span { font-size: 13px; color: var(--muted); }
+  .ulist .u h3 { margin: 0 0 6px; font-size: 17px; } .ulist .u ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; } .ulist .u li { margin: 2px 0; }
+  .ulist .os { font-size: 11px; border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; margin-right: 6px; color: var(--muted); }
+  .umore { display: flex; align-items: center; gap: 18px; margin-top: 18px; font-size: 14px; }
 </style>
 </head>
 <body>
@@ -430,24 +495,25 @@
     <img src="icon.svg" alt="">
     <b>Acci</b>
     <span class="pill">Beta</span>
-    <nav><a href="#how">New to launchers?</a><a href="#bird">Your bird</a><a href="#ai">AI</a><a href="#features">Features</a><a href="#beta">Beta</a></nav>
+    <nav class="tabs"><a href="#home" data-go="home">Launcher</a><a href="#ai" data-go="ai">AI</a><a href="#bird" data-go="bird">Bird</a><a href="#updates" data-go="updates">Updates</a></nav>
     <a class="lang" href="ko/" lang="ko" onclick="try{localStorage.setItem('acci-lang','ko')}catch(e){}">한국어</a>
-    <a class="get" href="#download">Download</a>
+    <a class="get" href="#get">Download</a>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="hero">
+  <div class="hero" data-tab="home">
     <div>
       <div class="eyebrow"><i></i>Closed beta · Mac and Windows</div>
-      <h1>Whatever you need,<br>your bird brings it.</h1>
-      <p class="sub">Things to find, questions to ask. A little bird that lives on your computer.</p>
-      <p class="lead">Acci is a search bar you call up with one hotkey. Open apps, do quick math, ask AI. And a little bird you raise lives on your desktop.</p>
-      <div class="cta">
-        <a class="btn" href="#download" id="cta-mac"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for Mac</a>
-        <a class="btn ghost" href="#download" id="cta-win"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Download for Windows</a>
+      <h1>One hotkey,<br>everything at hand.</h1>
+      <p class="sub">A launcher that grows with you.</p>
+      <p class="lead">Open apps, do math and currency, arrange windows, find files. And when you need something it can’t do yet, describe it and AI builds the extension for you.</p>
+      <div class="cta" id="get">
+        <a class="btn" id="mac-btn" href="https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for Mac</a>
+        <a class="btn ghost" id="win-btn" href="https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Download for Windows</a>
       </div>
-      <div class="small">Free · no account needed · AI runs on your own subscription</div>
+      <div class="small">Free · no account needed · macOS 26 or later · Windows 10 and 11</div>
+      <div class="small winnote" id="winnote" hidden>If Windows shows “Windows protected your PC”, press More info › Run anyway.</div>
     </div>
     <div class="demo-top">
       <div class="rail" id="rail" aria-label="Pick a launcher example"></div>
@@ -472,7 +538,7 @@
     </div>
   </div>
 
-  <section id="how">
+  <section id="how" data-tab="home">
     <div class="sh">
       <div class="lab">New to launchers?</div>
       <h2>Press a hotkey, type, hit Enter</h2>
@@ -488,18 +554,18 @@
       <div><span class="was">dig through the Dock and folders</span><b>Type “cal”, Enter, Calendar opens</b></div>
       <div><span class="was">open the calculator app</span><b>Type <code>12*34+5</code>, see 413</b></div>
       <div><span class="was">search for an exchange rate</span><b>Type <code>100 usd in krw</code></b></div>
-      <div><span class="was">open AI in a browser tab</span><b>Press <kbd>Tab</kbd> and just ask</b></div>
+      <div><span class="was">hunt for the volume icon</span><b>Type “mute”, Enter</b></div>
       <div><span class="was">drag windows into place</span><b>Type “left” for the left half</b></div>
       <div><span class="was">hunt for something you copied earlier</span><b>Pick it from clipboard history <span class="os">Mac</span></b></div>
     </div>
   </section>
 
 
-  <section id="bird">
+  <section id="bird" data-tab="bird">
     <div class="sh">
-      <div class="lab">Your bird</div>
-      <h2>A bird of your own, living on your desktop</h2>
-      <p>A small bird lives in Acci. Nobody knows which bird will hatch. Yours lives on your computer’s desktop and grows up with you, and everyone’s birds gather on Nest Island, an island floating in the sky. You can raise a bird even if you never use the launcher.</p>
+      <div class="lab">Bird</div>
+      <h2>A pet that grows alongside your launcher</h2>
+      <p>A little voxel bird lives on your desktop. Look after it between tasks and it grows with the time you spend together. Nobody knows which bird will hatch.</p>
     </div>
     <div class="brow">
       <div class="bpic"><img src="adopt-pick.webp" width="1200" height="750" alt="Acci the magpie sitting on the launcher next to a pile of eggs, with three eggs inside the launcher" loading="lazy"></div>
@@ -515,7 +581,7 @@
       <div><div class="n">2</div><h3>It lives on your desktop</h3><p>Your bird strolls along the bottom of the screen and on top of windows, and flies over when you call the launcher. Like a virtual pet, it has a belly, a mood, cleanliness and energy, so you feed it, pet it and tidy up after it. Leave it grubby too long and it gets sick. Now and then another bird comes after the egg, and you’ll have to shoo it away.</p></div>
     </div>
     <div class="brow">
-      <div class="bpic growpic"><img src="grow.webp" width="1183" height="264" alt="An egg and a hatchling, then the next stages hidden as black silhouettes" loading="lazy"></div>
+      <div class="bpic growpic"><img src="grow.webp" width="1004" height="260" alt="A magpie egg and hatchling, then the next stages hidden as black silhouettes" loading="lazy"></div>
       <div><div class="n">3</div><h3>From egg to adult</h3><p>It grows with the time you spend together. How many times it changes, and what it becomes, you’ll only know by raising it.</p></div>
     </div>
     <div class="brow flip">
@@ -539,165 +605,96 @@
       </ul>
       <div class="crcard"><img src="rare.webp" width="156" height="185" alt="A bird hidden as a black silhouette with a white question mark" loading="lazy"><div><b class="t">The rarest · Critically Endangered</b><p>Birds with only a few left in the wild. The chance that an egg holds one of them is <b><!--odds:4-->0.67<!--/odds-->%</b>. Which one? You’ll have to hatch it to see.</p></div></div>
     </div>
-    <div class="flock"><img src="flock.webp" width="2404" height="444" alt="Six voxel birds as they look in the app, and six more hidden as black silhouettes" loading="lazy"><p>A few of the <!--species-->80<!--/species--> species. Meet the rest yourself.</p></div>
+    <div class="flock"><img src="flock.webp" width="2801" height="280" alt="Acci the magpie, and eleven more birds hidden as black silhouettes" loading="lazy"><p>A few of the <!--species-->80<!--/species--> species. Meet the rest yourself.</p></div>
   </section>
 
-  <section id="ai">
+  <section id="ai" data-tab="ai">
     <div class="sh">
       <div class="lab">AI</div>
-      <h2>Your own AI, one switch away</h2>
-      <p>Acci charges nothing for AI. It finds the AI tools you're signed in to on this computer and uses them as they are. Your questions go straight to that company, not through Acci's servers.</p>
+      <h2>The AI you already use, right in the launcher</h2>
+      <p>Press <kbd>Tab</kbd> and ask. Sign in to your AI once and connecting it is one switch.</p>
     </div>
-    <div class="ai">
-      <div class="card">
-        <h3>Turn it on once</h3>
-        <p>You choose which AI to turn on. If you're signed in to Claude Code or Codex, press <kbd>↓</kbd> on the empty field and pick the tip to turn it on, or turn it on in Settings › AI, and it's ready. If you're not signed in yet, a sign-in window opens there and it turns on when you're done.</p>
-        <div class="brains">
-          <span class="brain"><i style="background:#d97757"></i>Claude Code</span>
-          <span class="brain"><i style="background:#5b63e6"></i>Codex (ChatGPT)</span>
-          <span class="brain"><i style="background:#4b8bf4"></i>Gemini <span class="os">Mac</span></span>
-          <span class="brain"><i style="background:#8d8c94"></i>Ollama (on your computer) <span class="os">Mac</span></span>
+    <div class="provs">
+      <span><img src="ext/ai-claude.webp" alt="">Claude</span>
+      <span><img src="ext/ai-codex.webp" alt="">ChatGPT <i>Codex</i></span>
+      <span><img src="ext/ai-gemini.webp" alt="">Gemini <i>Mac</i></span>
+      <span><img src="ext/ai-ollama.webp" alt="">Ollama <i>Mac</i></span>
+    </div>
+    <div class="aishot"><img src="ai-ask.webp" width="680" height="340" alt="The launcher in AI mode: a request to write a polite email moving a meeting, and the AI’s reply" loading="lazy"></div>
+    <div class="aipts">
+      <div><b><kbd>Tab</kbd> to ask</b><span>From any screen, without opening a browser</span></div>
+      <div><b><kbd>↓</kbd> past chats</b><span>Pick up where you left off</span></div>
+      <div><b><kbd>⌘K</kbd> model</b><span>Switch the model and effort as you go</span></div>
+    </div>
+  </section>
+
+
+  <section id="ext" data-tab="home">
+    <div class="sh">
+      <div class="lab">Extensions</div>
+      <h2>Comes with plenty, and keeps growing</h2>
+      <p>Everything in Acci is an extension. These come built in, more arrive in the Store, and the ones you need you can make yourself.</p>
+    </div>
+    <div class="xgrid">
+      <div class="x"><img src="ext/calc.webp" alt=""><b>Calculator</b><span>Math and any currency, as you type</span></div>
+      <div class="x"><img src="ext/clipboard.webp" alt=""><b>Clipboard History <em>Mac</em></b><span>Bring back text, pictures and links you copied</span></div>
+      <div class="x"><img src="ext/windows.webp" alt=""><b>Window Management</b><span>Halves, quarters, maximize, by name or keys</span></div>
+      <div class="x"><img src="ext/files.webp" alt=""><b>Files</b><span>Find a file by part of its name</span></div>
+      <div class="x"><img src="ext/system.webp" alt=""><b>System Actions</b><span>Mute, sleep, dark mode, brightness, empty trash</span></div>
+      <div class="x"><img src="ext/dict.webp" alt=""><b>Dictionary</b><span>A word’s meaning right under the results</span></div>
+      <div class="x"><img src="ext/emoji.webp" alt=""><b>Emoji <em>Mac</em></b><span>Find one by name and paste it</span></div>
+      <div class="x"><img src="ext/weather.webp" alt=""><b>Weather</b><span>Type “weather seoul”</span></div>
+      <div class="x"><img src="ext/effects.webp" alt=""><b>Screen Effects</b><span>Confetti over the whole screen, and more</span></div>
+      <div class="x"><img src="ext/brightness.webp" alt=""><b>Brightness</b><span><code>brightness 40</code> sets every screen at once</span></div>
+      <a class="x" href="#ai"><img src="ext/ai.webp" alt=""><b>AI</b><span>Ask the AI you already use, with Tab</span></a>
+      <a class="x" href="#bird"><img src="ext/pet.webp" alt=""><b>Bird</b><span>A pet you raise alongside the launcher</span></a>
+    </div>
+    <div class="make">
+      <div class="mk">
+        <div class="lab">Create extension</div>
+        <h3>Not there yet? Just ask for it.</h3>
+        <p>Type <code>create extension</code> and describe what you want. AI asks what it needs, builds it, checks it and installs it. Like it? Put it in the Store for everyone.</p>
+        <div class="asks">
+          <span>“Count the characters in what I type”</span>
+          <span>“Turn a hex color into RGB”</span>
+          <span>“A 25-minute focus timer”</span>
+          <span>“Pick a lunch menu for me”</span>
+          <span>“Search our team wiki”</span>
+          <span>“Make a QR code from a link”</span>
+          <span>“Convert square meters to pyeong”</span>
+          <span>“A random password, 16 characters”</span>
         </div>
       </div>
-      <div class="card">
-        <h3>Ask with Tab, pick up past chats</h3>
-        <p>Type anything and press <kbd>Tab</kbd>, and your connected AI answers right in the launcher. Press <kbd>↓</kbd> on an empty field to carry on a past chat. <kbd>⌘K</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>K</kbd>) switches the model and effort, and Settings › AI sets the defaults.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="features">
-    <div class="sh">
-      <div class="lab">Features</div>
-      <h2>Everyday things in one line</h2>
-      <p>Commands are in English, and typing in Korean finds them too. Everything else follows your system language.</p>
-    </div>
-    <div class="grid">
-      <div><h4>Quick launch</h4><p>Apps, files and system settings by part of a name. <kbd>↓</kbd> for suggestions, <kbd>↑</kbd> for past searches.</p></div>
-      <div><h4>Math and currency</h4><p><code>12*34</code>, <code>100 usd</code>, <code>50000 krw in yen</code>. Enter copies it.</p></div>
-      <div><h4>Dictionary</h4><p>Type a single word and its meaning shows below the results.</p></div>
-      <div><h4>Clipboard history <span class="os">Mac</span></h4><p>Bring back text, pictures and links you copied and paste them again.</p></div>
-      <div><h4>Emoji <span class="os">Mac</span></h4><p>Find one by name, like <code>emoji heart</code>.</p></div>
-      <div><h4>Window layout</h4><p>Mac: <kbd>⌃⌥</kbd> + arrow keys for halves, quarters and maximize. Windows: <kbd>Win</kbd> + arrow keys for halves and maximize.</p></div>
-      <div><h4>System Actions</h4><p>Volume, mute, sleep, lock, dark mode, empty trash and more. <code>brightness 40</code> sets every screen at once. Type <code>system</code> to see them all.</p></div>
-      <div><h4>Store</h4><p>Type <code>store</code> and extensions are listed right in the launcher. Get and remove ones like Weather there.</p></div>
-      <div><h4>Games</h4><p>Type <code>games</code> for the Games window. Its home is where you get games, play them with your bird and see the rankings. A game opens as a room, and ‹ Home brings you back.</p></div>
-      <div><h4>Mini-games</h4><p>Short games right inside the launcher window. While your bird is an egg, <code>dash</code> starts Egg Dash.</p></div>
-      <div style="grid-column:span 2" class="wide"><h4>Create extensions</h4><p>Type <code>create extension</code> and describe what you want. AI asks what it needs, builds it, checks it and installs it. Say "publish it to the store" to share it.</p></div>
+      <div class="st"><img src="ext/store.webp" alt=""><div><h3>A Store that keeps filling up</h3><p>Type <code>store</code> to get more extensions. New ones keep coming, including ones other people make.</p></div></div>
     </div>
   </section>
 
 
 
-  <section id="download">
-    <div class="sh">
-      <div class="lab">Download</div>
-      <h2>Your bird is waiting</h2>
-      <p>Download it, open it, and call it with one hotkey. The app tells you about new versions, and one Enter installs them.</p>
-    </div>
-    <div class="dl">
-      <div class="card">
-        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>macOS</h3>
-        <div class="ver" id="mac-ver">macOS 26 or later</div>
-        <a class="btn" id="mac-btn" href="https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.6-1-2.6-3.8zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>Download for Mac</a>
-        <ol>
-          <li>Open the downloaded <b>Acci.dmg</b>.</li>
-          <li>Drag <b>Acci</b> into the <b>Applications</b> folder, then open it from Applications (or Spotlight).</li>
-          <li>Call it with <kbd>⌘</kbd><kbd>Space</kbd>. Press <kbd>↓</kbd> on the empty field for tips to allow permissions, turn on AI and adopt a bird when you're ready.</li>
-        </ol>
-        <p class="note">The app is notarized by Apple, so it opens without warnings.</p>
-      </div>
-      <div class="card">
-        <h3><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Windows</h3>
-        <div class="ver" id="win-ver">Windows 10 (2004) or 11 · 64-bit</div>
-        <a class="btn" id="win-btn" href="https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10 4.5v7H3zM11 4.4 21 3v8.5H11zM3 12.5h7v7l-7-1zM11 12.5h10V21l-10-1.4z"/></svg>Download for Windows</a>
-        <ol>
-          <li>Open the downloaded <b>Acci-Setup.exe</b>. (No admin rights needed.)</li>
-          <li>Press <b>Install</b> in the setup wizard and you're done. Acci appears in the Start menu and starts right away.</li>
-          <li>Open it with <kbd>Alt</kbd>+<kbd>Space</kbd>. It lives in the notification area (tray) and tells you when a new version is ready.</li>
-        </ol>
-        <p class="note">It isn't code-signed yet, so "Windows protected your PC" may show the first time. Press <b>More info › Run anyway</b>. To uninstall, go to Settings › Apps › Acci.</p>
-        <details class="alt"><summary>Install with a PowerShell command</summary>
-          <pre id="win-cmd">irm https://acci.woo.moi/install.ps1 | iex</pre>
-          <button class="btn ghost" style="margin-top:10px" id="copy">Copy install command</button>
-          <p class="note">Paste it into PowerShell and press Enter. It installs in the same place with no warning window.</p>
-        </details>
-      </div>
-    </div>
-    <div class="steps">
-      <div><h4>Open with a hotkey</h4><p>On Mac, <kbd>⌘</kbd><kbd>Space</kbd> (one tip moves Spotlight's shortcut out of the way). On Windows, <kbd>Alt</kbd>+<kbd>Space</kbd>. Change it in Settings.</p></div>
-      <div><h4>Type, then Enter</h4><p>An app name, <code>12*34</code>, <code>100 usd</code>… Press <kbd>↓</kbd> in the empty box for things to try.</p></div>
-      <div><h4>Ask AI the rest</h4><p>Type any question and press <kbd>Tab</kbd>, and the AI you turned on answers. The manual is behind the ≡ button at the bottom left of the results.</p></div>
-    </div>
-  </section>
 
-  <section id="updates" hidden>
+  <section id="updates" data-tab="updates">
     <div class="sh">
       <div class="lab">Updates</div>
-      <h2>It gets new things often</h2>
-      <p>The app tells you about new versions, and one Enter installs them. Here's what changed lately.</p>
+      <h2>Shaped by your feedback, almost every day</h2>
+      <p>During the closed beta we read every note and ship fixes fast. The app tells you when a new version is out, and one Enter installs it.</p>
     </div>
-    <div class="ups" id="ups"></div>
-    <a class="more" href="changes.html">See all updates →</a>
+    <div class="fbbox">
+      <div class="fbbar"><img class="mk" src="icon.svg" alt=""><code>feedback</code><span class="t">The search results feel out of order</span><kbd>↩</kbd></div>
+      <ol>
+        <li>Type <code>feedback</code> in the launcher, write your note after it and press Enter.</li>
+        <li>Paste screenshots with <kbd>⌘V</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>V</kbd>), up to 4.</li>
+        <li>For longer notes, use the ≡ button under the results › Send Feedback.</li>
+      </ol>
+    </div>
+    <div class="ulist" id="ups"></div>
+    <div class="umore"><button type="button" class="btn ghost" id="more" hidden>Show more</button><a href="changes.html">All updates on one page →</a></div>
   </section>
 
-  <section id="beta">
-    <div class="sh">
-      <div class="lab">For beta testers</div>
-      <h2>Thanks for trying it early</h2>
-      <p>It still changes often and sometimes stops. If something gets in your way, tell us right there. We read and fix every one.</p>
-    </div>
-    <div class="beta">
-      <div class="card fb">
-        <h3>Send feedback from the launcher</h3>
-        <ul>
-          <li>Type <code>feedback</code> in the launcher, write your note after it and press Enter.</li>
-          <li>Paste screenshots with <kbd>⌘V</kbd> (Windows: <kbd>Ctrl</kbd>+<kbd>V</kbd>), up to 4.</li>
-          <li>For longer notes, use the ≡ button at the bottom left of the results › Send Feedback.</li>
-          <li>On Mac, if the app quit suddenly, it asks next time whether to send the crash report.</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Please look closely at</h3>
-        <ul>
-          <li><b>Turning on AI</b>: was it easy to turn on your AI from a tip or Settings › AI?</li>
-          <li><b>Search</b>: is what you want on the first line? Tell us when something odd comes first.</li>
-          <li><b>Hotkeys</b>: do they clash with other apps' hotkeys?</li>
-          <li><b>Bird</b>: is the bird at the bottom of the screen cute, or in the way?</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Still coming</h3>
-        <ul>
-          <li>The same settings on every device</li>
-          <li>Translation, dictation, snippets and quicklinks</li>
-          <li>Windows: clipboard history and emoji</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Uninstall</h3>
-        <ul>
-          <li><b>Mac</b>: quit from the menu bar, then move Acci to the Trash. Settings are in <code>~/.config/acci</code>.</li>
-          <li><b>Windows</b>: quit from the tray, then delete <code>%LOCALAPPDATA%\Programs\Acci</code> and <code>%APPDATA%\acci</code>.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
-  <section id="faq">
-    <div class="sh"><div class="lab">FAQ</div><h2>Questions</h2></div>
-    <details><summary>Does it cost anything?</summary><p>No. Acci is free. AI runs on the Claude or ChatGPT subscription you already have (or Ollama on your computer), so there's nothing extra to pay.</p></details>
-    <details><summary>Can I use it without an AI subscription?</summary><p>Yes. Finding apps and files, math and currency, the clipboard, window layout, system actions, games and the bird all work without AI. Only the AI features need an AI sign-in, turned on in Acci.</p></details>
-    <details><summary>Where do my questions and files go?</summary><p>AI questions go straight to that AI company (Anthropic, OpenAI, Google) under your own sign-in. File search stays on this computer. Acci only receives feedback you send, crash logs you agree to send and app usage statistics. If you sign in, your bird's record is saved to your account (see the <a href="privacy.html">privacy policy</a>).</p></details>
-    <details><summary>What makes Acci different from other launchers?</summary><p>AI is built in from the start, and it's your own subscription, so there's no extra fee. It works the same on Mac and Windows, and a bird keeps you company. On Mac, it opens with ⌘Space from the start, and one tip moves Spotlight's shortcut.</p></details>
-    <details><summary>How do I get updates?</summary><p>The app checks for a new version every 30 minutes and when you open the launcher. When "v… Update ↩" shows at the right of the empty search box, press Enter. Your bird flies off to fetch it, Acci restarts on the new version, and the bird flies back carrying it.</p></details>
-  </section>
 
-  <div class="warn"><b>Closed beta for invited testers.</b> If you know someone who'd like to join, tell us through feedback.</div>
 
   <footer>
     <span><img src="icon.svg" alt="">Acci Beta</span>
-    <span>It still changes often and sometimes stops. Tell us and we'll fix it fast.</span>
     <a href="#top" style="margin-left:auto">Back to top ↑</a>
   </footer>
 </main>
@@ -715,23 +712,14 @@
   const told = kind => { try { navigator.sendBeacon('https://acci-api.woo.moi/v1/dl', JSON.stringify({ kind })); } catch {} };
   document.getElementById('mac-btn').addEventListener('click', () => told('mac'));
   document.getElementById('win-btn').addEventListener('click', () => told('windows'));
-  document.getElementById('copy').addEventListener('click', () => told('win-cmd'));
-  document.getElementById('copy').onclick = async (e) => {
-    try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = 'Copied'; }
-    catch { e.target.textContent = 'Please copy the command above'; }
-  };
   const ua = navigator.userAgent;
-  if (/Windows/.test(ua)) document.querySelector('.hero .cta').prepend(document.getElementById('cta-win'));   // this computer's button first
-  const mb = d => d.size ? ` · ${Math.round(d.size / 1e6)} MB` : '';
-  const line = { mac: d => `Version ${d.v} Beta · macOS 26 or later${mb(d)}`, win: d => `Version ${d.v} Beta · Windows 10 (2004) or 11 · 64-bit${mb(d)}` };
+  if (/Windows/.test(ua)) { document.querySelector('.hero .cta').prepend(document.getElementById('win-btn')); document.getElementById('winnote').hidden = false; }   // this computer's button first
   const have = {};
   const show = d => {
     for (const k of ['mac', 'win']) {
       const x = d && d[k];
       if (!x || !/^https:\/\//.test(x.url || '') || !x.v) continue;
       document.getElementById(k + '-btn').href = x.url;
-      document.getElementById('cta-' + k).href = x.url;
-      document.getElementById(k + '-ver').textContent = line[k](x);
       have[k] = true;
     }
   };
@@ -771,7 +759,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 // one chip; typing opens the fixed-height list (section, 28pt icon, title, gray owner, type on the right) and the status bar;
 // Tab on a question turns it into AI mode, where the answer streams in.
 (() => {
-  const T = {"home": ["What shall we do today?", "Open an app, or ask anything", "Type 100 usd and the Calculator converts it"], "aiph": "Ask Claude", "ask": "Ask AI", "act": "Actions", "send": "Send", "model": "Model & Effort", "search": "Search", "past": "Past Chats", "kTab": "Tab: AI mode", "kEnter": "Enter: send", "answering": "Answering", "stop": "Stop", "copy": "Copy Answer", "newchat": "New Chat", "scenes": [{"label": "Math", "say": "Type numbers and the answer shows up, no calculator app needed.", "q": "12*34+5", "enter": "Copy Result", "card": {"sec": "Calculator", "l": "12×34+5", "ll": "", "r": "413", "rl": "", "note": ""}}, {"label": "Currency", "say": "Type “100 usd in krw” and today’s rate converts it.", "q": "100 usd in krw", "enter": "Copy Result", "card": {"sec": "Calculator", "l": "$100", "ll": "US Dollar", "r": "₩132,679", "rl": "South Korean Won", "note": "as of today 20:00"}}, {"label": "Open apps", "say": "Type a few letters of an app and press Enter.", "q": "cal", "enter": "Open", "secs": [["Applications", [["cal", "Calendar", "", "Application"]]], ["AI", [["ai", "Ask AI about “cal”", "", "Tab"]]]]}, {"label": "Ask AI", "say": "Press Tab and your own AI (Claude Code, Codex) answers inside the launcher.", "q": "write a polite email moving tomorrow's meeting by 30 minutes", "ai": 1, "ans": ["<p>Here’s one you can send:</p>", "<pre>Hi, would it be OK to move tomorrow’s 10:00 meeting to 10:30? My earlier meeting is running long. Thanks for understanding.</pre>", "<p>Just change the name and the time.</p>"]}, {"label": "Windows", "say": "Type “left” to snap the window to the left half.", "q": "left", "enter": "Run", "walk": 1, "secs": [["Results", [["windows", "Left Half", "Window Management", "Command"], ["windows", "First Third", "Window Management", "Command"], ["windows", "Top Left Quarter", "Window Management", "Command"], ["windows", "Bottom Left Quarter", "Window Management", "Command"]]]]}, {"label": "Dictionary", "say": "Type a word and its meaning shows up right away.", "q": "serendipity", "enter": "Show in Dictionary", "secs": [["Dictionary", [["dict", "serendipity", "finding something good by chance", "Dictionary"]]]]}, {"label": "Your bird", "say": "Check on your bird, or visit Nest Island.", "q": "bird", "enter": "Open", "walk": 2, "secs": [["Results", [["pet", "Bird Status", "Bird", "Command"], ["pet", "Look Closer", "Bird", "Command"], ["pet", "Nest Island", "Bird", "Command"], ["pet", "Bird Settings", "Bird", "Command"]]]]}]};
+  const T = {"home": ["What shall we do today?", "Open an app, or ask anything", "Type 100 usd and the Calculator converts it"], "aiph": "Ask Claude", "ask": "Ask AI", "act": "Actions", "send": "Send", "model": "Model & Effort", "search": "Search", "past": "Past Chats", "kTab": "Tab: AI mode", "kEnter": "Enter: send", "answering": "Answering", "stop": "Stop", "copy": "Copy Answer", "newchat": "New Chat", "scenes": [{"label": "Math", "say": "Type numbers and the answer shows up, no calculator app needed.", "q": "12*34+5", "enter": "Copy Result", "card": {"sec": "Calculator", "l": "12×34+5", "ll": "", "r": "413", "rl": "", "note": ""}}, {"label": "Currency", "say": "Type “100 usd in krw” and today’s rate converts it.", "q": "100 usd in krw", "enter": "Copy Result", "card": {"sec": "Calculator", "l": "$100", "ll": "US Dollar", "r": "₩132,679", "rl": "South Korean Won", "note": "as of today 20:00"}}, {"label": "Open apps", "say": "Type a few letters of an app and press Enter.", "q": "cal", "enter": "Open", "secs": [["Applications", [["cal", "Calendar", "", "Application"]]], ["AI", [["ai", "Ask AI about “cal”", "", "Tab"]]]]}, {"label": "Windows", "say": "Type “left” to snap the window to the left half.", "q": "left", "enter": "Run", "walk": 1, "secs": [["Results", [["windows", "Left Half", "Window Management", "Command"], ["windows", "First Third", "Window Management", "Command"], ["windows", "Top Left Quarter", "Window Management", "Command"], ["windows", "Bottom Left Quarter", "Window Management", "Command"]]]]}, {"label": "Dictionary", "say": "Type a word and its meaning shows up right away.", "q": "serendipity", "enter": "Show in Dictionary", "secs": [["Dictionary", [["dict", "serendipity", "finding something good by chance", "Dictionary"]]]]}]};
   const I = {"ai": "data:image/webp;base64,UklGRpYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCB4AwAAsBIAnQEqOAA4AD49GIpEIiGhFwklVCADxLIAXwTG/wDm+sZeA/Gvm1+ppC7xLlX8PdRrxDf1H3hn7Jb4B+zPWgeg15VnsZftf6NjRVt9bPC9Q+iZ1gBs1+09FRmlcbKMnghAhx7mAd25D1I4H2xrUmw5EKa/au1FFnOYnIYXiurcif6V9mSrZm4UkqAp7OtpYWGJ34cB+Hq0Ow75XLAA/v3Mg5GXosY+nXNS/jOOIBvapfPDbjXeT9pjJIGJfnWSVc/LxvfXA0PV7iXz32ozD/wnNyLrL26u4h2SPLVZYwN+G1I+99H3K/YjF3fnpv6/adfNoF0Mj6c++LLychTfcRya33rqe93/cA1ydxNcbNpzQN1ff+lc7+pO/vnHFfjx5QlCHalu8i8Sc0/6SuAwyJxJ7t7QKnqPhvJug+DfrbClaIIHwppyi02uUZBaPWNRCW/YAvxAc3tX3ZiU/oUa+gc3jbjGcDNkX076WPBHYBcO+WK3FFV0LeOXcllHcPmebab2wU0q6q/jv1B8UyUnPrDjFd2PD9ZaT0kP6IXzGsR1gZ5Nob2PGJIqMuXf7xT72dt+CuF4thFwCancWq709D/FPckZIx2wdmoIoxLFCClK33jcNUA97s+Nc5zxFZhs6h3FH5AmrjhkCjlsw4R4GDeKTrX9wiekanfqfub8sVkGJy2TihZubrbUw942A5WGZ0TROkgdsnMuGTlhm+PX93sQjGoLU/puFhh5O7HE4XqeeQ3jCvthMjmUt9p45CBw3oDHxxcNDbAe4Jqwu7zy6urO4kIN8ve1gd7/uiYeERVAd1yMhx6/E1Ku7P/9VNwI+7EwqU4+OaXd/3OYiu7Ldp+URv34EovwmJ8+ceul3kAoBPa6/EhyOHP+92/c2nn5/2j0IuzbYX/8sMFfomR47A/l6Ddh5B0iv3yjNlbTAYsZVGL3zd7SHJpzovHK7zWEKD6mPbyRNF6juB16AcCcqIDfj6az4lhJtXH63v/PQps7RBlGf+tK/2apPGfnoy6go/yu3tAyEZdLGphIK+GF/D/ReyVl6mJn2Y1/vJl9gjKtTAVCVuF4TGCuCG8AqP2W5XC6Nz3rX+/yxbZ+hAjDmriH0YMRTCtulkTSr6nEPDXoVkOJ/4ONUxd+s369Zi3G/zFADv1D4wLfgh3T/B3fv/yof8auAAAA", "games": "data:image/webp;base64,UklGRj4FAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPMAAAABgBzbdtvm4dMJNSjtNWomrp3dV64iuwVl7USVIHP1gf+cA7D2TERMAAAI4IdXi8r4x1YtroYeEHwucGcTJjs5dZBPCrTuyRgsBQuRvG+hACDolNTIZKOy7EAgrr6mMmnluu5E5JnKxJXPIjiiMnnlIfzSYnrRlr7PyAwj+zcWcgh2vaTlYFxWzLSyXIz/jlou9pLLy5yWg3F+ZSGHYJddxhwiu35hMb1oc49DanrKfYg8UlNTPkohrlZS01KWNScQtFfUmE5UrtoQAAUat6QFS8GCkbcNFPgowPGIyY6OAcHn4rDXO59t7K9sMzvv7cEJAAAAVlA4ICQEAACQFwCdASo4ADgAPj0ai0MiIaEVCzaIIAPEtgBccNd/M+cQwL1r8dudz4B778x6dTrCyQ+pPb9+YD9jfVv/xX7Ae6/yK+s29Cv9M/Td9j/9tf2k9rq7/fBMNxVfcQGmhxyf7f+Neunn6em/YG/kX9Q/2/Xx8iVBe2S+vWgi7UNQ6ypfnBbIw/7XVnTBRXUFVOZ2kw5jA46p3ufqRwJYTCszNtR1I4DG9W7Iu3i9h0Pa+QCCOgfkc1vOe5VEv1OeSFMQfx288gD+/spq38H4gOKqPiF1uR6FNtdD0/Grco1IZzxxW4sNl74SZYoZ8Pz8NsJwO95PU+f5oAtA7xQ7IC9HW4+2wXVyGCAvm1Y8JsBQPUosmmE4wAzr3KCAAtoeWAOn6+P54t5P9yvXqOrbpsWKkRFenhf97UZd3Ext0STet4+ZttCpd4/saGpHIZTNtlebsWv74jsY5BWJ147i0B6kmCvvDC/WK9V0LM9IgkXrBC6XUKEqB1WRuH6EyzfpeW58pojLUtRPNTWr8aIdrI9SJ9Z9HsSNmsO1TFZ5NG5Lc0nuHPI8gmLwKKMDLrR860sXehVxMARWnlU1yzodwvSYmnG5g7L8mleKRyYwjmubSKWohdbRJ4vkTe143O0WlFZ/uv9b/eqKpP57PKsU8NDESMSWYRW5ellsfN4ynDWt3MyN6ypdcphhQ8vXVhrfiLpKAQb9oqGR87YaL2lwZw2kyt/9RGk/UCINCeQH/vM6PpdhRcA79FzkQ9RYRtP6NN4hK5cz17zNUQy+tMSxaTU9YJebPTmqMD0hOCS0fjR7x4sgJtg+hmaf9rfif/D5ZMBfL5PqWfg/e0HH2sJv++54KbxJ6VP/JPVC/UcgKnkX+cFgaxZZNdv8ARb1WEJIuZSlCUEcomdFyFo1Kf08HWt7Z3JJ6p8zRHok/m425qMWHMSs68vsa0XPv/qD9i1GRgbiSfPiO+EOKcAGfQV+SIVUOreXu5pKpXHdxYmtV6JWB6M/6zc3l3f7QA222Yptdcm+AL4vTvY+nYsTixRgbIZ4zBgt9jGOhNjC/2fJ+U3xfauPZJSCvlbbTFHmz0A/UTpZ3EK/kwr+uEFo5VyyVaW57SsizkeCnMrIiNR2e6eGW0Nowbm3rmAPt3Iu8rX+grdcFMlFm1/P6U0a/nCPXoOAwSg90/098pGWKMABkQ7ds3KPY+Xcd6JnO44mLJM6w7PwVibv1I4LT1KBSc9Y+fU7og5RBOrctraP8BC5jKXvRF64g6VY15BMStz6jQ8CwvbUU4cz07TOz/InOmRLy7lkzYn4pa9kEA+uSSDSQU808kimwxfIJiHRsCGs4Gd5ruADugpTnYU3vo8unIMkCRZb6MOqx1X90LDOISuPffC5n3Z/HY0HmwkSfkROUBUXfSHuhIAA", "ranking": "data:image/webp;base64,UklGRuYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCDIAwAAEBYAnQEqOAA4AD49GIpDoiGhFwpNxCADxLYAX0DQvyvnlLw9V/JDmfOPe9+T/8237L7bvgbzHPM5eoD9rvRr9UHlAdYB6AH6zemP/t/cu/bj9h/aQ//7SBmk8aTbTmd/2k9gr9ROsP6LpGOyPETcBIiYMmiyZAfl0P+HsTMf3dUz5fcYLD/JsB/6h2+ZZjbwBy8UutRxagTrufg0nAKj55CG6H5tWszv92jqhtui3Yoo1hXbDtfeGgAA/v5C8iP/otQdOP0onG08N8haw9n5Chh1qXYJjHCbJto9m0dAXvcf132P8R5RZVpNLYFnUDLeTpFe9JsTzBhhXHs8/a+FBe7nrXRchBHTMMq7UQk0xrzi2/Y5K0KuP8UlZjOHX3nPgjiHurfSSbLqYFJU6uJomn42sGbFYiZWsBZcf8JEPNgc35bh/z2TmN5k+NxBK5SzV7SqBLxcEm95QW0LggvWfKE298iCxAZcwXZNFhO6KLg4My2i4zmj4oQylOy0H/FudX1ODQea7gQWRtJv/gttz5+RvRHUMzyypMQPJJtKyOK/x5NgXdYzZ11tmYLC17vOLFNhSnzbMmD3bReq3tOyOftXuBePmd2e5xjZ3YAFNZ2XUC4ybXeE2wd9AJZziTgWHR7YmkQ91mwo2Z4477L8OcJ9HKapzy4jf5tIoiuZtkVf12j8knF5OUVdRlOP5yT9vXJCSPEUjnUcia+7lLC5HFsBYyS6csMfSdupPagwUfqK1D3hOVBuiydbz11iqvimdZBziQ/t+4MSqexw5H/7cefe9iOSOoGOrGBg1rCHJzu1/7piIcA31vQh8g5Pm2AydiJ//fERPOS9mJkgwN35xs5mpZYwmEmimfcFBti8aFBMydhuMDVvnzW3U5wjGSYaZ8aoGCW/LNSWQU/Qq8xhorm4G0PC9E/ZoZOse0BKNEcnuISfiEiw93H7T7RqsdGmY0yRL9Me4GdAMUa/Kcf9NVWHvAxvHT+r/SuQZNtKe+b9nI+eEJy/1+3EEEg98UDy1YYbnu1uyp07+8oov+a4850wnRmfBA3PEf4sueDIifioXtMyQ5qwVZBsuQD/kMjHJ0qWmqQ0eSUp99j+Jzx13s5307Izt9Z5/TOPd+2vFzt1SAf/SlMpnYssXinlBO8FlJcwWvdEtHvfGiYZIbtxfzTck9+9+Jx/s5dAV6ZO6VbJAqZojK1I8RL9dfyIumf6SjlhB8u3hmJVcARzptgQYScMzNtiyVeOchp4dF8YFksX3nhsj6HNUc0luoHGPH1yBPFiFQYAAAA=", "store": "data:image/webp;base64,UklGRhoFAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCD8AwAAUBUAnQEqOAA4AD45FolDIiEhGPuO2CADhLYAU6bG6y8P/rn5Ofjd8ttZ/un3z39s1vVnOo8wDoAeYD9hvRP/WD3J+gB/Veon9AD9dvTK9kT9xvSVvA/wo7ou9tL45P3REms74B+mZeLuJzklgb/2sX1hYs8tEJdfyMXlUCA5WILlSY/ddbhOAutointzh3EdlieEqca9qjuK0I1sSgSOQGTNaRueaGkzCrG7PTcRWGfyMSAA/v6ZHrTUj4PT9cvp8rZ+J6fugHlT6ETT1ap+/9KrElG46Xni+PYpH1Lp5uMf19dZyDf2t0iJc0Wnc9xMQYHu3cB762VIVKHx+qOLJaLSxnPc7/fQuP/SUbqY90IFobYdBEvLr7LyVUiaLWT/j8UeDjKWIz/0dRIj75tycNUXy4j/6cjYhBgw1ZxBx9K4o6w9ueDh6lQcTNXPtUNYd6tBmfp9mKu5pKtJPosOB/AnHbVo/1LUQhwMsbMSJIqmMmukES9W39X4GfbQg3ApNKIY83NeiSP6kkhQqSwPueaPy5HTuVFr8AKogSvAStiT+bA7GRMN5ZlJl5mv9t4MH/qFr3zu53Mh9SbHVD83Ewsp8K/wJ5+9B2r4/w1EQOkPyAmMWfJK30kegdHSDkPP98CVAnOFjkR/sC26wi6Rmcv1pBlA23TwKsQo1MfEsXYZIqfWZO1Sgwho62EdO+5wVzYo0yBGKFDftcYH6vnOeHwvWkaU74AGLfUe5VyIO0gj2eouc6lVdRVaxRpRtv8Y/QiOr30/ydplX55wH5iTHq40rPitP3so4ChwgkwNCK4SVAz8/xRCjkm5TYFPem4YsGO2A8N+esOU6HQWaqugzER/lFZVWLwr8myZ6RYeZf/nopJIm0TH/p/H9AVBb03BXAn+RTp4ehPJFnupSEvnHnLMh0Z/EP7Nx+vR3FNG0lB/VEL7YW/6MnelkJmxsD39FrkMxrkeTgmaL0nKevHQpSRn6px7frO2p2kNCYOZHCAjMzHay2WBE/knFG21c8Hn+UKlJ8V8Zora+TOzWPpg5TurnjK9QQWe1MkfCEFKuKlDKy0YgCnTwDDNztDfvo0a60TRsXyc9ZyZ+I8sMls5v9K/RIX1TkwbviXOt6CTOob/732IM8JwabF76/h705aC3zdMXZ+0VyXSLv2Wesn7wYwsuNMX/MUjPaZ9TzxYDB8/ylJJJAjTDC1u2RV4jSNAElOWi2A0YccnlgzH04xYbPAAYd8QZFmMeZDzf2QPhcS1jOAdIuDVB6LKuPtErkM/BhdMSStA/vt5bjtURclHqCXmEgBgCBtFC7/jefA22ee8YFvov/dX4Vu9MyUmhNK6Am+nOsFcWViLIAAA", "pet": "data:image/webp;base64,UklGRuwFAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSA8BAAABkKPtfwI0vyToGVw2m3i4h44uk10BRpfZ3eEEDptbvd1KD4Brkv+vLsnc54mICQAArZBaOfPxQfiP5e5soAQw+KUGmt4y1OfVIpifGWRukuIkBO/IxzYYBUCj8ILWM1hHDsIoaJX+hZYhi2UPEqD1Li3DlhdWw6CBlqGLv05XqZ/EB0fLEZTTM3yR+7xZcRHQseMjJQYve/eMUnglcZCe/x310VxS4rjbEx+D5/t2uhicTOfeiUTgWYoh2vC8fEhRadfeB2dZC4MqvkhgllvKwKCTVoKyvEhTGsqgj7TheMvPBdAAlEHzPel8COKEXMuAwU8N8heeGOrrRkDjlwYo7j2+ln8ld+8my5KhNAAAAFZQOCC2BAAAkBcAnQEqOAA4AD4xFohCoiEhFA3+/CADBLUAXKnjxAfRPxu/GDqWenfA+TT5M3agzgH6wehL/gPYf6AH6m9YB6CH7Eem77HP7m/sz7MFM7fQZDXdJeCMNN8HHEBpYviPQPZ4/rH2CP1i61/o1oFz/AV/IoX5rVTz05eRP9fbqWvYdUbviXeo5aiUTRbUviZBO3X+BhFE2uKlz/J4oWZpa2CZrIsB0iw5JBbMxb3Pc4S55bI2I39u8sexkIXFFWiF0EYMlQAA/v/XFtHeouF+43LHV3ROkwT5DQaGRdd7GI9L6rw1kD8cSUZ2kAexrIUtMj/+nO1W88nUUTnsGi+a5RZBUCzkSszVCr83XfAWMf9bphoR6k5C2CCr2r2XmFpGL8kli0TeH/raO0oOq6nB7XGjz7zIxkVjsf7xsCdzhrr0X1SR0e/5uDBGhip7mp0gKKW55rgZOOmq+9L/14MKvyK+P5dq2iMO9EgAZRYXSv0SjUVGCB6n5hH8vPzUnR4XJ/EA6wJfmUDzHrIYeqzkZbY5FYVjgZrmIiWyHl3vVCSYq/JUcsSzftkuXEv3aNPKJVpAC7PEI6fgYbi4eCD87wiPfDCJSoHP1E58AHYY/M2ElHWe/lef14GPabsmOU+cADRzEl/K3mZtrV2B3f6lM9nFZ7fY58K2Lu/mvixM+ohvrmW+ZMd3IxMvQ8lgbth+ElfGzJFvXSGg+snx9L6zuMWMvvwr+9mxBtGjlXnXEQ6LWcniwq5uLZYCdkYD2cvjgQxDYiMbuR6OQCPNb5Rz2vtjSEWSkvKhcz2S/ecl9OLMLigGqP5AmPt+vuXbAyNXzBhv8Y01XjfuijV3vq+0bNCvv95AOy13AgG9Z7qH9fgmwfK+duWTVujC19Kdwwq9/ObgAFRn/FHS4GqaFAdc7+pKrCIr/2J7r+6e4M0Lb9JcxRuI6OufjfQajL8ze6zf5LPUQMdsgN3P45wLhAPKFfoJF+DlBYZRM3Sfid72GBFmZS8Nl7tFKFzepv8eAimvLQmTUm/Qu7ZJcuzSmV6B0NrhjOiFiRlS73w7Rn3tvToUmCBkdZnlR4Nzb8u0NVBrDnTkKZKimg1Nxnnrc0DLenSxvpt3qUVJd3E31a+43InzubHg4Z9xhBhSHNEVop3pCqUGi13lNQe933Y0lBgBrFd83/zLlBZ+c1SVUYDUlmMa5pV/XRlQHkEOQDzNRuJmgYb+D4pminVGW4iquHK7RIQ5GjykaJDFKZeEzyGHJpaOotkzIqR5X+dL+zLnT4Pva0dcJyNuC+JS2Aq0PGCRP9rExc2JLTdVo+sdm5wZNJIYynFXGQEEGwT0fdDYGlwYgT/nX2ikodCS/ngkUYUJ39y9/hA2aP76qnvH5x7wrzM6vhfvIfxI816Fg7THEvMTlNt96fUpDfMrOA8O/h1k/nw7rzSsJg3tIn4pidWE2rzYn8foFyCd+3GhuojrR1GSpHhQyrqfQy7rFmcBBO6r7wYZihHzJrtG07jCxQO/Lf5PmS+OHl+mXCKIOK9i6dBWeGhi+UtJmuweH3A1SKGFnioNOrli/+TisAh3xiFt3xjld27lNQee8EVv5r+VeW40v8eQAAAA", "windows": "data:image/webp;base64,UklGRsQEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCCmAwAAEBYAnQEqOAA4AD4tEoVCoaEN/vwMAWJaAC2+4UID7Z8oHWh9KeAOWSMl1T/lPuZ7VfiW/oBvAP0o/WD3hP8B1AH7GdZn6FH6O+mt7KP7Zftj7NbyS8Ovll/PHsE/x7+if7LrjeSqPuBsENry8tvzKsm71o+r21ZQxDzu5hFvjyPvXNLYRs7b0Imid62gBbU7siPzh1qRSp0IsQgxhlCdHWmWfZnnS37eA+QYASzKbh/LUuxKIB3QkwAA/v3PgICiBrTqq9EEo06wJ9Ew3B6ykTCC/H1MsSSC5+gbJhmDFcDQd9+/SxcaAf9r4G0Zt/++kE0OySqT/+Z5i4IrfpWqtcEYpHJC+CtGx/a+7545eOSwofH2A8ADyp7m9Xu/a4yQQP67CcWOEXFpnDnUpwyIoUBw6Pu9LPbbgH/CCaxuLalqiP5ZvNfTSKvQuy6EQb3Xrr772lu/tihsaFlGJ+tu8laUP43fVYO7YQ5wI0M30h79f1sl8d+PQhfyJNcg7jlqHIk6r1mhCJCrgWz/K3Zmb6XUE9em+F2aP97X2LDW2D3Dq3rzI2IpeA7qQmL5VenrPKqbAFSHiUlczCeXiDLLnmbuVx5DQEcuiKpg3/nn2MS/msJ6wHB0U7+qILcYhr245ItvFX3IXdJfl+fTHam9ylqJB7XTatLxYvhgrYRn3xUJB+RfSKFAAdj7ohbytnEIx3av5maf831RY455HkP5lGjmP9s2ce14mhVG2FB7ixKdyYRbeRcK+z50fsIAFmIfgaPYDuI3tcxy/CtoWTxmoaq2rb95Dsz8LZT0GcjFzNZUAFsL8vn4XkL/KZ2JfxzPzg8Tecq0JdPpIfSx6oLX+bHIr3eVsOLS7eRRXNUwJdxDPpykhUXQpC/1fyhiF7axBmVGXUF0oiTmouUmXHAJKeemDEoJV0r5h4AnwHB81VNKp+oRPwVFfXsonqa4aildU50/zcwdzzXijKy5uOKcUm0ZDb+EYkTBAJct8I6D1Y/76HRA//SYRNQkCpCuB/6/pqN+3ClQm5ZUk1xWn0XPLnDN8Yb2EX5K335O6+7U7bveeMlB/seZXzwK/+u1j5bFKoXedvoeSczuZVV12DJTxF2H7YlySYTrVvNT45hVJrfM9aZ2CWXlMqHUtvHXH+YOWrt5CrRMA9vL3TO3JuOibvIMUr8W5BOiC+UZQpBb45h455keOY8rTnpXqvS1vxvGLPo1nd+3opfDF52hFNmeIncBY4AAAA==", "dict": "data:image/webp;base64,UklGRtwEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC+AwAA8BIAnQEqOAA4AD4xFIdCoiEMBQMAEAGCWIAtSFBVd4bfdtmJyFJu9wD9cvVf/QDpAOs89AD9ZvTM9kn9w/2O9no3CDT3efdoseh/9z7gn8l/ov/H4FUjX/dQIWA1ekBM+EyqpxvynHg5NR1IT7/IPG3W+UgEhu4+xJbdre9rLoBmURI1/04yNgDcvL6BchEvl/ZQH9t6bYj0mkbv2p+5wAD+/wf/YzH6x5qJ33p+ifh7mm4Lgw2akeDM8uyC9ucDpxbEAGeKXdW5QHdb/0+F+HAu5NB2EXtoroiS+yf76gc3Zty/4NT55M27JgbsSjz35ALsud1BOXmXH2NibZPF9+U+E7fXiuk752LslGIJbhfjpUcJZPH5Uamv22ca/zqC2i961PDi7eQZ6t/8uH4/3RxvO0Hadtctf90xY/xH0OU8fYG6KKMgx3v8snzmt68fJc8+hrexV0Pd5gC5HLGyjnbdk+Pqb/imrJL35PVAqRMANHv5RUYv20k/LexGaKyc91K42S7oWCsBLY57s66SWGi08gWnYqRfa3Bqb3Pf+f63/DiGBL9PtBiH9FWQuJtdrcfpj/8hwPVFaTh9SXVfmXIw1WoYWYZlx8OJfaoUCgmX2bK/hiMtVD9Eehjw/qS2PGr/xF9d+YIae66e/pn/XKRu2FSllShIAO8HPzoUoqOmmuD/4qYoMW23Z83JSTaeHQPpvxUxPez2MCFeq6jSQb4x87eYWA3SnrzdYAdp/qnzsol25s7zuN+zh+YpaVYdN4uIA/5jgJrns80wFpzHhzSw787kjTqbWDv7Gx+74zFyk812/3j/4Yx3YA9gJ3qGH3a/4R1BoMuN3XdSCGdDXQeA8cE/euNz4pYNB5jdwRGfrq3ElCa/AD4zSoDv+mzeL//1gWzv8swqfjwt64hp7m5KjLEPbEBB5hrO5vrx6XrcjPdm/8Y3Tle8TYFyEbFlD7m01eSXDpxrAFGRPqoq5YEQdCyWTv0awD4739ugMAMAM/VAuPjKnEy/OO2ifJUM/NBBhIXgNOLs8TDQBbqyA+JUPQfke9ar+8Yl0VeqbOXkIPXyz+vXb+A/mvkmaKoE8oRZxmgzT1OLPlB2PPg0Q/PApAy8cAuFL1deAnilOHJDCEvkwpipE6fBfyvQLT4QU6VTlmrYlDvFwADXZzZB4gRiTxEKgalzR6UHz3btpTEL9HojR36nVxPjLd2tbOJ3qDH92Ly+EExmMRDzhtIogeprAff/JvdZ3XAUALWih8f2JJeUKuwQqFZ44gAAAA==", "clipboard": "data:image/webp;base64,UklGRtYEAABXRUJQVlA4WAoAAAAQAAAANwAANwAAQUxQSPcAAAABgB3JtmplnX3QGN57CfDI5VkCQlxuQTgpuDshOOyz98LlnG+qImICAEACRjqLZ4/OP/bHs8XOMILg8whM7DDb7T4QP4morZCePAdPTq5UEQEI6pdUY7amvByHQELlhsqslTeVICKbVGau3BTBBJXZK/sYPXHLz/xktENjgcb2kqcSki+e0Etwntyz0HsrxfjvqJdi96XcHdJKMB7OeSoh+WybVoKxNXrslp/50Sh61PyUXUTZpOam3JAooXZDzUt5Uw0CQf2SavmY8mIMAiCitkx6shwsOblcQ8RHAXpbzHarBwg+l4Ch5uTOrf+V3+5MNoYQBAAAAFZQOCC4AwAA8BMAnQEqOAA4AD4tEIZCoaEOfsaqDAFiWgAsR+ARMevfhX7NFhfsfDcGG6zsZnqM28HmP/Vn9Zvdo6QD9netT9DPyo/21+Ev9svSuNwZx9DP+88/8v3Ct0gH3BaN9rXQ4356m+pBY9OJYTvEkDAjllxN/bsdJYAZC4KEbIf81goCplKxP53riHLG7+gTfk78eaFIU0+eEQlNDfSgHOBh8UNoVq7rptsAAP7+DmvhnyWf4QXxafdaXQBo1hjrex++C3ZRyxasEGMaWVO/G9X49ppu/6Vez7X/aKi87RxO99CIwWf/1GbxRqP241jaO6qI+JZu4oAa8YNqLOFCLSvf98uuvqD/VsC9B9iQoSh1/T3Fg74ux5107mv8WA/IWrUNH/n6iL/TniRo1rC06QQeOeloT3AblU0m5DBW8C2wHJHA/bYv21Nd9ENCDHdEWoIEvQzo0KiRc7sKzyJ68Tq5gwyjB0pQN+jhohjD7deYRb99jb+zVJBeHtf7GCgsf/ptzhkn44q9BXZh5p13N4OVnM9qhKJbVk6ngpnaFU+NsbonAWa/EDZEVacK+MXPvfRZtqzQvGS2JRi/uwRtGdd/jDLVIU8pFdosTTmj5iFwP0dzy3YHnF+JT+PfCP/YiXFcFIumfMNPPC5ldVF2nIfqNEh3tTQIUCcV55P+VO/gW6WiTRYyHn9sMKf8/FKLNYfNrSqI0tGlM2fvxV4R/6xsTl573AP1Ofsg07oWSyAr/uGrs9r1X4YxPECrHjUQO1PnYJ5I3NE+lz3Pvg8GX2TljcXZD4RFF1zfo+AwVIYD6mJk5CEBem4+g+WQtogcM7YBKt0T23IkJqhkZLOZ8Zl/A+8Kp2ve3aa7DvL8QQ364DQ9v6nnj++nKNMRO8Rd2T9bQcg80GEjcav+CsVSqHkZNYKdtNUsFkBH+PKkcj1/ymIKsxomhpTyBFzL72l90Nwizs18mlgVqC4dD5a+NKDClAzkRp77vTaMvb1vw4m4x2PSfkeZqjC6BFESEGrczqRR3wnJvjdTOJfAgnjaNAylDDBvUIni+jcerUlv8Jjm6Nu00OK0VUCe6lQzvegbT85qpyRAzslxbyP4t5xfOiAkpxTp6jtyRnGnpfgJ7y0CbpcYjAOE8P95Mv2DO7WeNOLMRcOyw4TOJb5oQvVY2mHsoX771kS4oBOXkeeBHUdyVydd0iBJUkMJR++uhDBK7BdKL3ABswUeZDO82QKIIc8j8fJXwoTVruFnT5w0t/9Du/n/yof5ccAAAA==", "calc": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%23ff9f0a'/%3E%3Crect x='7' y='6' width='14' height='5' rx='1.5' fill='%23fff'/%3E%3Cg fill='%23fff'%3E%3Ccircle cx='9' cy='15.5' r='1.6'/%3E%3Ccircle cx='14' cy='15.5' r='1.6'/%3E%3Ccircle cx='19' cy='15.5' r='1.6'/%3E%3Ccircle cx='9' cy='20.5' r='1.6'/%3E%3Ccircle cx='14' cy='20.5' r='1.6'/%3E%3Ccircle cx='19' cy='20.5' r='1.6'/%3E%3C/g%3E%3C/svg%3E", "sys": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%238e8e93'/%3E%3Cpath d='M8 11h3l4-3.5v13L11 17H8z' fill='%23fff'/%3E%3Cpath d='M18 10.5a5 5 0 0 1 0 7M20.5 8a8.5 8.5 0 0 1 0 12' stroke='%23fff' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3C/svg%3E", "cal": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Crect x='1' y='1' width='26' height='26' rx='7' fill='%23fff'/%3E%3Crect x='1' y='1' width='26' height='8' rx='4' fill='%23ff453a'/%3E%3Crect x='1' y='5' width='26' height='4' fill='%23ff453a'/%3E%3Ctext x='14' y='22.5' font-family='-apple-system,Helvetica,Arial' font-size='12' font-weight='600' text-anchor='middle' fill='%23222'%3E21%3C/text%3E%3C/svg%3E"};
   const $ = id => document.getElementById(id);
   const W = $('lwrap'), L = $('launcher'), bar = $('lbar'), q = $('q'), tx = $('tx'), ph = $('ph'), res = $('res'), me = $('me'), ans = $('ans'), keys = $('keys'), chip = $('chip'), say = $('hsay'), rail = $('rail');
@@ -812,7 +800,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (s.ai) { bar.className = 'lbar ai'; L.classList.add('open', 'chatting'); me.textContent = s.q; ans.innerHTML = s.ans.join(''); setQ('', T.aiph); hints(aiDone); }
     else { setQ(s.q); const li = show(s); li.forEach(x => x.classList.add('in')); }
   };
-  if (still) { still1(S.findIndex(x => x.ai)); btns.forEach((b, i) => b.onclick = () => still1(i)); return; }
+  if (still) { still1(0); btns.forEach((b, i) => b.onclick = () => still1(i)); return; }
   let run = 0;
   const STOP = {};
   const play = async (from) => {
@@ -870,10 +858,33 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const day = d => { const [, m, dd] = d.split('-').map(Number); return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1] + ' ' + dd; };
   fetch('changes.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
     const es = d && d.entries || []; if (!es.length) return;
+    const LOC = e => e;
     document.getElementById('chipv').textContent = 'What’s New in v' + es[0].v;   // the launcher mock's chip names the newest version
-    document.getElementById('ups').innerHTML = es.slice(0, 3).map(e => '<div class="card up"><div class="meta"><b>' + esc(e.v) + '</b>' + day(e.date) + '</div><h3>' + esc(e.title) + '</h3><ul>' + e.items.slice(0, 3).map(item).join('') + '</ul></div>').join('');
-    document.getElementById('updates').hidden = false;
+    // 우 12-21 "전체 업데이트보기를 안해도 기본적으로 좀 많이 리스트로 … 더보기를 눌러서": 스무 개씩, 더 보기로 이어서
+    const ups = document.getElementById('ups'), more = document.getElementById('more'); let shown = 0;
+    const one = e => '<div class="u"><div class="m"><b>' + esc(e.v) + '</b><span>' + day(e.date) + '</span></div><div><h3>' + esc(e.title) + '</h3><ul>' + e.items.map(item).join('') + '</ul></div></div>';
+    const page = () => { ups.insertAdjacentHTML('beforeend', es.slice(shown, shown + 20).map(LOC).map(one).join('')); shown += 20; more.hidden = shown >= es.length; };
+    more.onclick = page; page();
   }).catch(() => {});
+})();
+
+// 탭(우 12-21): 홈(런처)·AI·Bird·업데이트. 주소의 #이 탭을 고르고(#ai, #bird, #updates, 그 밖은 그 칸이 든 탭),
+// 지금 탭 칸만 보인다. 한국어/영어 전환 링크도 같은 탭으로.
+(() => {
+  const secs = [...document.querySelectorAll('main > [data-tab]')], tabs = [...document.querySelectorAll('header nav a[data-go]')];
+  const lang = document.querySelector('header .lang');
+  const tabOf = h => { if (tabs.some(a => a.dataset.go === h)) return h; const el = h && document.getElementById(h), s = el && el.closest('[data-tab]'); return s ? s.dataset.tab : 'home'; };
+  const go = () => {
+    const h = decodeURIComponent(location.hash.slice(1)), t = tabOf(h);
+    document.body.classList.add('tabbed');
+    secs.forEach(s => s.classList.toggle('on', s.dataset.tab === t));
+    tabs.forEach(a => a.classList.toggle('on', a.dataset.go === t));
+    if (lang) lang.hash = t === 'home' ? '' : t;
+    const el = h && h !== t && h !== 'home' && h !== 'top' && document.getElementById(h);
+    const top = () => el ? el.scrollIntoView() : scrollTo(0, 0);
+    top(); requestAnimationFrame(top);   // the browser's own jump to #ai or #bird comes after, so once more
+  };
+  addEventListener('hashchange', go); go(); addEventListener('load', go);
 })();
 </script>
 </body>
