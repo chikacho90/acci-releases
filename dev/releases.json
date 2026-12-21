@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.255.1",
-  "name": "Acci Dev 0.5.255.1",
+  "tag_name": "v0.5.255.2",
+  "name": "Acci Dev 0.5.255.2",
   "draft": false,
   "prerelease": false,
-  "body": "Design principle lines on the launcher home now read as plain sentences.\n\n- Each line says who or what the principle comes from in a full sentence, like \"In Gestalt psychology, things joined by a line look like a group\", so it's clear whether it's a person, a guideline or a law.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.1",
+  "body": "Send Feedback is just the field now: write, press Enter, confirm, done.\n\n- Send Feedback shows no rows under the field while you write. Enter asks \"Send it as it is?\", and Enter again sends it.\n- Paste screenshots with ⌘V (Windows: Ctrl+V); Backspace on the empty field takes the last one off.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.255.1.dmg",
-    "size": 18505834,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.1/AcciDev-0.5.255.1.dmg",
-    "sha256": "f1065163eb0e7785540324f201d3880a7e29a5a379aa62003087c89ee1a22551"
+    "name": "AcciDev-0.5.255.2.zip",
+    "size": 14871585,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.2/AcciDev-0.5.255.2.zip",
+    "sha256": "9256c8caa0ec919f8813be4e586ce88c52638f83fe978746e579f23c3d0ad552"
    },
    {
-    "name": "AcciDev-0.5.255.1.zip",
-    "size": 14876693,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.1/AcciDev-0.5.255.1.zip",
-    "sha256": "3083b015f6adfe656a04cc9b2fddbece6802fa29e06e00849e249ac024b1b746"
+    "name": "AcciDev-0.5.255.2.dmg",
+    "size": 18498569,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.2/AcciDev-0.5.255.2.dmg",
+    "sha256": "d24432c38d16920ab0c4d2b3b9dd7581069130d0471ee6a36e5fed59f3e8f402"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.255.1",
-  "name": "Acci Dev Windows 0.5.255.1",
+  "tag_name": "win-v0.5.255.2",
+  "name": "Acci Dev Windows 0.5.255.2",
   "draft": false,
   "prerelease": false,
-  "body": "Design principle lines on the launcher home now read as plain sentences.\n\n- Each line says who or what the principle comes from in a full sentence, like \"In Gestalt psychology, things joined by a line look like a group\", so it's clear whether it's a person, a guideline or a law.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.1",
+  "body": "Send Feedback is just the field now: write, press Enter, confirm, done.\n\n- Send Feedback shows no rows under the field while you write. Enter asks \"Send it as it is?\", and Enter again sends it.\n- Paste screenshots with ⌘V (Windows: Ctrl+V); Backspace on the empty field takes the last one off.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.1-win-x64.zip",
-    "size": 104794978,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.1/acci-dev-0.5.255.1-win-x64.zip",
-    "sha256": "64c591fe834024888773fe41508c1f02a3edf0913325297eceb79701bab9a62f"
+    "name": "acci-dev-0.5.255.2-win-x64.zip",
+    "size": 104794904,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.2/acci-dev-0.5.255.2-win-x64.zip",
+    "sha256": "1950b75e9ce363fb1b6f8fab6f0701bb2469abbac763684e3c7ba65f6fb2f238"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.1.exe",
-    "size": 76175669,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.1/AcciDev-Setup-0.5.255.1.exe",
-    "sha256": "067df9f6fe032f71d3bf32866707331c750807dc56c323ec78fe9cb9859bd173"
+    "name": "AcciDev-Setup-0.5.255.2.exe",
+    "size": 76188773,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.2/AcciDev-Setup-0.5.255.2.exe",
+    "sha256": "40bd891592ce0c1be63f2426122508a79cc063d2db89fc6f3d383eabd3165b84"
    }
   ]
  }
