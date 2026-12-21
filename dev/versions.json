@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.255.7",
+   "date": "2026-12-21T19:23:42Z",
+   "note": "You now find out what kind of bird you have one step at a time as it grows, and its species only once it is an adult.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.255.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.7/acci-dev-0.5.255.7-win-x64.zip",
+    "AcciDev-Setup-0.5.255.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.7/AcciDev-Setup-0.5.255.7.exe",
+    "AcciDev-0.5.255.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.7/AcciDev-0.5.255.7.dmg",
+    "AcciDev-0.5.255.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.7/AcciDev-0.5.255.7.zip"
+   }
+  },
+  {
    "v": "0.5.255.6",
    "date": "2026-12-21T19:14:31Z",
    "note": "You now learn what kind of bird you have one step at a time, and the species only once it is fully grown.",
@@ -1247,21 +1264,6 @@
     "Acci-0.5.250.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.250/Acci-0.5.250.zip",
     "acci-0.5.250-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/acci-0.5.250-win-x64.zip",
     "Acci-Setup-0.5.250.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.250/Acci-Setup-0.5.250.exe"
-   }
-  },
-  {
-   "v": "0.5.249.15",
-   "date": "2026-12-17T10:49:50Z",
-   "note": "The empty search field always shows a plain search hint.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.249.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.dmg",
-    "AcciDev-0.5.249.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.zip"
    }
   }
  ]
