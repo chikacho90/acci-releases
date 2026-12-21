@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.12.zip",
-    "size": 14821749,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip",
-    "sha256": "7643797138edfa6ecf874edb27b8a31f004f4b33b7ece1f989f94a63291f3892"
-   },
-   {
     "name": "AcciDev-0.5.254.12.dmg",
     "size": 18480867,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.dmg",
     "sha256": "abf5f1f92ef512160155a33e61fd6df57246ca7d6a879508c31bea4b42e8bcca"
+   },
+   {
+    "name": "AcciDev-0.5.254.12.zip",
+    "size": 14821749,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip",
+    "sha256": "7643797138edfa6ecf874edb27b8a31f004f4b33b7ece1f989f94a63291f3892"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.12",
-  "name": "Acci Dev Windows 0.5.254.12",
+  "tag_name": "win-v0.5.254.13",
+  "name": "Acci Dev Windows 0.5.254.13",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback now has its own page, and asks once before it sends.\n\n- Type feedback in the launcher and press Enter: Send Feedback opens with an empty field to write in. Paste screenshots with ⌘V (Windows: Ctrl+V).\n- Enter shows \"Send it as it is?\", Enter again sends it, Esc goes back to editing.\n- No more contact field. If you're signed in, your account email goes with the note.\n- The feedback inbox shows which device and roughly where each note came from.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.12",
+  "body": "Beta labels, Friends moved into Account, and extension lines in the launcher home.\n\n- Bird, AI, Games, Ranking and Friends now carry a Beta label in Settings while they are still being polished.\n- Friends is now part of Account: turn it on, see your friends and add a friend from Settings › Account.\n- Extensions that offer a launcher home line, like Weather, now join the mix by default. Turn one off on its page or in Settings › Launcher.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.13",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.12-win-x64.zip",
-    "size": 104782637,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/acci-dev-0.5.254.12-win-x64.zip",
-    "sha256": "31ca28ba3d1f3708b8afd8a37029196b3f12662c514bf16689d1326ad26f999b"
+    "name": "acci-dev-0.5.254.13-win-x64.zip",
+    "size": 104784947,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.13/acci-dev-0.5.254.13-win-x64.zip",
+    "sha256": "453488f49bafd7045e2d944826e3a504bdd523eaddf72202583e13323687502c"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.12.exe",
-    "size": 76179480,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/AcciDev-Setup-0.5.254.12.exe",
-    "sha256": "0973c550f8ed22d8042399df3f0859f8d9ef41b3c16f2f1352f53e069653dc03"
+    "name": "AcciDev-Setup-0.5.254.13.exe",
+    "size": 76190531,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.13/AcciDev-Setup-0.5.254.13.exe",
+    "sha256": "4fc6adca18d7d38ad6006983de5453494aa759f5b69aca47a1b88bdccbe46e35"
    }
   ]
  }
