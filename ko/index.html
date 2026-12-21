@@ -591,7 +591,7 @@
       <div class="bpic"><img src="nest-island.webp" width="1200" height="750" alt="하늘에 뜬 복셀 둥지섬. 나무와 연못 둘레에 새들이 모여 있다" loading="lazy"></div>
       <div><div class="n">4</div><h3>모두의 새가 모이는 둥지섬</h3><p>내 새는 내 바탕화면에 살면서, 둥지섬에서는 다른 사람들의 새와 어울려요. 섬은 새가 늘어날수록 단계별로 커지고 달라져요. 다음 모습은 모두 함께 채워야 볼 수 있어요.</p>
         <div class="live" id="flock-live" hidden><span>지금 둥지섬에 <b id="fl-n">–</b>마리가 살아요</span><span class="dots" id="fl-dots"><i></i><i></i><i></i><i></i><i></i></span><span><b id="fl-s">–</b>단계</span><span class="muted" id="fl-next">다음 단계까지 <b id="fl-x">–</b>마리</span></div>
-        <a class="go" href="../island/">둥지섬 구경하기 →</a></div>
+        <a class="go" href="../island/" target="_blank" rel="noopener">둥지섬 구경하기 →</a></div>
     </div>
     <div class="sh" style="margin-top:12px">
       <div class="lab">어떤 새가 나올까요</div>
@@ -888,6 +888,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     secs.forEach(s => s.classList.toggle('on', s.dataset.tab === t));
     tabs.forEach(a => a.classList.toggle('on', a.dataset.go === t));
     if (lang) lang.hash = t === 'home' ? '' : t;
+    dispatchEvent(new Event('resize'));   // the demos size themselves on resize: a hidden tab measured 0, so its box had no height and the footer sat over it
     const el = h && h !== t && h !== 'home' && h !== 'top' && document.getElementById(h);
     const top = () => el ? el.scrollIntoView() : scrollTo(0, 0);
     top(); requestAnimationFrame(top);   // the browser's own jump to #ai or #bird comes after, so once more
