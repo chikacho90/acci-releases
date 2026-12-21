@@ -596,7 +596,7 @@
       <div class="bpic"><img src="nest-island.webp" width="1200" height="750" alt="A voxel island floating in the sky, with birds around the trees and the pond" loading="lazy"></div>
       <div><div class="n">4</div><h3>Nest Island, where everyone’s birds gather</h3><p>Your bird lives on your desktop and also hangs out with other people’s birds on Nest Island. The island grows in stages as more birds arrive, and its next look only shows once everyone fills it in together.</p>
         <div class="live" id="flock-live" hidden><span><b id="fl-n">–</b> birds live on Nest Island now</span><span class="dots" id="fl-dots"><i></i><i></i><i></i><i></i><i></i></span><span>Stage <b id="fl-s">–</b></span><span class="muted" id="fl-next"><b id="fl-x">–</b> more to the next stage</span></div>
-        <a class="go" href="island/">Visit Nest Island →</a></div>
+        <a class="go" href="island/" target="_blank" rel="noopener">Visit Nest Island →</a></div>
     </div>
     <div class="sh" style="margin-top:12px">
       <div class="lab">Which bird will hatch?</div>
@@ -893,6 +893,7 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     secs.forEach(s => s.classList.toggle('on', s.dataset.tab === t));
     tabs.forEach(a => a.classList.toggle('on', a.dataset.go === t));
     if (lang) lang.hash = t === 'home' ? '' : t;
+    dispatchEvent(new Event('resize'));   // the demos size themselves on resize: a hidden tab measured 0, so its box had no height and the footer sat over it
     const el = h && h !== t && h !== 'home' && h !== 'top' && document.getElementById(h);
     const top = () => el ? el.scrollIntoView() : scrollTo(0, 0);
     top(); requestAnimationFrame(top);   // the browser's own jump to #ai or #bird comes after, so once more
