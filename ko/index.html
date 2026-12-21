@@ -619,6 +619,12 @@
 // After that this site's own releases.json (the apps' update feed, no such limit) brings in a release that came out since.
 // The GitHub API is asked only when neither gave an address.
 (async () => {
+  // Where downloads come from (우 12-21): a press tells the Acci server once, only which button. The server keeps the rough
+  // place (country, city) the network shows and never the address (cloud/growth.mjs click). The download itself goes on as before.
+  const told = kind => { try { navigator.sendBeacon('https://acci-api.woo.moi/v1/dl', JSON.stringify({ kind })); } catch {} };
+  document.getElementById('mac-btn').addEventListener('click', () => told('mac'));
+  document.getElementById('win-btn').addEventListener('click', () => told('windows'));
+  document.getElementById('copy').addEventListener('click', () => told('win-cmd'));
   document.getElementById('copy').onclick = async (e) => {
     try { await navigator.clipboard.writeText(document.getElementById('win-cmd').textContent.trim()); e.target.textContent = '복사했어요'; }
     catch { e.target.textContent = '위 명령을 직접 복사해 주세요'; }
