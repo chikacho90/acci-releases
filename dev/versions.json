@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.255.9",
+   "date": "2026-12-21T19:37:20Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.255.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/acci-dev-0.5.255.9-win-x64.zip",
+    "AcciDev-Setup-0.5.255.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/AcciDev-Setup-0.5.255.9.exe",
+    "AcciDev-0.5.255.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.dmg",
+    "AcciDev-0.5.255.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.zip"
+   }
+  },
+  {
    "v": "0.5.255.8",
    "date": "2026-12-21T19:29:47Z",
    "note": "The launcher's results open and close faster.",
@@ -1249,21 +1266,6 @@
    "files": {
     "AcciDev-0.5.250.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.dmg",
     "AcciDev-0.5.250.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.3/AcciDev-0.5.250.3.zip"
-   }
-  },
-  {
-   "v": "0.5.250.1",
-   "date": "2026-12-17T11:12:12Z",
-   "note": "Right-click menus now read in your system language.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.250.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.dmg",
-    "AcciDev-0.5.250.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.1/AcciDev-0.5.250.1.zip"
    }
   }
  ]
