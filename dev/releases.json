@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.255.3",
-  "name": "Acci Dev 0.5.255.3",
+  "tag_name": "v0.5.255.4",
+  "name": "Acci Dev 0.5.255.4",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.3",
+  "body": "Send Feedback tells you when an image didn't fit\n\n- Send Feedback: pasting a fifth image now says you can attach up to 4, instead of doing nothing\n- While you write feedback, the bottom bar says Send next to Enter\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.255.3.dmg",
-    "size": 18498690,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.3/AcciDev-0.5.255.3.dmg",
-    "sha256": "9a6b66fbb8a38c2fa2cb701b116a9239b59a520561379eb2bb6ee81200d2aa44"
+    "name": "AcciDev-0.5.255.4.zip",
+    "size": 14873062,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.4/AcciDev-0.5.255.4.zip",
+    "sha256": "1fb865acc9181b86c08df5add17ac312ca54520f9bafb67a26f37a84b07c7cf3"
    },
    {
-    "name": "AcciDev-0.5.255.3.zip",
-    "size": 14871632,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.3/AcciDev-0.5.255.3.zip",
-    "sha256": "101e96fbdf4192f10382fa6f4c392cc2d259a1337d37a94cd452736ea62cea83"
+    "name": "AcciDev-0.5.255.4.dmg",
+    "size": 18500475,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.4/AcciDev-0.5.255.4.dmg",
+    "sha256": "54e223900637447b45bc42225c3769ea677d54fdd39d39c1902779538f0888f8"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.255.3",
-  "name": "Acci Dev Windows 0.5.255.3",
+  "tag_name": "win-v0.5.255.4",
+  "name": "Acci Dev Windows 0.5.255.4",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.3",
+  "body": "Send Feedback tells you when an image didn't fit\n\n- Send Feedback: pasting a fifth image now says you can attach up to 4, instead of doing nothing\n- While you write feedback, the bottom bar says Send next to Enter\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.3-win-x64.zip",
-    "size": 104794951,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.3/acci-dev-0.5.255.3-win-x64.zip",
-    "sha256": "47e19455abfab5a1c2071ce3367759e43ab2fba22fd7200562a883c13ecdcee3"
+    "name": "acci-dev-0.5.255.4-win-x64.zip",
+    "size": 104795381,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.4/acci-dev-0.5.255.4-win-x64.zip",
+    "sha256": "bfcc70727a638317fb977ec42314b763573e341dda63d57a49ea21dd3f3607cc"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.3.exe",
-    "size": 76188415,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.3/AcciDev-Setup-0.5.255.3.exe",
-    "sha256": "2f54ca8d5152078c7695f2ce0988d6d56b5746c56b4692d61911980145500d49"
+    "name": "AcciDev-Setup-0.5.255.4.exe",
+    "size": 76198866,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.4/AcciDev-Setup-0.5.255.4.exe",
+    "sha256": "d2bdbb24cd9f6ba0fa39055f5034aed8cfc0e2852ffc694de4a000024256a276"
    }
   ]
  }
