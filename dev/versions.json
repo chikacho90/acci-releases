@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.254.10",
+   "date": "2026-12-21T04:42:47Z",
+   "note": "The status card faces you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.254.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.10/acci-dev-0.5.254.10-win-x64.zip",
+    "AcciDev-Setup-0.5.254.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.10/AcciDev-Setup-0.5.254.10.exe",
+    "AcciDev-0.5.254.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.dmg",
+    "AcciDev-0.5.254.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.zip"
+   }
+  },
+  {
    "v": "0.5.254.9",
    "date": "2026-12-21T03:36:27Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1217,23 +1234,6 @@
     "AcciDev-Setup-0.5.248.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.248.1/AcciDev-Setup-0.5.248.1.exe",
     "AcciDev-0.5.248.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.dmg",
     "AcciDev-0.5.248.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.1/AcciDev-0.5.248.1.zip"
-   }
-  },
-  {
-   "v": "0.5.248",
-   "date": "2026-12-17T09:11:30Z",
-   "note": "Every permission says what it's for and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.248.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.dmg",
-    "Acci-0.5.248.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.zip",
-    "acci-0.5.248-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/acci-0.5.248-win-x64.zip",
-    "Acci-Setup-0.5.248.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/Acci-Setup-0.5.248.exe"
    }
   }
  ]
