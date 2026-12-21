@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.17",
-  "name": "Acci Dev 0.5.254.17",
+  "tag_name": "v0.5.254.18",
+  "name": "Acci Dev 0.5.254.18",
   "draft": false,
   "prerelease": false,
-  "body": "Your signed-in bird is described as living on all your devices.\n\n- Settings › Account › My Birds says your bird is with you on all your devices, not just this Mac or PC, since a signed-in bird grows on every device.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.17",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.17.dmg",
-    "size": 18504170,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.17/AcciDev-0.5.254.17.dmg",
-    "sha256": "27ebf26dd7c9444e45a181e259008cb4b1138715aeba5ab6d86c73499d797638"
+    "name": "AcciDev-0.5.254.18.zip",
+    "size": 14848698,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.18/AcciDev-0.5.254.18.zip",
+    "sha256": "95de405f4747a03521a8c3a5c144b0a25415cab18e7e93ac041e43bc3f9ef305"
    },
    {
-    "name": "AcciDev-0.5.254.17.zip",
-    "size": 14848702,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.17/AcciDev-0.5.254.17.zip",
-    "sha256": "20206bade2962824f85e015ec93da768eb5ea94d764eee68fdef811e0e6f995b"
+    "name": "AcciDev-0.5.254.18.dmg",
+    "size": 18504111,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.18/AcciDev-0.5.254.18.dmg",
+    "sha256": "d631900fb0369e7fbc241f4c779608490c931861f2a259b47ec10bd75f0a4dbb"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.17",
-  "name": "Acci Dev Windows 0.5.254.17",
+  "tag_name": "win-v0.5.254.18",
+  "name": "Acci Dev Windows 0.5.254.18",
   "draft": false,
   "prerelease": false,
-  "body": "Your signed-in bird is described as living on all your devices.\n\n- Settings › Account › My Birds says your bird is with you on all your devices, not just this Mac or PC, since a signed-in bird grows on every device.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.17",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.18",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.17-win-x64.zip",
+    "name": "acci-dev-0.5.254.18-win-x64.zip",
     "size": 104789936,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.17/acci-dev-0.5.254.17-win-x64.zip",
-    "sha256": "d46e564310f981e93a022d19b1a0a6892bbbbe56097e46ae18418a3f0bb370aa"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.18/acci-dev-0.5.254.18-win-x64.zip",
+    "sha256": "d19a71e44e4fc7d6ffd3982a1128db9206df2f522a02df794380851045aa3019"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.17.exe",
-    "size": 76193411,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.17/AcciDev-Setup-0.5.254.17.exe",
-    "sha256": "50e5ce51db9b7b8e13227856cba6de74b97a7a9e84bdeb14f3c68a6f0cc7d89d"
+    "name": "AcciDev-Setup-0.5.254.18.exe",
+    "size": 76182636,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.18/AcciDev-Setup-0.5.254.18.exe",
+    "sha256": "30ead609858beb778bee501889a10059f55b508ceb7a3c8bf2f495ebc92ca0b8"
    }
   ]
  }
