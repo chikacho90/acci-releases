@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.254.9",
+   "date": "2026-12-21T03:36:27Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.254.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.9/acci-dev-0.5.254.9-win-x64.zip",
+    "AcciDev-Setup-0.5.254.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.9/AcciDev-Setup-0.5.254.9.exe"
+   }
+  },
+  {
    "v": "0.5.254.8",
    "date": "2026-12-21T03:28:18Z",
    "note": "Eggs on Nest Island stay in their nests.",
@@ -1219,21 +1234,6 @@
     "Acci-0.5.248.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.248/Acci-0.5.248.zip",
     "acci-0.5.248-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/acci-0.5.248-win-x64.zip",
     "Acci-Setup-0.5.248.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.248/Acci-Setup-0.5.248.exe"
-   }
-  },
-  {
-   "v": "0.5.247.13",
-   "date": "2026-12-17T07:48:06Z",
-   "note": "The launcher's bottom bar and actions panel now work like Raycast's.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.247.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.dmg",
-    "AcciDev-0.5.247.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.247.13/AcciDev-0.5.247.13.zip"
    }
   }
  ]
