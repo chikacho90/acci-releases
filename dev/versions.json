@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.254.16",
+   "date": "2026-12-21T06:10:52Z",
+   "note": "A note on usage statistics under the sign-in buttons.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.254.16-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/acci-dev-0.5.254.16-win-x64.zip",
+    "AcciDev-Setup-0.5.254.16.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/AcciDev-Setup-0.5.254.16.exe",
+    "AcciDev-0.5.254.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.dmg",
+    "AcciDev-0.5.254.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.zip"
+   }
+  },
+  {
    "v": "0.5.254.15",
    "date": "2026-12-21T06:01:55Z",
    "note": "Your bird's row in Settings › Account shows your bird as it looks now.",
@@ -1227,21 +1244,6 @@
    "files": {
     "AcciDev-0.5.248.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.dmg",
     "AcciDev-0.5.248.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.7/AcciDev-0.5.248.7.zip"
-   }
-  },
-  {
-   "v": "0.5.248.6",
-   "date": "2026-12-17T08:59:45Z",
-   "note": "The bird and egg no longer hang in mid-air when the ground under them goes away.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.248.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.dmg",
-    "AcciDev-0.5.248.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.6/AcciDev-0.5.248.6.zip"
    }
   }
  ]
