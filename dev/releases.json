@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.255.8",
-  "name": "Acci Dev 0.5.255.8",
+  "tag_name": "v0.5.255.9",
+  "name": "Acci Dev 0.5.255.9",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher's results open and close faster.\n\n- [Mac] The results list slides open in about half the time when you start typing, and folds away faster when you clear the field.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.8",
+  "body": "Stability fixes. Nothing changes for you.\n\n- The update notes no longer repeat the bird kind change.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.9",
   "assets": [
    {
-    "name": "AcciDev-0.5.255.8.dmg",
-    "size": 18501856,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.8/AcciDev-0.5.255.8.dmg",
-    "sha256": "21a8b17d3640c43b79bf4a3b2fabe41db6807a7d2c0e79cd22afe5f082d487d7"
+    "name": "AcciDev-0.5.255.9.zip",
+    "size": 14874526,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.zip",
+    "sha256": "468bae8228c11976b66b5aa23d10ba3952b4491a5cc32a0183d938bf2400debf"
    },
    {
-    "name": "AcciDev-0.5.255.8.zip",
-    "size": 14874590,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.8/AcciDev-0.5.255.8.zip",
-    "sha256": "05c9f0c759c50ae326465ddc1bcf928e2bb2df95cca2bf35b21806c5a6776dfc"
+    "name": "AcciDev-0.5.255.9.dmg",
+    "size": 18501721,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.dmg",
+    "sha256": "82734b43bbde51d83a12d4a3942add9fa83e0633e367df4cdcc00a4d2397bf00"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.255.8",
-  "name": "Acci Dev Windows 0.5.255.8",
+  "tag_name": "win-v0.5.255.9",
+  "name": "Acci Dev Windows 0.5.255.9",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher's results open and close faster.\n\n- [Mac] The results list slides open in about half the time when you start typing, and folds away faster when you clear the field.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.8",
+  "body": "Stability fixes. Nothing changes for you.\n\n- The update notes no longer repeat the bird kind change.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.9",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.8-win-x64.zip",
-    "size": 104795946,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.8/acci-dev-0.5.255.8-win-x64.zip",
-    "sha256": "6359054fb52ceb5c63c9b599cc6142ee9c0d63e6ff1a2727498ee44d53aa41e6"
+    "name": "acci-dev-0.5.255.9-win-x64.zip",
+    "size": 104795919,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/acci-dev-0.5.255.9-win-x64.zip",
+    "sha256": "6288b50e4bf721cae7bf62a74f24a1a917cc50bf24806d6aa45cf454fb69c816"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.8.exe",
-    "size": 76186316,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.8/AcciDev-Setup-0.5.255.8.exe",
-    "sha256": "646cec960babe723aeba2981f6328ae4960df092a5193ecdec2f8f58e9e985f1"
+    "name": "AcciDev-Setup-0.5.255.9.exe",
+    "size": 76172419,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/AcciDev-Setup-0.5.255.9.exe",
+    "sha256": "a62797a6d2d98e9aab6fea4723274f6b6d535992a74a35e0c3f25ed5bc8c3752"
    }
   ]
  }
