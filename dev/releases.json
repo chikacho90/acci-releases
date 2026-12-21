@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.13",
-  "name": "Acci Dev 0.5.254.13",
+  "tag_name": "v0.5.254.14",
+  "name": "Acci Dev 0.5.254.14",
   "draft": false,
   "prerelease": false,
-  "body": "Beta labels, Friends moved into Account, and extension lines in the launcher home.\n\n- Bird, AI, Games, Ranking and Friends now carry a Beta label in Settings while they are still being polished.\n- Friends is now part of Account: turn it on, see your friends and add a friend from Settings › Account.\n- Extensions that offer a launcher home line, like Weather, now join the mix by default. Turn one off on its page or in Settings › Launcher.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.13",
+  "body": "Usernames are now unique and written in English letters\n\n- Usernames use only English letters, numbers, `_` and `.` (2 to 20 characters), and no two people can share one, so friends can find you by name.\n- While you type a new username, Settings › Account tells you right away if a character can't be used or if someone already has that name.\n- If your current username has other characters, such as Korean, Settings › Account and a tip ask you to pick a new one, with a free name suggested.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.14",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.13.zip",
-    "size": 14831174,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.13/AcciDev-0.5.254.13.zip",
-    "sha256": "c52021309fe63dbe8fef9babdc02c8a1a2892028e852c6bcc7693304c9807066"
+    "name": "AcciDev-0.5.254.14.zip",
+    "size": 14846938,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.14/AcciDev-0.5.254.14.zip",
+    "sha256": "17838bd46eace2a8c5938c27eed359d1f9ffc1331fde6bd81b50ef7aeb44e2f2"
    },
    {
-    "name": "AcciDev-0.5.254.13.dmg",
-    "size": 18483858,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.13/AcciDev-0.5.254.13.dmg",
-    "sha256": "39a06e344200333e522b63bbcec8b2250a131e22d399c9efc933fa1d8876916d"
+    "name": "AcciDev-0.5.254.14.dmg",
+    "size": 18502018,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.14/AcciDev-0.5.254.14.dmg",
+    "sha256": "43299b3954b8c95ff8b6d02edecfe35fe7b10e60a0cd562cbbfc8ccb28c45c0c"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.13",
-  "name": "Acci Dev Windows 0.5.254.13",
+  "tag_name": "win-v0.5.254.14",
+  "name": "Acci Dev Windows 0.5.254.14",
   "draft": false,
   "prerelease": false,
-  "body": "Beta labels, Friends moved into Account, and extension lines in the launcher home.\n\n- Bird, AI, Games, Ranking and Friends now carry a Beta label in Settings while they are still being polished.\n- Friends is now part of Account: turn it on, see your friends and add a friend from Settings › Account.\n- Extensions that offer a launcher home line, like Weather, now join the mix by default. Turn one off on its page or in Settings › Launcher.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.13",
+  "body": "Usernames are now unique and written in English letters\n\n- Usernames use only English letters, numbers, `_` and `.` (2 to 20 characters), and no two people can share one, so friends can find you by name.\n- While you type a new username, Settings › Account tells you right away if a character can't be used or if someone already has that name.\n- If your current username has other characters, such as Korean, Settings › Account and a tip ask you to pick a new one, with a free name suggested.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.14",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.13-win-x64.zip",
-    "size": 104784947,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.13/acci-dev-0.5.254.13-win-x64.zip",
-    "sha256": "453488f49bafd7045e2d944826e3a504bdd523eaddf72202583e13323687502c"
+    "name": "acci-dev-0.5.254.14-win-x64.zip",
+    "size": 104789061,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.14/acci-dev-0.5.254.14-win-x64.zip",
+    "sha256": "244ae25e5c62549b5703d0a6bca7e90dd5c06550b3e631c23e327d4d7ebbbabd"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.13.exe",
-    "size": 76190531,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.13/AcciDev-Setup-0.5.254.13.exe",
-    "sha256": "4fc6adca18d7d38ad6006983de5453494aa759f5b69aca47a1b88bdccbe46e35"
+    "name": "AcciDev-Setup-0.5.254.14.exe",
+    "size": 76179583,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.14/AcciDev-Setup-0.5.254.14.exe",
+    "sha256": "dadade9841d77eb3d7a3d643d0cddaef8b1a0f449b0e21903d427264b515d598"
    }
   ]
  }
