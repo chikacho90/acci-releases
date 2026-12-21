@@ -67,6 +67,7 @@ const batchim = (w) => {
 const ga = (w) => w + (batchim(w) ? '이' : '가'), eul = (w) => w + (batchim(w) ? '을' : '를'), wa = (w) => w + (batchim(w) ? '과' : '와');
 // What each kind of bird likes, by its order in birds.json (the same groups as the app's FlockIsland.habit).
 let ORDER = {};
+const SEATS_KEY = 'acci.island.seats';   // where the eggs sat last time (createWorld)
 const inOrder = (sp, list, extra) => list.includes(ORDER[sp]) || extra.includes(sp);
 const SWIM = { has: (sp) => inOrder(sp, ['기러기목', '펭귄목', '도요목', '슴새목'], ['duck', 'mandarin', 'penguin']) };
 const DUCK = { has: (sp) => inOrder(sp, ['기러기목'], ['duck', 'mandarin']) };
@@ -516,7 +517,19 @@ export function createWorld(THREE, M, opts = {}) {
   const ko = LANG === 'ko';
   // eggs and hatchlings need a nest each; count them before the island is built so it has room for all of them
   const nestedIds = [...(opts.pop || []), ...(opts.mine ? [opts.mine] : [])].filter(id => /^(egg|hatch)\./.test(id));
-  const I = makeIsland(stage, nestedIds.length), { IW, ID, vox, top } = I;
+  // where each egg sat last time (우 12-21 "알이 아직 날지도 못하고 걷지도 못하는데 위치가 바뀔 수 있지?"): an egg can't
+  // move, so it goes back to the same nest and slot every time the island opens, even when another egg has left. Kept
+  // in the page's storage: {n: the nest count the island was built for, seats: [{sp, born, tag, name, nest, slot}]}.
+  // The island keeps that many nests while any of those eggs is still here, so a nest doesn't vanish under one.
+  const today = Math.floor(Date.now() / 86400000);
+  const seatStore = opts.seats !== undefined ? opts.seats : (() => { try { return globalThis.localStorage || null; } catch { return null; } })();
+  const seatsWas = (() => { try { const v = JSON.parse(seatStore?.getItem(SEATS_KEY) || 'null'); return v && Array.isArray(v.seats) ? v : null; } catch { return null; } })();
+  const bornOf = (f) => Number.isFinite(f?.days) ? today - f.days : null;
+  const seatFits = (st, sp, f) => st.sp === sp && (st.tag || '') === (f?.tag || '') && (st.name || '') === (f?.name || '')
+    && (st.born == null || bornOf(f) == null || Math.abs(st.born - bornOf(f)) <= 1);
+  const stillHere = seatsWas && (opts.pop || []).some((id, n0) => /^(egg|hatch)\./.test(id) && seatsWas.seats.some((st) => seatFits(st, id.split('.')[1], opts.info?.[n0])));
+  const nestWant = Math.max(nestedIds.length, stillHere ? seatsWas.n | 0 : 0);
+  const I = makeIsland(stage, nestWant), { IW, ID, vox, top } = I;
   const scene = new THREE.Scene();
   const mats = {
     solid: new THREE.MeshStandardMaterial({ roughness: 0.92, metalness: 0 }),
@@ -806,6 +819,13 @@ export function createWorld(THREE, M, opts = {}) {
   function unclip(a) {
     if (a.nested || a.on === 'air' || a.state === 'fly' || a.state === 'circle' || roomAt(a) >= a.full || !clipped(a)) return;   // in the open nothing can reach a block
     for (const f of CALM) { f(a.an, a); pose(a); if (!clipped(a)) return; }
+    // still in: its tail is (a long tail, a pheasant's, over a bank while it bathes) — turn it clear at once, not over a few frames
+    const h0 = a.head;
+    for (let n = 1; n <= 12; n++) for (const sg of [1, -1]) {
+      const h = h0 + sg * n * Math.PI / 12;
+      if (tailOk(a, h)) { a.head = h; pose(a); if (!clipped(a)) return; }
+    }
+    a.head = h0; pose(a);
   }
   // the ground cells under a round body
   function under(x, z, r, f) {
@@ -960,7 +980,7 @@ export function createWorld(THREE, M, opts = {}) {
   // every egg and hatchling gets a slot of its own. Mine takes the front of the nest that faces the viewer most
   // (the first one); the rest fill the nests in order. Only if every slot is taken does one wait in the grass.
   const slots = [];
-  for (const n of I.nests) for (const [ox, oz] of n.slots) slots.push({ n, x: n.x + ox, z: n.z + oz });
+  I.nests.forEach((n, ni) => n.slots.forEach(([ox, oz], si) => slots.push({ n, ni, si, x: n.x + ox, z: n.z + oz })));
   const toCam = (q) => q.x * Math.sin(0.66) + q.z * Math.cos(0.66);
   const front = I.nests.length ? slots.filter(q => q.n === I.nests[0]).sort((p, q) => toCam(q) - toCam(p))[0] : null;
   let nid = 0;
@@ -972,6 +992,7 @@ export function createWorld(THREE, M, opts = {}) {
     const a = { i, id, kind, sp, m: mdl, pos: new THREE.Vector3(), head: R() * TAU, state: 'idle', t: 0, dur: 1 + R() * 2, an: {}, me: !!isMe, q: [], cool: {}, mood: R(), on: 'ground', sc0: mdl.root.scale.x, grow: 1 };
     a.known = a.me ? opts.mineKnown !== false : o.known !== false;
     a.info = (a.me ? opts.mineInfo : o.info) || null;
+    a.born = o.born ?? bornOf(a.info);
     a.nested = kind === 'egg' || kind === 'hatch';
     a.canFly = mdl.fly && (kind === 'adult' || kind === 'young');
     a.swimmer = SWIM.has(sp) && (kind === 'adult' || kind === 'young');
@@ -1010,7 +1031,49 @@ export function createWorld(THREE, M, opts = {}) {
     return a;
   }
   let birdOf = null;
-  pop.forEach((id, n0) => addBird(id, !!mine && n0 === 0, { known: knownOf ? knownOf[n0] : true, info: infoOf ? infoOf[n0] : null }));
+  const rank = (k) => ['egg', 'hatch', 'chick', 'stubby', 'young', 'adult'].indexOf(k);
+  // the eggs and hatchlings go into the nests in an order that stays the same every time the island opens: oldest first
+  // (more days on the island), then by stage and species, then name tag. The server sends the birds in a new random
+  // order each time, and filling the nests in that order moved eggs from nest to nest between visits (우 12-21 "알이
+  // 아직 날지도 못하고 걷지도 못하는데 위치가 바뀔 수 있지?"). A new egg is the youngest, so it takes a free slot and the others stay.
+  const nestKey = (n0) => {
+    const id = pop[n0], f = infoOf ? infoOf[n0] : null;
+    return [-(f?.days ?? 0), -rank(id.split('.')[0]), id, f?.tag || '', f?.name || ''];
+  };
+  const byKey = (p, q) => { const a = nestKey(p), b = nestKey(q); for (let k = 0; k < a.length; k++) if (a[k] !== b[k]) return a[k] < b[k] ? -1 : 1; return p - q; };
+  const order = pop.map((_, n0) => n0);
+  const nestedAt = (n0) => /^(egg|hatch)\./.test(pop[n0]) && !(mine && n0 === 0);
+  const nestedOrder = order.filter(nestedAt).sort(byKey);
+  // the seat each one had last time, if its nest and slot are still there
+  const seatOf = new Map(), taken = new Set();
+  if (seatsWas) for (const n0 of nestedOrder) {
+    const f = infoOf ? infoOf[n0] : null, sp = pop[n0].split('.')[1];
+    const k = seatsWas.seats.findIndex((st, k) => !taken.has(k) && seatFits(st, sp, f));
+    if (k < 0) continue;
+    taken.add(k);
+    const q = slots.find((q) => q.ni === seatsWas.seats[k].nest && q.si === seatsWas.seats[k].slot);
+    if (q) seatOf.set(n0, q);
+  }
+  // mine keeps the front of the first nest; the eggs go back to their seats, and the new ones take free slots in that order.
+  // The slots are settled first, then the birds come on in the order they were listed
+  const mineNested = !!mine && /^(egg|hatch)\./.test(mine) && front;
+  const used = new Set(seatOf.values());
+  if (mineNested) { for (const [n0, q] of seatOf) if (q === front) seatOf.delete(n0); used.add(front); }
+  for (const n0 of nestedOrder) {
+    if (seatOf.has(n0)) continue;
+    const q = slots.find((q) => !used.has(q));
+    if (!q) break;
+    used.add(q); seatOf.set(n0, q);
+  }
+  for (const n0 of order) addBird(pop[n0], !!mine && n0 === 0, { known: knownOf ? knownOf[n0] : true, info: infoOf ? infoOf[n0] : null, slot: seatOf.get(n0) });
+  // remember the seats for next time
+  function keepSeats() {
+    if (!seatStore) return;
+    const seats = birds.filter((b) => b.nested && !b.me && !b.leaving && !b.gone && b.slot)
+      .map((b) => ({ sp: b.sp, born: b.born, tag: b.info?.tag || '', name: b.info?.name || '', nest: b.slot.ni, slot: b.slot.si }));
+    try { seatStore.setItem(SEATS_KEY, JSON.stringify({ n: nestWant, seats })); } catch { /* storage full or off: next time they fill in order */ }
+  }
+  keepSeats();
   let me = birds.find((b) => b.me) || null;
   marker.visible = !!me;
   birdOf = new Map(birds.map((b) => [b.m.root, b]));
@@ -1817,7 +1880,6 @@ export function createWorld(THREE, M, opts = {}) {
     if (now) { a.gone = true; scene.remove(a.m.root); birdOf.delete(a.m.root); const k = birds.indexOf(a); if (k >= 0) birds.splice(k, 1); }
     else { a.leaving = SHRINK; sparkle(a, 5); }
   }
-  const rank = (k) => ['egg', 'hatch', 'chick', 'stubby', 'young', 'adult'].indexOf(k);
   function sync(popIds, mineId, mineKnown, knownIds, infos, mineInfo) {
     const out = { came: 0, left: 0, grew: 0, me: false };
     if (mineKnown != null) { opts.mineKnown = mineKnown; if (me) me.known = mineKnown !== false; }
@@ -1853,7 +1915,7 @@ export function createWorld(THREE, M, opts = {}) {
       if (j >= 0) {
         const old = gone.splice(j, 1)[0], keepSlot = old.slot, followed = view.target === old;
         drop(old, true);
-        const a = addBird(id, false, { near: old.pos, slot: keepSlot, known, info }); if (!a) continue;
+        const a = addBird(id, false, { near: old.pos, slot: keepSlot, known, info, born: old.born }); if (!a) continue;
         arrive(a); out.grew++; if (followed) view.target = a;
         if (lines.length < 2) lines.push(old.kind === 'egg' ? tr(L(old) + ' hatched', ga(who(old)) + ' 깨어났어요') : tr(L(a) + ' grew up a little', ga(who(a)) + ' 조금 자랐어요'));
       } else {
@@ -1866,6 +1928,7 @@ export function createWorld(THREE, M, opts = {}) {
     if (out.left && lines.length < 2) lines.push(tr(out.left === 1 ? 'A bird left the island' : out.left + ' birds left the island', out.left === 1 ? '새 한 마리가 섬을 떠났어요' : '새 ' + out.left + '마리가 섬을 떠났어요'));
     for (const t of lines.reverse()) say(t, true);
     world.count = birds.filter((b) => !b.leaving).length;
+    keepSeats();
     return out;
   }
   function tickGrow(a, dt) {
