@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.255.7",
-  "name": "Acci Dev 0.5.255.7",
+  "tag_name": "v0.5.255.8",
+  "name": "Acci Dev 0.5.255.8",
   "draft": false,
   "prerelease": false,
-  "body": "You now find out what kind of bird you have one step at a time as it grows, and its species only once it is an adult.\n\n- Nothing while it is an egg or a hatchling. As a chick a first close look tells you its order, then its family when stubby, its genus when young, and its species once grown (the Red List a day later).\n- The same steps for every bird. You still find each one out with a close look; a missed one waits for you at the next stage, and your bird only starts guessing one stage ahead.\n- Anything found out earlier stays hidden until the bird reaches that stage, on Mac and Windows and for birds brought in from your account. Nest Island and the rankings follow the same steps for everyone's birds.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.7",
+  "body": "The launcher's results open and close faster.\n\n- [Mac] The results list slides open in about half the time when you start typing, and folds away faster when you clear the field.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.255.7.dmg",
-    "size": 18501872,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.7/AcciDev-0.5.255.7.dmg",
-    "sha256": "dae3d94fbad2d6c5676985d165e68c328fa00162da5ab4d5d1a135b1688041f8"
+    "name": "AcciDev-0.5.255.8.zip",
+    "size": 14874590,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.8/AcciDev-0.5.255.8.zip",
+    "sha256": "05c9f0c759c50ae326465ddc1bcf928e2bb2df95cca2bf35b21806c5a6776dfc"
    },
    {
-    "name": "AcciDev-0.5.255.7.zip",
-    "size": 14874806,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.7/AcciDev-0.5.255.7.zip",
-    "sha256": "76133736e0f2dd4a8134054714f0ac4a0714d063352ca6f29f0e983d0ebc333d"
+    "name": "AcciDev-0.5.255.8.dmg",
+    "size": 18501856,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.8/AcciDev-0.5.255.8.dmg",
+    "sha256": "21a8b17d3640c43b79bf4a3b2fabe41db6807a7d2c0e79cd22afe5f082d487d7"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.255.7",
-  "name": "Acci Dev Windows 0.5.255.7",
+  "tag_name": "win-v0.5.255.8",
+  "name": "Acci Dev Windows 0.5.255.8",
   "draft": false,
   "prerelease": false,
-  "body": "You now find out what kind of bird you have one step at a time as it grows, and its species only once it is an adult.\n\n- Nothing while it is an egg or a hatchling. As a chick a first close look tells you its order, then its family when stubby, its genus when young, and its species once grown (the Red List a day later).\n- The same steps for every bird. You still find each one out with a close look; a missed one waits for you at the next stage, and your bird only starts guessing one stage ahead.\n- Anything found out earlier stays hidden until the bird reaches that stage, on Mac and Windows and for birds brought in from your account. Nest Island and the rankings follow the same steps for everyone's birds.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.7",
+  "body": "The launcher's results open and close faster.\n\n- [Mac] The results list slides open in about half the time when you start typing, and folds away faster when you clear the field.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.8",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.7-win-x64.zip",
-    "size": 104795865,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.7/acci-dev-0.5.255.7-win-x64.zip",
-    "sha256": "0cd89fa82e52be647c1f43fb5858debe1f3fe8348efbe3fd89fff29692ef94b9"
+    "name": "acci-dev-0.5.255.8-win-x64.zip",
+    "size": 104795946,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.8/acci-dev-0.5.255.8-win-x64.zip",
+    "sha256": "6359054fb52ceb5c63c9b599cc6142ee9c0d63e6ff1a2727498ee44d53aa41e6"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.7.exe",
-    "size": 76201830,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.7/AcciDev-Setup-0.5.255.7.exe",
-    "sha256": "dd497e03d1c4db51aab65f337af0b33986a991307452ba8b0cce20690caf303c"
+    "name": "AcciDev-Setup-0.5.255.8.exe",
+    "size": 76186316,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.8/AcciDev-Setup-0.5.255.8.exe",
+    "sha256": "646cec960babe723aeba2981f6328ae4960df092a5193ecdec2f8f58e9e985f1"
    }
   ]
  }
