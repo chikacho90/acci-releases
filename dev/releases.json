@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.5",
-  "name": "Acci Dev 0.5.254.5",
+  "tag_name": "v0.5.254.6",
+  "name": "Acci Dev 0.5.254.6",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.5",
+  "body": "Birds' names stand out in Nest Island's lines.\n\n- A bird's name in the lines under Nest Island is bold and colored, blue for other birds and gold for yours, in day and night light alike.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.5.dmg",
-    "size": 18466781,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.dmg",
-    "sha256": "37f019f119d5852815de7c6df07e0c6d0bbfd6f632ad0732f15d8e50f32e6bfd"
+    "name": "AcciDev-0.5.254.6.zip",
+    "size": 14812768,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.6/AcciDev-0.5.254.6.zip",
+    "sha256": "058c42e6cb995fa549abdc0d0aa4551c00867b8759c66be93ed6ffc7ab725dea"
    },
    {
-    "name": "AcciDev-0.5.254.5.zip",
-    "size": 14812070,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.zip",
-    "sha256": "eb8a810a2bc008620430ad932fa86108b4796780782e3ee445d449cab3121fee"
+    "name": "AcciDev-0.5.254.6.dmg",
+    "size": 18468117,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.6/AcciDev-0.5.254.6.dmg",
+    "sha256": "0592382fb57a8299da283cb7f2a534b373fd04ff0fe70a7f2f0872583df72a02"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.5",
-  "name": "Acci Dev Windows 0.5.254.5",
+  "tag_name": "win-v0.5.254.6",
+  "name": "Acci Dev Windows 0.5.254.6",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.5",
+  "body": "Birds' names stand out in Nest Island's lines.\n\n- A bird's name in the lines under Nest Island is bold and colored, blue for other birds and gold for yours, in day and night light alike.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.6",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.5-win-x64.zip",
-    "size": 104772186,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/acci-dev-0.5.254.5-win-x64.zip",
-    "sha256": "93c81e06b6a4d85583ff2493aa35ade39462aae0b91d0750964fd77a57b6aec8"
+    "name": "acci-dev-0.5.254.6-win-x64.zip",
+    "size": 104772885,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.6/acci-dev-0.5.254.6-win-x64.zip",
+    "sha256": "9c32ff5422adfd668b85025630edb9158d3b95f424db72f90235a4ef3045afdc"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.5.exe",
-    "size": 76166090,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/AcciDev-Setup-0.5.254.5.exe",
-    "sha256": "08e49771c67b8775b745502d2631df4d4bd558628c687e7be5739503287660c0"
+    "name": "AcciDev-Setup-0.5.254.6.exe",
+    "size": 76159973,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.6/AcciDev-Setup-0.5.254.6.exe",
+    "sha256": "bef3bff0638f36cb85bbf90e78d266155f35149444cd7cb592ebace9175e5f48"
    }
   ]
  }
