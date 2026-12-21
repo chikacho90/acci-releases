@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.254.20",
+   "date": "2026-12-21T07:29:23Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.254.20-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/acci-dev-0.5.254.20-win-x64.zip",
+    "AcciDev-Setup-0.5.254.20.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/AcciDev-Setup-0.5.254.20.exe",
+    "AcciDev-0.5.254.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.dmg",
+    "AcciDev-0.5.254.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.zip"
+   }
+  },
+  {
    "v": "0.5.254.19",
    "date": "2026-12-21T07:08:22Z",
    "note": "Store is now the one place to get both extensions and games.",
@@ -1233,21 +1250,6 @@
    "files": {
     "AcciDev-0.5.249.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.dmg",
     "AcciDev-0.5.249.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.4/AcciDev-0.5.249.4.zip"
-   }
-  },
-  {
-   "v": "0.5.249.3",
-   "date": "2026-12-17T09:29:27Z",
-   "note": "Publishing an extension while signed out now says to sign in instead of \"GitHub 404\".",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.249.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.dmg",
-    "AcciDev-0.5.249.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.3/AcciDev-0.5.249.3.zip"
    }
   }
  ]
