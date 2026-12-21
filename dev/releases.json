@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.255.5",
-  "name": "Acci Dev Windows 0.5.255.5",
+  "tag_name": "win-v0.5.255.6",
+  "name": "Acci Dev Windows 0.5.255.6",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.5",
+  "body": "You now learn what kind of bird you have one step at a time, and the species only once it is fully grown.\n\n- Nothing while it is an egg. After hatching, a first close look tells you its order. As a chick you can find out its family, as a young bird its genus, and only as an adult its species (the Red List a day later).\n- The same steps for every bird. You still find each one out by taking a close look; if you miss it, it waits for you at the next stage.\n- Before its time your bird no longer guesses the right answer: it only starts guessing one stage ahead.\n- Anything found out earlier under the old timing stays hidden until the bird reaches that stage. Nest Island and the rankings follow the same steps for everyone's birds.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.6",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.5-win-x64.zip",
-    "size": 104795380,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.5/acci-dev-0.5.255.5-win-x64.zip",
-    "sha256": "d6d4315d760507402b009b8c4146f2ab4e68d2f949a8808ef0cdde89f1147edc"
+    "name": "acci-dev-0.5.255.6-win-x64.zip",
+    "size": 104795722,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.6/acci-dev-0.5.255.6-win-x64.zip",
+    "sha256": "89660039b941b953ad4b42bae5df69698d9357a6919336364f6b5cb05325e136"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.5.exe",
-    "size": 76182804,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.5/AcciDev-Setup-0.5.255.5.exe",
-    "sha256": "a1c3801449c7bc81a3a50845a9e10004078260893e8b577d31997897acf73e2f"
+    "name": "AcciDev-Setup-0.5.255.6.exe",
+    "size": 76183633,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.6/AcciDev-Setup-0.5.255.6.exe",
+    "sha256": "6e9f842d4973baf69f1561711ef233095bd4be347f1f3282279972d4b9512cb4"
    }
   ]
  }
