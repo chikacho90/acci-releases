@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.15",
-  "name": "Acci Dev 0.5.254.15",
+  "tag_name": "v0.5.254.16",
+  "name": "Acci Dev 0.5.254.16",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird's row in Settings › Account shows your bird as it looks now.\n\n- Settings › Account › My Birds draws each bird itself, the same way as your profile picture: the egg, hatchling or grown bird it is today, instead of a generic bird icon.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.15",
+  "body": "A note on usage statistics under the sign-in buttons.\n\n- When you sign in, usage statistics are kept with your account. A short note under the sign-in buttons now says so, and the privacy policy is simpler.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.16",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.15.dmg",
-    "size": 18503893,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.15/AcciDev-0.5.254.15.dmg",
-    "sha256": "f518afe806f4623a9121a72ea221d7ac989a9942627e24675120acd7750c5fdd"
+    "name": "AcciDev-0.5.254.16.zip",
+    "size": 14848771,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.zip",
+    "sha256": "6066e974ca84da05dd19c0667ee531d8f9ccfb0cc67b49ff8b4b6d6f10f548d7"
    },
    {
-    "name": "AcciDev-0.5.254.15.zip",
-    "size": 14848355,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.15/AcciDev-0.5.254.15.zip",
-    "sha256": "8be6d3e8869f0fd413c9ff83fc1e997b45a6efda4e60119d1d4d9f1f1448f02f"
+    "name": "AcciDev-0.5.254.16.dmg",
+    "size": 18504077,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.dmg",
+    "sha256": "2c1f1c1f2241868113f7ec2ac1a67fb44e5d86869918591d69a8d82d73566eb6"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.15",
-  "name": "Acci Dev Windows 0.5.254.15",
+  "tag_name": "win-v0.5.254.16",
+  "name": "Acci Dev Windows 0.5.254.16",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird's row in Settings › Account shows your bird as it looks now.\n\n- Settings › Account › My Birds draws each bird itself, the same way as your profile picture: the egg, hatchling or grown bird it is today, instead of a generic bird icon.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.15",
+  "body": "A note on usage statistics under the sign-in buttons.\n\n- When you sign in, usage statistics are kept with your account. A short note under the sign-in buttons now says so, and the privacy policy is simpler.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.16",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.15-win-x64.zip",
-    "size": 104789441,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.15/acci-dev-0.5.254.15-win-x64.zip",
-    "sha256": "7c262ac1878259b31875e4bb2e66627e47e5c06c285bcc88d21aa56ecf914879"
+    "name": "acci-dev-0.5.254.16-win-x64.zip",
+    "size": 104789788,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/acci-dev-0.5.254.16-win-x64.zip",
+    "sha256": "37887a82f323626e9e420c195960a49dfc304940667b990b7c590a79e51998bb"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.15.exe",
-    "size": 76185144,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.15/AcciDev-Setup-0.5.254.15.exe",
-    "sha256": "979fce33197af608a6d3c1d0184101f0b972153b295aaf053a991545a0bfd0a0"
+    "name": "AcciDev-Setup-0.5.254.16.exe",
+    "size": 76179104,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/AcciDev-Setup-0.5.254.16.exe",
+    "sha256": "c8fd733283ad1bba09a66532049eb3fd6cb0873d214948add1c8dd29b4b99e22"
    }
   ]
  }
