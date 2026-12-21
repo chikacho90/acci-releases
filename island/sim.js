@@ -846,7 +846,64 @@ export function createWorld(THREE, M, opts = {}) {
   }
   // another bird (not flying) already standing there
   const crowded = (a, x, y, z) => birds.some((b) => b !== a && b.on !== 'air' && !b.leaving && Math.abs(b.pos.y - y) < 1.2 && Math.hypot(b.pos.x - x, b.pos.z - z) < (a.rb + b.rb) * 0.85);
+  // ---- room between birds (우 12-21 "둥지섬에서 새끼리 뛰놀다가 겹쳐지는 버그 있어"): every bird on its feet or on the
+  // water keeps the others out of its body. Birds busy with each other (a fight, courting, a game of tag) may come closer,
+  // beak to beak, but still not into each other.
+  const together = (a, b) => (a.d && a.d.who === b) || (b.d && b.d.who === a);
+  const gapOf = (a, b) => (a.m.rad + b.m.rad) * (together(a, b) ? 0.52 : 0.72);
+  // a bird the others have to keep clear of: standing, walking, swimming or sitting, an egg in the grass too (not in the air)
+  const solidBird = (b) => !b.gone && b.leaving == null && b.on !== 'air' && b.state !== 'fly' && b.state !== 'circle';
+  const sameLevel = (a, b) => Math.abs(b.pos.y - a.pos.y) < Math.max(a.m.h, b.m.h) * 0.9;   // a step up or down still counts
+  // can bird a stand at (x, z) without walking into another one (moving away from one it is already too close to is fine)
+  function roomFor(a, x, z) {
+    for (const b of birds) {
+      if (b === a || !solidBird(b) || !sameLevel(a, b)) continue;
+      const g = gapOf(a, b), d = Math.hypot(b.pos.x - x, b.pos.z - z);
+      if (d < g && d < Math.hypot(b.pos.x - a.pos.x, b.pos.z - a.pos.z) - 1e-4) return false;
+    }
+    return true;
+  }
   const shuffled = (list) => { const s = list.slice(); for (let i = s.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [s[i], s[j]] = [s[j], s[i]]; } return s; };
+  // the last word each frame: two birds that still ended up in each other (one landed, one grew, a game of tag ran wide)
+  // shuffle apart, a little each frame, the one on the move more than the one standing. Eggs and hatchlings don't move.
+  const MOVING = new Set(['walk', 'run', 'chase', 'follow', 'approach', 'swim', 'land']);
+  const give = (b) => b.nested || b.state === 'egg' ? 0 : MOVING.has(b.state) ? 1 : 0.6;
+  // a nudge by (dx, dz), or as near that way as there's room for (the ground, a wall, its tail): false if none
+  function shove(a, dx, dz) {
+    if (!dx && !dz) return true;
+    for (const s0 of [0, 0.6, -0.6, 1.2, -1.2]) {
+      const c = Math.cos(s0), s1 = Math.sin(s0);
+      if (nudge(a, dx * c - dz * s1, dx * s1 + dz * c)) return true;
+    }
+    return false;
+  }
+  function nudge(a, dx, dz) {
+    const nx = a.pos.x + dx, nz = a.pos.z + dz;
+    let y;
+    if (a.on === 'perch') { y = perchY(a, nx, nz, a.pos.y - 0.3, a.pos.y + 0.3); if (y == null) return false; }
+    else if (a.on === 'water') { y = footY(a, nx, nz, true); if (y == null || y > AFLOAT) return false; y = a.pos.y; }
+    else { y = footY(a, nx, nz, false); if (y == null || y - a.pos.y > 1.1) return false; }
+    if (!tailOk(a, a.head, nx, y, nz) && tailOk(a, a.head)) return false;   // not into a tree tail first (one already caught may still get out)
+    a.pos.set(nx, y, nz); a.moved = true;
+    return true;
+  }
+  function spread(dt) {
+    const list = birds.filter(solidBird), most = dt * 1.6;
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+      const a = list[i], b = list[j];
+      if (!sameLevel(a, b)) continue;
+      let dx = a.pos.x - b.pos.x, dz = a.pos.z - b.pos.z, d = Math.hypot(dx, dz);
+      const g = gapOf(a, b); if (d >= g) continue;
+      if (d < 1e-3) { const u = (a.i * 2.39996) % TAU; dx = Math.cos(u); dz = Math.sin(u); d = 1; } else { dx /= d; dz /= d; }   // right on top: apart any way, the same way every time
+      const wa = give(a), wb = give(b); if (!wa && !wb) continue;
+      const push = Math.min(g - Math.min(d, g), most * 2), ka = wa / (wa + wb), kb = 1 - ka;
+      const pa = Math.min(push * ka, most), pb = Math.min(push * kb, most);
+      const ma = !!wa && shove(a, dx * pa, dz * pa), mb = !!wb && shove(b, -dx * pb, -dz * pb);
+      // one that can't move (an egg, a wall behind it) leaves the rest to the other
+      if (!ma && mb) { const r = Math.min(push - pb, most); if (r > 0) shove(b, -dx * r, -dz * r); }
+      else if (ma && !mb) { const r = Math.min(push - pa, most); if (r > 0) shove(a, dx * r, dz * r); }
+    }
+  }
   // a free spot on the grass for bird a, near (cx, cz) when given: [x, y, z], or null
   function groundSpot(a, cx, cz, r) {
     let spare = null;
@@ -1055,7 +1112,7 @@ export function createWorld(THREE, M, opts = {}) {
     }
     return null;
   };
-  function go(a, state, dur, data = {}) { a.state = state; a.t = 0; a.dur = dur; a.d = data; }
+  function go(a, state, dur, data = {}) { a.state = state; a.t = 0; a.dur = dur; a.d = data; a.wait = 0; }
   function next(a) {
     if (a.q.length) { const [s, d, data] = a.q.shift(); go(a, s, d, data); return; }
     const k = a.kind, dark = night > 0.5;
@@ -1117,10 +1174,10 @@ export function createWorld(THREE, M, opts = {}) {
       case 'play': {
         const p = near(a, b => (b.kind === 'chick' || b.kind === 'stubby' || b.kind === 'young') && free(b) && b.on === 'ground', 6)[0];
         if (!p) return false;
-        const c = { x: (a.pos.x + p.pos.x) / 2, z: (a.pos.z + p.pos.z) / 2 }, r = clamp(a.pos.distanceTo(p.pos) / 2, 0.6, 1.4);
+        const c = { x: (a.pos.x + p.pos.x) / 2, z: (a.pos.z + p.pos.z) / 2 }, r = Math.max(clamp(a.pos.distanceTo(p.pos) / 2, 0.6, 1.4), gapOf(a, p) * 0.75);   // a ring wide enough for both
         if (footY(a, c.x, c.z, false) == null) return false;
         const d = 5 + R() * 3, a0 = Math.atan2(a.pos.z - c.z, a.pos.x - c.x);
-        go(a, 'chase', d, { c, r, a0, lead: true }); go(p, 'chase', d, { c, r, a0: a0 + 1.2, lead: false });
+        go(a, 'chase', d, { c, r, a0, lead: true, who: p }); go(p, 'chase', d, { c, r, a0: a0 + Math.PI, lead: false, who: a });   // across the ring from each other
         say(tr(L(a) + ' and ' + who(p) + ' play tag', wa(L(a)) + ' ' + ga(who(p)) + ' 술래잡기를 해요')); return true;
       }
       case 'court': {
@@ -1192,11 +1249,25 @@ export function createWorld(THREE, M, opts = {}) {
   // one step toward (x, z), only to where the bird's body fits: on the grass ('ground'), on open water ('water'), or
   // either, as on the way into or out of the pond ('any'). A step up of more than a block, or into a block, stops it:
   // that returns 'stuck', and the bird does something else.
+  // Another bird in the way: it steps around it (a little to the side, then more), and if there's no way past right now
+  // it waits where it is (a.wait counts how long; false, not done yet).
+  const SIDE = [0, 0.45, -0.45, 0.9, -0.9, 1.35, -1.35];
   function stepTo(a, x, z, speed, dt, on = a.on === 'water' ? 'water' : 'ground') {
     const dx = x - a.pos.x, dz = z - a.pos.z, d = Math.hypot(dx, dz);
-    if (d < 0.05) return true;
-    face(a, x, z, dt, 10);
-    const st = Math.min(d, speed * dt), nx = a.pos.x + dx / d * st, nz = a.pos.z + dz / d * st;
+    if (d < 0.05) { a.wait = 0; return true; }
+    const st = Math.min(d, speed * dt), h0 = Math.atan2(dz, dx);
+    // straight on if no bird is in the way, else a little to one side or the other, then more
+    let way = null;
+    for (const s0 of SIDE) {
+      const h = h0 + s0, cx = Math.cos(h), cz = Math.sin(h), ahead = Math.max(st, Math.min(d, 0.3));
+      if (!roomFor(a, a.pos.x + cx * ahead, a.pos.z + cz * ahead)) continue;
+      if (s0 && footY(a, a.pos.x + cx * st, a.pos.z + cz * st, on !== 'ground') == null) continue;
+      way = h; break;
+    }
+    if (way == null) { a.wait = (a.wait || 0) + dt; face(a, x, z, dt, 4); return false; }
+    a.wait = 0;
+    if (way === h0) face(a, x, z, dt, 10); else face(a, a.pos.x + Math.cos(way), a.pos.z + Math.sin(way), dt, 10);
+    const nx = a.pos.x + Math.cos(way) * st, nz = a.pos.z + Math.sin(way) * st;
     const y = footY(a, nx, nz, on !== 'ground');
     if (y == null || (on === 'water' && y > AFLOAT) || (y > AFLOAT && y - a.pos.y > 1.1)) return 'stuck';
     const ox = a.pos.x, oz = a.pos.z, level = Math.abs(y - a.pos.y) < 0.05;
@@ -1246,19 +1317,26 @@ export function createWorld(THREE, M, opts = {}) {
         const wasOn = a.on, done = stepTo(a, d.to[0], d.to[1], sp, dt, d.into || d.out || a.on === 'water' ? 'any' : 'ground');
         if (d.into && a.on === 'water') { if (wasOn !== 'water') spawn('drop', a.pos.clone(), { v: new THREE.Vector3(0, 1.2, 0), g: 4, max: 0.6 }); return true; }
         groundY(a, dt);
-        if (done || t > 12) return true;
+        if (done || t > 12 || a.wait > 1.5) return true;   // there, or another bird has stood in the way a while: something else
         break;
       }
       case 'follow': {
         const p = d.who; if (!p || p.on !== 'ground') return true;
         const back = tmp.set(p.pos.x - Math.cos(p.head) * 0.7, 0, p.pos.z - Math.sin(p.head) * 0.7);
         const dist = Math.hypot(back.x - a.pos.x, back.z - a.pos.z);
-        if (dist > 0.15) { a.ph = (a.ph || 0) + dt * 11; walkAnim(a, a.ph, 'waddle'); stepTo(a, back.x, back.z, speedOf(a) * 1.6, dt); }
+        if (dist > 0.15) stepTo(a, back.x, back.z, speedOf(a) * 1.6, dt);
+        if (dist > 0.15 && !a.wait) { a.ph = (a.ph || 0) + dt * 11; walkAnim(a, a.ph, 'waddle'); }   // stands and looks while another bird is in the way
         else { face(a, p.pos.x, p.pos.z, dt); an.look = Math.sin(t * 2) * 0.3; }
         groundY(a, dt); break;
       }
       case 'chase': {
-        const sp = d.lead ? 1.5 : 1.75; d.a0 += dt * sp / d.r * (d.lead ? 1 : 1);
+        const sp = d.lead ? 1.5 : 1.75; d.a0 += dt * sp / d.r;
+        // the one that's it runs faster, but never into the other: it stays a body's length behind (and the leader ahead)
+        const o = d.who && d.who.state === 'chase' && d.who.d.who === a ? d.who.d : null;
+        if (o && !d.lead) {
+          const need = 2 * Math.asin(Math.min(1, gapOf(a, d.who) * 1.15 / (2 * d.r))), fwd = ((o.a0 - d.a0) % TAU + TAU) % TAU;
+          if (fwd < need) d.a0 = o.a0 - need; else if (TAU - fwd < need) d.a0 = o.a0 + need;
+        }
         const x = d.c.x + Math.cos(d.a0) * d.r, z = d.c.z + Math.sin(d.a0) * d.r;
         a.ph = (a.ph || 0) + dt * 14; walkAnim(a, a.ph, gait(a)); an.wing = 0.4 + Math.abs(Math.sin(a.ph)) * 0.4;
         stepTo(a, x, z, 3, dt);
@@ -1279,7 +1357,7 @@ export function createWorld(THREE, M, opts = {}) {
       }
       case 'approach': {
         const p = d.who; if (!p || p.on === 'air') return true;
-        const dist = Math.hypot(p.pos.x - a.pos.x, p.pos.z - a.pos.z), stop = (a.m.len + p.m.len) * 0.42;
+        const dist = Math.hypot(p.pos.x - a.pos.x, p.pos.z - a.pos.z), stop = Math.max((a.m.len + p.m.len) * 0.42, (a.m.rad + p.m.rad) * 0.52 + 0.06);   // beak to beak, not into each other
         if (dist > stop) { a.ph = (a.ph || 0) + dt * 10; walkAnim(a, a.ph, gait(a)); if (a.on === 'perch') { a.q.unshift(d.then); return true; } if (stepTo(a, p.pos.x, p.pos.z, a.on === 'water' ? 0.9 : speedOf(a) * 1.3, dt) === 'stuck') { if (p.state === 'wait') p.t = p.dur; return true; } }
         else { a.q.unshift(d.then); return true; }
         if (a.on === 'ground') groundY(a, dt);
@@ -1320,7 +1398,7 @@ export function createWorld(THREE, M, opts = {}) {
       case 'bathe': { an.bob = -0.8 + Math.abs(Math.sin(t * 10)) * 0.6; an.wing = 1 + Math.sin(t * 26) * 0.8; an.span = 1.2; an.pitch = -0.2; if ((t % 0.2) < dt) spawn('drop', tmp.copy(a.pos).add(tmp2.set(0, 0.2, 0)), { v: new THREE.Vector3((R() - 0.5) * 1.6, 1.6, (R() - 0.5) * 1.6), g: 5, max: 0.6 }); break; }
       case 'swim': case 'paddle': {
         an.bob = Math.sin(world.time * 2 + a.i) * 0.15; an.sink = 1; an.tail = 0.15;
-        if (a.state === 'swim') { const done = stepTo(a, d.to[0], d.to[1], 0.55, dt, 'water'); if (done || t > 14) return true; }
+        if (a.state === 'swim') { const done = stepTo(a, d.to[0], d.to[1], 0.55, dt, 'water'); if (done || t > 14 || a.wait > 1.5) return true; }
         else { const h = a.head + Math.sin(t) * dt * 0.6; if (tailOk(a, h)) a.head = h; }
         a.pos.y = 0.62;
         if ((t % 0.5) < dt) for (let j = 0; j < 4; j++) { const ang = a.head + Math.PI + (j - 1.5) * 0.5; spawn('drop', tmp.set(a.pos.x - Math.cos(a.head) * a.m.len * 0.4, 0.8, a.pos.z - Math.sin(a.head) * a.m.len * 0.4), { v: new THREE.Vector3(Math.cos(ang) * 0.4, 0, Math.sin(ang) * 0.4), max: 0.9, scale: 0.7 }); }
@@ -1340,6 +1418,15 @@ export function createWorld(THREE, M, opts = {}) {
         else if (s > 0.86) { an.wing = 2.1 + Math.sin(t * 22) * 0.4; an.pitch = 0.55; an.tail = 0.6; }
         else { const cyc = (t * (raptor ? 0.6 : 1.1)) % 1, flap = d.low ? true : cyc < 0.62; an.wing = flap ? 1.55 + Math.sin(t * (d.low ? 30 : 20)) * 0.85 : 1.5 + Math.sin(t * 3) * 0.06; an.pitch = clamp(climb * 0.8, -0.5, 0.55); an.roll = a.bank || 0; an.tail = 0.2; }
         if (d.low) an.roll += Math.sin(t * 9) * 0.12;
+        // coming in to land and another bird has taken the spot since: it picks another one and lands there instead
+        if (s > 0.6 && !d.looked && !d.to.air) {
+          d.looked = true;
+          if (birds.some((b) => b !== a && solidBird(b) && Math.abs(b.pos.y - d.to.y) < Math.max(a.m.h, b.m.h) * 0.9 && Math.hypot(b.pos.x - d.to.x, b.pos.z - d.to.z) < gapOf(a, b) * 1.1)) {
+            const guard = d.to.perch === 'nest' && a.q.find((e) => e[0] === 'guard')?.[2]?.n;   // on its way to look at an egg: another spot by that nest
+            const w = d.to.water && waterSpot(a, d.to), to = w ? { x: w[0], y: w[1], z: w[2], water: true } : (guard && nestSpot(a, guard)) || pickLanding(a);
+            if (to && flyTo(a, to, d.low)) { a.d.looked = true; return false; }
+          }
+        }
         if (s >= 1) {
           a.bank = 0;
           if (d.to.air) { a.on = 'air'; return true; }
@@ -1846,6 +1933,8 @@ export function createWorld(THREE, M, opts = {}) {
         mind(a, dt);
         pose(a); unclip(a);
       }
+      spread(dt);   // after everyone moved: any two still in each other shuffle apart
+      for (const a of birds) if (a.moved) { a.moved = false; pose(a); unclip(a); }
       // marker above my bird
       if (me) {
         const bob = Math.sin(world.time * 3) * 0.06;
