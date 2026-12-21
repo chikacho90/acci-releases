@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.254",
+   "date": "2026-12-21",
+   "title": "Send Feedback has its own page and 2 more",
+   "items": [
+    "Send Feedback has its own page",
+    "Get extensions and games in one Store",
+    "Your bird's row shows your bird",
+    "Plus 19 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "피드백 보내기가 따로 칸이 생겼어요 외 2가지",
+    "items": [
+     "피드백 보내기가 따로 칸이 생겼어요",
+     "확장과 게임을 스토어 한 곳에서 받아요",
+     "내 새 줄에 내 새가 보여요",
+     "그 밖에 작은 개선과 버그 수정 19가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.253",
    "date": "2026-12-20",
    "title": "Put the launcher where you like it and 2 more",
