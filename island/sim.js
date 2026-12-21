@@ -53,10 +53,14 @@ export const NAMES = {
 let KO = {};   // Korean names from birds.json (species[].name), filled by createWorld
 let LANG = 'en';
 const nameOf = (sp) => LANG === 'ko' ? (KO[sp] || '새') : (NAMES[sp] || 'bird');
+// A bird's own name inside an event line is marked (\u0001, then \u0003 for my bird, the name, \u0002) so the page can color it
+// (우 12-21 "이름이 있는 새들은 이름에 색상강조"); say() keeps the plain text and the pieces apart (event.text, event.parts).
+const NAME_MARK = /[\u0001-\u0003]/g;
+const markName = (name, me) => '\u0001' + (me ? '\u0003' : '') + name + '\u0002';
 // Korean particles after a word: 이/가, 을/를, 와/과 by whether the last syllable has a final consonant. A bird's own name can
 // end in a digit (its #tag) or a Latin letter: digits as they're read (영·일·삼·육·칠·팔 have one), and L, M, N as 엘·엠·엔.
 const batchim = (w) => {
-  const t = (w || '').trim(), ch = t.slice(-1), c = ch.charCodeAt(0);
+  const t = (w || '').replace(NAME_MARK, '').trim(), ch = t.slice(-1), c = ch.charCodeAt(0);
   if (c >= 0xac00 && c <= 0xd7a3) return (c - 0xac00) % 28 !== 0;
   return /[013678lmnLMN]/.test(ch);
 };
@@ -1002,10 +1006,11 @@ export function createWorld(THREE, M, opts = {}) {
   // the bird's own name, as its owner shows it, in the island's lines (우 12-19 "아기 까치가 아니고 아기 까치 아치가 이렇게"):
   // "아기 까치 아치가 …", "아기 새 아치가 …" while its species is unknown, "Archie the magpie chick …". Only a name the owner
   // lets others see (info.name; nothing when it's hidden or the bird has none), without the #tag, and never on an egg.
-  const ownName = (a) => (a.kind !== 'egg' && a.info && !a.info.anon && typeof a.info.name === 'string' && a.info.name.trim()) || '';
+  const ownName = (a) => (a.kind !== 'egg' && a.info && !a.info.anon && typeof a.info.name === 'string' && a.info.name.replace(NAME_MARK, '').trim()) || '';
   const who = (a, cap) => {
-    const s = label(a, cap), nm = ownName(a);
-    if (!nm) return s;
+    const s = label(a, cap), n0 = ownName(a);
+    if (!n0) return s;
+    const nm = markName(n0, a.me);
     if (ko || a.me) return s + ' ' + nm;   // 아기 까치 아치, 내 아기 새 아치, Your magpie chick Archie
     return nm + ' the ' + s.replace(/^an? /i, '');   // Archie the magpie chick
   };
@@ -1028,7 +1033,13 @@ export function createWorld(THREE, M, opts = {}) {
     return parts.join(' · ');
   };
   function quiet(text) { if (world.time - lastEvent > 3.5 && R() > 0.3) say(text); }
-  function say(text, force) { if (!force && world.time - lastEvent < 1.4) return; lastEvent = world.time; events.unshift({ text, at: world.time }); if (events.length > 6) events.pop(); }
+  // an event: its plain text, and the same text in pieces where a bird's own name is its own piece ({t, name: true, me})
+  const pieces = (text) => text.split(/(\u0001[^\u0002]*\u0002)/).filter(Boolean).map((t) => t[0] === '\u0001'
+    ? { t: t.replace(NAME_MARK, ''), name: true, me: t[1] === '\u0003' } : { t });
+  function say(text, force) {
+    if (!force && world.time - lastEvent < 1.4) return; lastEvent = world.time;
+    events.unshift({ text: text.replace(NAME_MARK, ''), parts: pieces(text), at: world.time }); if (events.length > 6) events.pop();
+  }
 
   // ---- behaviour ----
   const near = (a, f, d = 6) => birds.filter(b => b !== a && f(b) && b.pos.distanceTo(a.pos) < d).sort((x, y) => x.pos.distanceTo(a.pos) - y.pos.distanceTo(a.pos));
