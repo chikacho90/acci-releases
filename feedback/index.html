@@ -148,6 +148,16 @@
       .then(function (b) { var u = URL.createObjectURL(b); img.src = u; a.href = u; }).catch(function () { img.alt = T('(image missing)', '(그림 없음)'); });
     return a;
   }
+  // 대략의 지역 (우 12-21): 서버가 Cloudflare 위치 머리로 적은 나라·시도·도시(cloud/geo.mjs). 나라 이름은 브라우저 말로.
+  var regionNames = null;
+  try { regionNames = new Intl.DisplayNames([ko ? 'ko' : 'en'], { type: 'region' }); } catch (e) {}
+  function placeText(p) {
+    if (!p) return '';
+    var parts = [p.country ? ((regionNames && regionNames.of(p.country)) || p.country) : null];
+    if (p.region && p.region !== p.city) parts.push(p.region);
+    if (p.city) parts.push(p.city);
+    return parts.filter(Boolean).join(' · ');
+  }
   function card(f) {
     var app = f.app || {}, src = f.source || {};
     var meta = el('div', { class: 'meta' }, [
@@ -157,6 +167,7 @@
       el('span', { text: ['Acci', app.version, app.build && app.build !== '-' ? '(' + app.build + ')' : ''].filter(Boolean).join(' ') }),
       el('span', { text: [src.platform, f.os, f.model].filter(Boolean).join(' · ') }),
       src.via || src.channel ? el('span', { text: [src.via, src.channel].filter(Boolean).join(' · ') }) : null,
+      f.place ? el('span', { class: 'place', title: T('Approximate place, from the network', '네트워크로 본 대략의 곳'), text: placeText(f.place) }) : null,
       f.issue ? el('a', { href: 'https://github.com/chikacho90/acci/issues/' + f.issue, target: '_blank', rel: 'noopener', text: '#' + f.issue }) : null]);
     var body;
     if (f.kind === 'crash' && f.text.length > 400) {
@@ -166,6 +177,8 @@
     var shots = el('div', { class: 'shots' });
     for (var n = 1; n <= (f.images || 0); n++) shots.appendChild(shot(f.id, n));
     return el('article', { class: 'item' }, [meta, body,
+      f.account ? el('div', { class: 'contact', text: T('Signed in as ', '보낸 계정: ') + (f.account.email || T('(no email on the account)', '(계정에 이메일 없음)')) })
+        : f.at >= Date.parse('2026-12-21T00:00:00+09:00') ? el('div', { class: 'contact', text: T('Not signed in', '로그인 안 함') }) : null,
       f.contact ? el('div', { class: 'contact', text: T('Contact: ', '연락처: ') + f.contact }) : null,
       f.images ? shots : null]);
   }
