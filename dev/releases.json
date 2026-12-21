@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.254.12",
-  "name": "Acci Dev 0.5.254.12",
+  "tag_name": "v0.5.254.13",
+  "name": "Acci Dev 0.5.254.13",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback now has its own page, and asks once before it sends.\n\n- Type feedback in the launcher and press Enter: Send Feedback opens with an empty field to write in. Paste screenshots with ⌘V (Windows: Ctrl+V).\n- Enter shows \"Send it as it is?\", Enter again sends it, Esc goes back to editing.\n- No more contact field. If you're signed in, your account email goes with the note.\n- The feedback inbox shows which device and roughly where each note came from.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.12",
+  "body": "Beta labels, Friends moved into Account, and extension lines in the launcher home.\n\n- Bird, AI, Games, Ranking and Friends now carry a Beta label in Settings while they are still being polished.\n- Friends is now part of Account: turn it on, see your friends and add a friend from Settings › Account.\n- Extensions that offer a launcher home line, like Weather, now join the mix by default. Turn one off on its page or in Settings › Launcher.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.13",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.12.dmg",
-    "size": 18480867,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.dmg",
-    "sha256": "abf5f1f92ef512160155a33e61fd6df57246ca7d6a879508c31bea4b42e8bcca"
+    "name": "AcciDev-0.5.254.13.zip",
+    "size": 14831174,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.13/AcciDev-0.5.254.13.zip",
+    "sha256": "c52021309fe63dbe8fef9babdc02c8a1a2892028e852c6bcc7693304c9807066"
    },
    {
-    "name": "AcciDev-0.5.254.12.zip",
-    "size": 14821749,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip",
-    "sha256": "7643797138edfa6ecf874edb27b8a31f004f4b33b7ece1f989f94a63291f3892"
+    "name": "AcciDev-0.5.254.13.dmg",
+    "size": 18483858,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.13/AcciDev-0.5.254.13.dmg",
+    "sha256": "39a06e344200333e522b63bbcec8b2250a131e22d399c9efc933fa1d8876916d"
    }
   ]
  },
