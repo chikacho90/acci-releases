@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.7",
-  "name": "Acci Dev 0.5.254.7",
+  "tag_name": "v0.5.254.8",
+  "name": "Acci Dev 0.5.254.8",
   "draft": false,
   "prerelease": false,
-  "body": "Birds on Nest Island no longer run into each other.\n\n- Birds on Nest Island keep a little room around each other: walking, running, swimming or following, they step around a bird in their way, or wait a moment for it to move.\n- A game of tag stays a chase: the bird that's it runs close behind the other and never through it.\n- A bird coming in to land picks another spot if someone has taken its spot, and two birds that still bump shuffle apart.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.7",
+  "body": "Eggs on Nest Island stay in their nests.\n\n- Eggs and hatchlings on Nest Island no longer swap nests between visits. Each one keeps the same nest every time you open the island.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.7.dmg",
-    "size": 18470997,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.7/AcciDev-0.5.254.7.dmg",
-    "sha256": "476a258d0d7afddcf55eafb2751abff6cd8e381d401deb494ec1bf8e3bf76585"
+    "name": "AcciDev-0.5.254.8.zip",
+    "size": 14817142,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.8/AcciDev-0.5.254.8.zip",
+    "sha256": "25a0bafc3247d8475a7a65c437bc21df38ac7456144949a13ff3ae9b8b7fe8be"
    },
    {
-    "name": "AcciDev-0.5.254.7.zip",
-    "size": 14815283,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.7/AcciDev-0.5.254.7.zip",
-    "sha256": "0fa7b9b9c849e9529f66056d42692221e8b5a9959872162919bb67cc752ee559"
+    "name": "AcciDev-0.5.254.8.dmg",
+    "size": 18473755,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.8/AcciDev-0.5.254.8.dmg",
+    "sha256": "ffd4817cba9d7ac7d841589842a8d4ddf2c57224b60c1faeaaf85eaef1890d12"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.7",
-  "name": "Acci Dev Windows 0.5.254.7",
+  "tag_name": "win-v0.5.254.8",
+  "name": "Acci Dev Windows 0.5.254.8",
   "draft": false,
   "prerelease": false,
-  "body": "Birds on Nest Island no longer run into each other.\n\n- Birds on Nest Island keep a little room around each other: walking, running, swimming or following, they step around a bird in their way, or wait a moment for it to move.\n- A game of tag stays a chase: the bird that's it runs close behind the other and never through it.\n- A bird coming in to land picks another spot if someone has taken its spot, and two birds that still bump shuffle apart.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.7",
+  "body": "Eggs on Nest Island stay in their nests.\n\n- Eggs and hatchlings on Nest Island no longer swap nests between visits. Each one keeps the same nest every time you open the island.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.8",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.7-win-x64.zip",
-    "size": 104775417,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.7/acci-dev-0.5.254.7-win-x64.zip",
-    "sha256": "74b0eab508f3800a27c097165415222c31371548353b01711ffac0c7e3bee143"
+    "name": "acci-dev-0.5.254.8-win-x64.zip",
+    "size": 104777257,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.8/acci-dev-0.5.254.8-win-x64.zip",
+    "sha256": "bc84eece189b384a2dc3ebe56141d6014733ad54301c20c831a553845b445449"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.7.exe",
-    "size": 76162039,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.7/AcciDev-Setup-0.5.254.7.exe",
-    "sha256": "b5cbde67667f41a1678b71530b5b82325df3b9a92061a5bf6d6e0b0fd793f0d2"
+    "name": "AcciDev-Setup-0.5.254.8.exe",
+    "size": 76180193,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.8/AcciDev-Setup-0.5.254.8.exe",
+    "sha256": "5d9f5209e124514bee1172a9a17d7f65f13f8e6b211384bcc6f22e8d8a3332ad"
    }
   ]
  }
