@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.254.12",
+   "date": "2026-12-21T05:26:51Z",
+   "note": "Send Feedback now has its own page, and asks once before it sends.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.254.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/acci-dev-0.5.254.12-win-x64.zip",
+    "AcciDev-Setup-0.5.254.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/AcciDev-Setup-0.5.254.12.exe",
+    "AcciDev-0.5.254.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.dmg",
+    "AcciDev-0.5.254.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip"
+   }
+  },
+  {
    "v": "0.5.254.11",
    "date": "2026-12-21T05:00:09Z",
    "note": "Clearer status icons.",
@@ -1219,21 +1236,6 @@
    "files": {
     "AcciDev-0.5.248.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.dmg",
     "AcciDev-0.5.248.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.3/AcciDev-0.5.248.3.zip"
-   }
-  },
-  {
-   "v": "0.5.248.2",
-   "date": "2026-12-17T08:12:05Z",
-   "note": "Set Brightness and Set Volume open their own step, and search puts commands named like what you typed first.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.248.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.dmg",
-    "AcciDev-0.5.248.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.248.2/AcciDev-0.5.248.2.zip"
    }
   }
  ]
