@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.255.6",
+   "date": "2026-12-21T19:14:31Z",
+   "note": "You now learn what kind of bird you have one step at a time, and the species only once it is fully grown.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.255.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.6/acci-dev-0.5.255.6-win-x64.zip",
+    "AcciDev-Setup-0.5.255.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.6/AcciDev-Setup-0.5.255.6.exe"
+   }
+  },
+  {
    "v": "0.5.255.5",
    "date": "2026-12-21T19:01:00Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1245,21 +1260,6 @@
    "files": {
     "AcciDev-0.5.249.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.dmg",
     "AcciDev-0.5.249.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.15/AcciDev-0.5.249.15.zip"
-   }
-  },
-  {
-   "v": "0.5.249.12",
-   "date": "2026-12-17T10:36:30Z",
-   "note": "Naming your bird is one simple step now, and Nest Island tells you who you're watching.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.249.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.12/AcciDev-0.5.249.12.dmg",
-    "AcciDev-0.5.249.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.12/AcciDev-0.5.249.12.zip"
    }
   }
  ]
