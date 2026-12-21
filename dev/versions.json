@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.255.4",
+   "date": "2026-12-21T10:02:51Z",
+   "note": "Send Feedback tells you when an image didn't fit",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.255.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.4/acci-dev-0.5.255.4-win-x64.zip",
+    "AcciDev-Setup-0.5.255.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.4/AcciDev-Setup-0.5.255.4.exe",
+    "AcciDev-0.5.255.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.4/AcciDev-0.5.255.4.dmg",
+    "AcciDev-0.5.255.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.4/AcciDev-0.5.255.4.zip"
+   }
+  },
+  {
    "v": "0.5.255.3",
    "date": "2026-12-21T09:56:51Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1243,23 +1260,6 @@
     "AcciDev-Setup-0.5.249.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.11/AcciDev-Setup-0.5.249.11.exe",
     "AcciDev-0.5.249.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.dmg",
     "AcciDev-0.5.249.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.11/AcciDev-0.5.249.11.zip"
-   }
-  },
-  {
-   "v": "0.5.249.10",
-   "date": "2026-12-17T10:16:19Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.249.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.10/acci-dev-0.5.249.10-win-x64.zip",
-    "AcciDev-Setup-0.5.249.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.249.10/AcciDev-Setup-0.5.249.10.exe",
-    "AcciDev-0.5.249.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.dmg",
-    "AcciDev-0.5.249.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.249.10/AcciDev-0.5.249.10.zip"
    }
   }
  ]
