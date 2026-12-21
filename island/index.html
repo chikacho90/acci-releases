@@ -78,6 +78,11 @@
   #feed li { font-size: 13.5px; line-height: 1.35; padding: 5px 0; border-top: 1px solid var(--line); }
   #feed li:first-child { border-top: 0; }
   #feed li.new { animation: pop .5s ease; }
+  /* a bird's own name in a line (우 12-21 "이름이 있는 새들은 이름에 색상강조"): the colors of the name tags over the birds, mine gold */
+  #feed b.nm { font-weight: 700; color: #1f6c9e; }
+  #feed b.nm.me { color: #9a6700; }
+  body.dark #feed b.nm { color: #8fd8ff; }
+  body.dark #feed b.nm.me { color: #ffd36b; }
   @keyframes pop { from { transform: translateY(6px); opacity: 0; } }
   #hint { right: 18px; bottom: 18px; padding: 8px 12px; font-size: 12.5px; color: var(--soft); }
   #err { position: fixed; inset: 0; display: none; place-items: center; font-size: 15px; padding: 30px; text-align: center; z-index: 60; }
@@ -472,7 +477,15 @@ function paintFeed() {
   const ev = world.events; const key = ev.map(e => e.at).join(',');
   if (key === shown) return; shown = key;
   $('log').innerHTML = '';
-  ev.slice(0, 4).forEach((e, i) => { const li = document.createElement('li'); li.textContent = e.text; if (!i) li.className = 'new'; li.style.opacity = 1 - i * 0.18; $('log').appendChild(li); });
+  ev.slice(0, 4).forEach((e, i) => {
+    const li = document.createElement('li');
+    // a bird's own name gets its own colored piece; everything goes in as text, never as markup
+    for (const p of e.parts || [{ t: e.text }]) {
+      if (!p.name) { li.append(p.t); continue; }
+      const b = document.createElement('b'); b.className = p.me ? 'nm me' : 'nm'; b.textContent = p.t; li.append(b);
+    }
+    if (!i) li.className = 'new'; li.style.opacity = 1 - i * 0.18; $('log').appendChild(li);
+  });
 }
 
 addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight, false); world.resize(innerWidth, innerHeight); paintStars(); renderer.shadowMap.needsUpdate = true; });
