@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.254.19",
-  "name": "Acci Dev 0.5.254.19",
+  "tag_name": "v0.5.254.20",
+  "name": "Acci Dev 0.5.254.20",
   "draft": false,
   "prerelease": false,
-  "body": "Store is now the one place to get both extensions and games.\n\n- Store has two categories, Extensions and Games. Press Tab to switch between them. The separate Game Store command is gone.\n- Games is part of Acci itself, like Store. Type `games` to see the games you have.\n- In Settings, the games you got now have their own Games group in the sidebar, after the extensions. Each game has a page where you can play it, see it in Store or remove it.\n- Create Extension now sits with the extensions in Settings. When AI is turned off, it tells you to turn AI on first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.19",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.254.20",
   "assets": [
    {
-    "name": "AcciDev-0.5.254.19.dmg",
-    "size": 18503935,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.19/AcciDev-0.5.254.19.dmg",
-    "sha256": "66e842b22f121448217b735df1e21213091ca5eb352c92d97bbaa635d84478ad"
+    "name": "AcciDev-0.5.254.20.zip",
+    "size": 14875786,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.zip",
+    "sha256": "14df90da91919d8f49df94367a8d5aaf4fc842950a09eccf2847709aff025619"
    },
    {
-    "name": "AcciDev-0.5.254.19.zip",
-    "size": 14875800,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.19/AcciDev-0.5.254.19.zip",
-    "sha256": "dcebada7eaf7b2de5e61b3671856ccb8f71f7a6cf1dc99f92bc39f47b953884a"
+    "name": "AcciDev-0.5.254.20.dmg",
+    "size": 18503972,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.dmg",
+    "sha256": "6e47a7fa2af4c3d578f6d49839a47d656882b2adc8df59bbf08cb1b25859530d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.254.19",
-  "name": "Acci Dev Windows 0.5.254.19",
+  "tag_name": "win-v0.5.254.20",
+  "name": "Acci Dev Windows 0.5.254.20",
   "draft": false,
   "prerelease": false,
-  "body": "Store is now the one place to get both extensions and games.\n\n- Store has two categories, Extensions and Games. Press Tab to switch between them. The separate Game Store command is gone.\n- Games is part of Acci itself, like Store. Type `games` to see the games you have.\n- In Settings, the games you got now have their own Games group in the sidebar, after the extensions. Each game has a page where you can play it, see it in Store or remove it.\n- Create Extension now sits with the extensions in Settings. When AI is turned off, it tells you to turn AI on first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.19",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.254.20",
   "assets": [
    {
-    "name": "acci-dev-0.5.254.19-win-x64.zip",
-    "size": 104794622,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.19/acci-dev-0.5.254.19-win-x64.zip",
-    "sha256": "deba20dd9a2df7964e88d9886d05cd33f145b4fa049619602bcd6280442f8fb6"
+    "name": "acci-dev-0.5.254.20-win-x64.zip",
+    "size": 104794647,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/acci-dev-0.5.254.20-win-x64.zip",
+    "sha256": "def333c50ec5c62d94a307530e8d77c242a7205ed5b2dd3da2bee9a2dc0d425f"
    },
    {
-    "name": "AcciDev-Setup-0.5.254.19.exe",
-    "size": 76183865,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.19/AcciDev-Setup-0.5.254.19.exe",
-    "sha256": "32fcacf9f11f609156def8de39b5c138c28caaff7153fdf32a08789008a67dbc"
+    "name": "AcciDev-Setup-0.5.254.20.exe",
+    "size": 76181698,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/AcciDev-Setup-0.5.254.20.exe",
+    "sha256": "36b5340423edb6463ae0baa9dfd2b642bf6c6fa5e45faf0ba5ba047b6a2c9fb6"
    }
   ]
  }
