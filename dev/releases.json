@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.23",
-  "name": "Acci Dev 0.5.256.23",
+  "tag_name": "v0.5.257.1",
+  "name": "Acci Dev 0.5.257.1",
   "draft": false,
   "prerelease": false,
-  "body": "CI checks that owner tools stay hidden.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.23",
+  "body": "Fixes for extensions, web search, AI answers and file search\n\n- Extension lists no longer run again and again while the launcher is open.\n- Web search keeps \"&\", \"+\" and \"#\" in what you typed (\"R&D\" searches R&D).\n- [Mac] Korean in streamed AI answers no longer breaks into � at chunk edges.\n- [Mac] An AI answer that stops partway says so, and a silent AI is stopped after 3 minutes.\n- [Mac] Clipboard history is saved safely, and weather stops retrying in a loop when the network is down.\n- [Windows] File search shows new, moved and deleted files after a short while, retries after a failure, and finds old files with the exact name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.257.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.23.dmg",
-    "size": 18679823,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.23/AcciDev-0.5.256.23.dmg",
-    "sha256": "8656da0c2d18bf1bc2c76ac71c0ff77f88a75ed371538fb784088b8d271f5a91"
+    "name": "AcciDev-0.5.257.1.zip",
+    "size": 15051830,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.1/AcciDev-0.5.257.1.zip",
+    "sha256": "a9582c5f09ecd2c0790e5385803f00b0d50e2d390e1db959ca8ccb3e3ddd5a72"
    },
    {
-    "name": "AcciDev-0.5.256.23.zip",
-    "size": 15044754,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.23/AcciDev-0.5.256.23.zip",
-    "sha256": "ff7b040c8c04e3efdd17876ac41c22e955bf64dfed6c31a92b5930509935a02a"
+    "name": "AcciDev-0.5.257.1.dmg",
+    "size": 18686488,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.1/AcciDev-0.5.257.1.dmg",
+    "sha256": "a65b2a1e60f69eed8bde6a105c1dc912067b3acf587dd8fdec42f97b9291acdb"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.23",
-  "name": "Acci Dev Windows 0.5.256.23",
+  "tag_name": "win-v0.5.257.1",
+  "name": "Acci Dev Windows 0.5.257.1",
   "draft": false,
   "prerelease": false,
-  "body": "CI checks that owner tools stay hidden.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.23",
+  "body": "Fixes for extensions, web search, AI answers and file search\n\n- Extension lists no longer run again and again while the launcher is open.\n- Web search keeps \"&\", \"+\" and \"#\" in what you typed (\"R&D\" searches R&D).\n- [Mac] Korean in streamed AI answers no longer breaks into � at chunk edges.\n- [Mac] An AI answer that stops partway says so, and a silent AI is stopped after 3 minutes.\n- [Mac] Clipboard history is saved safely, and weather stops retrying in a loop when the network is down.\n- [Windows] File search shows new, moved and deleted files after a short while, retries after a failure, and finds old files with the exact name.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.257.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.23-win-x64.zip",
-    "size": 104840494,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.23/acci-dev-0.5.256.23-win-x64.zip",
-    "sha256": "24eaecd3741661fd6281e9df4351e239d4fa58b09480a84e0c70ba24b0169521"
+    "name": "acci-dev-0.5.257.1-win-x64.zip",
+    "size": 104842004,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.1/acci-dev-0.5.257.1-win-x64.zip",
+    "sha256": "8cb4213aaaab546c677857f5ce6dcf5964f64702ec01034738940087ea93e29b"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.23.exe",
-    "size": 76231261,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.23/AcciDev-Setup-0.5.256.23.exe",
-    "sha256": "79faecdc51aafe3b2c58833b3fb0b21d10406e7374292728ef03f31f76cc59ab"
+    "name": "AcciDev-Setup-0.5.257.1.exe",
+    "size": 76217589,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.1/AcciDev-Setup-0.5.257.1.exe",
+    "sha256": "a67cafce6746e7fe942a8e6e969412f3bd512ee29bedf65587c745c1822391b0"
    }
   ]
  }
