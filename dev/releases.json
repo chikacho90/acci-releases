@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.259.4",
-  "name": "Acci Dev 0.5.259.4",
+  "tag_name": "v0.5.260.1",
+  "name": "Acci Dev 0.5.260.1",
   "draft": false,
   "prerelease": false,
-  "body": "A dropped bird falls, then opens its wings just above the ground\n\n- A bird you drop, or one whose launcher closes, now falls like anything else and only opens its wings near the ground, like a parachute. Good fliers land softly; young or clumsy birds land with a bump or tumble.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.259.4",
+  "body": "Shortcut clashes are easier to sort out.\n\n- [Mac] The clash window reads another app's shortcut as it is set right now, not its default.\n- [Mac] When the keys you move something to also open another app, the clash window says so and has a button to open that app and change it there.\n- [Mac] Settings › General updates its clash warning at once after you move a shortcut.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.260.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.259.4.dmg",
-    "size": 18717007,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.4/AcciDev-0.5.259.4.dmg",
-    "sha256": "c66be97e734303ff66002ab510252710178b5f03e148f366ada07a1cf32cf7b0"
+    "name": "AcciDev-0.5.260.1.zip",
+    "size": 15088378,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.260.1/AcciDev-0.5.260.1.zip",
+    "sha256": "50f6356d0be1b82c92536ecc6d0659927503b15ca1c8bfc0dcc73ccbdfa9dd03"
    },
    {
-    "name": "AcciDev-0.5.259.4.zip",
-    "size": 15083343,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.4/AcciDev-0.5.259.4.zip",
-    "sha256": "96585e5f09ee5ba49cf733f9d3c4dae6a86e3c9c8c54654e671695c853ec5cc7"
+    "name": "AcciDev-0.5.260.1.dmg",
+    "size": 18724221,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.260.1/AcciDev-0.5.260.1.dmg",
+    "sha256": "fc40d98b6c068922c7fdfc7d605720fcbec111abebeac7af86e9b9e2f914ab54"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.259.4",
-  "name": "Acci Dev Windows 0.5.259.4",
+  "tag_name": "win-v0.5.260.1",
+  "name": "Acci Dev Windows 0.5.260.1",
   "draft": false,
   "prerelease": false,
-  "body": "A dropped bird falls, then opens its wings just above the ground\n\n- A bird you drop, or one whose launcher closes, now falls like anything else and only opens its wings near the ground, like a parachute. Good fliers land softly; young or clumsy birds land with a bump or tumble.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.259.4",
+  "body": "Shortcut clashes are easier to sort out.\n\n- [Mac] The clash window reads another app's shortcut as it is set right now, not its default.\n- [Mac] When the keys you move something to also open another app, the clash window says so and has a button to open that app and change it there.\n- [Mac] Settings › General updates its clash warning at once after you move a shortcut.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.260.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.259.4-win-x64.zip",
-    "size": 104854828,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.4/acci-dev-0.5.259.4-win-x64.zip",
-    "sha256": "c76a9faaf989434fa4ff63178c9ad86fd6e08d0e5d3640471cddf2ea7c28b57e"
+    "name": "acci-dev-0.5.260.1-win-x64.zip",
+    "size": 104855403,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.260.1/acci-dev-0.5.260.1-win-x64.zip",
+    "sha256": "8f6594d035193a71480428392793c53afb6f7101f5541aa56f289a5c59fb0fac"
    },
    {
-    "name": "AcciDev-Setup-0.5.259.4.exe",
-    "size": 76226681,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.4/AcciDev-Setup-0.5.259.4.exe",
-    "sha256": "bd4a354816e54f72be56caa4701eaeddfc57c9032276450fc9423dc695b89cac"
+    "name": "AcciDev-Setup-0.5.260.1.exe",
+    "size": 76234392,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.260.1/AcciDev-Setup-0.5.260.1.exe",
+    "sha256": "3e75a24321a5b6f53f420c3b0c0350c8cfc6df37f11152c4ad0a705acfdb155b"
    }
   ]
  }
