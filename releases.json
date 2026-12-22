@@ -8,16 +8,16 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.257",
   "assets": [
    {
-    "name": "Acci-0.5.257.zip",
-    "size": 15013287,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip",
-    "sha256": "9b96dbb7ef984a9e420b293ce39a1e552ef55f9c89cfc4c7768f504e4bb1c18a"
-   },
-   {
     "name": "Acci-0.5.257.dmg",
     "size": 18622061,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.dmg",
     "sha256": "54c31253a8165e44070c7a1b420f3e8f6ceda7c46130d3053a559466ee407565"
+   },
+   {
+    "name": "Acci-0.5.257.zip",
+    "size": 15013287,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip",
+    "sha256": "9b96dbb7ef984a9e420b293ce39a1e552ef55f9c89cfc4c7768f504e4bb1c18a"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.256",
-  "name": "Windows 0.5.256",
+  "tag_name": "win-v0.5.257",
+  "name": "Windows 0.5.257",
   "draft": false,
   "prerelease": false,
-  "body": "Add friends by username and 2 more\n\n- Add friends by username\n- Rare eggs are easier to find\n- Acci leaves your window manager's keys alone\n- Plus 24 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.256",
+  "body": "The bird no longer closes the launcher and 2 more\n\n- The bird no longer closes the launcher\n- [Mac] Esc in clipboard history goes back to the launcher again\n- Search and AI answers fixed\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.257",
   "assets": [
    {
-    "name": "acci-0.5.256-win-x64.zip",
-    "size": 104825600,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.256/acci-0.5.256-win-x64.zip",
-    "sha256": "353efec65c42b0ef97efb88264785f6dc986d7b8a96718481128e87426bd4c62"
+    "name": "acci-0.5.257-win-x64.zip",
+    "size": 104827154,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/acci-0.5.257-win-x64.zip",
+    "sha256": "507ade664236200a17b7a574f2b4d284b3f27a4a9c1c9933bc824008d448cb8c"
    },
    {
-    "name": "Acci-Setup-0.5.256.exe",
-    "size": 76132662,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.256/Acci-Setup-0.5.256.exe",
-    "sha256": "5d51761d97d5614972602c69eeb451cbd31d88283435b5e2e7ffa5e2962cfab7"
+    "name": "Acci-Setup-0.5.257.exe",
+    "size": 76146691,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/Acci-Setup-0.5.257.exe",
+    "sha256": "3adfcc32697a53582bb70671c12b6359b8377fa68b3debf00136972e18bfe825"
    }
   ],
   "pulled": [
