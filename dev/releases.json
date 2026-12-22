@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.11",
-  "name": "Acci Dev 0.5.256.11",
+  "tag_name": "v0.5.256.12",
+  "name": "Acci Dev 0.5.256.12",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird now has the new closed beak, not only grown-ups.\n\n- Stubbies and the guide magpie get the same closed, tapered beak as young and adult birds; chicks keep their open yellow mouths.\n- The Nest Island draws the new beaks too.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.11",
+  "body": "Acci on the egg adoption screen has the new closed beak too.\n\n- On the egg adoption screen, Acci the magpie now has the same closed, tapered beak as the birds on your desktop and on Nest Island, and still opens it to carry your egg.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.11.dmg",
-    "size": 18582366,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.dmg",
-    "sha256": "e7f98c78b9687a91cd9610f4e9988f0c1e4eed119221472cbc96ab7a5b738cdf"
+    "name": "AcciDev-0.5.256.12.zip",
+    "size": 14965914,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.12/AcciDev-0.5.256.12.zip",
+    "sha256": "f4cae225a01531f71040029662b72fcadba0f207cbc37e0e4b16cb9fba4869b2"
    },
    {
-    "name": "AcciDev-0.5.256.11.zip",
-    "size": 14959849,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.zip",
-    "sha256": "24cabf3258363233e10dcf184b6c7c3a2fb19bdcff785c52536ed7736cde803b"
+    "name": "AcciDev-0.5.256.12.dmg",
+    "size": 18586680,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.12/AcciDev-0.5.256.12.dmg",
+    "sha256": "0f81644823d4c691d8e615702d8871d0f47942ed02a7907db050fbfda164c245"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.11",
-  "name": "Acci Dev Windows 0.5.256.11",
+  "tag_name": "win-v0.5.256.12",
+  "name": "Acci Dev Windows 0.5.256.12",
   "draft": false,
   "prerelease": false,
-  "body": "Every bird now has the new closed beak, not only grown-ups.\n\n- Stubbies and the guide magpie get the same closed, tapered beak as young and adult birds; chicks keep their open yellow mouths.\n- The Nest Island draws the new beaks too.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.11",
+  "body": "Acci on the egg adoption screen has the new closed beak too.\n\n- On the egg adoption screen, Acci the magpie now has the same closed, tapered beak as the birds on your desktop and on Nest Island, and still opens it to carry your egg.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.12",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.11-win-x64.zip",
-    "size": 104818872,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/acci-dev-0.5.256.11-win-x64.zip",
-    "sha256": "6e1749c6c784dd9350819b8e98cc3c0112812dea268d1680744f5ef86c7698a4"
+    "name": "acci-dev-0.5.256.12-win-x64.zip",
+    "size": 104824517,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.12/acci-dev-0.5.256.12-win-x64.zip",
+    "sha256": "3695804be0368152777a675a15d252a1d9fdf4d0f586e500b17c4ee40e243544"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.11.exe",
-    "size": 76204365,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/AcciDev-Setup-0.5.256.11.exe",
-    "sha256": "1bebab5cefd1291ca4a4c38478592817966a8d7345a884616779c59ea4fe419a"
+    "name": "AcciDev-Setup-0.5.256.12.exe",
+    "size": 76188989,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.12/AcciDev-Setup-0.5.256.12.exe",
+    "sha256": "2135fdaa504934f16cd0b4cc3c456570666406036aaa793d9eef06bafb85767f"
    }
   ]
  }
