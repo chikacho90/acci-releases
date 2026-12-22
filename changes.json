@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.259",
+   "date": "2026-12-22",
+   "title": "The calculator converts units and 2 more",
+   "items": [
+    "The calculator converts units",
+    "Your bird opens its wings just above the ground",
+    "Send Feedback closes right away",
+    "Plus 3 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "계산기가 단위를 바꿔 줘요 외 2가지",
+    "items": [
+     "계산기가 단위를 바꿔 줘요",
+     "새가 땅 바로 앞에서 날개를 펴요",
+     "피드백을 보내면 창이 바로 닫혀요",
+     "그 밖에 작은 개선과 버그 수정 3가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.258",
    "date": "2026-12-22",
    "title": "Your bird follows your screen layout and 2 more",
