@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.15",
-  "name": "Acci Dev 0.5.256.15",
+  "tag_name": "v0.5.256.16",
+  "name": "Acci Dev 0.5.256.16",
   "draft": false,
   "prerelease": false,
-  "body": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.\n\n- Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.\n- Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.\n- A picked entry pastes into the window that was in front when the launcher came up.\n- [Mac] Picking up or nudging your bird no longer makes it jump for a frame.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.15",
+  "body": "Search no longer lists stray copies of apps.\n\n- [Mac] An app shows once, from where it's installed. Old copies in other folders (an unzipped download, a backup, an installer disk) and the files inside app bundles no longer fill the results.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.16",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.15.dmg",
-    "size": 18627726,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.dmg",
-    "sha256": "c6922c2b02ba73b43daa2f0c15231dfc0db73f5dce0b8d0c3af9a54ed6b98c62"
+    "name": "AcciDev-0.5.256.16.zip",
+    "size": 15004785,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.16/AcciDev-0.5.256.16.zip",
+    "sha256": "a02dc4888a0cd2704d16e477e6467dfad7fcfadccea211dfc52eb1b3694b3644"
    },
    {
-    "name": "AcciDev-0.5.256.15.zip",
-    "size": 14995586,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.zip",
-    "sha256": "09609d35689d3a1757f1310616c9d446fdaf6501e438096505c393bb7c41eb12"
+    "name": "AcciDev-0.5.256.16.dmg",
+    "size": 18636900,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.16/AcciDev-0.5.256.16.dmg",
+    "sha256": "bcb678565a7d8baf01f58df2c4126e5987fc482d4420f33af574e6200a2dbf26"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.15",
-  "name": "Acci Dev Windows 0.5.256.15",
+  "tag_name": "win-v0.5.256.16",
+  "name": "Acci Dev Windows 0.5.256.16",
   "draft": false,
   "prerelease": false,
-  "body": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.\n\n- Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.\n- Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.\n- A picked entry pastes into the window that was in front when the launcher came up.\n- [Mac] Picking up or nudging your bird no longer makes it jump for a frame.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.15",
+  "body": "Search no longer lists stray copies of apps.\n\n- [Mac] An app shows once, from where it's installed. Old copies in other folders (an unzipped download, a backup, an installer disk) and the files inside app bundles no longer fill the results.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.16",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.15-win-x64.zip",
-    "size": 104830500,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/acci-dev-0.5.256.15-win-x64.zip",
-    "sha256": "150c1d2897884ed38507143b1372fcdc7678fcfdb3b4b0b6a9c22c1378dbd3ec"
+    "name": "acci-dev-0.5.256.16-win-x64.zip",
+    "size": 104830758,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.16/acci-dev-0.5.256.16-win-x64.zip",
+    "sha256": "2752e995bb199691574a2321f6d4f34ffa89e49267b0454eaa770d38253e4722"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.15.exe",
-    "size": 76189248,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/AcciDev-Setup-0.5.256.15.exe",
-    "sha256": "a2cbddc80ef2a881661a366c575a8f7c1aaadf5e7229f049d4935f190eb0d76e"
+    "name": "AcciDev-Setup-0.5.256.16.exe",
+    "size": 76209980,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.16/AcciDev-Setup-0.5.256.16.exe",
+    "sha256": "eef8f2889a10a02cd60aaf27a34830397be4d76c1c2f2e04be7eb7f1830dee6e"
    }
   ]
  }
