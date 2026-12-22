@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.255",
+   "date": "2026-12-22",
+   "title": "Find out your bird's kind one stage at a time and 2 more",
+   "items": [
+    "Find out your bird's kind one stage at a time",
+    "Send Feedback tells you when an image didn't fit",
+    "Send Feedback is just the field",
+    "Plus 6 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "새가 무엇인지 자라면서 하나씩 알아 가요 외 2가지",
+    "items": [
+     "새가 무엇인지 자라면서 하나씩 알아 가요",
+     "피드백에 이미지가 더 안 들어가면 알려 줘요",
+     "피드백 보내기가 칸 하나로 깔끔해졌어요",
+     "그 밖에 작은 개선과 버그 수정 6가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.254",
    "date": "2026-12-21",
    "title": "Send Feedback has its own page and 2 more",
