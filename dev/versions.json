@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.256.23",
+   "date": "2026-12-22T07:14:12Z",
+   "note": "CI checks that owner tools stay hidden.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.23-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.23/acci-dev-0.5.256.23-win-x64.zip",
+    "AcciDev-Setup-0.5.256.23.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.23/AcciDev-Setup-0.5.256.23.exe",
+    "AcciDev-0.5.256.23.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.23/AcciDev-0.5.256.23.dmg",
+    "AcciDev-0.5.256.23.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.23/AcciDev-0.5.256.23.zip"
+   },
+   "items": []
+  },
+  {
    "v": "0.5.256.22",
    "date": "2026-12-22T07:08:29Z",
    "note": "Closing the launcher no longer leaves a faint trace behind.",
@@ -2022,31 +2040,6 @@
     "Acci-0.5.252.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.252/Acci-0.5.252.zip",
     "acci-0.5.252-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/acci-0.5.252-win-x64.zip",
     "Acci-Setup-0.5.252.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.252/Acci-Setup-0.5.252.exe"
-   }
-  },
-  {
-   "v": "0.5.251.11",
-   "date": "2026-12-18T06:23:29Z",
-   "note": "The Acci icon no longer shows twice in the menu bar.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.251.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.dmg",
-    "AcciDev-0.5.251.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.11/AcciDev-0.5.251.11.zip"
-   },
-   "title": "One Acci icon in the menu bar",
-   "items": [
-    "[Mac] After an update or a restart, the Acci icon no longer shows twice in the menu bar for a while."
-   ],
-   "ko": {
-    "title": "메뉴 막대에 Acci 아이콘이 하나만",
-    "items": [
-     "[맥] 업데이트하거나 다시 켠 뒤에 메뉴 막대에 Acci 아이콘이 잠깐 두 개 보이던 것을 고쳤어요."
-    ]
    }
   }
  ]
