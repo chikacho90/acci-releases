@@ -1976,8 +1976,8 @@ export function createWorld(THREE, M, opts = {}) {
     pick: birdAt, poke, watch, watchOther, sync, tags,
     // a drag or an arrow key turned the camera: the hand has it for a few seconds, and an angle the camera was gliding to is dropped
     turned() { aim.hand = aim.clock; aim.az = aim.el = null; },
-    // a line for the panel: what the camera is on (my bird, another bird, or the whole island), always one line so the panel keeps its size (우 12-17)
-    watchLine: (b) => !b ? (ko ? '지금 섬 전체를 보고 있어요' : 'Watching the whole island') : ko ? '지금 ' + eul(nameLine(b)) + ' 보고 있어요' : 'Watching ' + nameLine(b),
+    // the followed bird's name as others see it (이름·익명의 새·이름 없는 새). No 'now watching …' line any more (우 12-21 #564)
+    nameLine,
     // the line under it: what it is (species only if its owner knows), how many days old, and the kind its owner has found out
     aboutLine: (b) => !b ? '' : aboutLine(b),
     setMineInfo: (i) => { opts.mineInfo = i || null; if (me) me.info = i || null; },
