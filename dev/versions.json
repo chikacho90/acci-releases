@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.257.4",
+   "date": "2026-12-22T08:21:49Z",
+   "note": "AI remembers more of the chat when your question needs it",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.257.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.4/acci-dev-0.5.257.4-win-x64.zip",
+    "AcciDev-Setup-0.5.257.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.4/AcciDev-Setup-0.5.257.4.exe",
+    "AcciDev-0.5.257.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.4/AcciDev-0.5.257.4.dmg",
+    "AcciDev-0.5.257.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.4/AcciDev-0.5.257.4.zip"
+   },
+   "title": "AI remembers the chat when it matters",
+   "items": [
+    "Refer back to something said earlier, or ask for code or analysis, and the AI sees much more of the conversation",
+    "Quick questions stay fast"
+   ],
+   "ko": {
+    "title": "필요할 때 AI가 앞 대화를 더 기억해요",
+    "items": [
+     "'아까 말한 거'처럼 앞 대화를 가리키거나 코드·분석을 부탁하면 AI가 대화를 훨씬 더 많이 봐요",
+     "가벼운 질문은 그대로 빨라요"
+    ]
+   }
+  },
+  {
    "v": "0.5.257.3",
    "date": "2026-12-22T08:13:56Z",
    "note": "The launcher no longer closes on its own when your bird comes over, and the bird no longer flies back and forth.",
@@ -2042,26 +2071,6 @@
      "새 설정: 설정 › 모양 › 런처 위치. 위쪽은 전과 같은 자리에, 가운데는 펼친 런처가 화면 가운데에 오게 열어요."
     ]
    }
-  },
-  {
-   "v": "0.5.252.4",
-   "date": "2026-12-18T07:02:42Z",
-   "note": "Fixes a crash while checking an extension made with AI.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.252.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/acci-dev-0.5.252.4-win-x64.zip",
-    "AcciDev-Setup-0.5.252.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.252.4/AcciDev-Setup-0.5.252.4.exe",
-    "AcciDev-0.5.252.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.dmg",
-    "AcciDev-0.5.252.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.4/AcciDev-0.5.252.4.zip"
-   },
-   "items": [
-    "[Mac] The extension check no longer crashes when it runs without a screen (for example inside the AI's own workspace)."
-   ]
   }
  ]
 }
