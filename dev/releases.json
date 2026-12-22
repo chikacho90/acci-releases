@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.258.3",
-  "name": "Acci Dev Windows 0.5.258.3",
+  "tag_name": "win-v0.5.258.4",
+  "name": "Acci Dev Windows 0.5.258.4",
   "draft": false,
   "prerelease": false,
-  "body": "The calculator converts units\n\n- Type \"1 inch\", \"30 pyeong\", \"72f\", \"5 lb to kg\" or \"100 km/h mph\" and the calculator card shows the answer, no AI needed.\n- Length, weight, area, volume, speed, temperature, data and time, plus Korean units like 평, 근 and 돈.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.258.3",
+  "body": "Your bird comes down like it means it\n\n- When the launcher closes, a bird sitting on it dives down quickly on its own instead of floating down.\n- A bird you drop first falls with its wings folded, then opens them near the ground; the more grown up, the softer it lands.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.258.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.258.3-win-x64.zip",
-    "size": 104852376,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.3/acci-dev-0.5.258.3-win-x64.zip",
-    "sha256": "266f1ffb149be63a0afe5c7adf982a1040acd0a0e3b3cb9857e795edf449ded1"
+    "name": "acci-dev-0.5.258.4-win-x64.zip",
+    "size": 104852729,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.4/acci-dev-0.5.258.4-win-x64.zip",
+    "sha256": "906dfcc5ac8cbed2fadbbae239c1e84e225731bff5c19395b008863fc0d7f103"
    },
    {
-    "name": "AcciDev-Setup-0.5.258.3.exe",
-    "size": 76229560,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.3/AcciDev-Setup-0.5.258.3.exe",
-    "sha256": "4a1006acfd17ac14da66aab852ea0ea08a8ba7c42907db6fb51130baa21e90fb"
+    "name": "AcciDev-Setup-0.5.258.4.exe",
+    "size": 76237022,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.4/AcciDev-Setup-0.5.258.4.exe",
+    "sha256": "adae054140628769c808d9e0726b0005192ac6ba1ac9efbedfe5842e7b3f68b5"
    }
   ]
  }
