@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.256.1",
-  "name": "Acci Dev 0.5.256.1",
+  "tag_name": "v0.5.256.2",
+  "name": "Acci Dev 0.5.256.2",
   "draft": false,
   "prerelease": false,
-  "body": "Sleeping birds on Nest Island show a clear Z.\n\n- The little \"z\" that rises over sleeping birds on Nest Island looked like an \"I\". It is a Z now.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.1",
+  "body": "Your bird only grows when you click it.\n\n- A bird that is ready to grow no longer grows by itself when the cursor strokes it, when it is dropped, or from care commands. Click it (or use Grow Up in the launcher) when you want to watch it grow.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.1.dmg",
-    "size": 18503535,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.1/AcciDev-0.5.256.1.dmg",
-    "sha256": "dbd27f23ea440e35fd0ed56e8777f0000d6ce1876e26324875c89b2deb1ae913"
+    "name": "AcciDev-0.5.256.2.zip",
+    "size": 14874802,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.zip",
+    "sha256": "f4b9a41389cde24785ffc182ad5a94337d6d090e31fdcda04ff67a1abe02f600"
    },
    {
-    "name": "AcciDev-0.5.256.1.zip",
-    "size": 14875500,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.1/AcciDev-0.5.256.1.zip",
-    "sha256": "6e3562784e4d0b5ab6bd5e2d66fac58a19dc4ff160d7e4fdfb70d4a7708ac6cd"
+    "name": "AcciDev-0.5.256.2.dmg",
+    "size": 18502895,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.dmg",
+    "sha256": "808dd3938d798462a88908208c8a5614710f5d8c62c8d2bc24fea93d792d4d6c"
    }
   ]
  },
