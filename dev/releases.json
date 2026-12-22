@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.18",
-  "name": "Acci Dev 0.5.256.18",
+  "tag_name": "v0.5.256.19",
+  "name": "Acci Dev 0.5.256.19",
   "draft": false,
   "prerelease": false,
-  "body": "Owner accounts may take reserved usernames.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.18",
+  "body": "If you already use another window manager, Acci leaves its keys alone.\n\n- Window Management no longer takes its keyboard shortcuts until you allow Accessibility, so your other apps keep working in the meantime.\n- On a fresh install, if another window manager is already on your computer, Window Management starts turned off. Turn it on from its settings page whenever you want Acci to manage your windows instead.\n- If your window keys already overlap with another window manager, a tip points you to the Window Management settings.\n- [Windows] Win + arrow keys are left to your snapping tool when it already uses them.\n- Turned-off extensions stop listening entirely, including Clipboard History.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.19",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.18.zip",
-    "size": 15004742,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.18/AcciDev-0.5.256.18.zip",
-    "sha256": "1c5a321e4deac4bfa0d81f748becdcf5ffe25c15fcc79524224b4941945c730d"
+    "name": "AcciDev-0.5.256.19.zip",
+    "size": 15018139,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.zip",
+    "sha256": "7e49fa8e1a6b6c3e637b9ad5b47971ecc348b590af3e5dc3a577689da0dc971d"
    },
    {
-    "name": "AcciDev-0.5.256.18.dmg",
-    "size": 18636890,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.18/AcciDev-0.5.256.18.dmg",
-    "sha256": "10a0441c3d4bfbdba5cd011b013b196784c9584c591f47352c060521db7a1c55"
+    "name": "AcciDev-0.5.256.19.dmg",
+    "size": 18651948,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.dmg",
+    "sha256": "8b7b80c2e62f8f6baaa77b1ce660d851f634ab9c66c372105208ddc0e23a55a5"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.17",
-  "name": "Acci Dev Windows 0.5.256.17",
+  "tag_name": "win-v0.5.256.18",
+  "name": "Acci Dev Windows 0.5.256.18",
   "draft": false,
   "prerelease": false,
-  "body": "The daily usage signal also says which Nest Island bird is on the device, so usage counts stay accurate.\n\n- The daily usage signal now includes your bird's public Nest Island id, so a device and its bird are counted as one person.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.17",
+  "body": "Owner accounts may take reserved usernames.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.18",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.17-win-x64.zip",
-    "size": 104830788,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.17/acci-dev-0.5.256.17-win-x64.zip",
-    "sha256": "6af40388f921596179eb4ce0db464411ab8c194d7915976514d648509d74216f"
+    "name": "acci-dev-0.5.256.18-win-x64.zip",
+    "size": 104830659,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.18/acci-dev-0.5.256.18-win-x64.zip",
+    "sha256": "18df109f4581323f45bbc9e1df382cb0807e446d3773f29a6355d2f1802aa711"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.17.exe",
-    "size": 76214079,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.17/AcciDev-Setup-0.5.256.17.exe",
-    "sha256": "641cc9502635376624d5ec9448112ef94dcb9e35fa71647570cf34d661fa3a10"
+    "name": "AcciDev-Setup-0.5.256.18.exe",
+    "size": 76224348,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.18/AcciDev-Setup-0.5.256.18.exe",
+    "sha256": "8e45ac26693d22dff036f77c04bfef5a8264401e21ccd9f4c6ff6635ebe780b9"
    }
   ]
  }
