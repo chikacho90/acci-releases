@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.256",
-  "name": "Acci 0.5.256",
+  "tag_name": "v0.5.257",
+  "name": "Acci 0.5.257",
   "draft": false,
   "prerelease": false,
-  "body": "Add friends by username and 2 more\n\n- Add friends by username\n- Rare eggs are easier to find\n- Acci leaves your window manager's keys alone\n- Plus 24 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.256",
+  "body": "The bird no longer closes the launcher and 2 more\n\n- The bird no longer closes the launcher\n- [Mac] Esc in clipboard history goes back to the launcher again\n- Search and AI answers fixed\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.257",
   "assets": [
    {
-    "name": "Acci-0.5.256.dmg",
-    "size": 18621425,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.256/Acci-0.5.256.dmg",
-    "sha256": "6c11a16991fd711f67b77c483efb991517eee469df12a69616aad9431db8909f"
+    "name": "Acci-0.5.257.zip",
+    "size": 15013287,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip",
+    "sha256": "9b96dbb7ef984a9e420b293ce39a1e552ef55f9c89cfc4c7768f504e4bb1c18a"
    },
    {
-    "name": "Acci-0.5.256.zip",
-    "size": 15007189,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.256/Acci-0.5.256.zip",
-    "sha256": "f3549ef76f76bd42d694c9b3b824f1f11c1a8a95d55c9cb5c428a62259c28247"
+    "name": "Acci-0.5.257.dmg",
+    "size": 18622061,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.dmg",
+    "sha256": "54c31253a8165e44070c7a1b420f3e8f6ceda7c46130d3053a559466ee407565"
    }
   ],
   "pulled": [
