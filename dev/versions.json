@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.14",
+   "date": "2026-12-22T06:02:32Z",
+   "note": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.14-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.14/acci-dev-0.5.256.14-win-x64.zip",
+    "AcciDev-Setup-0.5.256.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.14/AcciDev-Setup-0.5.256.14.exe",
+    "AcciDev-0.5.256.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.14/AcciDev-0.5.256.14.dmg",
+    "AcciDev-0.5.256.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.14/AcciDev-0.5.256.14.zip"
+   }
+  },
+  {
    "v": "0.5.256.13",
    "date": "2026-12-22T05:50:23Z",
    "note": "Feedback page: filters answer at once and no longer repeat cards.",
@@ -1271,23 +1288,6 @@
     "Acci-0.5.251.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.251/Acci-0.5.251.zip",
     "acci-0.5.251-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/acci-0.5.251-win-x64.zip",
     "Acci-Setup-0.5.251.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/Acci-Setup-0.5.251.exe"
-   }
-  },
-  {
-   "v": "0.5.250.17",
-   "date": "2026-12-18T04:50:12Z",
-   "note": "The status shelf is bigger and easier to see.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.250.17-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/acci-dev-0.5.250.17-win-x64.zip",
-    "AcciDev-Setup-0.5.250.17.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.250.17/AcciDev-Setup-0.5.250.17.exe",
-    "AcciDev-0.5.250.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.dmg",
-    "AcciDev-0.5.250.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.17/AcciDev-0.5.250.17.zip"
    }
   }
  ]
