@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.260.1",
+   "date": "2026-12-22T10:32:33Z",
+   "note": "Shortcut clashes are easier to sort out.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.260.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.260.1/acci-dev-0.5.260.1-win-x64.zip",
+    "AcciDev-Setup-0.5.260.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.260.1/AcciDev-Setup-0.5.260.1.exe",
+    "AcciDev-0.5.260.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.260.1/AcciDev-0.5.260.1.dmg",
+    "AcciDev-0.5.260.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.260.1/AcciDev-0.5.260.1.zip"
+   },
+   "title": "Shortcut clashes are easier to sort out",
+   "items": [
+    "[Mac] The clash window reads another app's shortcut as it is set right now, not its default.",
+    "[Mac] When the keys you move something to also open another app, the clash window says so and has a button to open that app and change it there.",
+    "[Mac] Settings › General updates its clash warning at once after you move a shortcut."
+   ],
+   "ko": {
+    "title": "단축키 겹침을 풀기 쉬워졌어요",
+    "items": [
+     "[맥] 겹침 창이 다른 앱 단축키를 기본값이 아니라 지금 정해 둔 값으로 읽어요.",
+     "[맥] 옮길 키가 다른 앱도 연다면 겹침 창이 알려 주고, 그 앱을 열어 바꿀 수 있는 버튼이 있어요.",
+     "[맥] 단축키를 옮기면 설정 › 일반의 겹침 경고가 바로 바뀌어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.259.4",
    "date": "2026-12-22T10:18:51Z",
    "note": "A dropped bird falls, then opens its wings just above the ground",
@@ -2008,33 +2039,6 @@
      "자랄 준비가 된 새는 다른 새가 괴롭히는 동안 기다려요. 그 새를 쫓아내면 다시 빛나며 눌러 주길 기다려요.",
      "갓 깬 새는 자세히 보기를 열어야 어떤 새인지 알 수 있어요.",
      "빈 런처의 새 이야기에서 실제 새 알이 깨는 데 걸리는 날 수를 뺐어요. 내 알 이야기로 오해하지 않게요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.13",
-   "date": "2026-12-18T09:59:03Z",
-   "note": "Move the launcher up or down: drag it into place, or nudge it with the arrow keys.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.dmg",
-    "AcciDev-0.5.253.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.13/AcciDev-0.5.253.13.zip"
-   },
-   "title": "Put the launcher where you like it",
-   "items": [
-    "Drag the launcher up or down, or press ↑ ↓. Enter saves, Esc cancels.",
-    "It opens and closes while you edit, so you can see where the full list ends."
-   ],
-   "ko": {
-    "title": "런처를 원하는 높이에 둘 수 있어요",
-    "items": [
-     "런처를 위아래로 끌거나 ↑ ↓ 로 옮겨요. Enter로 저장, Esc로 취소해요.",
-     "고치는 동안 런처가 접혔다 펼쳐져서 다 펼친 모습이 어디까지 오는지 볼 수 있어요."
     ]
    }
   }
