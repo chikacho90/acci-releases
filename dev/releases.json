@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.258.2",
-  "name": "Acci Dev 0.5.258.2",
+  "tag_name": "v0.5.258.3",
+  "name": "Acci Dev 0.5.258.3",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird moves between screens the way they are arranged\n\n- [Mac] Flying to another screen, your bird leaves through the edge where the two screens meet and comes in at the same spot on the other side, also for screens stacked above or below.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.2",
+  "body": "The calculator converts units\n\n- Type \"1 inch\", \"30 pyeong\", \"72f\", \"5 lb to kg\" or \"100 km/h mph\" and the calculator card shows the answer, no AI needed.\n- Length, weight, area, volume, speed, temperature, data and time, plus Korean units like 평, 근 and 돈.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.258.2.dmg",
-    "size": 18704074,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.dmg",
-    "sha256": "6adbc708f55ffc79a515315796e0d1b3a0c8983869bd3829638a3f68255f9633"
+    "name": "AcciDev-0.5.258.3.zip",
+    "size": 15084363,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.3/AcciDev-0.5.258.3.zip",
+    "sha256": "9f7053ca512ef455de7085fdac544ee009794898863710ea97e42d4c1ef577ac"
    },
    {
-    "name": "AcciDev-0.5.258.2.zip",
-    "size": 15071139,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.zip",
-    "sha256": "c47d2e69db5c6abd26ea8f01137794f9905dddf156c1e5a0705a02a32c7699fd"
+    "name": "AcciDev-0.5.258.3.dmg",
+    "size": 18720759,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.3/AcciDev-0.5.258.3.dmg",
+    "sha256": "a82c91eff7f5bc10fa0007404fdb0fd80001397d15798eca7f4daec56edf5975"
    }
   ]
  },
