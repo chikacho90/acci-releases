@@ -86,6 +86,23 @@
    }
   },
   {
+   "v": "0.5.258",
+   "date": "2026-12-22T09:45:08Z",
+   "note": "Your bird follows your screen layout and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.258.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.258/Acci-0.5.258.dmg",
+    "Acci-0.5.258.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.258/Acci-0.5.258.zip",
+    "acci-0.5.258-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.258/acci-0.5.258-win-x64.zip",
+    "Acci-Setup-0.5.258.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.258/Acci-Setup-0.5.258.exe"
+   }
+  },
+  {
    "v": "0.5.257.4",
    "date": "2026-12-22T08:21:49Z",
    "note": "AI remembers more of the chat when your question needs it",
@@ -2036,31 +2053,6 @@
     "items": [
      "status를 치고 ↩를 누르면 런처 안 카드에 배·기분·깨끗함·기운이 같은 빛의 아이콘과 칸 넷으로 보여요",
      "둘 사이와 새가 하고 싶은 말은 아래에 나오고, ↩를 누르면 새로 고쳐요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.2",
-   "date": "2026-12-18T08:10:54Z",
-   "note": "The Usage page shows the Claude plan you have now",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.dmg",
-    "AcciDev-0.5.253.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.2/AcciDev-0.5.253.2.zip"
-   },
-   "title": "Usage shows the Claude plan you have now",
-   "items": [
-    "The plan badge next to Claude now follows the plan you have today, including Ultra. It used to keep the plan from the day you signed in to Claude Code."
-   ],
-   "ko": {
-    "title": "사용량에 지금 Claude 요금제가 보여요",
-    "items": [
-     "Claude 옆 요금제 표시가 지금 쓰는 요금제를 따라가요. Ultra도 보여요. 전에는 Claude Code에 로그인한 날의 요금제가 그대로 남아 있었어요."
     ]
    }
   }
