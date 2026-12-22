@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.257.2",
-  "name": "Acci Dev 0.5.257.2",
+  "tag_name": "v0.5.257.3",
+  "name": "Acci Dev 0.5.257.3",
   "draft": false,
   "prerelease": false,
-  "body": "Esc in clipboard history goes back to the launcher again\n\n- [Mac] After closing clipboard history opened with its shortcut, the launcher shortcut opens the launcher again, not clipboard history.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.257.2",
+  "body": "The launcher no longer closes on its own when your bird comes over, and the bird no longer flies back and forth.\n\n- Opening the launcher no longer closes it by itself right as the bird arrives (Mac).\n- The bird comes to the launcher in one smooth flight, and only takes the short way in when the launcher is far to the side or on another screen.\n- When the launcher closes, the bird lands on the nearest place below it instead of flying back to where it was.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.257.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.257.2.dmg",
-    "size": 18686942,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.dmg",
-    "sha256": "251361974761a21c21e45c961f03fb3a7b0b3a957c0e3ecf4f7e1e51d027ec17"
+    "name": "AcciDev-0.5.257.3.zip",
+    "size": 15050845,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.3/AcciDev-0.5.257.3.zip",
+    "sha256": "34bb237008eaef6df628b71688147f3e02ba6590bacc16ec8d2550e46fbc9a6d"
    },
    {
-    "name": "AcciDev-0.5.257.2.zip",
-    "size": 15052849,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.zip",
-    "sha256": "77b6074172f72b3dcec9efbf3f13a7534dffd56323e7d0cc12493c5a381086f7"
+    "name": "AcciDev-0.5.257.3.dmg",
+    "size": 18685921,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.3/AcciDev-0.5.257.3.dmg",
+    "sha256": "82d5109a2b36ad714b3fc3ffb4efa9b9dfb9700e614d7910e8acc6aefe9e414d"
    }
   ]
  },
