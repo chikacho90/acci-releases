@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.256.2",
+   "date": "2026-12-22T03:33:22Z",
+   "note": "Your bird only grows when you click it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.256.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.dmg",
+    "AcciDev-0.5.256.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.zip"
+   }
+  },
+  {
    "v": "0.5.256.1",
    "date": "2026-12-22T01:55:37Z",
    "note": "Sleeping birds on Nest Island show a clear Z.",
@@ -1255,21 +1270,6 @@
    "files": {
     "AcciDev-0.5.250.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.dmg",
     "AcciDev-0.5.250.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.7/AcciDev-0.5.250.7.zip"
-   }
-  },
-  {
-   "v": "0.5.250.6",
-   "date": "2026-12-17T11:33:48Z",
-   "note": "Nest Island keeps the bird you watch in view.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.250.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.6/AcciDev-0.5.250.6.dmg",
-    "AcciDev-0.5.250.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.6/AcciDev-0.5.250.6.zip"
    }
   }
  ]
