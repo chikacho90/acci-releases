@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.259.1",
+   "date": "2026-12-22T09:57:15Z",
+   "note": "The launcher learns what you meant",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.259.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.1/acci-dev-0.5.259.1-win-x64.zip",
+    "AcciDev-Setup-0.5.259.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.1/AcciDev-Setup-0.5.259.1.exe"
+   },
+   "title": "The launcher learns what you meant",
+   "items": [
+    "Choose AI, web or dictionary for a word once, and it comes first next time",
+    "Searches for pictures, news, videos or maps put web search first"
+   ],
+   "ko": {
+    "title": "런처가 원하는 걸 배워요",
+    "items": [
+     "어떤 말에서 AI·웹·사전 중 하나를 고르면 다음에 같은 말을 칠 때 그게 맨 위에 와요",
+     "사진·뉴스·영상·지도를 찾는 말이면 웹 검색이 먼저 나와요"
+    ]
+   }
+  },
+  {
    "v": "0.5.258.4",
    "date": "2026-12-22T09:47:51Z",
    "note": "Your bird comes down like it means it",
@@ -2026,35 +2053,6 @@
     "items": [
      "[맥] Acci를 업데이트하거나 다시 켜도 둥지섬이 그대로 열려 있어요. 새는 둥지섬을 닫을 때까지 섬에 있어요.",
      "[윈도우] 업데이트가 끝나면 둥지섬이 같은 자리에 다시 열려요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.7",
-   "date": "2026-12-18T08:30:46Z",
-   "note": "The launcher home can now show design principles.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.dmg",
-    "AcciDev-0.5.253.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.7/AcciDev-0.5.253.7.zip"
-   },
-   "title": "Design principles on the launcher home",
-   "items": [
-    "The launcher home has a new source, Design principles: short lines from classic design and usability principles, each with who said it.",
-    "It joins the mix by default, and you can turn it off or show it alone in Settings.",
-    "Bird lines on the launcher home now say who: \"You've spent 14 hours with Bori\", or \"your bird\" before it has a name."
-   ],
-   "ko": {
-    "title": "런처 홈에 디자인 원칙이 나와요",
-    "items": [
-     "런처 홈에 새 출처 ‘디자인 원칙’이 생겼어요. 디터 람스, 야콥 닐슨, 도널드 노먼 같은 디자인·사용성 원칙을 누구 말인지와 함께 한 줄씩 보여 줘요.",
-     "기본으로 섞여 나오고, 설정에서 끄거나 이것만 보이게 할 수 있어요.",
-     "런처 홈의 새 소식 줄이 누구와인지 말해요. ‘보리와 함께한 시간이 14시간이에요’처럼, 이름이 없으면 ‘내 새와’로요."
     ]
    }
   }
