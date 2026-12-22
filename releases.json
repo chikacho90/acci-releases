@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.254",
-  "name": "Acci 0.5.254",
+  "tag_name": "v0.5.255",
+  "name": "Acci 0.5.255",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback has its own page and 2 more\n\n- Send Feedback has its own page\n- Get extensions and games in one Store\n- Your bird's row shows your bird\n- Plus 19 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.254",
+  "body": "Find out your bird's kind one stage at a time and 2 more\n\n- Find out your bird's kind one stage at a time\n- Send Feedback tells you when an image didn't fit\n- Send Feedback is just the field\n- Plus 6 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.255",
   "assets": [
    {
-    "name": "Acci-0.5.254.dmg",
-    "size": 18438995,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.dmg",
-    "sha256": "85ee1c52d4eb14b1fbe916b5ab86efff8cb517c213a24f26ff9707c378b4bb67"
+    "name": "Acci-0.5.255.zip",
+    "size": 14837011,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.255/Acci-0.5.255.zip",
+    "sha256": "85fecc2d0d0d1117720d6e6cfe3c956eb5c7fd9c768bafd401eb9d0749516a90"
    },
    {
-    "name": "Acci-0.5.254.zip",
-    "size": 14838294,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.zip",
-    "sha256": "c76fcb00c6a3577c2845db1770fc459f3b767cb1b87c19d77646964bf1a23cfa"
+    "name": "Acci-0.5.255.dmg",
+    "size": 18438041,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.255/Acci-0.5.255.dmg",
+    "sha256": "ca8d92cdbdfffc0e6f954ceadab12583a02ce600b6aacfdde4dce9f9d2725948"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.254",
-  "name": "Windows 0.5.254",
+  "tag_name": "win-v0.5.255",
+  "name": "Windows 0.5.255",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback has its own page and 2 more\n\n- Send Feedback has its own page\n- Get extensions and games in one Store\n- Your bird's row shows your bird\n- Plus 19 smaller improvements and bug fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.254",
+  "body": "Find out your bird's kind one stage at a time and 2 more\n\n- Find out your bird's kind one stage at a time\n- Send Feedback tells you when an image didn't fit\n- Send Feedback is just the field\n- Plus 6 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.255",
   "assets": [
    {
-    "name": "acci-0.5.254-win-x64.zip",
-    "size": 104779723,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/acci-0.5.254-win-x64.zip",
-    "sha256": "555fa15439ff1835a64c7341dd8368ab78b109c18827dc8248021f17ae9047af"
+    "name": "acci-0.5.255-win-x64.zip",
+    "size": 104781034,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/acci-0.5.255-win-x64.zip",
+    "sha256": "d64197bbca213aa85855407b062b8291763551c992af1f69c4ce18bfa985e409"
    },
    {
-    "name": "Acci-Setup-0.5.254.exe",
-    "size": 76135377,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/Acci-Setup-0.5.254.exe",
-    "sha256": "68647177c7e0a3d24e1ddec2965f986199370cdc45a9147b84d3092892aa6485"
+    "name": "Acci-Setup-0.5.255.exe",
+    "size": 76124904,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/Acci-Setup-0.5.255.exe",
+    "sha256": "df45a54859b76b54530fbe1154a53cbedf12dabe1cf8ef95afb9edbdbd6bb8fe"
    }
   ],
   "pulled": [
