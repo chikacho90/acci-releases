@@ -3,20 +3,20 @@
   {
    "v": "0.5.257",
    "date": "2026-12-22",
-   "title": "AI remembers the chat when it matters and 2 more",
+   "title": "The bird no longer closes the launcher and 2 more",
    "items": [
-    "AI remembers the chat when it matters",
     "The bird no longer closes the launcher",
     "[Mac] Esc in clipboard history goes back to the launcher again",
-    "Plus 2 smaller improvements and bug fixes."
+    "Search and AI answers fixed",
+    "Plus one smaller improvement or bug fix."
    ],
    "ko": {
-    "title": "필요할 때 AI가 앞 대화를 더 기억해요 외 2가지",
+    "title": "새가 런처를 닫지 않아요 외 2가지",
     "items": [
-     "필요할 때 AI가 앞 대화를 더 기억해요",
      "새가 런처를 닫지 않아요",
      "[맥] 클립보드 기록에서 esc를 누르면 다시 런처로 돌아가요",
-     "그 밖에 작은 개선과 버그 수정 2가지가 들어 있어요."
+     "검색과 AI 답을 고쳤어요",
+     "그 밖에 작은 개선과 버그 수정 1가지가 들어 있어요."
     ]
    }
   },
