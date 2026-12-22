@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.256.3",
-   "date": "2026-12-22T03:41:55Z",
-   "note": "The feedback page shows what is applied, what needs a decision, and what is not checked yet and 1 more",
+   "v": "0.5.256.4",
+   "date": "2026-12-22T03:49:35Z",
+   "note": "Nest Island's words now float over the island.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,6 +11,23 @@
     "win": false
    },
    "files": {
+    "AcciDev-0.5.256.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.4/AcciDev-0.5.256.4.dmg",
+    "AcciDev-0.5.256.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.4/AcciDev-0.5.256.4.zip"
+   }
+  },
+  {
+   "v": "0.5.256.3",
+   "date": "2026-12-22T03:41:55Z",
+   "note": "The feedback page shows what is applied, what needs a decision, and what is not checked yet and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.3/acci-dev-0.5.256.3-win-x64.zip",
+    "AcciDev-Setup-0.5.256.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.3/AcciDev-Setup-0.5.256.3.exe",
     "AcciDev-0.5.256.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.3/AcciDev-0.5.256.3.dmg",
     "AcciDev-0.5.256.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.3/AcciDev-0.5.256.3.zip"
    }
@@ -1257,21 +1274,6 @@
    "files": {
     "AcciDev-0.5.250.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.9/AcciDev-0.5.250.9.dmg",
     "AcciDev-0.5.250.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.9/AcciDev-0.5.250.9.zip"
-   }
-  },
-  {
-   "v": "0.5.250.8",
-   "date": "2026-12-17T11:49:50Z",
-   "note": "Past release notes and the intro site describe features in Acci's own words.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.250.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.8/AcciDev-0.5.250.8.dmg",
-    "AcciDev-0.5.250.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.8/AcciDev-0.5.250.8.zip"
    }
   }
  ]
