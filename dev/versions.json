@@ -123,14 +123,16 @@
    "date": "2026-12-22T08:26:29Z",
    "note": "The bird no longer closes the launcher and 2 more",
    "mac": "out",
-   "win": null,
+   "win": "out",
    "dev": {
     "mac": false,
     "win": false
    },
    "files": {
     "Acci-0.5.257.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.dmg",
-    "Acci-0.5.257.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip"
+    "Acci-0.5.257.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip",
+    "acci-0.5.257-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/acci-0.5.257-win-x64.zip",
+    "Acci-Setup-0.5.257.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/Acci-Setup-0.5.257.exe"
    }
   },
   {
