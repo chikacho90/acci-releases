@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.8",
-  "name": "Acci Dev 0.5.256.8",
+  "tag_name": "v0.5.256.9",
+  "name": "Acci Dev 0.5.256.9",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback opens its own window, with up to 10 screenshots you can view, remove and reorder and 1 more\n\n- Send Feedback now opens in its own window that stays open while you use other apps, and items picked from Clipboard History paste right into it.\n- Pasted screenshots show as thumbnails on their own row below your text: click one to see it larger, × removes it, drag to reorder. Up to 10 images.\n- If a paste can't be attached, the window says why (too many, not an image, too big).\n- With an unfinished draft, you choose Continue Draft or New Feedback first.\n- The \"Send it as it is?\" step no longer shows an account line.\n- [Windows] Long feedback wraps and scrolls so the end you're typing stays in view.\n- Acci no longer warns that another app uses your launcher shortcut when you have cleared or turned off that shortcut in the app.\n- [Mac] In onboarding, a shared shortcut can be kept for Acci right there, or changed in the other app while onboarding waits on the same step, checks again when you come back and carries on.\n- [Windows] A launcher tool you have turned off no longer counts as using your shortcut.\n- Getting your first egg now offers \"Get an Egg Without Signing In\" and \"Sign In and Get an Egg\", and the picked choice explains the difference.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.8",
+  "body": "Add friends by searching their username and 1 more\n\n- Type `friends` and then a username to find someone, and press Enter to send a friend request. Press Enter on someone who already asked you to accept.\n- Friend requests you get sit at the top of the friends list: Enter accepts, and the actions menu declines.\n- When someone asks to be your friend, the empty launcher says so, and the first suggestion opens your friends list.\n- Settings › Account › Friends has a username search with Send Request, Accept and Decline buttons, and Cancel for requests you sent.\n- Friend codes, invite links and adding by email are gone from the app. Friends see your username instead, and invite links already sent now point to it.\n- Each applied item on the feedback page shows a short note on how it was fixed.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.9",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.8.dmg",
-    "size": 18538404,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.8/AcciDev-0.5.256.8.dmg",
-    "sha256": "a460aa71e122bdc990f61a3cb542ccd5896a9aac0819e827c48512b896c4bdac"
+    "name": "AcciDev-0.5.256.9.zip",
+    "size": 14950686,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.zip",
+    "sha256": "7ab4cb1b90c9facb49291bd54690b222f0f555bef4302aae07a73ff3accf616f"
    },
    {
-    "name": "AcciDev-0.5.256.8.zip",
-    "size": 14917497,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.8/AcciDev-0.5.256.8.zip",
-    "sha256": "58f848550cfc28e9bdae62f4ee96c5514e61c486877ef9eda7446cc273d54e43"
+    "name": "AcciDev-0.5.256.9.dmg",
+    "size": 18573339,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.dmg",
+    "sha256": "91017e995f316b3bd1cd37c5e7d657fc6d5b69a8eec9acc6655574c420ce448a"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.7",
-  "name": "Acci Dev Windows 0.5.256.7",
+  "tag_name": "win-v0.5.256.8",
+  "name": "Acci Dev Windows 0.5.256.8",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird always lives on Nest Island.\n\n- The \"Show my bird on Nest Island\" switch is gone. Your bird is always on Nest Island, and the only choice is whether others see its name. If you had turned it off, your bird comes back to the island.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.7",
+  "body": "Send Feedback opens its own window, with up to 10 screenshots you can view, remove and reorder and 1 more\n\n- Send Feedback now opens in its own window that stays open while you use other apps, and items picked from Clipboard History paste right into it.\n- Pasted screenshots show as thumbnails on their own row below your text: click one to see it larger, × removes it, drag to reorder. Up to 10 images.\n- If a paste can't be attached, the window says why (too many, not an image, too big).\n- With an unfinished draft, you choose Continue Draft or New Feedback first.\n- The \"Send it as it is?\" step no longer shows an account line.\n- [Windows] Long feedback wraps and scrolls so the end you're typing stays in view.\n- Acci no longer warns that another app uses your launcher shortcut when you have cleared or turned off that shortcut in the app.\n- [Mac] In onboarding, a shared shortcut can be kept for Acci right there, or changed in the other app while onboarding waits on the same step, checks again when you come back and carries on.\n- [Windows] A launcher tool you have turned off no longer counts as using your shortcut.\n- Getting your first egg now offers \"Get an Egg Without Signing In\" and \"Sign In and Get an Egg\", and the picked choice explains the difference.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.8",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.7-win-x64.zip",
-    "size": 104799038,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.7/acci-dev-0.5.256.7-win-x64.zip",
-    "sha256": "ccddf91865af75aee40b79dd85473539fa2e6f765a64c938ec2749b01068386a"
+    "name": "acci-dev-0.5.256.8-win-x64.zip",
+    "size": 104809728,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.8/acci-dev-0.5.256.8-win-x64.zip",
+    "sha256": "a920879666f50edb8b39fe5ddc28c034b287b588d4135af02124d6750e5e2833"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.7.exe",
-    "size": 76174710,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.7/AcciDev-Setup-0.5.256.7.exe",
-    "sha256": "28cb490e57790ed6a4797ad2d0394ed19ee5e6d7dd8348f049a8306eb1f485ea"
+    "name": "AcciDev-Setup-0.5.256.8.exe",
+    "size": 76186535,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.8/AcciDev-Setup-0.5.256.8.exe",
+    "sha256": "3c4f7a8ffb7629278c291cefb98008465f3df2c8d7bb3b966575b97201b127bb"
    }
   ]
  }
