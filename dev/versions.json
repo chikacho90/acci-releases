@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.258.1",
+   "date": "2026-12-22T09:22:31Z",
+   "note": "Settings sync keeps changes from every Mac",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.258.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.1/acci-dev-0.5.258.1-win-x64.zip",
+    "AcciDev-Setup-0.5.258.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.1/AcciDev-Setup-0.5.258.1.exe",
+    "AcciDev-0.5.258.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.1/AcciDev-0.5.258.1.dmg",
+    "AcciDev-0.5.258.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.1/AcciDev-0.5.258.1.zip"
+   },
+   "title": "Settings sync keeps both changes",
+   "items": [
+    "[Mac] Two Macs changing different parts of a setting no longer overwrite each other",
+    "An AI chat that couldn't be saved now says so"
+   ],
+   "ko": {
+    "title": "설정 싱크가 두 기기의 변경을 다 지켜요",
+    "items": [
+     "[맥] 두 맥에서 같은 설정의 다른 부분을 바꾸면 둘 다 남아요",
+     "AI 대화를 저장하지 못하면 답 아래에 알려요"
+    ]
+   }
+  },
+  {
    "v": "0.5.257.4",
    "date": "2026-12-22T08:21:49Z",
    "note": "AI remembers more of the chat when your question needs it",
@@ -2029,33 +2058,6 @@
     "Acci-0.5.253.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.zip",
     "acci-0.5.253-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/acci-0.5.253-win-x64.zip",
     "Acci-Setup-0.5.253.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"
-   }
-  },
-  {
-   "v": "0.5.252.8",
-   "date": "2026-12-18T07:18:06Z",
-   "note": "Controlling your bird feels quicker and smoother.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.252.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.dmg",
-    "AcciDev-0.5.252.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.8/AcciDev-0.5.252.8.zip"
-   },
-   "title": "Controlling your bird feels quicker",
-   "items": [
-    "Hold an arrow key and your bird walks on smoothly; let go and it stops right there, press the other way and it turns at once",
-    "An egg rolls on without jumps, and Space pressed while rolling or in the air is no longer lost"
-   ],
-   "ko": {
-    "title": "내 새 조작이 더 빠르고 부드러워졌어요",
-    "items": [
-     "방향키를 누르고 있으면 끊김 없이 쭉 걷고, 떼면 그 자리에 서고, 반대로 누르면 바로 돌아서요",
-     "알이 튀지 않고 이어서 구르고, 구르거나 뛰는 중에 누른 스페이스도 빠지지 않아요"
-    ]
    }
   }
  ]
