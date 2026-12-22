@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.22",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.22.zip",
-    "size": 15044745,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.22/AcciDev-0.5.256.22.zip",
-    "sha256": "7fd732bc2400bba0016453774406b4655a4e1724dd85bdbec9cf672619383e38"
-   },
-   {
     "name": "AcciDev-0.5.256.22.dmg",
     "size": 18679689,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.22/AcciDev-0.5.256.22.dmg",
     "sha256": "131e7cc301a3f0f2a3b42127774443ddecbb50d4c669b2e7078cc1c75b02b1b7"
+   },
+   {
+    "name": "AcciDev-0.5.256.22.zip",
+    "size": 15044745,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.22/AcciDev-0.5.256.22.zip",
+    "sha256": "7fd732bc2400bba0016453774406b4655a4e1724dd85bdbec9cf672619383e38"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.21",
-  "name": "Acci Dev Windows 0.5.256.21",
+  "tag_name": "win-v0.5.256.22",
+  "name": "Acci Dev Windows 0.5.256.22",
   "draft": false,
   "prerelease": false,
-  "body": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more\n\n- If the launcher opens on another screen, or far across the same one, your bird slips off the nearest side of its screen and glides down onto the launcher from just above it.\n- If you close the launcher while it is still on its way, it goes straight back to where it was.\n- The developer account can list Acci Dev builds waiting to be released, open each one's changes, and release from there.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.21",
+  "body": "Closing the launcher no longer leaves a faint trace behind.\n\n- [Mac] The closed launcher left a faint outline (and sometimes a tooltip) where it was. It now leaves nothing on screen.\n- [Windows] A tooltip or menu that was open when the launcher closed now closes with it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.22",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.21-win-x64.zip",
-    "size": 104840148,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.21/acci-dev-0.5.256.21-win-x64.zip",
-    "sha256": "6f571fc282efbd773e08d2b56d9b929ec412d6ca7513df9bd85c55ee0318cd78"
+    "name": "acci-dev-0.5.256.22-win-x64.zip",
+    "size": 104840486,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.22/acci-dev-0.5.256.22-win-x64.zip",
+    "sha256": "05859e0cf1e9f1233f50aec637c5884d47d6691ad68dedd3936647219b7b8add"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.21.exe",
-    "size": 76200357,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.21/AcciDev-Setup-0.5.256.21.exe",
-    "sha256": "4ead36d2d1d3d8ff00b7954267267d98f52fda47787378c13b98d2dad0c4d682"
+    "name": "AcciDev-Setup-0.5.256.22.exe",
+    "size": 76191210,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.22/AcciDev-Setup-0.5.256.22.exe",
+    "sha256": "7b643bbd5a7425bf8820d79360591c9d2684dced7b0346e1b920046bf80df91a"
    }
   ]
  }
