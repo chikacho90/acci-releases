@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.17",
+   "date": "2026-12-22T06:28:31Z",
+   "note": "The daily usage signal also says which Nest Island bird is on the device, so usage counts stay accurate.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.17-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.17/acci-dev-0.5.256.17-win-x64.zip",
+    "AcciDev-Setup-0.5.256.17.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.17/AcciDev-Setup-0.5.256.17.exe",
+    "AcciDev-0.5.256.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.17/AcciDev-0.5.256.17.dmg",
+    "AcciDev-0.5.256.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.17/AcciDev-0.5.256.17.zip"
+   }
+  },
+  {
    "v": "0.5.256.16",
    "date": "2026-12-22T06:21:13Z",
    "note": "Search no longer lists stray copies of apps.",
@@ -1275,21 +1292,6 @@
    "files": {
     "AcciDev-0.5.251.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.dmg",
     "AcciDev-0.5.251.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.3/AcciDev-0.5.251.3.zip"
-   }
-  },
-  {
-   "v": "0.5.251.2",
-   "date": "2026-12-18T05:24:58Z",
-   "note": "App search finds apps kept inside folders and apps typed by the first letters of their words.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.251.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.dmg",
-    "AcciDev-0.5.251.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.zip"
    }
   }
  ]
