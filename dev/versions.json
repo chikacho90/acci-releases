@@ -74,6 +74,23 @@
    }
   },
   {
+   "v": "0.5.259",
+   "date": "2026-12-22T10:16:38Z",
+   "note": "The calculator converts units and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.259.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.dmg",
+    "Acci-0.5.259.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.zip",
+    "acci-0.5.259-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/acci-0.5.259-win-x64.zip",
+    "Acci-Setup-0.5.259.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/Acci-Setup-0.5.259.exe"
+   }
+  },
+  {
    "v": "0.5.258.4",
    "date": "2026-12-22T09:47:51Z",
    "note": "Your bird comes down like it means it",
@@ -2016,33 +2033,6 @@
     "title": "둥지섬에서 나무에 가려도 새가 보여요",
     "items": [
      "새를 따라가는 동안 그 앞을 가리는 잎·줄기·둥지·바위가 옅은 유리처럼 비쳐서, 잎 속 깊이 있어도 새가 보여요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.11",
-   "date": "2026-12-18T09:41:32Z",
-   "note": "Your bird can run now.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.dmg",
-    "AcciDev-0.5.253.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.11/AcciDev-0.5.253.11.zip"
-   },
-   "title": "Your bird can run",
-   "items": [
-    "In Control My Bird, hold Shift while moving and your bird runs faster (an egg rolls faster too)",
-    "Fixed your bird flashing to another spot for a moment while you move it left and right"
-   ],
-   "ko": {
-    "title": "내 새가 달릴 수 있어요",
-    "items": [
-     "내 새 조작하기에서 움직이는 동안 Shift를 누르고 있으면 더 빨리 달려요(알은 더 빨리 굴러요)",
-     "좌우로 움직일 때 새가 잠깐 다른 자리에 번쩍 보이던 문제를 고쳤어요"
     ]
    }
   }
