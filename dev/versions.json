@@ -7,12 +7,14 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.258.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.4/acci-dev-0.5.258.4-win-x64.zip",
-    "AcciDev-Setup-0.5.258.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.4/AcciDev-Setup-0.5.258.4.exe"
+    "AcciDev-Setup-0.5.258.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.4/AcciDev-Setup-0.5.258.4.exe",
+    "AcciDev-0.5.258.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.4/AcciDev-0.5.258.4.dmg",
+    "AcciDev-0.5.258.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.4/AcciDev-0.5.258.4.zip"
    },
    "title": "Your bird comes down like it means it",
    "items": [
