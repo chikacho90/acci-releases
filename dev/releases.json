@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.256.20",
-  "name": "Acci Dev 0.5.256.20",
+  "tag_name": "v0.5.256.21",
+  "name": "Acci Dev 0.5.256.21",
   "draft": false,
   "prerelease": false,
-  "body": "Developer tools now follow the signed-in developer account.\n\n- Developer-only commands show only while signed in with the developer account, in both apps, and nowhere else.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.20",
+  "body": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more\n\n- If the launcher opens on another screen, or far across the same one, your bird slips off the nearest side of its screen and glides down onto the launcher from just above it.\n- If you close the launcher while it is still on its way, it goes straight back to where it was.\n- The developer account can list Acci Dev builds waiting to be released, open each one's changes, and release from there.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.21",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.20.dmg",
-    "size": 18654935,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.dmg",
-    "sha256": "8f906348bc5cbd65282b1972d357affcb9e7f5eeb2e879056bab012f96fb2cd7"
+    "name": "AcciDev-0.5.256.21.zip",
+    "size": 15043075,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.zip",
+    "sha256": "912dbacbcf5abf9f4855654b2fa3e54450e93c9d4dda2501fecc777d346fd92a"
    },
    {
-    "name": "AcciDev-0.5.256.20.zip",
-    "size": 15022997,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.zip",
-    "sha256": "caca8372eaa5b680e79f31907164f83183cc3f79a6b075c3c00585a18f141636"
+    "name": "AcciDev-0.5.256.21.dmg",
+    "size": 18678112,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.dmg",
+    "sha256": "b7bb9b9c36cecf4bc7a7a54b40f3d0cee801637cb1349f3c5f993997b266066a"
    }
   ]
  },
