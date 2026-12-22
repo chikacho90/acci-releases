@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.256.21",
+   "date": "2026-12-22T07:00:43Z",
+   "note": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.256.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.dmg",
+    "AcciDev-0.5.256.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.zip"
+   },
+   "title": "A calmer arrival on the launcher",
+   "items": [
+    "When the launcher opens on another screen or far away, your bird slips off the side of its screen and glides down from just above the launcher, instead of flying all the way across.",
+    "Close the launcher while it is on its way, and it goes straight back to where it was."
+   ],
+   "ko": {
+    "title": "런처로 오는 새가 차분해졌어요",
+    "items": [
+     "런처가 다른 화면이나 멀리서 열리면, 새가 화면을 가로질러 날아오지 않고 제 화면 옆으로 살짝 빠졌다가 런처 바로 위에서 내려앉아요.",
+     "오는 도중에 런처를 닫으면 원래 있던 자리로 바로 돌아가요."
+    ]
+   }
+  },
+  {
    "v": "0.5.256.20",
    "date": "2026-12-22T06:52:44Z",
    "note": "Developer tools now follow the signed-in developer account.",
@@ -2015,33 +2042,6 @@
     "title": "업데이트 뒤에도 똥이 그대로예요",
     "items": [
      "치우지 않은 똥은 Acci를 다시 켜자마자, 업데이트 뒤에도 제자리에 그대로 있어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.251.7",
-   "date": "2026-12-18T06:06:12Z",
-   "note": "Named birds wear their name on Nest Island.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.251.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/acci-dev-0.5.251.7-win-x64.zip",
-    "AcciDev-Setup-0.5.251.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/AcciDev-Setup-0.5.251.7.exe",
-    "AcciDev-0.5.251.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg",
-    "AcciDev-0.5.251.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip"
-   },
-   "title": "Name tags on Nest Island",
-   "items": [
-    "Every named bird now shows a small name tag over its head. Your bird's tag is gold, and the bird you're watching is blue."
-   ],
-   "ko": {
-    "title": "둥지섬에 이름표가 생겼어요",
-    "items": [
-     "이름을 지은 새마다 머리 위에 작은 이름표가 떠요. 내 새는 노란색, 보고 있는 새는 하늘색이에요."
     ]
    }
   }
