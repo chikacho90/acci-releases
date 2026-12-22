@@ -461,6 +461,8 @@ function liftCoplanar(boxes) {
   return boxes;
 }
 // ---------------- beaks ----------------
+// [beak:start] lab/egg-adopt/beak.js holds this same text (without `export`) for the adoption screen's guide magpie;
+// change both together (.github/scripts/check-beaks.mjs compares them).
 // The app's dolls don't show birds.json's beaks as they are (우 12-13 "부리가 좀 더 부리다울 순 없나"): an upper beak with a
 // dark gap and a long flat lower beak under it looked like an open mouth with its tongue out. On load the app splits the head
 // off the young and grown birds (BirdLook.withHead) and builds a closed beak cut on a slant (BirdLook.shapeBeak, every stage
@@ -606,7 +608,8 @@ export function shapeBeak(id, parts) {
   const main = maxBy(bx.filter((b) => !b.eye && (!eyes.length || (b.a[1] < ey1 && b.b[1] > ey0))), vol); if (!main) return parts;
   const jaw = jawOf(bx, main.b[0]); if (!jaw.length) return parts;
   const r = rebuildBeak(bx.filter((_, i) => !jaw.includes(i)), jaw.map((i) => bx[i]), main.b[0], kin, true); if (!r) return parts;
-  out[bi] = { ...parts[bi], boxes: [...r.head, ...r.jaw] };
+  // the lower beak's boxes are marked, so a page that opens the beak (the adoption screen's guide) can find them
+  out[bi] = { ...parts[bi], boxes: [...r.head, ...r.jaw.map((b) => ({ ...b, jaw: true }))] };
   return out;
 }
 
@@ -616,6 +619,7 @@ export function birdParts(ch, eyeAt = 9) {
   const parts = ch.parts.map((p) => ({ n: p.n, piv: (p.piv || [0, 0, 0]).map(f32), rz: p.rz || 0, boxes: p.b.map((b) => boxOf(b, eyeAt)) }));
   return /^(egg|hatch|chick)\./.test(id) ? parts : shapeBeak(id, withHead(id, parts));
 }
+// [beak:end]
 
 const SHARED = { ink: '#1d1b22', white: '#ffffff', glow: '#fff6c8' };   // colours every model shares (birds.json leaves them out)
 const SC = 0.11;   // model units to island blocks: an adult magpie is about one block tall
