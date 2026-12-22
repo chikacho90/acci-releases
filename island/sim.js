@@ -403,13 +403,22 @@ const FACES = [
   [[0, 0, -1], [[1, 0, 0], [0, 0, 0], [0, 1, 0], [1, 1, 0]]],
 ];
 // boxes: [x0,y0,z0,x1,y1,z1,hex]; each box gets a soft top-to-bottom shade
+// b[7], when there, is a box cut on a slant (a beak, shapeBeak): its +x face is [y0, y1, z0, z1] instead of the box's own
 function boxGeo(THREE, boxes, top = 1.05, bot = 0.84) {
   const pos = [], nor = [], col = [], idx = []; const c = new THREE.Color(); let v = 0;
   for (const b of boxes) {
-    c.setHex(b[6]);
+    c.setHex(b[6]); const t = b[7];
     for (const [n, cs] of FACES) {
-      for (const s of cs) {
-        pos.push(s[0] ? b[3] : b[0], s[1] ? b[4] : b[1], s[2] ? b[5] : b[2]); nor.push(...n);
+      const q = cs.map((s) => s[0] && t ? [b[3], s[1] ? t[1] : t[0], s[2] ? t[3] : t[2]] : [s[0] ? b[3] : b[0], s[1] ? b[4] : b[1], s[2] ? b[5] : b[2]]);
+      let nn = n;
+      if (t) {   // a slanted face has its own normal
+        const cr = (o, p1, p2) => { const u = p1.map((x, i) => x - o[i]), w = p2.map((x, i) => x - o[i]); return [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]]; };
+        let m = cr(q[0], q[1], q[2]); if (Math.hypot(...m) < 1e-9) m = cr(q[0], q[2], q[3]);
+        const l = Math.hypot(...m); if (l > 1e-9) nn = m.map((x) => x / l);
+      }
+      for (let j = 0; j < 4; j++) {
+        const s = cs[j];
+        pos.push(...q[j]); nor.push(...nn);
         const k = s[1] ? top : bot; col.push(c.r * k, c.g * k, c.b * k);
       }
       idx.push(v, v + 1, v + 2, v, v + 2, v + 3); v += 4;
@@ -451,6 +460,163 @@ function liftCoplanar(boxes) {
   boxes.forEach((b, i) => { for (let f = 0; f < 6; f++) if (lv[i][f]) b[f] += (f < 3 ? -1 : 1) * LIFT * lv[i][f]; });
   return boxes;
 }
+// ---------------- beaks ----------------
+// The app's dolls don't show birds.json's beaks as they are (우 12-13 "부리가 좀 더 부리다울 순 없나"): an upper beak with a
+// dark gap and a long flat lower beak under it looked like an open mouth with its tongue out. On load the app splits the head
+// off the young and grown birds (BirdLook.withHead) and builds a closed beak cut on a slant (BirdLook.shapeBeak, every stage
+// with a beak since 우 12-22 "새끼나 땅딸이나 모든 애들한테 부리 모양이 신형버전으로"). The island read birds.json as it is, so
+// its birds still had the old beak (우 12-22 "둥지섬에서 확인해봤는데 왜 애들 부리가 … 전 디자인이지?"). These are the same
+// steps as the Mac birdlook.swift and Windows BirdLook.cs; change all three together. Boxes here are objects
+// { a: [x, y, z], b: [x, y, z], color, level, alt, eye, tip } with tip the +x face [y0, y1, z0, z1] of a box cut on a slant.
+const BEAK_KIN = {};
+for (const [k, ids] of Object.entries({
+  duck: 'duck spotbill mandarin merganser baers swan', parrot: 'parrot cockatiel lovebird fischer macaw hyacinth greyparrot cockatoo', kakapo: 'kakapo',
+  raptor: 'kestrel hawk gyr saker buzzard goshawk eagle baldeagle steller phileagle', vulture: 'vulture', owl: 'eagleowl snowyowl barnowl',
+  kingfisher: 'kingfisher', hoopoe: 'hoopoe', hummingbird: 'hummingbird', kiwi: 'kiwi',
+})) for (const id of ids.split(' ')) BEAK_KIN[id] = k;
+const KEEP_KIN = new Set(['raptor', 'vulture', 'owl', 'kingfisher', 'hoopoe', 'hummingbird', 'kiwi']);   // hooked, long or curved: drawn as they are
+const KEEP_SP = new Set(['pelican', 'shoebill', 'spoonbill', 'hornbill']);   // pouch, shoe, spoon, casque
+const f32 = Math.fround;   // the apps count in 32-bit floats
+const vol = (b) => (b.b[0] - b.a[0]) * (b.b[1] - b.a[1]) * (b.b[2] - b.a[2]);
+const maxBy = (list, f) => { let r = null, v = -Infinity; for (const x of list) { const k = f(x); if (k > v) { v = k; r = x; } } return r; };
+const minBy = (list, f) => { let r = null, v = Infinity; for (const x of list) { const k = f(x); if (k < v) { v = k; r = x; } } return r; };
+const boxOf = (b, eyeAt) => ({ a: [b[0], b[1], b[2]].map(f32), b: [b[3], b[4], b[5]].map(f32), color: b[6] ?? 'ink', level: b.length > 7 && eyeAt !== 7 ? b[7] ?? 1 : 1, alt: b.length > 8 && eyeAt !== 7 ? b[8] ?? '' : '', eye: b[eyeAt] === 1 });
+
+/** The lower beak's boxes in front of the head (front face at x mx1): the lowest beak box and those up to its height, when an
+ *  upper beak sits over it (a pigeon's one-piece beak has none). BirdLook.jawOf. */
+export function jawOf(bx, mx1) {
+  const cand = bx.map((_, i) => i).filter((i) => !bx[i].eye && bx[i].a[0] >= f32(mx1 - 0.01) && f32(bx[i].b[0] - bx[i].a[0]) >= f32(0.15));
+  const lo = minBy(cand, (i) => bx[i].a[1]);
+  if (lo == null || bx[lo].a[0] > f32(mx1 + 0.1) || !cand.some((i) => bx[i].a[1] >= f32(bx[lo].b[1] - 0.01))) return [];
+  return cand.filter((i) => bx[i].b[1] <= f32(bx[lo].b[1] + 0.01) && bx[i].a[0] <= f32(mx1 + 0.1));
+}
+
+/** Young and grown birds: the head (boxes from the neck up, found at eye height) and the lower beak as parts of their own.
+ *  BirdLook.withHead. Parts are { n, piv, rz, boxes }. */
+export function withHead(id, parts) {
+  if (!(id.startsWith('young.') || id.startsWith('adult.')) || parts.some((p) => p.n === 'head')) return parts;
+  const bi = parts.findIndex((p) => p.n === 'body'); if (bi < 0) return parts;
+  const bx = parts[bi].boxes, eyes = bx.filter((b) => b.eye);
+  if (!eyes.length) return parts;
+  const ey0 = Math.min(...eyes.map((b) => b.a[1])), ey1 = Math.max(...eyes.map((b) => b.b[1]));
+  const over = bx.filter((b) => !b.eye && b.a[1] < ey1 && b.b[1] > ey0);
+  if (!over.length) return parts;
+  const neck = Math.min(...over.map((b) => b.a[1])), y0 = Math.min(...bx.map((b) => b.a[1])), y1 = Math.max(...bx.map((b) => b.b[1]));
+  if (f32(y1 - y0) <= f32(0.5)) return parts;
+  const fr = f32(f32(neck - y0) / f32(y1 - y0));
+  if (fr < f32(0.3) || fr > f32(0.85)) return parts;
+  const isHead = bx.map((b) => b.eye || b.a[1] >= f32(neck - 0.01) || f32(f32(b.a[1] + b.b[1]) / 2) >= neck);
+  const rest = bx.map((_, i) => i).filter((i) => !isHead[i]);
+  if (!rest.length || rest.length === bx.length) return parts;
+  const big = Math.max(...rest.map((i) => vol(bx[i])));
+  const fronts = rest.filter((i) => vol(bx[i]) >= f32(big * 0.1)).map((i) => bx[i].b[0]), front = fronts.length ? Math.max(...fronts) : 0;
+  const reach = f32(f32(y1 - y0) * 0.15);
+  for (const i of rest) if (vol(bx[i]) < f32(big * 0.1) && bx[i].a[0] >= f32(front - 0.01) && bx[i].b[1] >= f32(neck - reach)) isHead[i] = true;
+  let head = bx.filter((_, i) => isHead[i]);
+  const torso = bx.filter((_, i) => !isHead[i]);
+  if (!torso.length) return parts;
+  const ne = head.filter((b) => !b.eye);
+  const main = maxBy(ne, vol);
+  if (!main || ne.reduce((t, b) => t + vol(b), 0) >= torso.reduce((t, b) => t + vol(b), 0) * 3) return parts;
+  const piv = [f32(f32(main.a[0] + main.b[0]) / 2), neck, 0];
+  const under = torso.filter((b) => b.b[1] >= f32(neck - 0.01) && b.a[1] < neck);
+  if (under.length) {
+    const nx0 = f32(Math.max(main.a[0], Math.min(...under.map((b) => b.a[0]))) + 0.05), nx1 = f32(Math.min(main.b[0], Math.max(...under.map((b) => b.b[0]))) - 0.05);
+    const nz0 = f32(Math.max(main.a[2], Math.min(...under.map((b) => b.a[2]))) + 0.05), nz1 = f32(Math.min(main.b[2], Math.max(...under.map((b) => b.b[2]))) - 0.05);
+    const depth = Math.min(f32(f32(y1 - y0) * 0.14), f32(f32(neck - y0) - 0.1));
+    if (nx1 > nx0 && nz1 > nz0 && depth > f32(0.1)) head.unshift({ a: [nx0, f32(neck - depth), nz0], b: [nx1, f32(neck + 0.02), nz1], color: main.color, level: 1, alt: '', eye: false });
+  }
+  const mx1 = main.b[0], jaw = jawOf(head, mx1), jawBoxes = jaw.map((i) => head[i]);
+  if (jaw.length) head = head.filter((_, i) => !jaw.includes(i));
+  const out = parts.slice();
+  out[bi] = { ...parts[bi], boxes: torso };
+  out.push({ n: 'head', piv, rz: 0, boxes: head });
+  if (jawBoxes.length) out.push({ n: 'jaw', piv: [mx1, Math.max(...jawBoxes.map((b) => b.b[1])), 0], rz: 0, boxes: jawBoxes });
+  return out;
+}
+
+/** A closed beak from the boxes holding the upper beak (head) and the lower beak's (jaw), or null (a narrow gap, …).
+ *  BirdLook.rebuildBeak. */
+function rebuildBeak(head, jawB, mx1, kin, small) {
+  const front = (b) => !b.eye && b.a[0] >= f32(mx1 - 0.01) && f32(b.b[0] - b.a[0]) >= f32(0.15);
+  // small (a stubby's or the guide's beak inside the body): a gap of one block will do, and a beak as dark as ink is a beak
+  const inkBeak = small && !head.some((b) => front(b) && b.color !== 'ink');
+  const isUp = (b) => front(b) && (inkBeak || b.color !== 'ink');
+  const lj = maxBy(jawB.filter((b) => inkBeak || b.color !== 'ink'), vol), u = maxBy(head.filter(isUp), vol);
+  if (!lj || !u) return null;
+  const same = (b) => isUp(b) && b.color === u.color;   // another colour (a parrot's cere, a crest) stays
+  const up = head.filter(same);
+  const gap = f32(Math.min(...up.map((b) => b.a[1])) - lj.b[1]);
+  if (gap < f32(small ? 0.15 : 0.3)) return null;
+  const ulen = f32(Math.max(...up.map((b) => b.b[0])) - mx1), jlen = f32(lj.b[0] - mx1);
+  const len = f32(Math.max(ulen, f32(f32(ulen + jlen) / 2)) + 0.06);
+  const top = u.b[1], bot = lj.a[1], seam = f32(lj.b[1] + f32(gap * 0.45));
+  const cz = f32(f32(u.a[2] + u.b[2]) / 2), zh = f32(f32(f32(u.b[2] - u.a[2]) + f32(lj.b[2] - lj.a[2])) / 4);
+  const hu = f32(top - seam), hl = f32(seam - bot);
+  // segments: [tip x share, top, bottom, width share]; heights as shares from the seam (upper beak up, lower beak down)
+  const [upper, lower, lowerLen] = kin === 'duck' ? [[[1, 0.7, 0, 0.9]], [[1, 0.65, 0, 0.9]], 0.94]
+    : ['parrot', 'kakapo', 'raptor', 'vulture', 'owl'].includes(kin) ? [[[1, 0.55, -0.3, 0.6]], [[1, 0.55, 0, 0.7]], 0.6]
+    : [[[1, 0.4, 0, 0.55]], [[1, 0.4, 0, 0.55]], 0.86];
+  const seg = (x0, x1, b0, b1, bw, t0, t1, tw, color, level, alt) =>
+    ({ a: [x0, b0, f32(cz - bw)], b: [x1, b1, f32(cz + bw)], color, level, alt, eye: false, tip: [t0, t1, f32(cz - tw), f32(cz + tw)] });
+  const newHead = head.filter((b) => !same(b) && !(b.color === 'ink' && !b.eye && b.a[0] >= f32(mx1 - 0.01)));
+  const newJaw = jawB.filter((b) => b.color !== 'ink' && b !== lj);
+  const F = (...v) => v.reduce((x, y) => f32(x * y));   // products in 32-bit
+  let px = f32(mx1 - 0.01), ph = 1, pl = 0, pw = 1, pf = 0;
+  for (const [x, h, l, w] of upper) {
+    const nx = f32(mx1 + F(len, x));
+    newHead.push(seg(px, nx, f32(seam + F(hu, pl)), f32(seam + F(hu, ph)), F(zh, pw), f32(seam + F(hu, l)), f32(seam + F(hu, h)), F(zh, w), u.color, u.level, u.alt));
+    // the line of the mouth, to the lower beak's tip: a dark band standing out a hair so it shows from the side
+    if (pl === 0 && pf < lowerLen) {
+      const ex = Math.min(x, lowerLen), k = f32(f32(ex - pf) / f32(x - pf)), ew = f32(pw + F(f32(w - pw), k));
+      newHead.push(seg(px, f32(mx1 + F(len, ex)), f32(seam - 0.05), f32(seam + 0.04), f32(F(zh, pw) + 0.015), f32(seam - 0.05), f32(seam + 0.04), f32(F(zh, ew) + 0.015), 'ink', 1, ''));
+    }
+    px = nx; ph = h; pl = l; pw = w; pf = x;
+  }
+  px = f32(mx1 - 0.01); ph = 1; pw = 0.96;
+  for (const [x, h, , w] of lower) {
+    const nx = f32(mx1 + F(len, lowerLen, x));
+    newJaw.push(seg(px, nx, f32(seam - F(hl, ph)), seam, F(zh, pw), f32(seam - F(hl, h)), seam, F(zh, w, 0.96), lj.color, lj.level, lj.alt));
+    px = nx; ph = h; pw = F(w, 0.96);
+  }
+  return { head: newHead, jaw: newJaw, front: mx1, seam };
+}
+
+/** Every stage with a beak (stubby, young, grown, the guide magpie): the closed beak, in the head and jaw parts when the head is
+ *  its own part, otherwise inside the body. Hatchlings' and chicks' yellow gape stays. BirdLook.shapeBeak. */
+export function shapeBeak(id, parts) {
+  const dot = id.indexOf('.');
+  if (dot < 0 || ['egg', 'hatch', 'chick'].includes(id.slice(0, dot))) return parts;
+  const sp = id.slice(dot + 1), kin = BEAK_KIN[sp] || 'other', grown = ['young', 'adult'].includes(id.slice(0, dot));
+  // a young or grown bird's special beak stays as drawn; a stubby's is the same old open beak for every species (but the hornbill's casque)
+  if ((grown && (KEEP_KIN.has(kin) || KEEP_SP.has(sp))) || sp === 'hornbill') return parts;
+  const out = parts.slice(), hi = parts.findIndex((p) => p.n === 'head');
+  if (hi >= 0) {
+    const ji = parts.findIndex((p) => p.n === 'jaw'), main = maxBy(parts[hi].boxes.filter((b) => !b.eye), vol);
+    const r = ji >= 0 && main && rebuildBeak(parts[hi].boxes, parts[ji].boxes, main.b[0], kin, false);
+    if (!r) return parts;
+    out[hi] = { ...parts[hi], boxes: r.head };
+    out[ji] = { ...parts[ji], piv: [r.front, r.seam, 0], boxes: r.jaw };
+    return out;
+  }
+  const bi = parts.findIndex((p) => p.n === 'body'); if (bi < 0) return parts;
+  // the head box the beak sits on: the biggest box at eye height (a stubby's whole body, the guide magpie's head)
+  const bx = parts[bi].boxes, eyes = bx.filter((b) => b.eye);
+  const ey0 = eyes.length ? Math.min(...eyes.map((b) => b.a[1])) : 0, ey1 = eyes.length ? Math.max(...eyes.map((b) => b.b[1])) : 0;
+  const main = maxBy(bx.filter((b) => !b.eye && (!eyes.length || (b.a[1] < ey1 && b.b[1] > ey0))), vol); if (!main) return parts;
+  const jaw = jawOf(bx, main.b[0]); if (!jaw.length) return parts;
+  const r = rebuildBeak(bx.filter((_, i) => !jaw.includes(i)), jaw.map((i) => bx[i]), main.b[0], kin, true); if (!r) return parts;
+  out[bi] = { ...parts[bi], boxes: [...r.head, ...r.jaw] };
+  return out;
+}
+
+/** A model's parts as the app holds them after loading (head split off, beak rebuilt): { n, piv, rz, boxes }. */
+export function birdParts(ch, eyeAt = 9) {
+  const id = ch.id || '';
+  const parts = ch.parts.map((p) => ({ n: p.n, piv: (p.piv || [0, 0, 0]).map(f32), rz: p.rz || 0, boxes: p.b.map((b) => boxOf(b, eyeAt)) }));
+  return /^(egg|hatch|chick)\./.test(id) ? parts : shapeBeak(id, withHead(id, parts));
+}
+
 const SHARED = { ink: '#1d1b22', white: '#ffffff', glow: '#fff6c8' };   // colours every model shares (birds.json leaves them out)
 const SC = 0.11;   // model units to island blocks: an adult magpie is about one block tall
 function buildBird(THREE, M, id, mats) {
@@ -472,15 +638,18 @@ function buildBird(THREE, M, id, mats) {
   }
   const hc = y1 * 0.5; pose.position.y = hc; inner.position.y = -hc;
   const parts = {}, probes = [];
+  // the parts as the app draws them: head split off and the beak closed (shapeBeak, 우 12-22). The sizes above stay those of
+  // birds.json's boxes, so how much room a bird takes on the island doesn't change.
+  const shaped = birdParts(ch, eyeAt);
   // every box of the bird in model space, in the model's order (glints right after their eye)
-  const all = ch.parts.map((p) => {
+  const all = shaped.map((p) => {
     const bx = [];
-    for (const b of p.b) {
-      let [a0, a1, a2, a3, a4, a5, col] = b, eye = b[eyeAt];
+    for (const b of p.boxes) {
+      let [a0, a1, a2] = b.a, [a3, a4, a5] = b.b; const eye = b.eye;
       // eyes sit nearly flush with the head and the glint lies right on the eye (우 12-17 "눈이 너무 돌출 … 반짝이는 눈에 붙어있어야")
       const out = (a2 + a5) / 2 > 0 ? 1 : -1;
       if (eye) { if (out > 0) a5 = Math.min(a5, a2 + 0.1); else a2 = Math.max(a2, a5 - 0.1); }
-      bx.push([a0, a1, a2, a3, a4, a5, pal(col)]);
+      bx.push([a0, a1, a2, a3, a4, a5, pal(b.color), b.tip]);
       if (eye) { // a small white glint on the outer face
         const zf = out > 0 ? a5 : a2, gw = (a3 - a0) * 0.42, gh = (a4 - a1) * 0.5;
         bx.push([a3 - gw - 0.05, a4 - gh - 0.02, out > 0 ? zf : zf - 0.04, a3 - 0.05, a4 - 0.02, out > 0 ? zf + 0.04 : zf, 0xffffff]);
@@ -489,9 +658,10 @@ function buildBird(THREE, M, id, mats) {
     return bx;
   });
   liftCoplanar(all.flat());
-  ch.parts.forEach((p, k) => {
+  shaped.forEach((p, k) => {
     const g = new THREE.Group(); g.position.set(...p.piv); inner.add(g);
-    const bx = all[k].map((b) => [b[0] - p.piv[0], b[1] - p.piv[1], b[2] - p.piv[2], b[3] - p.piv[0], b[4] - p.piv[1], b[5] - p.piv[2], b[6]]);
+    const bx = all[k].map((b) => [b[0] - p.piv[0], b[1] - p.piv[1], b[2] - p.piv[2], b[3] - p.piv[0], b[4] - p.piv[1], b[5] - p.piv[2], b[6],
+      b[7] && [b[7][0] - p.piv[1], b[7][1] - p.piv[1], b[7][2] - p.piv[2], b[7][3] - p.piv[2]]]);
     // birds neither cast into nor take the island's shadow map (우 12-17 "지직거리는 저런 이슈 없도록", "버벅거리는 느낌"):
     // a bird is a few shadow-map texels across, so shadows on its own body came out as speckled, crawling patches, and
     // redrawing the whole island's shadows 15 times a second just to move the birds' made the frames uneven. The map is
