@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.261.1",
-  "name": "Acci Dev Windows 0.5.261.1",
+  "tag_name": "win-v0.5.261.2",
+  "name": "Acci Dev Windows 0.5.261.2",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird takes your feedback and flies off with it.\n\n- A bird that can fly sits on the Send Feedback window and peeks at what you write\n- When you send, the window folds into a letter, and the bird bows and carries it away\n- If it couldn't be sent, the letter unfolds again with your words still there\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.261.1",
+  "body": "Define shows more than a dictionary\n\n- Typing define x (or “x 뜻”, “what is x”) shows the dictionary meaning and a Wikipedia overview together, with your AI one row away. If neither has it, asking AI is on top.\n- The kind you pick, dictionary, Wikipedia or AI, goes first next time.\n- A single word typed alone has a row that opens its meaning and overview. A bare word is never sent to Wikipedia.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.261.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.261.1-win-x64.zip",
-    "size": 104867068,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.1/acci-dev-0.5.261.1-win-x64.zip",
-    "sha256": "e297ff9198fe8175179eb3aa9f5b57dde0588390156143d156967fbd06860594"
+    "name": "acci-dev-0.5.261.2-win-x64.zip",
+    "size": 104875607,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.2/acci-dev-0.5.261.2-win-x64.zip",
+    "sha256": "644ef088fa94c327ff49ec92c1ce4738ae7946e4078bcf7409618c9a787254e8"
    },
    {
-    "name": "AcciDev-Setup-0.5.261.1.exe",
-    "size": 76215768,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.1/AcciDev-Setup-0.5.261.1.exe",
-    "sha256": "e02330672efca4cbf99de9f68c2f3162dba54b23030c9ddd0269925b06b7dbcb"
+    "name": "AcciDev-Setup-0.5.261.2.exe",
+    "size": 76256770,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.2/AcciDev-Setup-0.5.261.2.exe",
+    "sha256": "ce05fda790e303b2c2386fe037e615f2a768139cdb82672606c8bcdb1ebb2d2f"
    }
   ]
  }
