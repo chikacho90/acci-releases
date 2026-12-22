@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.258.2",
+   "date": "2026-12-22T09:34:56Z",
+   "note": "Your bird moves between screens the way they are arranged",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.258.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.2/acci-dev-0.5.258.2-win-x64.zip",
+    "AcciDev-Setup-0.5.258.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.2/AcciDev-Setup-0.5.258.2.exe",
+    "AcciDev-0.5.258.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.dmg",
+    "AcciDev-0.5.258.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.zip"
+   },
+   "title": "Your bird follows your screen layout",
+   "items": [
+    "[Mac] Your bird crosses to another screen through the edge where they meet, also for screens stacked up and down"
+   ],
+   "ko": {
+    "title": "새가 모니터 배치대로 오가요",
+    "items": [
+     "[맥] 다른 화면으로 갈 때 두 화면이 맞닿은 변으로 나가 맞은편 같은 자리로 들어와요. 위아래로 놓인 화면도요"
+    ]
+   }
+  },
+  {
    "v": "0.5.258.1",
    "date": "2026-12-22T09:22:31Z",
    "note": "Settings sync keeps changes from every Mac",
@@ -2041,23 +2068,6 @@
      "이렇게 숨어 있는 동안에는 똥 시계와 꼬질 시계가 멈추고 배도 덜 고파져요. 회의가 길었다고 끝나자마자 지저분해져 있거나 조르지 않아요. 같이 있은 시간은 그대로 쌓여서 자라는 데 들어가요.",
      "Hide Bird로 직접 숨긴 새는 회의가 끝나도 그대로 숨어 있어요. 회의 중에 Show Bird를 하면 그 회의 동안만 보여요."
     ]
-   }
-  },
-  {
-   "v": "0.5.253",
-   "date": "2026-12-20T07:08:35Z",
-   "note": "Put the launcher where you like it and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.253.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.dmg",
-    "Acci-0.5.253.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.253/Acci-0.5.253.zip",
-    "acci-0.5.253-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/acci-0.5.253-win-x64.zip",
-    "Acci-Setup-0.5.253.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.253/Acci-Setup-0.5.253.exe"
    }
   }
  ]
