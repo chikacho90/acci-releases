@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.261.1",
-  "name": "Acci Dev 0.5.261.1",
+  "tag_name": "v0.5.261.2",
+  "name": "Acci Dev 0.5.261.2",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird takes your feedback and flies off with it.\n\n- A bird that can fly sits on the Send Feedback window and peeks at what you write\n- When you send, the window folds into a letter, and the bird bows and carries it away\n- If it couldn't be sent, the letter unfolds again with your words still there\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.261.1",
+  "body": "Define shows more than a dictionary\n\n- Typing define x (or “x 뜻”, “what is x”) shows the dictionary meaning and a Wikipedia overview together, with your AI one row away. If neither has it, asking AI is on top.\n- The kind you pick, dictionary, Wikipedia or AI, goes first next time.\n- A single word typed alone has a row that opens its meaning and overview. A bare word is never sent to Wikipedia.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.261.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.261.1.dmg",
-    "size": 18765118,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.1/AcciDev-0.5.261.1.dmg",
-    "sha256": "5180023d29cd4cb26667f4b65fb7203f15888a08b97b1487bc5857cc2dd02a02"
+    "name": "AcciDev-0.5.261.2.zip",
+    "size": 15165237,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.2/AcciDev-0.5.261.2.zip",
+    "sha256": "be4fb069d5d7aafb7eb6ba707cf0a408f25f5357fae96d2d15c22a98ae10fca4"
    },
    {
-    "name": "AcciDev-0.5.261.1.zip",
-    "size": 15121544,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.1/AcciDev-0.5.261.1.zip",
-    "sha256": "008ceb88b113b7081dd5035eaacee7842f9efd0c68c880ee6c73129c9d9a9cb8"
+    "name": "AcciDev-0.5.261.2.dmg",
+    "size": 18781980,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.2/AcciDev-0.5.261.2.dmg",
+    "sha256": "2e4ebb90f2a6e1c9b91a15744db9f997b5ad00e1a59fc2bec2b5e4e354c04aa2"
    }
   ]
  },
