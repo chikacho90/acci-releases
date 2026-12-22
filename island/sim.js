@@ -639,7 +639,7 @@ export function createWorld(THREE, M, opts = {}) {
     feather: [boxGeo(THREE, [[-0.08, 0, -0.03, 0.08, 0.025, 0.03, 0xf4f4f4]]), boxGeo(THREE, [[-0.08, 0, -0.03, 0.08, 0.025, 0.03, 0x555566]])],
     drop: [boxGeo(THREE, [[-0.05, -0.05, -0.05, 0.05, 0.05, 0.05, 0xd9f1ff]])],
     dust: [boxGeo(THREE, [[-0.05, -0.05, -0.05, 0.05, 0.05, 0.05, 0xd9c4a0]])],
-    zz: [boxGeo(THREE, pixels(['111', '010', '111'], 0.07, 0xbfd3ff))],
+    zz: [boxGeo(THREE, pixels(['1111', '0010', '0100', '1111'], 0.06, 0xbfd3ff))],   // a Z (111·010·111 read as an I, #569)
     spark: [boxGeo(THREE, pixels(['010', '111', '010'], 0.05, 0xffe27a))],
   };
   const noteCols = [0xff8fb8, 0x8fc9ff, 0xffd36b, 0xb79cff];
