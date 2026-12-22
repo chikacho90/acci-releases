@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.9",
-  "name": "Acci Dev 0.5.256.9",
+  "tag_name": "v0.5.256.10",
+  "name": "Acci Dev 0.5.256.10",
   "draft": false,
   "prerelease": false,
-  "body": "Add friends by searching their username and 1 more\n\n- Type `friends` and then a username to find someone, and press Enter to send a friend request. Press Enter on someone who already asked you to accept.\n- Friend requests you get sit at the top of the friends list: Enter accepts, and the actions menu declines.\n- When someone asks to be your friend, the empty launcher says so, and the first suggestion opens your friends list.\n- Settings › Account › Friends has a username search with Send Request, Accept and Decline buttons, and Cancel for requests you sent.\n- Friend codes, invite links and adding by email are gone from the app. Friends see your username instead, and invite links already sent now point to it.\n- Each applied item on the feedback page shows a short note on how it was fixed.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.9",
+  "body": "Closes the feedback issues a merged PR fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.9.dmg",
-    "size": 18573339,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.dmg",
-    "sha256": "91017e995f316b3bd1cd37c5e7d657fc6d5b69a8eec9acc6655574c420ce448a"
+    "name": "AcciDev-0.5.256.10.zip",
+    "size": 14950705,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.10/AcciDev-0.5.256.10.zip",
+    "sha256": "1c480f5c25407a0929aef090247fc0e01f2f527687c038fa9367f2cb8c826596"
    },
    {
-    "name": "AcciDev-0.5.256.9.zip",
-    "size": 14950686,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.zip",
-    "sha256": "7ab4cb1b90c9facb49291bd54690b222f0f555bef4302aae07a73ff3accf616f"
+    "name": "AcciDev-0.5.256.10.dmg",
+    "size": 18573369,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.10/AcciDev-0.5.256.10.dmg",
+    "sha256": "98730a1e3e5243bda0beab80d403394905940eb8b7cffa237e4e6897c8892625"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.9",
-  "name": "Acci Dev Windows 0.5.256.9",
+  "tag_name": "win-v0.5.256.10",
+  "name": "Acci Dev Windows 0.5.256.10",
   "draft": false,
   "prerelease": false,
-  "body": "Add friends by searching their username and 1 more\n\n- Type `friends` and then a username to find someone, and press Enter to send a friend request. Press Enter on someone who already asked you to accept.\n- Friend requests you get sit at the top of the friends list: Enter accepts, and the actions menu declines.\n- When someone asks to be your friend, the empty launcher says so, and the first suggestion opens your friends list.\n- Settings › Account › Friends has a username search with Send Request, Accept and Decline buttons, and Cancel for requests you sent.\n- Friend codes, invite links and adding by email are gone from the app. Friends see your username instead, and invite links already sent now point to it.\n- Each applied item on the feedback page shows a short note on how it was fixed.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.9",
+  "body": "Closes the feedback issues a merged PR fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.9-win-x64.zip",
-    "size": 104813036,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.9/acci-dev-0.5.256.9-win-x64.zip",
-    "sha256": "fe7f3e258ff6abbb31e17b597ef5e06cf13775fa3e42e9f2f5608d13ab35095a"
+    "name": "acci-dev-0.5.256.10-win-x64.zip",
+    "size": 104813062,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.10/acci-dev-0.5.256.10-win-x64.zip",
+    "sha256": "15f4fda87a0e58b9e283d4c828cc628a280352f9adc8d061ac80311e8218fc51"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.9.exe",
-    "size": 76193103,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.9/AcciDev-Setup-0.5.256.9.exe",
-    "sha256": "b66f0d37452c1e799b8cc2f00d2d1729d1beed894e23a654f533c474cb787482"
+    "name": "AcciDev-Setup-0.5.256.10.exe",
+    "size": 76202056,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.10/AcciDev-Setup-0.5.256.10.exe",
+    "sha256": "d3efec073132e8ff02c68d9ffd609c5ce3be1123f86c3d3f8ae55715fdb83f8a"
    }
   ]
  }
