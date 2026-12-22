@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.19",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.19.zip",
-    "size": 15018139,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.zip",
-    "sha256": "7e49fa8e1a6b6c3e637b9ad5b47971ecc348b590af3e5dc3a577689da0dc971d"
-   },
-   {
     "name": "AcciDev-0.5.256.19.dmg",
     "size": 18651948,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.dmg",
     "sha256": "8b7b80c2e62f8f6baaa77b1ce660d851f634ab9c66c372105208ddc0e23a55a5"
+   },
+   {
+    "name": "AcciDev-0.5.256.19.zip",
+    "size": 15018139,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.zip",
+    "sha256": "7e49fa8e1a6b6c3e637b9ad5b47971ecc348b590af3e5dc3a577689da0dc971d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.18",
-  "name": "Acci Dev Windows 0.5.256.18",
+  "tag_name": "win-v0.5.256.19",
+  "name": "Acci Dev Windows 0.5.256.19",
   "draft": false,
   "prerelease": false,
-  "body": "Owner accounts may take reserved usernames.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.18",
+  "body": "If you already use another window manager, Acci leaves its keys alone.\n\n- Window Management no longer takes its keyboard shortcuts until you allow Accessibility, so your other apps keep working in the meantime.\n- On a fresh install, if another window manager is already on your computer, Window Management starts turned off. Turn it on from its settings page whenever you want Acci to manage your windows instead.\n- If your window keys already overlap with another window manager, a tip points you to the Window Management settings.\n- [Windows] Win + arrow keys are left to your snapping tool when it already uses them.\n- Turned-off extensions stop listening entirely, including Clipboard History.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.19",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.18-win-x64.zip",
-    "size": 104830659,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.18/acci-dev-0.5.256.18-win-x64.zip",
-    "sha256": "18df109f4581323f45bbc9e1df382cb0807e446d3773f29a6355d2f1802aa711"
+    "name": "acci-dev-0.5.256.19-win-x64.zip",
+    "size": 104835228,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.19/acci-dev-0.5.256.19-win-x64.zip",
+    "sha256": "d63192bb4685a895b3c7bffae59d4ae3b38c2d4860f00afd1088b681e7a246b4"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.18.exe",
-    "size": 76224348,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.18/AcciDev-Setup-0.5.256.18.exe",
-    "sha256": "8e45ac26693d22dff036f77c04bfef5a8264401e21ccd9f4c6ff6635ebe780b9"
+    "name": "AcciDev-Setup-0.5.256.19.exe",
+    "size": 76199588,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.19/AcciDev-Setup-0.5.256.19.exe",
+    "sha256": "d79063ddab5f594eadd29894507254106d09466e19a5c611b70c7ef3763855e9"
    }
   ]
  }
