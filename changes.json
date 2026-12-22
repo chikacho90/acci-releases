@@ -1,6 +1,24 @@
 {
  "entries": [
   {
+   "v": "0.5.261",
+   "date": "2026-12-22",
+   "title": "Your bird delivers your feedback and 2 more",
+   "items": [
+    "Your bird delivers your feedback",
+    "Your bird brings AI answers",
+    "Define shows more than a dictionary"
+   ],
+   "ko": {
+    "title": "새가 피드백을 전해 줘요 외 2가지",
+    "items": [
+     "새가 피드백을 전해 줘요",
+     "새가 AI 답을 물어다 줘요",
+     "define이 사전 말고도 보여 줘요"
+    ]
+   }
+  },
+  {
    "v": "0.5.260",
    "date": "2026-12-22",
    "title": "Shortcut clashes are easier to sort out and 2 more",
