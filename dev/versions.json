@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.256.20",
+   "date": "2026-12-22T06:52:44Z",
+   "note": "Developer tools now follow the signed-in developer account.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.256.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.dmg",
+    "AcciDev-0.5.256.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.zip"
+   }
+  },
+  {
    "v": "0.5.256.19",
    "date": "2026-12-22T06:44:51Z",
    "note": "If you already use another window manager, Acci leaves its keys alone.",
@@ -1281,21 +1296,6 @@
     "AcciDev-Setup-0.5.251.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.7/AcciDev-Setup-0.5.251.7.exe",
     "AcciDev-0.5.251.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.dmg",
     "AcciDev-0.5.251.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.7/AcciDev-0.5.251.7.zip"
-   }
-  },
-  {
-   "v": "0.5.251.6",
-   "date": "2026-12-18T05:58:33Z",
-   "note": "Status is a small four-row card again.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.251.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.6/AcciDev-0.5.251.6.dmg",
-    "AcciDev-0.5.251.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.6/AcciDev-0.5.251.6.zip"
    }
   }
  ]
