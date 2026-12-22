@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.258.3",
-  "name": "Acci Dev 0.5.258.3",
+  "tag_name": "v0.5.258.4",
+  "name": "Acci Dev 0.5.258.4",
   "draft": false,
   "prerelease": false,
-  "body": "The calculator converts units\n\n- Type \"1 inch\", \"30 pyeong\", \"72f\", \"5 lb to kg\" or \"100 km/h mph\" and the calculator card shows the answer, no AI needed.\n- Length, weight, area, volume, speed, temperature, data and time, plus Korean units like 평, 근 and 돈.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.3",
+  "body": "Your bird comes down like it means it\n\n- When the launcher closes, a bird sitting on it dives down quickly on its own instead of floating down.\n- A bird you drop first falls with its wings folded, then opens them near the ground; the more grown up, the softer it lands.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.258.3.dmg",
-    "size": 18720759,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.3/AcciDev-0.5.258.3.dmg",
-    "sha256": "a82c91eff7f5bc10fa0007404fdb0fd80001397d15798eca7f4daec56edf5975"
+    "name": "AcciDev-0.5.258.4.zip",
+    "size": 15085609,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.4/AcciDev-0.5.258.4.zip",
+    "sha256": "401cac5a0f964b20af9f4292c4201b56ae81bc230c773082827da1127cf42183"
    },
    {
-    "name": "AcciDev-0.5.258.3.zip",
-    "size": 15084363,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.3/AcciDev-0.5.258.3.zip",
-    "sha256": "9f7053ca512ef455de7085fdac544ee009794898863710ea97e42d4c1ef577ac"
+    "name": "AcciDev-0.5.258.4.dmg",
+    "size": 18722248,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.4/AcciDev-0.5.258.4.dmg",
+    "sha256": "30f9d06c5f0ecc9b0c6c748b1fd29d8ab830b8776a1252b18b1779a6861bae3e"
    }
   ]
  },
