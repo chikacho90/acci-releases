@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.259",
-  "name": "Acci 0.5.259",
+  "tag_name": "v0.5.260",
+  "name": "Acci 0.5.260",
   "draft": false,
   "prerelease": false,
-  "body": "The calculator converts units and 2 more\n\n- The calculator converts units\n- The launcher learns what you meant\n- Your bird comes down like it means it\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.259",
+  "body": "Shortcut clashes are easier to sort out and 2 more\n\n- [Mac] Shortcut clashes are easier to sort out\n- Your bird opens its wings just above the ground\n- Send Feedback closes right away\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.260",
   "assets": [
    {
-    "name": "Acci-0.5.259.dmg",
-    "size": 18655423,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.dmg",
-    "sha256": "ec5a257aa9ce1f1a5da024bd804b6865b670e558f21e909ad68b229d56b0c511"
+    "name": "Acci-0.5.260.zip",
+    "size": 15050755,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.zip",
+    "sha256": "53a98b783d5bc3f4bb586542dfb81c22714625fa45f52c567f8deb8833278cd0"
    },
    {
-    "name": "Acci-0.5.259.zip",
-    "size": 15044368,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.zip",
-    "sha256": "b24baa187fcbea39bb5bcfabd593f55e1a84017624ba770dab367be2068c0ed3"
+    "name": "Acci-0.5.260.dmg",
+    "size": 18665178,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.dmg",
+    "sha256": "05da42f6cc1e2ab4ecaf820f1d84888794c28a7926d821c1a71f7e7479a24a9b"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.259",
-  "name": "Windows 0.5.259",
+  "tag_name": "win-v0.5.260",
+  "name": "Windows 0.5.260",
   "draft": false,
   "prerelease": false,
-  "body": "The calculator converts units and 2 more\n\n- The calculator converts units\n- The launcher learns what you meant\n- Your bird comes down like it means it\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.259",
+  "body": "Shortcut clashes are easier to sort out and 2 more\n\n- [Mac] Shortcut clashes are easier to sort out\n- Your bird opens its wings just above the ground\n- Send Feedback closes right away\n- Plus one smaller improvement or bug fix.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.260",
   "assets": [
    {
-    "name": "acci-0.5.259-win-x64.zip",
-    "size": 104839397,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/acci-0.5.259-win-x64.zip",
-    "sha256": "d3bb7e1658d7833e3d792c317d9d3faf46b0c410c6de66cff3a1a5ddfa0d149e"
+    "name": "acci-0.5.260-win-x64.zip",
+    "size": 104840518,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/acci-0.5.260-win-x64.zip",
+    "sha256": "2b336848abd3395e4f8b9af804c3e3f04b870e61a90ce4e943d06824c459e564"
    },
    {
-    "name": "Acci-Setup-0.5.259.exe",
-    "size": 76170238,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/Acci-Setup-0.5.259.exe",
-    "sha256": "b6078326d7d8ce8e37def0a6bafd8444f659c9ced96949f19147d31b9d81744f"
+    "name": "Acci-Setup-0.5.260.exe",
+    "size": 76171363,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/Acci-Setup-0.5.260.exe",
+    "sha256": "d5b7913a8956b9f69b267f7fdcb8a883df9b7b4b1516a85853e409eed5faa8b3"
    }
   ],
   "pulled": [
