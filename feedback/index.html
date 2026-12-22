@@ -177,10 +177,21 @@
   function when(ms) {
     return new Date(ms).toLocaleString(ko ? 'ko-KR' : 'en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
   }
+  // 그림은 (id, n)마다 한 번만 받고(거르기를 바꿔 다시 그려도 다시 안 받음), 카드가 화면 가까이 올 때 받는다 (우 12-22 "필터 반응이 안 좋아")
+  var shots = {};
+  function shotUrl(id, n) {
+    var k = id + '/' + n;
+    if (!shots[k]) shots[k] = api('/v1/feedback/' + k).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
+      .then(function (b) { return URL.createObjectURL(b); }).catch(function (e) { delete shots[k]; throw e; });
+    return shots[k];
+  }
+  var near = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { near.unobserve(e.target); e.target._show(); } });
+  }, { rootMargin: '600px 0px' }) : null;
   function shot(id, n) {
-    var img = el('img', { alt: T('Screenshot ', '스크린샷 ') + n, loading: 'lazy' }), a = el('a', { target: '_blank', rel: 'noopener' }, [img]);
-    api('/v1/feedback/' + id + '/' + n).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
-      .then(function (b) { var u = URL.createObjectURL(b); img.src = u; a.href = u; }).catch(function () { img.alt = T('(image missing)', '(그림 없음)'); });
+    var img = el('img', { alt: T('Screenshot ', '스크린샷 ') + n }), a = el('a', { target: '_blank', rel: 'noopener' }, [img]);
+    a._show = function () { shotUrl(id, n).then(function (u) { img.src = u; a.href = u; }).catch(function () { img.alt = T('(image missing)', '(그림 없음)'); }); };
+    if (near) near.observe(a); else a._show();
     return a;
   }
   // 대략의 지역 (우 12-21): 서버가 Cloudflare 위치 머리로 적은 나라·시도·도시(cloud/geo.mjs). 나라 이름은 브라우저 말로.
@@ -247,19 +258,35 @@
       f.contact ? el('div', { class: 'contact', text: T('Contact: ', '연락처: ') + f.contact }) : null,
       f.images ? shots : null]);
   }
+  // 우 12-22 "같은 피드백이 여러개 반복", "필터 반응이 안 좋아": 거르기를 빨리 여러 번 누르면 답이 여럿 와서 서로 이어 붙었다.
+  // 이제 마지막에 보낸 물음의 답만 쓰고(seq), 거르기마다 받은 답을 기억해 바로 그리고(cache) 뒤에서 새로 받는다.
+  var seq = 0, cache = {}, lastD = null;
+  function filterKey() { return ['kind', 'status', 'from'].map(function (k) { return state[k] ? k + '=' + state[k] : ''; }).filter(Boolean).join('&'); }
   function load(reset) {
     if (!token()) return gate();
-    if (reset) { state.offset = 0; state.items = []; }
-    var q = '?limit=50&offset=' + state.offset;
-    ['kind', 'status', 'from'].forEach(function (k) { if (state[k]) q += '&' + k + '=' + state[k]; });
+    var key = filterKey(), my = ++seq, offset = reset ? 0 : state.offset;
+    if (reset) {
+      var hit = cache[key];
+      if (hit) { state.items = hit.items.slice(); state.offset = hit.items.length; render(hit.d); }
+      else { state.items = []; state.offset = 0; if (lastD) render(lastD, true); }
+    }
+    var q = '?limit=50&offset=' + offset + (key ? '&' + key : '');
     api('/v1/feedback' + q).then(function (r) {
+      if (my !== seq) return;   // a newer click asked something else
       if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
       if (r.status === 403) { forget(); return gate(T("That account can't open Acci feedback.", '이 계정은 Acci 피드백을 볼 수 없어요.')); }
       if (!r.ok) throw 0;
-      return r.json().then(function (d) { state.items = state.items.concat(d.items); state.offset += d.items.length; render(d); });
-    }).catch(function () { main.replaceChildren(el('p', { class: 'msg', text: T("Couldn't load feedback. Try again in a moment.", '피드백을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
+      return r.json().then(function (d) {
+        if (my !== seq) return;
+        state.items = (offset ? state.items.slice(0, offset) : []).concat(d.items);
+        state.offset = state.items.length;
+        cache[key] = { items: state.items.slice(), d: d };
+        lastD = d;
+        render(d);
+      });
+    }).catch(function () { if (my === seq) main.replaceChildren(el('p', { class: 'msg', text: T("Couldn't load feedback. Try again in a moment.", '피드백을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
   }
-  function render(d) {
+  function render(d, waiting) {
     var name = ''; try { name = localStorage.getItem(NAME) || ''; } catch (e) {}
     document.getElementById('whoName').textContent = name;
     document.getElementById('who').hidden = false;
@@ -268,7 +295,7 @@
     function tabs(key, opts, cls) {
       var box = el('div', { class: 'tabs' + (cls ? ' ' + cls : ''), role: 'group' });
       opts.forEach(function (t) {
-        box.appendChild(el('button', { 'aria-pressed': String(state[key] === t[0]), text: t[1], on: { click: function () { state[key] = t[0]; writeHash(); load(true); } } }));
+        box.appendChild(el('button', { 'aria-pressed': String(state[key] === t[0]), text: t[1], on: { click: function () { if (state[key] === t[0]) return; state[key] = t[0]; writeHash(); load(true); } } }));
       });
       return box;
     }
@@ -278,12 +305,13 @@
         tabs('from', [['', T('Everyone', '모두')], ['woo', 'woo'], ['others', T('Others', '다른 사람')]], 'small'),
         el('span', { class: 'sep' }),
         tabs('kind', [['', T('All kinds', '모든 종류')], ['feedback', T('Feedback', '피드백') + ' ' + n('feedback')], ['crash', T('Crashes', '멈춤 보고') + ' ' + n('crash')]], 'small')])]);
-    var list = el('div');
-    state.items.forEach(function (f) { list.appendChild(card(f)); });
-    if (!state.items.length) list.appendChild(el('p', { class: 'empty', text: T('Nothing here yet.', '아직 없어요.') }));
+    var list = el('div', { class: waiting ? 'list waiting' : 'list' });
+    if (waiting) list.appendChild(el('p', { class: 'empty', text: T('Loading…', '불러오는 중…') }));
+    else state.items.forEach(function (f) { list.appendChild(card(f)); });
+    if (!waiting && !state.items.length) list.appendChild(el('p', { class: 'empty', text: T('Nothing here yet.', '아직 없어요.') }));
     main.replaceChildren(el('div', { class: 'bar' }, [el('h1', { text: T('Feedback', '피드백') }),
-      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { load(true); } } })]), filters, list);
-    if (d.more) main.appendChild(el('button', { class: 'more', text: T('Show more', '더 보기'), on: { click: function () { load(false); } } }));
+      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { cache = {}; load(true); } } })]), filters, list);
+    if (d.more && !waiting) main.appendChild(el('button', { class: 'more', text: T('Show more', '더 보기'), on: { click: function () { load(false); } } }));
   }
   load(true);
 })();
