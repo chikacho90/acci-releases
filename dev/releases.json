@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.256.17",
-  "name": "Acci Dev 0.5.256.17",
+  "tag_name": "v0.5.256.18",
+  "name": "Acci Dev 0.5.256.18",
   "draft": false,
   "prerelease": false,
-  "body": "The daily usage signal also says which Nest Island bird is on the device, so usage counts stay accurate.\n\n- The daily usage signal now includes your bird's public Nest Island id, so a device and its bird are counted as one person.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.17",
+  "body": "Owner accounts may take reserved usernames.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.17.dmg",
-    "size": 18637180,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.17/AcciDev-0.5.256.17.dmg",
-    "sha256": "bee7ff9f0aed0dad9f06cd1a080e18ed98cfe54ad44964f67d2d22caf780495f"
+    "name": "AcciDev-0.5.256.18.zip",
+    "size": 15004742,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.18/AcciDev-0.5.256.18.zip",
+    "sha256": "1c5a321e4deac4bfa0d81f748becdcf5ffe25c15fcc79524224b4941945c730d"
    },
    {
-    "name": "AcciDev-0.5.256.17.zip",
-    "size": 15004975,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.17/AcciDev-0.5.256.17.zip",
-    "sha256": "1ce1682134c6e50958095fb9b616ef981c914aa7c7de359e5af6639eb948ba53"
+    "name": "AcciDev-0.5.256.18.dmg",
+    "size": 18636890,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.18/AcciDev-0.5.256.18.dmg",
+    "sha256": "10a0441c3d4bfbdba5cd011b013b196784c9584c591f47352c060521db7a1c55"
    }
   ]
  },
