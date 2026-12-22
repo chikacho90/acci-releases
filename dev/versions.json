@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.11",
+   "date": "2026-12-22T04:29:24Z",
+   "note": "Every bird now has the new closed beak, not only grown-ups.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/acci-dev-0.5.256.11-win-x64.zip",
+    "AcciDev-Setup-0.5.256.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/AcciDev-Setup-0.5.256.11.exe",
+    "AcciDev-0.5.256.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.dmg",
+    "AcciDev-0.5.256.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.zip"
+   }
+  },
+  {
    "v": "0.5.256.10",
    "date": "2026-12-22T04:23:54Z",
    "note": "Closes the feedback issues a merged PR fixes.",
@@ -1267,21 +1284,6 @@
    "files": {
     "AcciDev-0.5.250.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.dmg",
     "AcciDev-0.5.250.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.zip"
-   }
-  },
-  {
-   "v": "0.5.250.14",
-   "date": "2026-12-18T04:06:38Z",
-   "note": "First-run setup no longer stops at the Accessibility permission, and picks up where you left it.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.250.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.dmg",
-    "AcciDev-0.5.250.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.14/AcciDev-0.5.250.14.zip"
    }
   }
  ]
