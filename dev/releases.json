@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.6",
-  "name": "Acci Dev 0.5.256.6",
+  "tag_name": "v0.5.256.8",
+  "name": "Acci Dev 0.5.256.8",
   "draft": false,
   "prerelease": false,
-  "body": "Rare eggs are easier to find, and the odds drop in order by grade.\n\n- Each Red List grade now has fixed egg odds that drop step by step: Least Concern 55%, Near Threatened 25%, Vulnerable 12%, Endangered 6%, Critically Endangered 2%. Birds in the same grade share their grade's odds equally, so threatened birds show up far more often than before.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.6",
+  "body": "Send Feedback opens its own window, with up to 10 screenshots you can view, remove and reorder and 1 more\n\n- Send Feedback now opens in its own window that stays open while you use other apps, and items picked from Clipboard History paste right into it.\n- Pasted screenshots show as thumbnails on their own row below your text: click one to see it larger, × removes it, drag to reorder. Up to 10 images.\n- If a paste can't be attached, the window says why (too many, not an image, too big).\n- With an unfinished draft, you choose Continue Draft or New Feedback first.\n- The \"Send it as it is?\" step no longer shows an account line.\n- [Windows] Long feedback wraps and scrolls so the end you're typing stays in view.\n- Acci no longer warns that another app uses your launcher shortcut when you have cleared or turned off that shortcut in the app.\n- [Mac] In onboarding, a shared shortcut can be kept for Acci right there, or changed in the other app while onboarding waits on the same step, checks again when you come back and carries on.\n- [Windows] A launcher tool you have turned off no longer counts as using your shortcut.\n- Getting your first egg now offers \"Get an Egg Without Signing In\" and \"Sign In and Get an Egg\", and the picked choice explains the difference.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.6.zip",
-    "size": 14882947,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.6/AcciDev-0.5.256.6.zip",
-    "sha256": "5cc6a724a854c751d2bf8217d238e9cd3020a3d7aea2b566b900e67d3451e6f1"
+    "name": "AcciDev-0.5.256.8.zip",
+    "size": 14917497,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.8/AcciDev-0.5.256.8.zip",
+    "sha256": "58f848550cfc28e9bdae62f4ee96c5514e61c486877ef9eda7446cc273d54e43"
    },
    {
-    "name": "AcciDev-0.5.256.6.dmg",
-    "size": 18508198,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.6/AcciDev-0.5.256.6.dmg",
-    "sha256": "75ab2d37a27b4a50c331c67e4b5309a2bda3273c8c87090a03ecf49b4916dbe1"
+    "name": "AcciDev-0.5.256.8.dmg",
+    "size": 18538404,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.8/AcciDev-0.5.256.8.dmg",
+    "sha256": "a460aa71e122bdc990f61a3cb542ccd5896a9aac0819e827c48512b896c4bdac"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.4",
-  "name": "Acci Dev Windows 0.5.256.4",
+  "tag_name": "win-v0.5.256.7",
+  "name": "Acci Dev Windows 0.5.256.7",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island's words now float over the island.\n\n- No more cards: the island name, its stage and how many birds live there float over the scene, with the numbers large.\n- The stage shows a gauge toward the next stage. Hover it to see how many more birds it takes.\n- What the birds are up to scrolls up from the bottom left like a chat log and fades away at the top.\n- Fewer words on screen: lines that repeated the buttons and the always-on mouse guide are gone.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.4",
+  "body": "Your bird always lives on Nest Island.\n\n- The \"Show my bird on Nest Island\" switch is gone. Your bird is always on Nest Island, and the only choice is whether others see its name. If you had turned it off, your bird comes back to the island.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.7",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.4-win-x64.zip",
-    "size": 104797232,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.4/acci-dev-0.5.256.4-win-x64.zip",
-    "sha256": "e346361c170d96366e3c7355757ebfcf212e4272cebb58894edc87ecf9134b65"
+    "name": "acci-dev-0.5.256.7-win-x64.zip",
+    "size": 104799038,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.7/acci-dev-0.5.256.7-win-x64.zip",
+    "sha256": "ccddf91865af75aee40b79dd85473539fa2e6f765a64c938ec2749b01068386a"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.4.exe",
-    "size": 76181077,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.4/AcciDev-Setup-0.5.256.4.exe",
-    "sha256": "865b0665d5a809054ff48372688970ba20199a15f0f893609599980aa7c3d34d"
+    "name": "AcciDev-Setup-0.5.256.7.exe",
+    "size": 76174710,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.7/AcciDev-Setup-0.5.256.7.exe",
+    "sha256": "28cb490e57790ed6a4797ad2d0394ed19ee5e6d7dd8348f049a8306eb1f485ea"
    }
   ]
  }
