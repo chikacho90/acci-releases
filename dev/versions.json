@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.257.3",
+   "date": "2026-12-22T08:13:56Z",
+   "note": "The launcher no longer closes on its own when your bird comes over, and the bird no longer flies back and forth.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.257.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/acci-dev-0.5.257.3-win-x64.zip",
+    "AcciDev-Setup-0.5.257.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/AcciDev-Setup-0.5.257.3.exe"
+   },
+   "title": "The bird no longer closes the launcher",
+   "items": [
+    "[Mac] The launcher no longer closes by itself when your bird lands on it.",
+    "The bird flies to the launcher in one smooth flight, and no longer goes back and forth.",
+    "When the launcher closes, the bird lands right below instead of flying back."
+   ],
+   "ko": {
+    "title": "새가 런처를 닫지 않아요",
+    "items": [
+     "[맥] 새가 런처에 앉을 때 런처가 저절로 닫히지 않아요.",
+     "새가 한 번에 매끄럽게 날아와 런처에 앉고, 이리저리 오가지 않아요.",
+     "런처를 닫으면 새가 원래 자리로 돌아가지 않고 바로 아래에 내려앉아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.257.2",
    "date": "2026-12-22T08:05:19Z",
    "note": "Esc in clipboard history goes back to the launcher again",
@@ -2030,24 +2059,6 @@
    },
    "items": [
     "[Mac] The extension check no longer crashes when it runs without a screen (for example inside the AI's own workspace)."
-   ]
-  },
-  {
-   "v": "0.5.252.3",
-   "date": "2026-12-18T06:54:44Z",
-   "note": "The privacy page now describes usage statistics in one short line.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.252.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.dmg",
-    "AcciDev-0.5.252.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.3/AcciDev-0.5.252.3.zip"
-   },
-   "items": [
-    "The privacy page now describes usage statistics in one short line."
    ]
   }
  ]
