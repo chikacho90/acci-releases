@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.260",
+   "date": "2026-12-22",
+   "title": "Shortcut clashes are easier to sort out and 2 more",
+   "items": [
+    "[Mac] Shortcut clashes are easier to sort out",
+    "Your bird opens its wings just above the ground",
+    "Send Feedback closes right away",
+    "Plus one smaller improvement or bug fix."
+   ],
+   "ko": {
+    "title": "단축키 겹침을 풀기 쉬워졌어요 외 2가지",
+    "items": [
+     "[맥] 단축키 겹침을 풀기 쉬워졌어요",
+     "새가 땅 바로 앞에서 날개를 펴요",
+     "피드백을 보내면 창이 바로 닫혀요",
+     "그 밖에 작은 개선과 버그 수정 1가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.259",
    "date": "2026-12-22",
    "title": "The calculator converts units and 2 more",
