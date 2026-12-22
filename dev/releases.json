@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.258.1",
-  "name": "Acci Dev 0.5.258.1",
+  "tag_name": "v0.5.258.2",
+  "name": "Acci Dev 0.5.258.2",
   "draft": false,
   "prerelease": false,
-  "body": "Settings sync keeps changes from every Mac\n\n- [Mac] If two Macs change different parts of the same setting (an alias on one, a turned-off extension on the other), Cloud Sync now keeps both instead of the newer one replacing the whole setting.\n- An AI chat that couldn't be saved (disk full, no permission) now says so under the answer.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.1",
+  "body": "Your bird moves between screens the way they are arranged\n\n- [Mac] Flying to another screen, your bird leaves through the edge where the two screens meet and comes in at the same spot on the other side, also for screens stacked above or below.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.258.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.258.1.dmg",
-    "size": 18698250,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.1/AcciDev-0.5.258.1.dmg",
-    "sha256": "41e28c6d9239874418c16058a73e8611c4ad86bc335115fbcfb7437ead0b41d5"
+    "name": "AcciDev-0.5.258.2.zip",
+    "size": 15071139,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.zip",
+    "sha256": "c47d2e69db5c6abd26ea8f01137794f9905dddf156c1e5a0705a02a32c7699fd"
    },
    {
-    "name": "AcciDev-0.5.258.1.zip",
-    "size": 15063075,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.1/AcciDev-0.5.258.1.zip",
-    "sha256": "4f89196c4657d0eda5ae3b3c2f01478e10c67ab39f1989e8b6d9e5f3a774bf79"
+    "name": "AcciDev-0.5.258.2.dmg",
+    "size": 18704074,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.258.2/AcciDev-0.5.258.2.dmg",
+    "sha256": "6adbc708f55ffc79a515315796e0d1b3a0c8983869bd3829638a3f68255f9633"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.258.1",
-  "name": "Acci Dev Windows 0.5.258.1",
+  "tag_name": "win-v0.5.258.2",
+  "name": "Acci Dev Windows 0.5.258.2",
   "draft": false,
   "prerelease": false,
-  "body": "Settings sync keeps changes from every Mac\n\n- [Mac] If two Macs change different parts of the same setting (an alias on one, a turned-off extension on the other), Cloud Sync now keeps both instead of the newer one replacing the whole setting.\n- An AI chat that couldn't be saved (disk full, no permission) now says so under the answer.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.258.1",
+  "body": "Your bird moves between screens the way they are arranged\n\n- [Mac] Flying to another screen, your bird leaves through the edge where the two screens meet and comes in at the same spot on the other side, also for screens stacked above or below.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.258.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.258.1-win-x64.zip",
-    "size": 104844287,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.1/acci-dev-0.5.258.1-win-x64.zip",
-    "sha256": "d86531a4e44d3295245cf3ea6881efcdef49478535482fbfa0fc43e4d54f338e"
+    "name": "acci-dev-0.5.258.2-win-x64.zip",
+    "size": 104844458,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.2/acci-dev-0.5.258.2-win-x64.zip",
+    "sha256": "6622ec483ff389749409d2ed590488aeca9faeef79b1d31ecea73be20f0c24aa"
    },
    {
-    "name": "AcciDev-Setup-0.5.258.1.exe",
-    "size": 76233710,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.1/AcciDev-Setup-0.5.258.1.exe",
-    "sha256": "24b1fabc2d683340ade1004f6d0cf4384e57c1476ed7aadd6639dac340a22f30"
+    "name": "AcciDev-Setup-0.5.258.2.exe",
+    "size": 76215003,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.258.2/AcciDev-Setup-0.5.258.2.exe",
+    "sha256": "1b30a27b2b16c0247f1dbc8c68fadf6acda279e02c7d9e113d07340d709e88eb"
    }
   ]
  }
