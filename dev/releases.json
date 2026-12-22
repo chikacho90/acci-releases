@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.2",
-  "name": "Acci Dev 0.5.256.2",
+  "tag_name": "v0.5.256.3",
+  "name": "Acci Dev 0.5.256.3",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird only grows when you click it.\n\n- A bird that is ready to grow no longer grows by itself when the cursor strokes it, when it is dropped, or from care commands. Click it (or use Grow Up in the launcher) when you want to watch it grow.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.2",
+  "body": "The feedback page shows what is applied, what needs a decision, and what is not checked yet and 1 more\n\n- The feedback page shows what is applied, what needs a decision, and what is not checked yet.\n- The stats page shows the total number of users, matched by device whether signed in or not.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.2.dmg",
-    "size": 18502895,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.dmg",
-    "sha256": "808dd3938d798462a88908208c8a5614710f5d8c62c8d2bc24fea93d792d4d6c"
+    "name": "AcciDev-0.5.256.3.zip",
+    "size": 14874835,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.3/AcciDev-0.5.256.3.zip",
+    "sha256": "dea586665ae4fadcbaed4f9205105d1c3f49775ddf29d5eb33a1cda87a8997e5"
    },
    {
-    "name": "AcciDev-0.5.256.2.zip",
-    "size": 14874802,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.2/AcciDev-0.5.256.2.zip",
-    "sha256": "f4b9a41389cde24785ffc182ad5a94337d6d090e31fdcda04ff67a1abe02f600"
+    "name": "AcciDev-0.5.256.3.dmg",
+    "size": 18502952,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.3/AcciDev-0.5.256.3.dmg",
+    "sha256": "0cefd9fcca0d41b99a3783f3085104556c7281424f7630af8b18cb9f5e7c20a8"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.1",
-  "name": "Acci Dev Windows 0.5.256.1",
+  "tag_name": "win-v0.5.256.2",
+  "name": "Acci Dev Windows 0.5.256.2",
   "draft": false,
   "prerelease": false,
-  "body": "Sleeping birds on Nest Island show a clear Z.\n\n- The little \"z\" that rises over sleeping birds on Nest Island looked like an \"I\". It is a Z now.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.1",
+  "body": "Your bird only grows when you click it.\n\n- A bird that is ready to grow no longer grows by itself when the cursor strokes it, when it is dropped, or from care commands. Click it (or use Grow Up in the launcher) when you want to watch it grow.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.1-win-x64.zip",
-    "size": 104796253,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.1/acci-dev-0.5.256.1-win-x64.zip",
-    "sha256": "4104f5c8c2acacd631ed974982e68c2d27608a812d87c1fb8fa243b58f423019"
+    "name": "acci-dev-0.5.256.2-win-x64.zip",
+    "size": 104796399,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.2/acci-dev-0.5.256.2-win-x64.zip",
+    "sha256": "f6d5acd62a20ef04a5738101f8d45b2a616ed132a7c1df3ef75eb20281433be8"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.1.exe",
-    "size": 76188201,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.1/AcciDev-Setup-0.5.256.1.exe",
-    "sha256": "e6b148131509492df9ecae9c2c5ae361c4fc81639edc7d4137893398c0757b38"
+    "name": "AcciDev-Setup-0.5.256.2.exe",
+    "size": 76193624,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.2/AcciDev-Setup-0.5.256.2.exe",
+    "sha256": "db7bb622bdeadc720812532538e39aa7f3fc6819ffb6e7e59a7eaf4d1d309832"
    }
   ]
  }
