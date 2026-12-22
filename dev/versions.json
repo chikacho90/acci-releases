@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.15",
+   "date": "2026-12-22T06:13:37Z",
+   "note": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.15-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/acci-dev-0.5.256.15-win-x64.zip",
+    "AcciDev-Setup-0.5.256.15.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/AcciDev-Setup-0.5.256.15.exe",
+    "AcciDev-0.5.256.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.dmg",
+    "AcciDev-0.5.256.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.zip"
+   }
+  },
+  {
    "v": "0.5.256.14",
    "date": "2026-12-22T06:02:32Z",
    "note": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.",
@@ -1271,23 +1288,6 @@
    "files": {
     "AcciDev-0.5.251.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.dmg",
     "AcciDev-0.5.251.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.zip"
-   }
-  },
-  {
-   "v": "0.5.251",
-   "date": "2026-12-18T06:25:12Z",
-   "note": "Status is a small four-row card again and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.251.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.251/Acci-0.5.251.dmg",
-    "Acci-0.5.251.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.251/Acci-0.5.251.zip",
-    "acci-0.5.251-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/acci-0.5.251-win-x64.zip",
-    "Acci-Setup-0.5.251.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.251/Acci-Setup-0.5.251.exe"
    }
   }
  ]
