@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.257.2",
+   "date": "2026-12-22T08:05:19Z",
+   "note": "Esc in clipboard history goes back to the launcher again",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.257.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.2/acci-dev-0.5.257.2-win-x64.zip",
+    "AcciDev-Setup-0.5.257.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.2/AcciDev-Setup-0.5.257.2.exe",
+    "AcciDev-0.5.257.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.dmg",
+    "AcciDev-0.5.257.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.zip"
+   },
+   "title": "Esc in clipboard history goes back to the launcher again",
+   "items": [
+    "[Mac] After closing clipboard history opened with its shortcut, the launcher shortcut opens the launcher again, not clipboard history."
+   ],
+   "ko": {
+    "title": "클립보드 기록에서 esc를 누르면 다시 런처로 돌아가요",
+    "items": [
+     "[맥] 단축키로 연 클립보드 기록을 닫은 뒤 런처 단축키를 누르면 클립보드 기록이 아니라 런처가 열려요."
+    ]
+   }
+  },
+  {
    "v": "0.5.257.1",
    "date": "2026-12-22T07:59:12Z",
    "note": "Fixes for extensions, web search, AI answers and file search",
@@ -2022,31 +2049,6 @@
    "items": [
     "The privacy page now describes usage statistics in one short line."
    ]
-  },
-  {
-   "v": "0.5.252.2",
-   "date": "2026-12-18T06:46:48Z",
-   "note": "Birds on Nest Island no longer get stuck inside rocks, trees or the ground.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.252.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.dmg",
-    "AcciDev-0.5.252.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.2/AcciDev-0.5.252.2.zip"
-   },
-   "title": "Birds stay clear of rocks and trees on Nest Island",
-   "items": [
-    "Birds no longer get stuck inside rocks, trees or the ground: they stand, walk, land and visit nests with room for their whole body, tails and wings included."
-   ],
-   "ko": {
-    "title": "둥지섬 새가 바위·나무에 끼지 않아요",
-    "items": [
-     "새가 바위나 나무, 땅속에 끼지 않아요. 꼬리와 날개까지 들어갈 자리를 보고 서고, 걷고, 앉고, 둥지에 들러요."
-    ]
-   }
   }
  ]
 }
