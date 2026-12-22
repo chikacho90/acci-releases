@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.16",
+   "date": "2026-12-22T06:21:13Z",
+   "note": "Search no longer lists stray copies of apps.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.16-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.16/acci-dev-0.5.256.16-win-x64.zip",
+    "AcciDev-Setup-0.5.256.16.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.16/AcciDev-Setup-0.5.256.16.exe",
+    "AcciDev-0.5.256.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.16/AcciDev-0.5.256.16.dmg",
+    "AcciDev-0.5.256.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.16/AcciDev-0.5.256.16.zip"
+   }
+  },
+  {
    "v": "0.5.256.15",
    "date": "2026-12-22T06:13:37Z",
    "note": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.",
@@ -1273,21 +1290,6 @@
    "files": {
     "AcciDev-0.5.251.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.dmg",
     "AcciDev-0.5.251.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.2/AcciDev-0.5.251.2.zip"
-   }
-  },
-  {
-   "v": "0.5.251.1",
-   "date": "2026-12-18T05:17:23Z",
-   "note": "Typing in the launcher stays smooth.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.251.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.dmg",
-    "AcciDev-0.5.251.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.1/AcciDev-0.5.251.1.zip"
    }
   }
  ]
