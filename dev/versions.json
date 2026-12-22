@@ -119,6 +119,21 @@
    }
   },
   {
+   "v": "0.5.257",
+   "date": "2026-12-22T08:26:29Z",
+   "note": "The bird no longer closes the launcher and 2 more",
+   "mac": "out",
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.257.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.dmg",
+    "Acci-0.5.257.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip"
+   }
+  },
+  {
    "v": "0.5.256.23",
    "date": "2026-12-22T07:14:12Z",
    "note": "CI checks that owner tools stay hidden.",
@@ -2038,37 +2053,6 @@
     "items": [
      "방향키를 누르고 있으면 끊김 없이 쭉 걷고, 떼면 그 자리에 서고, 반대로 누르면 바로 돌아서요",
      "알이 튀지 않고 이어서 구르고, 구르거나 뛰는 중에 누른 스페이스도 빠지지 않아요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.252.6",
-   "date": "2026-12-18T07:10:23Z",
-   "note": "Launcher size now changes the whole launcher, and you can choose where it opens.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.252.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.dmg",
-    "AcciDev-0.5.252.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.6/AcciDev-0.5.252.6.zip"
-   },
-   "title": "Launcher size changes the whole launcher",
-   "items": [
-    "On a big display the launcher is wider as well as taller. On a laptop it keeps its width.",
-    "Small, Medium and Large in Settings › Appearance › Launcher size now change the launcher's width too.",
-    "[Mac] Small, Medium and Large also scale the text and the rows together, and the text you type is a little smaller.",
-    "New: Settings › Appearance › Launcher position. Upper opens it where it was, Center puts the open launcher in the middle of the screen."
-   ],
-   "ko": {
-    "title": "런처 크기가 런처 전체를 바꿔요",
-    "items": [
-     "큰 화면에선 런처가 더 높아질 뿐 아니라 더 넓어져요. 노트북에선 너비가 그대로예요.",
-     "설정 › 모양 › 런처 크기의 작게·보통·크게가 이제 런처 너비도 바꿔요.",
-     "[맥] 작게·보통·크게가 글씨와 줄도 함께 줄이고 키워요. 입력하는 글씨는 조금 작아졌어요.",
-     "새 설정: 설정 › 모양 › 런처 위치. 위쪽은 전과 같은 자리에, 가운데는 펼친 런처가 화면 가운데에 오게 열어요."
     ]
    }
   }
