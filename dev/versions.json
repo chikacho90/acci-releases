@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.257.1",
+   "date": "2026-12-22T07:59:12Z",
+   "note": "Fixes for extensions, web search, AI answers and file search",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.257.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.1/acci-dev-0.5.257.1-win-x64.zip",
+    "AcciDev-Setup-0.5.257.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.1/AcciDev-Setup-0.5.257.1.exe",
+    "AcciDev-0.5.257.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.1/AcciDev-0.5.257.1.dmg",
+    "AcciDev-0.5.257.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.1/AcciDev-0.5.257.1.zip"
+   },
+   "title": "Search and AI answers fixed",
+   "items": [
+    "Web search keeps & + # in what you typed",
+    "[Mac] Korean in AI answers no longer breaks, and an answer cut short says so",
+    "[Windows] File search finds new files and old files with the exact name"
+   ],
+   "ko": {
+    "title": "검색과 AI 답을 고쳤어요",
+    "items": [
+     "웹 검색에서 & + #가 그대로 들어가요",
+     "[맥] AI 답의 한글이 깨지지 않고, 중간에 끊긴 답은 끊겼다고 알려요",
+     "[윈도우] 파일 검색이 새 파일과 이름이 딱 맞는 오래된 파일도 찾아요"
+    ]
+   }
+  },
+  {
    "v": "0.5.256.23",
    "date": "2026-12-22T07:14:12Z",
    "note": "CI checks that owner tools stay hidden.",
@@ -2014,31 +2045,6 @@
     "title": "둥지섬 새가 바위·나무에 끼지 않아요",
     "items": [
      "새가 바위나 나무, 땅속에 끼지 않아요. 꼬리와 날개까지 들어갈 자리를 보고 서고, 걷고, 앉고, 둥지에 들러요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.252.1",
-   "date": "2026-12-18T06:36:30Z",
-   "note": "Typing in the launcher no longer waits on an app lookup.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.252.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.1/AcciDev-0.5.252.1.dmg",
-    "AcciDev-0.5.252.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.252.1/AcciDev-0.5.252.1.zip"
-   },
-   "title": "Typing in the launcher no longer waits on an app lookup",
-   "items": [
-    "[Mac] On the developer's own Mac, typing in the launcher could stop for a few seconds; a check for the other Acci app now runs in the background."
-   ],
-   "ko": {
-    "title": "런처에 칠 때 앱 찾기를 기다리지 않아요",
-    "items": [
-     "[맥] 개발자 맥에서 런처에 글자를 치면 몇 초씩 멈출 수 있었어요. 다른 Acci 앱을 찾는 확인을 뒤에서 하게 바꿨어요"
     ]
    }
   }
