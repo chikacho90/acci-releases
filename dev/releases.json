@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.4",
-  "name": "Acci Dev 0.5.256.4",
+  "tag_name": "v0.5.256.6",
+  "name": "Acci Dev 0.5.256.6",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island's words now float over the island.\n\n- No more cards: the island name, its stage and how many birds live there float over the scene, with the numbers large.\n- The stage shows a gauge toward the next stage. Hover it to see how many more birds it takes.\n- What the birds are up to scrolls up from the bottom left like a chat log and fades away at the top.\n- Fewer words on screen: lines that repeated the buttons and the always-on mouse guide are gone.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.4",
+  "body": "Rare eggs are easier to find, and the odds drop in order by grade.\n\n- Each Red List grade now has fixed egg odds that drop step by step: Least Concern 55%, Near Threatened 25%, Vulnerable 12%, Endangered 6%, Critically Endangered 2%. Birds in the same grade share their grade's odds equally, so threatened birds show up far more often than before.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.4.dmg",
-    "size": 18503720,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.4/AcciDev-0.5.256.4.dmg",
-    "sha256": "2196853bfcfd992f852b7b6f9a93a3ddf528634deb68fd8fa1ea67748f73ddd3"
+    "name": "AcciDev-0.5.256.6.zip",
+    "size": 14882947,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.6/AcciDev-0.5.256.6.zip",
+    "sha256": "5cc6a724a854c751d2bf8217d238e9cd3020a3d7aea2b566b900e67d3451e6f1"
    },
    {
-    "name": "AcciDev-0.5.256.4.zip",
-    "size": 14875639,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.4/AcciDev-0.5.256.4.zip",
-    "sha256": "5cbd1e97e5a5b8691395d833c580f2ecff03a5695f7715e9847ebb6187e2ad53"
+    "name": "AcciDev-0.5.256.6.dmg",
+    "size": 18508198,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.6/AcciDev-0.5.256.6.dmg",
+    "sha256": "75ab2d37a27b4a50c331c67e4b5309a2bda3273c8c87090a03ecf49b4916dbe1"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.3",
-  "name": "Acci Dev Windows 0.5.256.3",
+  "tag_name": "win-v0.5.256.4",
+  "name": "Acci Dev Windows 0.5.256.4",
   "draft": false,
   "prerelease": false,
-  "body": "The feedback page shows what is applied, what needs a decision, and what is not checked yet and 1 more\n\n- The feedback page shows what is applied, what needs a decision, and what is not checked yet.\n- The stats page shows the total number of users, matched by device whether signed in or not.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.3",
+  "body": "Nest Island's words now float over the island.\n\n- No more cards: the island name, its stage and how many birds live there float over the scene, with the numbers large.\n- The stage shows a gauge toward the next stage. Hover it to see how many more birds it takes.\n- What the birds are up to scrolls up from the bottom left like a chat log and fades away at the top.\n- Fewer words on screen: lines that repeated the buttons and the always-on mouse guide are gone.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.3-win-x64.zip",
-    "size": 104796447,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.3/acci-dev-0.5.256.3-win-x64.zip",
-    "sha256": "a614e0e81d47feb7e992e2bbd068efeab7b17b1b862a356ee738842332852d5c"
+    "name": "acci-dev-0.5.256.4-win-x64.zip",
+    "size": 104797232,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.4/acci-dev-0.5.256.4-win-x64.zip",
+    "sha256": "e346361c170d96366e3c7355757ebfcf212e4272cebb58894edc87ecf9134b65"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.3.exe",
-    "size": 76171196,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.3/AcciDev-Setup-0.5.256.3.exe",
-    "sha256": "082c66ab9193081de69fedf882069e632d5ab1c7edad8d2abccb9bfadb74fb90"
+    "name": "AcciDev-Setup-0.5.256.4.exe",
+    "size": 76181077,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.4/AcciDev-Setup-0.5.256.4.exe",
+    "sha256": "865b0665d5a809054ff48372688970ba20199a15f0f893609599980aa7c3d34d"
    }
   ]
  }
