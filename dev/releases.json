@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.257.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.257.2.zip",
-    "size": 15052849,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.zip",
-    "sha256": "77b6074172f72b3dcec9efbf3f13a7534dffd56323e7d0cc12493c5a381086f7"
-   },
-   {
     "name": "AcciDev-0.5.257.2.dmg",
     "size": 18686942,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.dmg",
     "sha256": "251361974761a21c21e45c961f03fb3a7b0b3a957c0e3ecf4f7e1e51d027ec17"
+   },
+   {
+    "name": "AcciDev-0.5.257.2.zip",
+    "size": 15052849,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.2/AcciDev-0.5.257.2.zip",
+    "sha256": "77b6074172f72b3dcec9efbf3f13a7534dffd56323e7d0cc12493c5a381086f7"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.257.2",
-  "name": "Acci Dev Windows 0.5.257.2",
+  "tag_name": "win-v0.5.257.3",
+  "name": "Acci Dev Windows 0.5.257.3",
   "draft": false,
   "prerelease": false,
-  "body": "Esc in clipboard history goes back to the launcher again\n\n- [Mac] After closing clipboard history opened with its shortcut, the launcher shortcut opens the launcher again, not clipboard history.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.257.2",
+  "body": "The launcher no longer closes on its own when your bird comes over, and the bird no longer flies back and forth.\n\n- Opening the launcher no longer closes it by itself right as the bird arrives (Mac).\n- The bird comes to the launcher in one smooth flight, and only takes the short way in when the launcher is far to the side or on another screen.\n- When the launcher closes, the bird lands on the nearest place below it instead of flying back to where it was.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.257.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.257.2-win-x64.zip",
-    "size": 104842167,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.2/acci-dev-0.5.257.2-win-x64.zip",
-    "sha256": "eafadd51b18949d44477047443abe2f917e11553dc2bb62a21739e831cc36694"
+    "name": "acci-dev-0.5.257.3-win-x64.zip",
+    "size": 104842039,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/acci-dev-0.5.257.3-win-x64.zip",
+    "sha256": "42435c2bfdf7c173e71e2caaf40133a296cddd82c496427e56572e678287889d"
    },
    {
-    "name": "AcciDev-Setup-0.5.257.2.exe",
-    "size": 76201568,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.2/AcciDev-Setup-0.5.257.2.exe",
-    "sha256": "115de819b13d9871c1ca63d89e341e64e102fdefaec7bf0465a08b7ff04d42a2"
+    "name": "AcciDev-Setup-0.5.257.3.exe",
+    "size": 76222052,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/AcciDev-Setup-0.5.257.3.exe",
+    "sha256": "15319a82400ea0d5589ee410be88a1ec767ed0b9d6bb430baa60c4ac2fea93c1"
    }
   ]
  }
