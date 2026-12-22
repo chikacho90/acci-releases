@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.261.2",
-  "name": "Acci Dev 0.5.261.2",
+  "tag_name": "v0.5.261.3",
+  "name": "Acci Dev 0.5.261.3",
   "draft": false,
   "prerelease": false,
-  "body": "Define shows more than a dictionary\n\n- Typing define x (or “x 뜻”, “what is x”) shows the dictionary meaning and a Wikipedia overview together, with your AI one row away. If neither has it, asking AI is on top.\n- The kind you pick, dictionary, Wikipedia or AI, goes first next time.\n- A single word typed alone has a row that opens its meaning and overview. A bare word is never sent to Wikipedia.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.261.2",
+  "body": "Your bird brings AI answers to the launcher\n\n- Opening the launcher no longer makes your bird hop onto it. It keeps doing what it was doing, so feed, play and wash start right away.\n- When an AI answer takes a moment, a bird that can fly leaves the screen to fetch it, lands on the launcher with a letter and drops it in.\n- Fixed a bird stuck at the bottom of a display with only its head showing after you touched it in the air.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.261.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.261.2.dmg",
-    "size": 18781980,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.2/AcciDev-0.5.261.2.dmg",
-    "sha256": "2e4ebb90f2a6e1c9b91a15744db9f997b5ad00e1a59fc2bec2b5e4e354c04aa2"
+    "name": "AcciDev-0.5.261.3.zip",
+    "size": 15172875,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.3/AcciDev-0.5.261.3.zip",
+    "sha256": "39e64e0b2c19de7bebc007a0c6519de572221cb3c4117b999cafa3423a0c160b"
    },
    {
-    "name": "AcciDev-0.5.261.2.zip",
-    "size": 15165237,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.2/AcciDev-0.5.261.2.zip",
-    "sha256": "be4fb069d5d7aafb7eb6ba707cf0a408f25f5357fae96d2d15c22a98ae10fca4"
+    "name": "AcciDev-0.5.261.3.dmg",
+    "size": 18788922,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.3/AcciDev-0.5.261.3.dmg",
+    "sha256": "11ff25aa418552b727de1ff520da4de809f6a03335325cbf8201e86399eb0404"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.261.2",
-  "name": "Acci Dev Windows 0.5.261.2",
+  "tag_name": "win-v0.5.261.3",
+  "name": "Acci Dev Windows 0.5.261.3",
   "draft": false,
   "prerelease": false,
-  "body": "Define shows more than a dictionary\n\n- Typing define x (or “x 뜻”, “what is x”) shows the dictionary meaning and a Wikipedia overview together, with your AI one row away. If neither has it, asking AI is on top.\n- The kind you pick, dictionary, Wikipedia or AI, goes first next time.\n- A single word typed alone has a row that opens its meaning and overview. A bare word is never sent to Wikipedia.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.261.2",
+  "body": "Your bird brings AI answers to the launcher\n\n- Opening the launcher no longer makes your bird hop onto it. It keeps doing what it was doing, so feed, play and wash start right away.\n- When an AI answer takes a moment, a bird that can fly leaves the screen to fetch it, lands on the launcher with a letter and drops it in.\n- Fixed a bird stuck at the bottom of a display with only its head showing after you touched it in the air.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.261.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.261.2-win-x64.zip",
-    "size": 104875607,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.2/acci-dev-0.5.261.2-win-x64.zip",
-    "sha256": "644ef088fa94c327ff49ec92c1ce4738ae7946e4078bcf7409618c9a787254e8"
+    "name": "acci-dev-0.5.261.3-win-x64.zip",
+    "size": 104879046,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.3/acci-dev-0.5.261.3-win-x64.zip",
+    "sha256": "870c56b24109793468151844c9ebca6b7825473da2852ca0146c68198f9c5122"
    },
    {
-    "name": "AcciDev-Setup-0.5.261.2.exe",
-    "size": 76256770,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.2/AcciDev-Setup-0.5.261.2.exe",
-    "sha256": "ce05fda790e303b2c2386fe037e615f2a768139cdb82672606c8bcdb1ebb2d2f"
+    "name": "AcciDev-Setup-0.5.261.3.exe",
+    "size": 76240986,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.3/AcciDev-Setup-0.5.261.3.exe",
+    "sha256": "8c285e08d293001f41700989c77fac85d1a07554fc8bf15c4a69976810adeb56"
    }
   ]
  }
