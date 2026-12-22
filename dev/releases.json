@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.14",
-  "name": "Acci Dev 0.5.256.14",
+  "tag_name": "v0.5.256.15",
+  "name": "Acci Dev 0.5.256.15",
   "draft": false,
   "prerelease": false,
-  "body": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.\n\n- Signing in with the same Apple or Google account in Acci and Acci Dev now opens the same account: the same bird, profile, friends and synced settings.\n- Signing out clears that account's profile, friends list and sync state from this device. Signing in with another account brings that account's bird and never moves the previous account's bird into it.\n- The profile picture shows this account's own bird, not whichever bird was on the device.\n- When an account has no bird yet, the message says why and how to adopt one.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.14",
+  "body": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.\n\n- Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.\n- Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.\n- A picked entry pastes into the window that was in front when the launcher came up.\n- [Mac] Picking up or nudging your bird no longer makes it jump for a frame.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.14.dmg",
-    "size": 18600130,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.14/AcciDev-0.5.256.14.dmg",
-    "sha256": "8fe0a1a89a0efe62fb28010c017a52f3559da912d1677cbb052510bdf3ba0ffa"
+    "name": "AcciDev-0.5.256.15.zip",
+    "size": 14995586,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.zip",
+    "sha256": "09609d35689d3a1757f1310616c9d446fdaf6501e438096505c393bb7c41eb12"
    },
    {
-    "name": "AcciDev-0.5.256.14.zip",
-    "size": 14976684,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.14/AcciDev-0.5.256.14.zip",
-    "sha256": "e3a2456e61b66b7711eeecdffd492e540903d8e5fdc3311250ec7720f382b6ba"
+    "name": "AcciDev-0.5.256.15.dmg",
+    "size": 18627726,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.15/AcciDev-0.5.256.15.dmg",
+    "sha256": "c6922c2b02ba73b43daa2f0c15231dfc0db73f5dce0b8d0c3af9a54ed6b98c62"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.14",
-  "name": "Acci Dev Windows 0.5.256.14",
+  "tag_name": "win-v0.5.256.15",
+  "name": "Acci Dev Windows 0.5.256.15",
   "draft": false,
   "prerelease": false,
-  "body": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.\n\n- Signing in with the same Apple or Google account in Acci and Acci Dev now opens the same account: the same bird, profile, friends and synced settings.\n- Signing out clears that account's profile, friends list and sync state from this device. Signing in with another account brings that account's bird and never moves the previous account's bird into it.\n- The profile picture shows this account's own bird, not whichever bird was on the device.\n- When an account has no bird yet, the message says why and how to adopt one.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.14",
+  "body": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.\n\n- Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.\n- Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.\n- A picked entry pastes into the window that was in front when the launcher came up.\n- [Mac] Picking up or nudging your bird no longer makes it jump for a frame.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.15",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.14-win-x64.zip",
-    "size": 104825640,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.14/acci-dev-0.5.256.14-win-x64.zip",
-    "sha256": "fbddaecaa6b7eca06a84edaacf34309490b2dae45475a4bd2874a809ffdeae79"
+    "name": "acci-dev-0.5.256.15-win-x64.zip",
+    "size": 104830500,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/acci-dev-0.5.256.15-win-x64.zip",
+    "sha256": "150c1d2897884ed38507143b1372fcdc7678fcfdb3b4b0b6a9c22c1378dbd3ec"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.14.exe",
-    "size": 76236597,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.14/AcciDev-Setup-0.5.256.14.exe",
-    "sha256": "7c07a3d82898d7001255b1597b86be9d4171ac8078c0beb7ed5e34d500c6d871"
+    "name": "AcciDev-Setup-0.5.256.15.exe",
+    "size": 76189248,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.15/AcciDev-Setup-0.5.256.15.exe",
+    "sha256": "a2cbddc80ef2a881661a366c575a8f7c1aaadf5e7229f049d4935f190eb0d76e"
    }
   ]
  }
