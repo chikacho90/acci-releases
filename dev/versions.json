@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.259.3",
+   "date": "2026-12-22T10:12:27Z",
+   "note": "Send Feedback opens in the middle of your screen and closes as soon as you send.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.259.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.3/acci-dev-0.5.259.3-win-x64.zip",
+    "AcciDev-Setup-0.5.259.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.3/AcciDev-Setup-0.5.259.3.exe",
+    "AcciDev-0.5.259.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.3/AcciDev-0.5.259.3.dmg",
+    "AcciDev-0.5.259.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.3/AcciDev-0.5.259.3.zip"
+   },
+   "title": "Send Feedback closes right away",
+   "items": [
+    "[Mac] The Send Feedback window opens in the middle of the screen you are on.",
+    "The window closes the moment you send. If it can't be sent, it comes back with your note and why."
+   ],
+   "ko": {
+    "title": "피드백을 보내면 창이 바로 닫혀요",
+    "items": [
+     "[맥] 피드백 보내기 창이 지금 보는 화면 가운데에 열려요.",
+     "보내자마자 창이 닫히고 피드백은 뒤에서 가요. 못 보내면 적은 글과 까닭을 들고 창이 다시 나와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.259.2",
    "date": "2026-12-22T10:05:04Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2014,35 +2043,6 @@
     "items": [
      "내 새 조작하기에서 움직이는 동안 Shift를 누르고 있으면 더 빨리 달려요(알은 더 빨리 굴러요)",
      "좌우로 움직일 때 새가 잠깐 다른 자리에 번쩍 보이던 문제를 고쳤어요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.10",
-   "date": "2026-12-18T09:33:23Z",
-   "note": "A grubby bird now looks grubby in one of five ways instead of square smudges on its face.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.dmg",
-    "AcciDev-0.5.253.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.10/AcciDev-0.5.253.10.zip"
-   },
-   "title": "A dirty bird looks dirty in five ways",
-   "items": [
-    "No more square smudges on a dirty bird's face.",
-    "Each time it gets dirty it shows one of five looks until its next wash: smell lines, flies round its head, ruffled feathers, mud, or dull dusty feathers.",
-    "The dirtier it is, the stronger the look."
-   ],
-   "ko": {
-    "title": "꼬질한 새가 다섯 가지 모습으로 보여요",
-    "items": [
-     "꼬질한 새 얼굴에 찍히던 네모 얼룩이 없어졌어요.",
-     "더러워질 때마다 다음에 씻길 때까지 다섯 가지 중 하나로 보여요: 냄새 물결, 머리 위를 도는 파리, 부스스 삐친 깃털, 진흙, 칙칙해진 깃털.",
-     "더러울수록 더 많이, 더 자주 보여요."
     ]
    }
   }
