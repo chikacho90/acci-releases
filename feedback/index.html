@@ -13,9 +13,11 @@
   Acci 피드백 창구 (우 12-17 "acci.woo.moi/feedback … 내 계정으로 로그인해야지만").
   이 쪽에는 데이터가 하나도 없다. Acci 로그인(Google·Apple, 계정 서버 cloud/server.mjs scope 'feedback')을 하면 woo 계정만 토큰을 받고,
   그 토큰으로 acci-api.woo.moi/v1/feedback을 불러 목록과 그림을 그린다(cloud/feedback.mjs). 토큰은 이 브라우저 localStorage에만, 30일.
+  우 12-22 "이미 반영한 것. 결정 필요해서 아직 처리하지 못한 것. 아직 확인하지 않은것 들을 필터로": 상태 탭(전체·아직 확인 안 함·결정 필요·할 일·반영함,
+  GitHub 이슈 상태에서 온다, cloud/feedback-gh.mjs syncStatus), 보낸 사람(전체·woo·다른 사람), 종류(전체·피드백·멈춤 보고). 고른 것은 주소 #에 남는다.
 -->
 <style>
-  :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; }
+  :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; --green: #2e9d5b; }
   @media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f; } }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased; word-break: keep-all;
@@ -45,6 +47,16 @@
   .tag { border-radius: 99px; padding: 1px 8px; font-size: 11.5px; font-weight: 600; border: 1px solid var(--line); }
   .tag.crash { color: var(--red); border-color: color-mix(in srgb, var(--red) 45%, transparent); }
   .tag.dev { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
+  .tag.woo { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
+  .tag.st-new { color: var(--muted); }
+  .tag.st-decision { color: var(--bg); background: var(--gold); border-color: var(--gold); }
+  .tag.st-todo { color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent); border-color: transparent; }
+  .tag.st-done { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); border-color: transparent; }
+  .tag.st-closed { color: var(--muted); background: var(--soft); border-color: transparent; }
+  .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+  .filters .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+  .filters .tabs.small button { padding: 3px 10px; font-size: 12px; }
+  .filters .sep { width: 1px; background: var(--line); margin: 2px 4px; }
   .meta a { color: var(--blue); text-decoration: none; }
   .text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 15px; }
   details summary { cursor: pointer; font-size: 14px; }
@@ -72,7 +84,23 @@
   document.documentElement.lang = ko ? 'ko' : 'en';
   var T = function (en, k) { return ko ? k : en; };
   var main = document.getElementById('main');
-  var state = { kind: '', offset: 0, items: [] };
+  var STATUS = ['new', 'decision', 'todo', 'done'];
+  var state = { kind: '', status: '', from: '', offset: 0, items: [] };
+  // 고른 거르기는 주소 #에: #status=decision&from=woo&kind=crash (다시 열어도 그대로)
+  function readHash() {
+    var h = new URLSearchParams(location.hash.replace(/^#/, ''));
+    state.status = STATUS.indexOf(h.get('status')) >= 0 ? h.get('status') : '';
+    state.from = ['woo', 'others'].indexOf(h.get('from')) >= 0 ? h.get('from') : '';
+    state.kind = ['feedback', 'crash'].indexOf(h.get('kind')) >= 0 ? h.get('kind') : '';
+  }
+  function writeHash() {
+    var h = new URLSearchParams();
+    ['status', 'from', 'kind'].forEach(function (k) { if (state[k]) h.set(k, state[k]); });
+    var s = h.toString();
+    history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+  }
+  readHash();
+  window.addEventListener('hashchange', function () { readHash(); load(true); });
 
   function el(tag, attrs, kids) {
     var e = document.createElement(tag);
@@ -158,10 +186,19 @@
     if (p.city) parts.push(p.city);
     return parts.filter(Boolean).join(' · ');
   }
+  var statusNames = { new: T('Not checked', '아직 확인 안 함'), decision: T('Needs a decision', '결정 필요'), todo: T('To do', '할 일'), done: T('Applied', '반영함') };
+  function statusTag(f) {
+    var closed = f.status === 'done' && f.closedAs === 'not_planned';
+    return el('span', { class: 'tag st-' + (closed ? 'closed' : f.status),
+      title: f.issue ? T('From the GitHub issue', 'GitHub 이슈 상태') : T('No issue yet', '아직 이슈 없음'),
+      text: closed ? T('Closed', '닫음') : statusNames[f.status] || f.status });
+  }
   function card(f) {
     var app = f.app || {}, src = f.source || {};
     var meta = el('div', { class: 'meta' }, [
       el('time', { text: when(f.at) }),
+      statusTag(f),
+      f.woo ? el('span', { class: 'tag woo', title: T('Sent by woo: an instruction', '우가 보낸 것: 지시'), text: 'woo' }) : null,
       f.kind === 'crash' ? el('span', { class: 'tag crash', text: T('Crash', '멈춤 보고') }) : null,
       app.flavor === 'dev' ? el('span', { class: 'tag dev', text: 'Dev' }) : null,
       el('span', { text: ['Acci', app.version, app.build && app.build !== '-' ? '(' + app.build + ')' : ''].filter(Boolean).join(' ') }),
@@ -185,7 +222,8 @@
   function load(reset) {
     if (!token()) return gate();
     if (reset) { state.offset = 0; state.items = []; }
-    var q = '?limit=50&offset=' + state.offset + (state.kind ? '&kind=' + state.kind : '');
+    var q = '?limit=50&offset=' + state.offset;
+    ['kind', 'status', 'from'].forEach(function (k) { if (state[k]) q += '&' + k + '=' + state[k]; });
     api('/v1/feedback' + q).then(function (r) {
       if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
       if (r.status === 403) { forget(); return gate(T("That account can't open Acci feedback.", '이 계정은 Acci 피드백을 볼 수 없어요.')); }
@@ -197,16 +235,26 @@
     var name = ''; try { name = localStorage.getItem(NAME) || ''; } catch (e) {}
     document.getElementById('whoName').textContent = name;
     document.getElementById('who').hidden = false;
-    var c = d.counts || { feedback: 0, crash: 0 };
-    var tabs = el('div', { class: 'tabs bar' });
-    [['', T('All', '전체') + ' ' + (c.feedback + c.crash)], ['feedback', T('Feedback', '피드백') + ' ' + c.feedback], ['crash', T('Crashes', '멈춤 보고') + ' ' + c.crash]].forEach(function (t) {
-      tabs.appendChild(el('button', { 'aria-pressed': String(state.kind === t[0]), text: t[1], on: { click: function () { state.kind = t[0]; load(true); } } }));
-    });
+    var c = d.counts || {};
+    var n = function (k) { return c[k] || 0; };
+    function tabs(key, opts, cls) {
+      var box = el('div', { class: 'tabs' + (cls ? ' ' + cls : ''), role: 'group' });
+      opts.forEach(function (t) {
+        box.appendChild(el('button', { 'aria-pressed': String(state[key] === t[0]), text: t[1], on: { click: function () { state[key] = t[0]; writeHash(); load(true); } } }));
+      });
+      return box;
+    }
+    var filters = el('div', { class: 'filters' }, [
+      tabs('status', [['', T('All', '전체') + ' ' + n('all')]].concat(STATUS.map(function (k) { return [k, statusNames[k] + ' ' + n(k)]; }))),
+      el('div', { class: 'tabs small' }, [
+        tabs('from', [['', T('Everyone', '모두')], ['woo', 'woo'], ['others', T('Others', '다른 사람')]], 'small'),
+        el('span', { class: 'sep' }),
+        tabs('kind', [['', T('All kinds', '모든 종류')], ['feedback', T('Feedback', '피드백') + ' ' + n('feedback')], ['crash', T('Crashes', '멈춤 보고') + ' ' + n('crash')]], 'small')])]);
     var list = el('div');
     state.items.forEach(function (f) { list.appendChild(card(f)); });
     if (!state.items.length) list.appendChild(el('p', { class: 'empty', text: T('Nothing here yet.', '아직 없어요.') }));
     main.replaceChildren(el('div', { class: 'bar' }, [el('h1', { text: T('Feedback', '피드백') }),
-      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { load(true); } } })]), tabs, list);
+      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { load(true); } } })]), filters, list);
     if (d.more) main.appendChild(el('button', { class: 'more', text: T('Show more', '더 보기'), on: { click: function () { load(false); } } }));
   }
   load(true);
