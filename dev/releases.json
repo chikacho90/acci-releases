@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.255.9",
-  "name": "Acci Dev 0.5.255.9",
+  "tag_name": "v0.5.256.1",
+  "name": "Acci Dev 0.5.256.1",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- The update notes no longer repeat the bird kind change.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.255.9",
+  "body": "Sleeping birds on Nest Island show a clear Z.\n\n- The little \"z\" that rises over sleeping birds on Nest Island looked like an \"I\". It is a Z now.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.255.9.dmg",
-    "size": 18501721,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.dmg",
-    "sha256": "82734b43bbde51d83a12d4a3942add9fa83e0633e367df4cdcc00a4d2397bf00"
+    "name": "AcciDev-0.5.256.1.zip",
+    "size": 14875500,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.1/AcciDev-0.5.256.1.zip",
+    "sha256": "6e3562784e4d0b5ab6bd5e2d66fac58a19dc4ff160d7e4fdfb70d4a7708ac6cd"
    },
    {
-    "name": "AcciDev-0.5.255.9.zip",
-    "size": 14874526,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.9/AcciDev-0.5.255.9.zip",
-    "sha256": "468bae8228c11976b66b5aa23d10ba3952b4491a5cc32a0183d938bf2400debf"
+    "name": "AcciDev-0.5.256.1.dmg",
+    "size": 18503535,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.1/AcciDev-0.5.256.1.dmg",
+    "sha256": "dbd27f23ea440e35fd0ed56e8777f0000d6ce1876e26324875c89b2deb1ae913"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.255.9",
-  "name": "Acci Dev Windows 0.5.255.9",
+  "tag_name": "win-v0.5.256.1",
+  "name": "Acci Dev Windows 0.5.256.1",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- The update notes no longer repeat the bird kind change.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.255.9",
+  "body": "Sleeping birds on Nest Island show a clear Z.\n\n- The little \"z\" that rises over sleeping birds on Nest Island looked like an \"I\". It is a Z now.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.255.9-win-x64.zip",
-    "size": 104795919,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/acci-dev-0.5.255.9-win-x64.zip",
-    "sha256": "6288b50e4bf721cae7bf62a74f24a1a917cc50bf24806d6aa45cf454fb69c816"
+    "name": "acci-dev-0.5.256.1-win-x64.zip",
+    "size": 104796253,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.1/acci-dev-0.5.256.1-win-x64.zip",
+    "sha256": "4104f5c8c2acacd631ed974982e68c2d27608a812d87c1fb8fa243b58f423019"
    },
    {
-    "name": "AcciDev-Setup-0.5.255.9.exe",
-    "size": 76172419,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.9/AcciDev-Setup-0.5.255.9.exe",
-    "sha256": "a62797a6d2d98e9aab6fea4723274f6b6d535992a74a35e0c3f25ed5bc8c3752"
+    "name": "AcciDev-Setup-0.5.256.1.exe",
+    "size": 76188201,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.1/AcciDev-Setup-0.5.256.1.exe",
+    "sha256": "e6b148131509492df9ecae9c2c5ae361c4fc81639edc7d4137893398c0757b38"
    }
   ]
  }
