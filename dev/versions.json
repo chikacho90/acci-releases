@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.256.21",
-   "date": "2026-12-22T07:00:43Z",
-   "note": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more",
+   "v": "0.5.256.22",
+   "date": "2026-12-22T07:08:29Z",
+   "note": "Closing the launcher no longer leaves a faint trace behind.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,6 +11,35 @@
     "win": false
    },
    "files": {
+    "AcciDev-0.5.256.22.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.22/AcciDev-0.5.256.22.dmg",
+    "AcciDev-0.5.256.22.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.22/AcciDev-0.5.256.22.zip"
+   },
+   "title": "No trace left after closing the launcher",
+   "items": [
+    "[Mac] The closed launcher left a faint outline (and sometimes a tooltip) where it was. It now leaves nothing on screen.",
+    "[Windows] A tooltip or menu that was open when the launcher closed now closes with it."
+   ],
+   "ko": {
+    "title": "런처를 닫아도 자국이 남지 않아요",
+    "items": [
+     "[맥] 런처를 닫으면 그 자리에 흐린 테두리(가끔 말풍선)가 남던 것을 고쳤어요.",
+     "[윈도우] 런처를 닫을 때 떠 있던 말풍선·메뉴도 같이 닫혀요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.21",
+   "date": "2026-12-22T07:00:43Z",
+   "note": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.21-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.21/acci-dev-0.5.256.21-win-x64.zip",
+    "AcciDev-Setup-0.5.256.21.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.21/AcciDev-Setup-0.5.256.21.exe",
     "AcciDev-0.5.256.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.dmg",
     "AcciDev-0.5.256.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.21/AcciDev-0.5.256.21.zip"
    },
@@ -2015,33 +2044,6 @@
     "title": "메뉴 막대에 Acci 아이콘이 하나만",
     "items": [
      "[맥] 업데이트하거나 다시 켠 뒤에 메뉴 막대에 Acci 아이콘이 잠깐 두 개 보이던 것을 고쳤어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.251.10",
-   "date": "2026-12-18T06:13:38Z",
-   "note": "Poop you haven't cleaned up stays on the desktop after an update or restart.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.251.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.10/acci-dev-0.5.251.10-win-x64.zip",
-    "AcciDev-Setup-0.5.251.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.251.10/AcciDev-Setup-0.5.251.10.exe",
-    "AcciDev-0.5.251.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.dmg",
-    "AcciDev-0.5.251.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.251.10/AcciDev-0.5.251.10.zip"
-   },
-   "title": "Poop stays after an update",
-   "items": [
-    "Poop you haven't cleaned up is back where it was as soon as Acci starts again, also after an update."
-   ],
-   "ko": {
-    "title": "업데이트 뒤에도 똥이 그대로예요",
-    "items": [
-     "치우지 않은 똥은 Acci를 다시 켜자마자, 업데이트 뒤에도 제자리에 그대로 있어요."
     ]
    }
   }
