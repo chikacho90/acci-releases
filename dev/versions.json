@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.259.4",
+   "date": "2026-12-22T10:18:51Z",
+   "note": "A dropped bird falls, then opens its wings just above the ground",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.259.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.4/acci-dev-0.5.259.4-win-x64.zip",
+    "AcciDev-Setup-0.5.259.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.259.4/AcciDev-Setup-0.5.259.4.exe",
+    "AcciDev-0.5.259.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.4/AcciDev-0.5.259.4.dmg",
+    "AcciDev-0.5.259.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.259.4/AcciDev-0.5.259.4.zip"
+   },
+   "title": "Your bird opens its wings just above the ground",
+   "items": [
+    "A dropped bird falls fast, then opens its wings near the ground; good fliers land softly, young ones may tumble"
+   ],
+   "ko": {
+    "title": "새가 땅 바로 앞에서 날개를 펴요",
+    "items": [
+     "놓은 새는 빠르게 떨어지다가 땅 앞에서 낙하산처럼 날개를 펴요. 잘 나는 새는 사뿐히, 어린 새는 넘어지기도 해요"
+    ]
+   }
+  },
+  {
    "v": "0.5.259.3",
    "date": "2026-12-22T10:12:27Z",
    "note": "Send Feedback opens in the middle of your screen and closes as soon as you send.",
@@ -2008,31 +2035,6 @@
     "items": [
      "런처를 위아래로 끌거나 ↑ ↓ 로 옮겨요. Enter로 저장, Esc로 취소해요.",
      "고치는 동안 런처가 접혔다 펼쳐져서 다 펼친 모습이 어디까지 오는지 볼 수 있어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.12",
-   "date": "2026-12-18T09:49:22Z",
-   "note": "In Nest Island you can now see the bird you follow through the tree and rocks in front of it.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.dmg",
-    "AcciDev-0.5.253.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.12/AcciDev-0.5.253.12.zip"
-   },
-   "title": "See your bird through the tree in Nest Island",
-   "items": [
-    "While you follow a bird, whatever is in front of it fades to faint glass, so the bird stays in sight even deep in the leaves."
-   ],
-   "ko": {
-    "title": "둥지섬에서 나무에 가려도 새가 보여요",
-    "items": [
-     "새를 따라가는 동안 그 앞을 가리는 잎·줄기·둥지·바위가 옅은 유리처럼 비쳐서, 잎 속 깊이 있어도 새가 보여요."
     ]
    }
   }
