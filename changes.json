@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.256",
+   "date": "2026-12-22",
+   "title": "Add friends by username and 2 more",
+   "items": [
+    "Add friends by username",
+    "Rare eggs are easier to find",
+    "Acci leaves your window manager's keys alone",
+    "Plus 25 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "유저네임으로 친구 추가 외 2가지",
+    "items": [
+     "유저네임으로 친구 추가",
+     "귀한 알을 더 자주 만나요",
+     "쓰던 창 관리 앱의 키를 건드리지 않아요",
+     "그 밖에 작은 개선과 버그 수정 25가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.255",
    "date": "2026-12-22",
    "title": "Find out your bird's kind one stage at a time and 2 more",
