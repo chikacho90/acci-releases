@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.256.19",
-  "name": "Acci Dev 0.5.256.19",
+  "tag_name": "v0.5.256.20",
+  "name": "Acci Dev 0.5.256.20",
   "draft": false,
   "prerelease": false,
-  "body": "If you already use another window manager, Acci leaves its keys alone.\n\n- Window Management no longer takes its keyboard shortcuts until you allow Accessibility, so your other apps keep working in the meantime.\n- On a fresh install, if another window manager is already on your computer, Window Management starts turned off. Turn it on from its settings page whenever you want Acci to manage your windows instead.\n- If your window keys already overlap with another window manager, a tip points you to the Window Management settings.\n- [Windows] Win + arrow keys are left to your snapping tool when it already uses them.\n- Turned-off extensions stop listening entirely, including Clipboard History.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.19",
+  "body": "Developer tools now follow the signed-in developer account.\n\n- Developer-only commands show only while signed in with the developer account, in both apps, and nowhere else.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.20",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.19.dmg",
-    "size": 18651948,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.dmg",
-    "sha256": "8b7b80c2e62f8f6baaa77b1ce660d851f634ab9c66c372105208ddc0e23a55a5"
+    "name": "AcciDev-0.5.256.20.zip",
+    "size": 15022997,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.zip",
+    "sha256": "caca8372eaa5b680e79f31907164f83183cc3f79a6b075c3c00585a18f141636"
    },
    {
-    "name": "AcciDev-0.5.256.19.zip",
-    "size": 15018139,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.19/AcciDev-0.5.256.19.zip",
-    "sha256": "7e49fa8e1a6b6c3e637b9ad5b47971ecc348b590af3e5dc3a577689da0dc971d"
+    "name": "AcciDev-0.5.256.20.dmg",
+    "size": 18654935,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.20/AcciDev-0.5.256.20.dmg",
+    "sha256": "8f906348bc5cbd65282b1972d357affcb9e7f5eeb2e879056bab012f96fb2cd7"
    }
   ]
  },
