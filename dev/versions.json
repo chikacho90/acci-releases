@@ -7,12 +7,14 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.257.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/acci-dev-0.5.257.3-win-x64.zip",
-    "AcciDev-Setup-0.5.257.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/AcciDev-Setup-0.5.257.3.exe"
+    "AcciDev-Setup-0.5.257.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.257.3/AcciDev-Setup-0.5.257.3.exe",
+    "AcciDev-0.5.257.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.3/AcciDev-0.5.257.3.dmg",
+    "AcciDev-0.5.257.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.257.3/AcciDev-0.5.257.3.zip"
    },
    "title": "The bird no longer closes the launcher",
    "items": [
