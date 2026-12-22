@@ -1,6 +1,23 @@
 {
  "versions": [
   {
+   "v": "0.5.256.12",
+   "date": "2026-12-22T04:51:05Z",
+   "note": "Acci on the egg adoption screen has the new closed beak too.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.256.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.12/acci-dev-0.5.256.12-win-x64.zip",
+    "AcciDev-Setup-0.5.256.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.12/AcciDev-Setup-0.5.256.12.exe",
+    "AcciDev-0.5.256.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.12/AcciDev-0.5.256.12.dmg",
+    "AcciDev-0.5.256.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.12/AcciDev-0.5.256.12.zip"
+   }
+  },
+  {
    "v": "0.5.256.11",
    "date": "2026-12-22T04:29:24Z",
    "note": "Every bird now has the new closed beak, not only grown-ups.",
@@ -1269,21 +1286,6 @@
    "files": {
     "AcciDev-0.5.250.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.dmg",
     "AcciDev-0.5.250.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.16/AcciDev-0.5.250.16.zip"
-   }
-  },
-  {
-   "v": "0.5.250.15",
-   "date": "2026-12-18T04:14:12Z",
-   "note": "Create Extension and Create Game keep the AI inside the project folder",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.250.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.dmg",
-    "AcciDev-0.5.250.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.250.15/AcciDev-0.5.250.15.zip"
    }
   }
  ]
