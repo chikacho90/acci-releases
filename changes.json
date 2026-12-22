@@ -3,20 +3,18 @@
   {
    "v": "0.5.258",
    "date": "2026-12-22",
-   "title": "The calculator converts units and 2 more",
+   "title": "Your bird follows your screen layout and 2 more",
    "items": [
-    "The calculator converts units",
-    "Your bird comes down like it means it",
     "[Mac] Your bird follows your screen layout",
-    "Plus 2 smaller improvements and bug fixes."
+    "Settings sync keeps both changes",
+    "AI remembers the chat when it matters"
    ],
    "ko": {
-    "title": "계산기가 단위를 바꿔 줘요 외 2가지",
+    "title": "새가 모니터 배치대로 오가요 외 2가지",
     "items": [
-     "계산기가 단위를 바꿔 줘요",
-     "새가 더 새답게 내려와요",
      "[맥] 새가 모니터 배치대로 오가요",
-     "그 밖에 작은 개선과 버그 수정 2가지가 들어 있어요."
+     "설정 싱크가 두 기기의 변경을 다 지켜요",
+     "필요할 때 AI가 앞 대화를 더 기억해요"
     ]
    }
   },
