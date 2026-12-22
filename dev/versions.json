@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.261.1",
+   "date": "2026-12-22T11:12:22Z",
+   "note": "Your bird takes your feedback and flies off with it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.261.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.1/acci-dev-0.5.261.1-win-x64.zip",
+    "AcciDev-Setup-0.5.261.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.1/AcciDev-Setup-0.5.261.1.exe",
+    "AcciDev-0.5.261.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.1/AcciDev-0.5.261.1.dmg",
+    "AcciDev-0.5.261.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.261.1/AcciDev-0.5.261.1.zip"
+   },
+   "title": "Your bird delivers your feedback",
+   "items": [
+    "A bird that can fly sits on the Send Feedback window and peeks at what you write",
+    "When you send, the window folds into a letter, and the bird bows and flies off with it",
+    "If it couldn't be sent, the letter unfolds again with your words still there"
+   ],
+   "ko": {
+    "title": "새가 피드백을 전해 줘요",
+    "items": [
+     "날 수 있는 새가 피드백 창에 올라앉아 뭐라고 쓰는지 기웃거려요",
+     "보내면 창이 편지로 접히고, 새가 꾸벅 인사하고 가지고 날아가요",
+     "못 보냈으면 편지가 다시 펴지고 쓰던 글이 그대로 있어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.260.1",
    "date": "2026-12-22T10:32:33Z",
    "note": "Shortcut clashes are easier to sort out.",
@@ -2002,31 +2033,6 @@
     "title": "Acci가 늘 Dock에 접근 중으로 뜨지 않아요",
     "items": [
      "[맥] 새가 Dock 자리를 2초마다 읽지 않고, 앱이 켜지거나 꺼지는 등 Dock이 바뀌었을 수 있을 때만 읽어요. 메뉴 막대 개인정보 표시에 Acci가 계속 떠 있지 않아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.15",
-   "date": "2026-12-18T17:50:27Z",
-   "note": "Acci opens again on every macOS it supports.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.dmg",
-    "AcciDev-0.5.253.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.15/AcciDev-0.5.253.15.zip"
-   },
-   "title": "Acci opens again on macOS 27",
-   "items": [
-    "[Mac] Fixed a build that macOS refused to open with \"this version of macOS can't use it\"."
-   ],
-   "ko": {
-    "title": "macOS 27에서 다시 열려요",
-    "items": [
-     "[맥] \"이 버전의 macOS에서는 사용할 수 없습니다\"로 안 열리던 빌드를 고쳤어요."
     ]
    }
   }
