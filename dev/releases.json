@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.256.10",
-  "name": "Acci Dev 0.5.256.10",
+  "tag_name": "v0.5.256.11",
+  "name": "Acci Dev 0.5.256.11",
   "draft": false,
   "prerelease": false,
-  "body": "Closes the feedback issues a merged PR fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.10",
+  "body": "Every bird now has the new closed beak, not only grown-ups.\n\n- Stubbies and the guide magpie get the same closed, tapered beak as young and adult birds; chicks keep their open yellow mouths.\n- The Nest Island draws the new beaks too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.256.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.256.10.dmg",
-    "size": 18573369,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.10/AcciDev-0.5.256.10.dmg",
-    "sha256": "98730a1e3e5243bda0beab80d403394905940eb8b7cffa237e4e6897c8892625"
+    "name": "AcciDev-0.5.256.11.zip",
+    "size": 14959849,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.zip",
+    "sha256": "24cabf3258363233e10dcf184b6c7c3a2fb19bdcff785c52536ed7736cde803b"
    },
    {
-    "name": "AcciDev-0.5.256.10.zip",
-    "size": 14950705,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.10/AcciDev-0.5.256.10.zip",
-    "sha256": "1c480f5c25407a0929aef090247fc0e01f2f527687c038fa9367f2cb8c826596"
+    "name": "AcciDev-0.5.256.11.dmg",
+    "size": 18582366,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.11/AcciDev-0.5.256.11.dmg",
+    "sha256": "e7f98c78b9687a91cd9610f4e9988f0c1e4eed119221472cbc96ab7a5b738cdf"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.256.10",
-  "name": "Acci Dev Windows 0.5.256.10",
+  "tag_name": "win-v0.5.256.11",
+  "name": "Acci Dev Windows 0.5.256.11",
   "draft": false,
   "prerelease": false,
-  "body": "Closes the feedback issues a merged PR fixes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.10",
+  "body": "Every bird now has the new closed beak, not only grown-ups.\n\n- Stubbies and the guide magpie get the same closed, tapered beak as young and adult birds; chicks keep their open yellow mouths.\n- The Nest Island draws the new beaks too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.256.11",
   "assets": [
    {
-    "name": "acci-dev-0.5.256.10-win-x64.zip",
-    "size": 104813062,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.10/acci-dev-0.5.256.10-win-x64.zip",
-    "sha256": "15f4fda87a0e58b9e283d4c828cc628a280352f9adc8d061ac80311e8218fc51"
+    "name": "acci-dev-0.5.256.11-win-x64.zip",
+    "size": 104818872,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/acci-dev-0.5.256.11-win-x64.zip",
+    "sha256": "6e1749c6c784dd9350819b8e98cc3c0112812dea268d1680744f5ef86c7698a4"
    },
    {
-    "name": "AcciDev-Setup-0.5.256.10.exe",
-    "size": 76202056,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.10/AcciDev-Setup-0.5.256.10.exe",
-    "sha256": "d3efec073132e8ff02c68d9ffd609c5ce3be1123f86c3d3f8ae55715fdb83f8a"
+    "name": "AcciDev-Setup-0.5.256.11.exe",
+    "size": 76204365,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.11/AcciDev-Setup-0.5.256.11.exe",
+    "sha256": "1bebab5cefd1291ca4a4c38478592817966a8d7345a884616779c59ea4fe419a"
    }
   ]
  }
