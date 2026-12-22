@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.260",
-  "name": "Acci 0.5.260",
+  "tag_name": "v0.5.261",
+  "name": "Acci 0.5.261",
   "draft": false,
   "prerelease": false,
-  "body": "Shortcut clashes are easier to sort out and 2 more\n\n- [Mac] Shortcut clashes are easier to sort out\n- Your bird opens its wings just above the ground\n- Send Feedback closes right away\n- Plus one smaller improvement or bug fix.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.260",
+  "body": "Your bird delivers your feedback and 2 more\n\n- Your bird delivers your feedback\n- Your bird brings AI answers\n- Define shows more than a dictionary\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.261",
   "assets": [
    {
-    "name": "Acci-0.5.260.dmg",
-    "size": 18665178,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.dmg",
-    "sha256": "05da42f6cc1e2ab4ecaf820f1d84888794c28a7926d821c1a71f7e7479a24a9b"
+    "name": "Acci-0.5.261.zip",
+    "size": 15135259,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.zip",
+    "sha256": "9dfcf3227b7caa02e89bd29c26812f25d1f18bda9b377101e8bcb84bdc7dbed7"
    },
    {
-    "name": "Acci-0.5.260.zip",
-    "size": 15050755,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.zip",
-    "sha256": "53a98b783d5bc3f4bb586542dfb81c22714625fa45f52c567f8deb8833278cd0"
+    "name": "Acci-0.5.261.dmg",
+    "size": 18731660,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.dmg",
+    "sha256": "357b1bf1256578d9c03baab3feba66972220e58d75685ddae6165990fabc2dc7"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.260",
-  "name": "Windows 0.5.260",
+  "tag_name": "win-v0.5.261",
+  "name": "Windows 0.5.261",
   "draft": false,
   "prerelease": false,
-  "body": "Shortcut clashes are easier to sort out and 2 more\n\n- [Mac] Shortcut clashes are easier to sort out\n- Your bird opens its wings just above the ground\n- Send Feedback closes right away\n- Plus one smaller improvement or bug fix.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.260",
+  "body": "Your bird delivers your feedback and 2 more\n\n- Your bird delivers your feedback\n- Your bird brings AI answers\n- Define shows more than a dictionary\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.261",
   "assets": [
    {
-    "name": "acci-0.5.260-win-x64.zip",
-    "size": 104840518,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/acci-0.5.260-win-x64.zip",
-    "sha256": "2b336848abd3395e4f8b9af804c3e3f04b870e61a90ce4e943d06824c459e564"
+    "name": "acci-0.5.261-win-x64.zip",
+    "size": 104864161,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/acci-0.5.261-win-x64.zip",
+    "sha256": "0f0e08e4ab8fa3e4eca6ccb79e43e77fd98bfde279667bad31b29bb07410afb7"
    },
    {
-    "name": "Acci-Setup-0.5.260.exe",
-    "size": 76171363,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/Acci-Setup-0.5.260.exe",
-    "sha256": "d5b7913a8956b9f69b267f7fdcb8a883df9b7b4b1516a85853e409eed5faa8b3"
+    "name": "Acci-Setup-0.5.261.exe",
+    "size": 76166024,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/Acci-Setup-0.5.261.exe",
+    "sha256": "bc39ea10bf70d20eaf54b9890c577da0a32e6797d025c27a47e6f0ae0ec41ac7"
    }
   ],
   "pulled": [
