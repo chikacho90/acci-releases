@@ -8,9 +8,11 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
+    "acci-dev-0.5.256.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.9/acci-dev-0.5.256.9-win-x64.zip",
+    "AcciDev-Setup-0.5.256.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.256.9/AcciDev-Setup-0.5.256.9.exe",
     "AcciDev-0.5.256.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.dmg",
     "AcciDev-0.5.256.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.256.9/AcciDev-0.5.256.9.zip"
    }
