@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.262.12",
+   "date": "2026-12-23T05:58:37Z",
+   "note": "The launcher works out what you mean",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/acci-dev-0.5.262.12-win-x64.zip",
+    "AcciDev-Setup-0.5.262.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/AcciDev-Setup-0.5.262.12.exe",
+    "AcciDev-0.5.262.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.dmg",
+    "AcciDev-0.5.262.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.zip"
+   },
+   "title": "The launcher works out what you mean",
+   "items": [
+    "Type anything the way you'd say it: questions go to your AI, look-ups to the web, and “make me something that…” starts a new extension.",
+    "Read wrong? Tab reads the same words another way, and your pick is remembered.",
+    "Name an extension you made and say what to change, and you land in its chat with those words said."
+   ],
+   "ko": {
+    "title": "아무 말이나 쳐도 알아들어요",
+    "items": [
+     "말하듯 치면 돼요. 질문은 AI에게, 찾을 거리는 웹으로, “…하는 거 만들어줘”는 새 확장 만들기로 가요.",
+     "다르게 읽혔으면 Tab을 눌러요. 같은 말을 다른 뜻으로 읽고, 고른 건 다음에도 기억해요.",
+     "내가 만든 확장 이름을 부르며 고칠 걸 말하면, 그 대화가 열리고 말이 바로 전해져요."
+    ]
+   }
+  },
+  {
    "v": "0.5.262.11",
    "date": "2026-12-23T05:47:47Z",
    "note": "The changelog window reads in your language.",
@@ -2033,33 +2064,6 @@
     "title": "둥지섬 알이 제 둥지에 그대로 있어요",
     "items": [
      "둥지섬을 열 때마다 알과 갓 깬 새가 다른 둥지로 옮겨 가던 것을 고쳤어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.7",
-   "date": "2026-12-21T02:26:26Z",
-   "note": "Birds on Nest Island no longer run into each other.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.7/acci-dev-0.5.254.7-win-x64.zip",
-    "AcciDev-Setup-0.5.254.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.7/AcciDev-Setup-0.5.254.7.exe",
-    "AcciDev-0.5.254.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.7/AcciDev-0.5.254.7.dmg",
-    "AcciDev-0.5.254.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.7/AcciDev-0.5.254.7.zip"
-   },
-   "title": "Birds on Nest Island don't run into each other",
-   "items": [
-    "Birds keep a little room around each other: they step around a bird in their way, play tag without running through each other, and land where there's space."
-   ],
-   "ko": {
-    "title": "둥지섬 새끼리 겹치지 않아요",
-    "items": [
-     "새들이 서로 조금씩 거리를 둬요. 앞에 다른 새가 있으면 비켜 가고, 술래잡기를 해도 서로를 뚫고 지나가지 않고, 빈자리에 내려앉아요."
     ]
    }
   }
