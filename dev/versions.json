@@ -13,6 +13,22 @@
    "files": {
     "acci-dev-0.5.263.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/acci-dev-0.5.263.1-win-x64.zip",
     "AcciDev-Setup-0.5.263.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/AcciDev-Setup-0.5.263.1.exe"
+   },
+   "title": "Acci takes less room on your Mac and 1 more",
+   "items": [
+    "[Mac] The app is about 7 MB smaller",
+    "No more separate AI chats. Whatever you say goes on in one talk, so “what was that restaurant from last week?” just works.",
+    "Acci notes what you tell it about yourself. Open Memory to see it, forget it, search past talk or erase it all. It stays on your computer.",
+    "Say “fix the lunch picker” or “put it in the store” while talking and the AI takes you there."
+   ],
+   "ko": {
+    "title": "맥에서 Acci가 자리를 덜 차지해요, 하나로 이어지는 대화, 볼 수 있는 기억",
+    "items": [
+     "[맥] 앱이 7MB쯤 작아졌어요",
+     "이제 AI 채팅을 따로 만들지 않아요. 런처에서 한 말이 하나로 이어져서, “지난주에 말한 식당 뭐였지”라고 물어도 찾아 줘요.",
+     "나에 대해 말해 준 걸 기억해요. ‘기억’에서 보고, 잊게 하고, 지난 얘기를 찾고, 모두 지울 수 있어요. 전부 이 컴퓨터에만 있어요.",
+     "얘기하다가 “엔빵 고쳐줘”, “그거 스토어에 올려줘”라고 하면 바로 그 확장으로 넘어가요."
+    ]
    }
   },
   {
