@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.263.4",
-  "name": "Acci Dev 0.5.263.4",
+  "tag_name": "v0.5.263.5",
+  "name": "Acci Dev 0.5.263.5",
   "draft": false,
   "prerelease": false,
-  "body": "The daily anonymous numbers now count games opened\n\n- The once-a-day anonymous signal now also says which games were opened and how many times. A game someone made is counted only as \"a made game\", never by its name. Scores, play time and what's on screen are not sent.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.4",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.263.4.dmg",
-    "size": 17775664,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.dmg",
-    "sha256": "3d1de483a46aad154ef2faa5dd0d1cb4e422f17c9ee760284a55ce6cd823f349"
+    "name": "AcciDev-0.5.263.5.zip",
+    "size": 13920385,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.zip",
+    "sha256": "b46548920d42bafd0635f539b97fab4fa79e8a3527d50756e4e555c3652fd45f"
    },
    {
-    "name": "AcciDev-0.5.263.4.zip",
-    "size": 13920379,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.zip",
-    "sha256": "7a7ad3151c23f2a30b56cefc2ceb7f4b1a662e2a9315f087bc4dd99131a40658"
+    "name": "AcciDev-0.5.263.5.dmg",
+    "size": 17775656,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.dmg",
+    "sha256": "be15f4e1364c6de8295d9846c982c9abf6824264dd266b5f8f616ec4bcf93aa1"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.263.4",
-  "name": "Acci Dev Windows 0.5.263.4",
+  "tag_name": "win-v0.5.263.5",
+  "name": "Acci Dev Windows 0.5.263.5",
   "draft": false,
   "prerelease": false,
-  "body": "The daily anonymous numbers now count games opened\n\n- The once-a-day anonymous signal now also says which games were opened and how many times. A game someone made is counted only as \"a made game\", never by its name. Scores, play time and what's on screen are not sent.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.4",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.263.4-win-x64.zip",
-    "size": 104498492,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/acci-dev-0.5.263.4-win-x64.zip",
-    "sha256": "06aafc1b2dad2cf95807ca2165eff8f216455e99aab865da92a17033eca71296"
+    "name": "acci-dev-0.5.263.5-win-x64.zip",
+    "size": 104498501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/acci-dev-0.5.263.5-win-x64.zip",
+    "sha256": "4c6109da0c13df66235dc7d0179289a4362299ba45be32bd3dae61d163e66e43"
    },
    {
-    "name": "AcciDev-Setup-0.5.263.4.exe",
-    "size": 75999231,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/AcciDev-Setup-0.5.263.4.exe",
-    "sha256": "499b609f8355d867a2e49be2c9b6e08ea056a72cec3aa2e2e5f8475ec2117aa2"
+    "name": "AcciDev-Setup-0.5.263.5.exe",
+    "size": 75991890,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/AcciDev-Setup-0.5.263.5.exe",
+    "sha256": "f961dd8e05b531b30a1a97aa1f3ff64c1f6d374cede6aa94e06646bf2049084c"
    }
   ]
  }
