@@ -9,91 +9,82 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
-<!--
-  Acci 피드백 창구 (우 12-17 "acci.woo.moi/feedback … 내 계정으로 로그인해야지만").
-  이 쪽에는 데이터가 하나도 없다. Acci 로그인(Google·Apple, 계정 서버 cloud/server.mjs scope 'feedback')을 하면 woo 계정만 토큰을 받고,
-  그 토큰으로 acci-api.woo.moi/v1/feedback을 불러 목록과 그림을 그린다(cloud/feedback.mjs). 토큰은 이 브라우저 localStorage에만, 30일.
-  우 12-22 "이미 반영한 것. 결정 필요해서 아직 처리하지 못한 것. 아직 확인하지 않은것 들을 필터로": 상태 탭(전체·아직 확인 안 함·결정 필요·할 일·반영함,
-  GitHub 이슈 상태에서 온다, cloud/feedback-gh.mjs syncStatus), 보낸 사람(전체·woo·다른 사람), 종류(전체·피드백·멈춤 보고). 고른 것은 주소 #에 남는다.
-  우 12-23 "결정필요들에는 밑에 옵션이 … 추천은 뭔지 … 눌러서 결정을 … 다른 의견을 입력할 수 있는 옵션도": decideBox. 옵션을 누르면 바로 정해지고
-  (시작하기 전까지 바꿀 수 있음), 글 칸은 '이렇게 해 줘'(지시)와 '물어보기'(질문) 두 단추. POST /v1/feedback/<id>/decide.
--->
 <style>
-  :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; --green: #2e9d5b; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f; } }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased; word-break: keep-all;
-    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
-  header { display: flex; align-items: center; gap: 10px; height: 64px; padding: 0 24px; border-bottom: 1px solid var(--line); }
-  header a.home { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
-  header img { width: 26px; height: 26px; border-radius: 7px; box-shadow: 0 0 0 1px var(--line); }
-  header b { font-size: 16px; }
-  header .who { margin-left: auto; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 12px; }
-  button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 10px; padding: 8px 14px; }
-  button:hover { border-color: var(--muted); }
-  button.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); font-weight: 600; }
-  button:disabled { opacity: .5; cursor: default; }
-  main { max-width: 860px; margin: 0 auto; padding: 28px 20px 80px; }
-  .gate { text-align: center; padding: 72px 0; }
-  .gate h1 { font-size: 30px; letter-spacing: -.02em; margin: 0 0 10px; }
-  .gate p { color: var(--muted); margin: 0 0 26px; }
-  .gate .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
-  .gate .note { margin-top: 18px; font-size: 13px; }
-  .bar { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
-  .bar h1 { font-size: 22px; margin: 0 auto 0 0; letter-spacing: -.02em; }
-  .tabs button { border-radius: 99px; padding: 5px 12px; font-size: 13px; }
-  .tabs button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
-  .item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
-  .meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
-  .meta time { color: var(--fg); font-weight: 600; }
-  .tag { border-radius: 99px; padding: 1px 8px; font-size: 11.5px; font-weight: 600; border: 1px solid var(--line); }
-  .tag.crash { color: var(--red); border-color: color-mix(in srgb, var(--red) 45%, transparent); }
-  .tag.dev { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
-  .tag.woo { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
-  .tag.st-new { color: var(--muted); }
-  .tag.st-decision { color: var(--bg); background: var(--gold); border-color: var(--gold); }
-  .tag.st-todo { color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent); border-color: transparent; }
-  .tag.st-done { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); border-color: transparent; }
-  .tag.st-closed { color: var(--muted); background: var(--soft); border-color: transparent; }
-  .fix { margin-top: 10px; background: var(--soft); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; }
-  .fix .head { font-weight: 600; font-size: 12.5px; color: var(--muted); margin-bottom: 2px; }
-  .fix.done .head { color: var(--green); }
-  .fix .body { white-space: pre-wrap; overflow-wrap: anywhere; }
-  .fix .body.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .fix a { color: var(--blue); text-decoration: none; }
-  .fix button.link { border: 0; background: none; padding: 0; color: var(--blue); font-size: 12.5px; }
-  .decide { margin-top: 12px; border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); border-radius: 12px; padding: 14px; }
-  .decide .q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; font-size: 15px; margin: 0 0 12px; }
-  .decide .opt { display: block; width: 100%; text-align: left; padding: 11px 14px; margin-bottom: 8px; background: var(--card); }
-  .decide .opt b { font-weight: 600; font-size: 14.5px; }
-  .decide .opt span.d { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; overflow-wrap: anywhere; }
-  .decide .opt .rec { display: inline-block; margin-left: 7px; border-radius: 99px; padding: 0 8px; font-size: 11.5px; font-weight: 600; background: var(--gold); color: #17161a; }
-  .decide .opt[aria-pressed="true"] { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
-  .decide label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 5px; }
-  .decide textarea { display: block; width: 100%; min-height: 64px; resize: vertical; font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
-  .decide .send { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 8px; }
-  .decide .err { color: var(--red); font-size: 13.5px; margin: 10px 0 0; }
-  .decide.done { border-color: color-mix(in srgb, var(--green) 45%, transparent); }
-  .decide.done .head { font-weight: 600; font-size: 12.5px; color: var(--green); margin-bottom: 3px; }
-  .decide.done.asked { border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
-  .decide.done.asked .head { color: var(--blue); }
-  .decide.done .body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14.5px; }
-  .decide.done button { margin-top: 10px; padding: 5px 12px; font-size: 13px; }
-  .decide :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-  .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
-  .filters .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
-  .filters .tabs.small button { padding: 3px 10px; font-size: 12px; }
-  .filters .sep { width: 1px; background: var(--line); margin: 2px 4px; }
-  .meta a { color: var(--blue); text-decoration: none; }
-  .text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 15px; }
-  details summary { cursor: pointer; font-size: 14px; }
-  details pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft); border-radius: 10px; padding: 10px 12px; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 480px; overflow: auto; }
-  .contact { font-size: 13px; color: var(--muted); margin-top: 8px; }
-  .shots { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-  .shots a { display: block; }
-  .shots img { max-height: 160px; max-width: 260px; border-radius: 8px; border: 1px solid var(--line); background: var(--soft); }
-  .empty, .msg { color: var(--muted); text-align: center; padding: 40px 0; }
-  .more { display: block; margin: 20px auto 0; }
+:root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; --green: #2e9d5b; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; --soft: #1b1a1f; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased; word-break: keep-all;
+font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
+header { display: flex; align-items: center; gap: 10px; height: 64px; padding: 0 24px; border-bottom: 1px solid var(--line); }
+header a.home { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
+header img { width: 26px; height: 26px; border-radius: 7px; box-shadow: 0 0 0 1px var(--line); }
+header b { font-size: 16px; }
+header .who { margin-left: auto; font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 12px; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 10px; padding: 8px 14px; }
+button:hover { border-color: var(--muted); }
+button.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+main { max-width: 860px; margin: 0 auto; padding: 28px 20px 80px; }
+.gate { text-align: center; padding: 72px 0; }
+.gate h1 { font-size: 30px; letter-spacing: -.02em; margin: 0 0 10px; }
+.gate p { color: var(--muted); margin: 0 0 26px; }
+.gate .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.gate .note { margin-top: 18px; font-size: 13px; }
+.bar { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+.bar h1 { font-size: 22px; margin: 0 auto 0 0; letter-spacing: -.02em; }
+.tabs button { border-radius: 99px; padding: 5px 12px; font-size: 13px; }
+.tabs button[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.item { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+.meta time { color: var(--fg); font-weight: 600; }
+.tag { border-radius: 99px; padding: 1px 8px; font-size: 11.5px; font-weight: 600; border: 1px solid var(--line); }
+.tag.crash { color: var(--red); border-color: color-mix(in srgb, var(--red) 45%, transparent); }
+.tag.dev { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, transparent); }
+.tag.woo { color: var(--blue); border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
+.tag.st-new { color: var(--muted); }
+.tag.st-decision { color: var(--bg); background: var(--gold); border-color: var(--gold); }
+.tag.st-todo { color: var(--blue); background: color-mix(in srgb, var(--blue) 12%, transparent); border-color: transparent; }
+.tag.st-done { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); border-color: transparent; }
+.tag.st-closed { color: var(--muted); background: var(--soft); border-color: transparent; }
+.fix { margin-top: 10px; background: var(--soft); border-radius: 10px; padding: 9px 12px; font-size: 13.5px; }
+.fix .head { font-weight: 600; font-size: 12.5px; color: var(--muted); margin-bottom: 2px; }
+.fix.done .head { color: var(--green); }
+.fix .body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.fix .body.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.fix a { color: var(--blue); text-decoration: none; }
+.fix button.link { border: 0; background: none; padding: 0; color: var(--blue); font-size: 12.5px; }
+.decide { margin-top: 12px; border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); border-radius: 12px; padding: 14px; }
+.decide .q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; font-size: 15px; margin: 0 0 12px; }
+.decide .opt { display: block; width: 100%; text-align: left; padding: 11px 14px; margin-bottom: 8px; background: var(--card); }
+.decide .opt b { font-weight: 600; font-size: 14.5px; }
+.decide .opt span.d { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; overflow-wrap: anywhere; }
+.decide .opt .rec { display: inline-block; margin-left: 7px; border-radius: 99px; padding: 0 8px; font-size: 11.5px; font-weight: 600; background: var(--gold); color: #17161a; }
+.decide .opt[aria-pressed="true"] { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+.decide label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 5px; }
+.decide textarea { display: block; width: 100%; min-height: 64px; resize: vertical; font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
+.decide .send { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 8px; }
+.decide .err { color: var(--red); font-size: 13.5px; margin: 10px 0 0; }
+.decide.done { border-color: color-mix(in srgb, var(--green) 45%, transparent); }
+.decide.done .head { font-weight: 600; font-size: 12.5px; color: var(--green); margin-bottom: 3px; }
+.decide.done.asked { border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
+.decide.done.asked .head { color: var(--blue); }
+.decide.done .body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14.5px; }
+.decide.done button { margin-top: 10px; padding: 5px 12px; font-size: 13px; }
+.decide :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+.filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
+.filters .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.filters .tabs.small button { padding: 3px 10px; font-size: 12px; }
+.filters .sep { width: 1px; background: var(--line); margin: 2px 4px; }
+.meta a { color: var(--blue); text-decoration: none; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: 15px; }
+details summary { cursor: pointer; font-size: 14px; }
+details pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--soft); border-radius: 10px; padding: 10px 12px; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; max-height: 480px; overflow: auto; }
+.contact { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.shots { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.shots a { display: block; }
+.shots img { max-height: 160px; max-width: 260px; border-radius: 8px; border: 1px solid var(--line); background: var(--soft); }
+.empty, .msg { color: var(--muted); text-align: center; padding: 40px 0; }
+.more { display: block; margin: 20px auto 0; }
 </style>
 </head>
 <body>
@@ -102,295 +93,10 @@
   <div class="who" id="who" hidden><span id="whoName"></span><button id="signOut"></button></div>
 </header>
 <main id="main"></main>
-<script>
-(function () {
-  'use strict';
-  var API = 'https://acci-api.woo.moi';
-  var KEY = 'acci-feedback-token', NAME = 'acci-feedback-name';
-  var ko = /^ko\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || '');
-  document.documentElement.lang = ko ? 'ko' : 'en';
-  var T = function (en, k) { return ko ? k : en; };
-  var main = document.getElementById('main');
-  var STATUS = ['new', 'decision', 'todo', 'done'];
-  var state = { kind: '', status: '', from: '', offset: 0, items: [] };
-  // 고른 거르기는 주소 #에: #status=decision&from=woo&kind=crash (다시 열어도 그대로)
-  function readHash() {
-    var h = new URLSearchParams(location.hash.replace(/^#/, ''));
-    state.status = STATUS.indexOf(h.get('status')) >= 0 ? h.get('status') : '';
-    state.from = ['woo', 'others'].indexOf(h.get('from')) >= 0 ? h.get('from') : '';
-    state.kind = ['feedback', 'crash'].indexOf(h.get('kind')) >= 0 ? h.get('kind') : '';
-  }
-  function writeHash() {
-    var h = new URLSearchParams();
-    ['status', 'from', 'kind'].forEach(function (k) { if (state[k]) h.set(k, state[k]); });
-    var s = h.toString();
-    history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
-  }
-  readHash();
-  window.addEventListener('hashchange', function () { readHash(); load(true); });
-
-  function el(tag, attrs, kids) {
-    var e = document.createElement(tag);
-    for (var k in attrs || {}) { if (k === 'text') e.textContent = attrs[k]; else if (k === 'on') { for (var ev in attrs.on) e.addEventListener(ev, attrs.on[ev]); } else e.setAttribute(k, attrs[k]); }
-    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
-    return e;
-  }
-  function token() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
-  function forget() { try { localStorage.removeItem(KEY); localStorage.removeItem(NAME); } catch (e) {} }
-  function api(path, opts) {
-    opts = opts || {};
-    var h = opts.headers || {};
-    if (opts.auth !== false && token()) h.Authorization = 'Bearer ' + token();
-    if (opts.body) h['Content-Type'] = 'application/json';
-    return fetch(API + path, { method: opts.method || (opts.body ? 'POST' : 'GET'), headers: h, body: opts.body ? JSON.stringify(opts.body) : undefined, credentials: 'omit' });
-  }
-  function secret() { var a = new Uint8Array(24); crypto.getRandomValues(a); return Array.prototype.map.call(a, function (b) { return ('0' + b.toString(16)).slice(-2); }).join(''); }
-
-  // ---------- sign-in ----------
-  function gate(note) {
-    document.getElementById('who').hidden = true;
-    main.replaceChildren();
-    var buttons = el('div', { class: 'buttons' });
-    var box = el('div', { class: 'gate' }, [
-      el('h1', { text: T('Acci feedback', 'Acci 피드백') }),
-      el('p', { text: T('Sign in with the Acci developer account to see what people sent.', 'Acci 개발자 계정으로 로그인하면 들어온 피드백을 볼 수 있어요.') }),
-      buttons, note ? el('p', { class: 'note', text: note }) : null]);
-    main.appendChild(box);
-    api('/health', { auth: false }).then(function (r) { return r.json(); }).then(function (h) {
-      var names = { google: T('Sign in with Google', 'Google로 로그인'), apple: T('Sign in with Apple', 'Apple로 로그인'), dev: 'Test' };
-      Object.keys(names).forEach(function (p) {
-        if (!h.providers || !h.providers[p]) return;
-        buttons.appendChild(el('button', { class: 'primary', text: names[p], on: { click: function () { signIn(p, buttons); } } }));
-      });
-      if (!buttons.children.length) buttons.appendChild(el('p', { class: 'msg', text: T('Sign-in is not available right now.', '지금은 로그인할 수 없어요.') }));
-    }).catch(function () { buttons.appendChild(el('p', { class: 'msg', text: T("Couldn't reach the Acci server. Try again in a moment.", 'Acci 서버에 닿지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
-  }
-  function signIn(provider, buttons) {
-    var win = window.open('', 'acci-sign-in', 'width=520,height=720');   // opened on the click, so it isn't blocked as a pop-up
-    Array.prototype.forEach.call(buttons.children, function (b) { b.disabled = true; });
-    var s = secret(), started = Date.now();
-    var wait = el('p', { class: 'note', text: T('Finish signing in in the new window…', '새 창에서 로그인을 마쳐 주세요…') });
-    buttons.after(wait);
-    api('/v1/auth/start', { auth: false, body: { provider: provider, secret: s, scope: 'feedback' } }).then(function (r) { return r.json(); }).then(function (st) {
-      if (!st.url) throw new Error('start');
-      if (win && !win.closed) win.location.href = st.url; else window.location.href = st.url;   // no window: go there in this tab, come back after
-      (function poll() {
-        api('/v1/auth/poll', { auth: false, body: { id: st.id, secret: s } }).then(function (r) { return r.ok ? r.json() : { state: 'failed' }; }).then(function (w) {
-          if (w.state === 'done') {
-            try { localStorage.setItem(KEY, w.token); if (w.name) localStorage.setItem(NAME, w.name); } catch (e) {}
-            try { win && win.close(); } catch (e) {}
-            return load(true);
-          }
-          if (w.state === 'failed') return gate(w.error === 'woo' ? T("That account can't open Acci feedback. Only the Acci developer account can.", '이 계정은 Acci 피드백을 볼 수 없어요. Acci 개발자 계정만 볼 수 있어요.') : T('Sign-in stopped. Try again.', '로그인이 멈췄어요. 다시 해 주세요.'));
-          if (w.state === 'expired' || Date.now() - started > 10 * 60 * 1000) return gate(T('Sign-in timed out. Try again.', '로그인 시간이 지났어요. 다시 해 주세요.'));
-          setTimeout(poll, 2000);
-        }).catch(function () { setTimeout(poll, 4000); });
-      })();
-    }).catch(function () { try { win && win.close(); } catch (e) {} gate(T("Couldn't start sign-in. Try again in a moment.", '로그인을 시작하지 못했어요. 잠시 뒤에 다시 해 주세요.')); });
-  }
-  document.getElementById('signOut').textContent = T('Sign out', '로그아웃');
-  document.getElementById('signOut').addEventListener('click', function () {
-    api('/v1/logout', { method: 'POST', body: {} }).catch(function () {}).then(function () { forget(); gate(); });
-  });
-
-  // ---------- list ----------
-  function when(ms) {
-    return new Date(ms).toLocaleString(ko ? 'ko-KR' : 'en-US', { timeZone: 'Asia/Seoul', year: 'numeric', month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-  }
-  // 그림은 (id, n)마다 한 번만 받고(거르기를 바꿔 다시 그려도 다시 안 받음), 카드가 화면 가까이 올 때 받는다 (우 12-22 "필터 반응이 안 좋아")
-  var shots = {};
-  function shotUrl(id, n) {
-    var k = id + '/' + n;
-    if (!shots[k]) shots[k] = api('/v1/feedback/' + k).then(function (r) { if (!r.ok) throw 0; return r.blob(); })
-      .then(function (b) { return URL.createObjectURL(b); }).catch(function (e) { delete shots[k]; throw e; });
-    return shots[k];
-  }
-  var near = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { near.unobserve(e.target); e.target._show(); } });
-  }, { rootMargin: '600px 0px' }) : null;
-  function shot(id, n) {
-    var img = el('img', { alt: T('Screenshot ', '스크린샷 ') + n }), a = el('a', { target: '_blank', rel: 'noopener' }, [img]);
-    a._show = function () { shotUrl(id, n).then(function (u) { img.src = u; a.href = u; }).catch(function () { img.alt = T('(image missing)', '(그림 없음)'); }); };
-    if (near) near.observe(a); else a._show();
-    return a;
-  }
-  // 대략의 지역 (우 12-21): 서버가 Cloudflare 위치 머리로 적은 나라·시도·도시(cloud/geo.mjs). 나라 이름은 브라우저 말로.
-  var regionNames = null;
-  try { regionNames = new Intl.DisplayNames([ko ? 'ko' : 'en'], { type: 'region' }); } catch (e) {}
-  function placeText(p) {
-    if (!p) return '';
-    var parts = [p.country ? ((regionNames && regionNames.of(p.country)) || p.country) : null];
-    if (p.region && p.region !== p.city) parts.push(p.region);
-    if (p.city) parts.push(p.city);
-    return parts.filter(Boolean).join(' · ');
-  }
-  var statusNames = { new: T('Not checked', '아직 확인 안 함'), decision: T('Needs a decision', '결정 필요'), todo: T('To do', '할 일'), done: T('Applied', '반영함') };
-  function statusTag(f) {
-    var closed = f.status === 'done' && f.closedAs === 'not_planned';
-    return el('span', { class: 'tag st-' + (closed ? 'closed' : f.status),
-      title: f.issue ? T('From the GitHub issue', 'GitHub 이슈 상태') : T('No issue yet', '아직 이슈 없음'),
-      text: closed ? T('Closed', '닫음') : statusNames[f.status] || f.status });
-  }
-  // 어떻게 고쳤는지·분류 메모 (우 12-22 "처리 완료된 것들에 대해 어떻게 수정 됐는지 간략하게 각 카드별로"). GitHub에서 온 글이라 글로만 넣는다.
-  function prLink(pr) {
-    return el('a', { href: 'https://github.com/chikacho90/acci/pull/' + pr.number, target: '_blank', rel: 'noopener', title: pr.title || '', text: 'PR #' + pr.number });
-  }
-  function fixBox(f) {
-    var fx = f.fix;
-    if (f.status === 'done' && fx && (fx.summary || fx.pr)) {
-      var h = el('div', { class: 'head' }, [T('Applied', '반영됨')]);
-      if (fx.pr) { h.appendChild(document.createTextNode(' · ')); h.appendChild(prLink(fx.pr)); }
-      return el('div', { class: 'fix done' }, [h, fx.summary ? el('div', { class: 'body', text: fx.summary }) : null]);
-    }
-    if (!f.note && !(fx && fx.pr)) return null;
-    var hd = el('div', { class: 'head' }, [f.status === 'decision' ? T('Needs a decision', '결정 필요') : T('Checked', '확인함')]);
-    if (fx && fx.pr) { hd.appendChild(document.createTextNode(' · ')); hd.appendChild(prLink(fx.pr)); hd.appendChild(document.createTextNode(fx.pr.merged ? '' : ' ' + T('(open)', '(진행 중)'))); }
-    if (!f.note) return el('div', { class: 'fix' }, [hd]);
-    var body = el('div', { class: 'body clamp', text: f.note });
-    var more = el('button', { class: 'link', text: T('More', '더 보기'), hidden: '' });
-    more.addEventListener('click', function () { var open = body.classList.toggle('clamp'); more.textContent = open ? T('More', '더 보기') : T('Less', '접기'); });
-    requestAnimationFrame(function () { if (body.scrollHeight > body.clientHeight + 1) more.hidden = false; });
-    return el('div', { class: 'fix' }, [hd, body, more]);
-  }
-  // 결정 필요 (우 12-23): 물음·옵션은 GitHub 댓글에서 온 글이라 글로만 넣는다. 적던 글은 다시 그려도, 실패해도 남는다(drafts).
-  var drafts = {}, editing = {}, errs = {}, sending = {};
-  function redraw(f, focus) {
-    var old = document.getElementById('f-' + f.id); if (!old) return;
-    var fresh = card(f); old.replaceWith(fresh);
-    var to = focus && fresh.querySelector(focus); if (to) to.focus({ preventScroll: true });
-  }
-  function answer(f, body) {
-    if (sending[f.id]) return;
-    sending[f.id] = true; errs[f.id] = ''; body.decision = f.decision ? f.decision.id : 0;
-    redraw(f);
-    api('/v1/feedback/' + f.id + '/decide', { body: body }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return [r, j]; }); }).then(function (x) {
-      var r = x[0], j = x[1], now = f;
-      delete sending[f.id];
-      if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
-      if (j.item) { now = j.item; state.items = state.items.map(function (i) { return i.id === f.id ? now : i; }); cache = {}; }
-      if (r.ok) { delete editing[f.id]; if (body.kind !== 'choice') delete drafts[f.id]; }
-      else errs[f.id] = (ko ? j.message_ko : j.message) || T("Couldn't save it. Try again in a moment.", '저장하지 못했어요. 잠시 뒤에 다시 해 주세요.');
-      redraw(now, r.ok ? '.decide button' : '.decide textarea');
-    }).catch(function () {
-      delete sending[f.id]; errs[f.id] = T("Couldn't reach the Acci server. What you wrote is still here.", 'Acci 서버에 닿지 못했어요. 적은 글은 그대로 있어요.');
-      redraw(f, '.decide textarea');
-    });
-  }
-  function decideBox(f) {
-    var q = f.decision, d = f.decided, busy = !!sending[f.id];
-    if (!f.canDecide && !d) return null;
-    var err = errs[f.id] ? el('p', { class: 'err', role: 'alert', text: errs[f.id] }) : null;
-    if (d && !(editing[f.id] && f.canDecide)) {
-      var opt = d.kind === 'choice' && q && q.options[d.option - 1], ask = d.kind === 'question';
-      return el('div', { class: 'decide done' + (ask ? ' asked' : ''), role: 'status' }, [
-        el('div', { class: 'head', text: ask ? T('You asked. The answer will show up here.', '물어봤어요. 답이 오면 여기에 보여요.') : f.canDecide ? T('Decided. Work starts soon.', '정했어요. 곧 작업을 시작해요.') : T('Decided. Work has started.', '정했어요. 작업을 시작했어요.') }),
-        el('div', { class: 'body', text: opt ? opt.label : d.text || '' }),
-        f.canDecide ? el('button', { text: ask ? T('Decide now', '바로 정하기') : T('Change', '바꾸기'), on: { click: function () { editing[f.id] = true; redraw(f, '.decide button'); } } }) : null, err]);
-    }
-    var box = el('div', { class: 'decide', role: 'group', 'aria-label': T('Decide', '결정하기') });
-    box.appendChild(el('p', { class: 'q', text: q ? q.question : T('How should this be handled?', '어떻게 할까요?') }));
-    (q ? q.options : []).forEach(function (o, i) {
-      var b = el('button', { class: 'opt', 'aria-pressed': String(!!d && d.kind === 'choice' && d.option === i + 1), on: { click: function () { answer(f, { kind: 'choice', option: i + 1 }); } } }, [
-        el('b', { text: o.label }), q.recommended === i + 1 ? el('span', { class: 'rec', text: T('Recommended', '추천') }) : null, o.detail ? el('span', { class: 'd', text: o.detail }) : null]);
-      b.disabled = busy; box.appendChild(b);
-    });
-    var tid = 't-' + f.id, ta = el('textarea', { id: tid, maxlength: '4000', rows: '2' });
-    ta.value = drafts[f.id] || ''; ta.disabled = busy;
-    var ask2 = el('button', { text: T('Ask', '물어보기'), on: { click: function () { answer(f, { kind: 'question', text: ta.value }); } } });
-    var tell = el('button', { class: 'primary', text: T('Do it this way', '이렇게 해 줘'), on: { click: function () { answer(f, { kind: 'instruction', text: ta.value }); } } });
-    function sync() { drafts[f.id] = ta.value; ask2.disabled = tell.disabled = busy || !ta.value.trim(); }
-    ta.addEventListener('input', sync); sync();
-    box.appendChild(el('label', { for: tid, text: q ? T('Something else, or a question', '다른 의견이나 질문') : T('What to do, or a question', '하고 싶은 것이나 질문') }));
-    box.appendChild(ta);
-    box.appendChild(el('div', { class: 'send' }, [
-      editing[f.id] ? el('button', { text: T('Cancel', '그만두기'), on: { click: function () { delete editing[f.id]; errs[f.id] = ''; redraw(f, '.decide button'); } } }) : null, ask2, tell]));
-    if (busy) box.appendChild(el('p', { class: 'contact', role: 'status', text: T('Saving…', '저장하는 중…') }));
-    if (err) box.appendChild(err);
-    return box;
-  }
-  function card(f) {
-    var app = f.app || {}, src = f.source || {};
-    var meta = el('div', { class: 'meta' }, [
-      el('time', { text: when(f.at) }),
-      statusTag(f),
-      f.woo ? el('span', { class: 'tag woo', title: T('Sent by woo: an instruction', '우가 보낸 것: 지시'), text: 'woo' }) : null,
-      f.kind === 'crash' ? el('span', { class: 'tag crash', text: T('Crash', '멈춤 보고') }) : null,
-      app.flavor === 'dev' ? el('span', { class: 'tag dev', text: 'Dev' }) : null,
-      el('span', { text: ['Acci', app.version, app.build && app.build !== '-' ? '(' + app.build + ')' : ''].filter(Boolean).join(' ') }),
-      el('span', { text: [src.platform, f.os, f.model].filter(Boolean).join(' · ') }),
-      src.via || src.channel ? el('span', { text: [src.via, src.channel].filter(Boolean).join(' · ') }) : null,
-      f.place ? el('span', { class: 'place', title: T('Approximate place, from the network', '네트워크로 본 대략의 곳'), text: placeText(f.place) }) : null,
-      f.issue ? el('a', { href: 'https://github.com/chikacho90/acci/issues/' + f.issue, target: '_blank', rel: 'noopener', text: '#' + f.issue }) : null]);
-    var body;
-    if (f.kind === 'crash' && f.text.length > 400) {
-      var first = f.text.split('\n')[0];
-      body = el('details', {}, [el('summary', { text: first }), el('pre', { text: f.text })]);
-    } else body = el('p', { class: 'text', text: f.text || T('(no text)', '(글 없음)') });
-    var shots = el('div', { class: 'shots' });
-    for (var n = 1; n <= (f.images || 0); n++) shots.appendChild(shot(f.id, n));
-    return el('article', { class: 'item', id: 'f-' + f.id }, [meta, body, f.decision && f.status === 'decision' ? null : fixBox(f),
-      f.account ? el('div', { class: 'contact', text: T('Signed in as ', '보낸 계정: ') + (f.account.email || T('(no email on the account)', '(계정에 이메일 없음)')) })
-        : f.at >= Date.parse('2026-12-21T00:00:00+09:00') ? el('div', { class: 'contact', text: T('Not signed in', '로그인 안 함') }) : null,
-      f.contact ? el('div', { class: 'contact', text: T('Contact: ', '연락처: ') + f.contact }) : null,
-      f.images ? shots : null, decideBox(f)]);
-  }
-  // 우 12-22 "같은 피드백이 여러개 반복", "필터 반응이 안 좋아": 거르기를 빨리 여러 번 누르면 답이 여럿 와서 서로 이어 붙었다.
-  // 이제 마지막에 보낸 물음의 답만 쓰고(seq), 거르기마다 받은 답을 기억해 바로 그리고(cache) 뒤에서 새로 받는다.
-  var seq = 0, cache = {}, lastD = null;
-  function filterKey() { return ['kind', 'status', 'from'].map(function (k) { return state[k] ? k + '=' + state[k] : ''; }).filter(Boolean).join('&'); }
-  function load(reset) {
-    if (!token()) return gate();
-    var key = filterKey(), my = ++seq, offset = reset ? 0 : state.offset;
-    if (reset) {
-      var hit = cache[key];
-      if (hit) { state.items = hit.items.slice(); state.offset = hit.items.length; render(hit.d); }
-      else { state.items = []; state.offset = 0; if (lastD) render(lastD, true); }
-    }
-    var q = '?limit=50&offset=' + offset + (key ? '&' + key : '');
-    api('/v1/feedback' + q).then(function (r) {
-      if (my !== seq) return;   // a newer click asked something else
-      if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
-      if (r.status === 403) { forget(); return gate(T("That account can't open Acci feedback.", '이 계정은 Acci 피드백을 볼 수 없어요.')); }
-      if (!r.ok) throw 0;
-      return r.json().then(function (d) {
-        if (my !== seq) return;
-        state.items = (offset ? state.items.slice(0, offset) : []).concat(d.items);
-        state.offset = state.items.length;
-        cache[key] = { items: state.items.slice(), d: d };
-        lastD = d;
-        render(d);
-      });
-    }).catch(function () { if (my === seq) main.replaceChildren(el('p', { class: 'msg', text: T("Couldn't load feedback. Try again in a moment.", '피드백을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요.') })); });
-  }
-  function render(d, waiting) {
-    var name = ''; try { name = localStorage.getItem(NAME) || ''; } catch (e) {}
-    document.getElementById('whoName').textContent = name;
-    document.getElementById('who').hidden = false;
-    var c = d.counts || {};
-    var n = function (k) { return c[k] || 0; };
-    function tabs(key, opts, cls) {
-      var box = el('div', { class: 'tabs' + (cls ? ' ' + cls : ''), role: 'group' });
-      opts.forEach(function (t) {
-        box.appendChild(el('button', { 'aria-pressed': String(state[key] === t[0]), text: t[1], on: { click: function () { if (state[key] === t[0]) return; state[key] = t[0]; writeHash(); load(true); } } }));
-      });
-      return box;
-    }
-    var filters = el('div', { class: 'filters' }, [
-      tabs('status', [['', T('All', '전체') + ' ' + n('all')]].concat(STATUS.map(function (k) { return [k, statusNames[k] + ' ' + n(k)]; }))),
-      el('div', { class: 'tabs small' }, [
-        tabs('from', [['', T('Everyone', '모두')], ['woo', 'woo'], ['others', T('Others', '다른 사람')]], 'small'),
-        el('span', { class: 'sep' }),
-        tabs('kind', [['', T('All kinds', '모든 종류')], ['feedback', T('Feedback', '피드백') + ' ' + n('feedback')], ['crash', T('Crashes', '멈춤 보고') + ' ' + n('crash')]], 'small')])]);
-    var list = el('div', { class: waiting ? 'list waiting' : 'list' });
-    if (waiting) list.appendChild(el('p', { class: 'empty', text: T('Loading…', '불러오는 중…') }));
-    else state.items.forEach(function (f) { list.appendChild(card(f)); });
-    if (!waiting && !state.items.length) list.appendChild(el('p', { class: 'empty', text: T('Nothing here yet.', '아직 없어요.') }));
-    main.replaceChildren(el('div', { class: 'bar' }, [el('h1', { text: T('Feedback', '피드백') }),
-      el('button', { text: T('Refresh', '새로고침'), on: { click: function () { cache = {}; load(true); } } })]), filters, list);
-    if (d.more && !waiting) main.appendChild(el('button', { class: 'more', text: T('Show more', '더 보기'), on: { click: function () { load(false); } } }));
-  }
-  load(true);
-})();
+<script>!function(){"use strict";var e="acci-feedback-token",t="acci-feedback-name",n=/^ko\b/i.test(navigator.languages&&navigator.languages[0]||navigator.language||"");document.documentElement.lang=n?"ko":"en";var i=function(e,t){return n?t:e},a=document.getElementById("main"),o=["new","decision","todo","done"],c={kind:"",status:"",from:"",offset:0,items:[]};function r(){var e=new URLSearchParams(location.hash.replace(/^#/,""));c.status=o.indexOf(e.get("status"))>=0?e.get("status"):"",c.from=["woo","others"].indexOf(e.get("from"))>=0?e.get("from"):"",c.kind=["feedback","crash"].indexOf(e.get("kind"))>=0?e.get("kind"):""}function s(e,t,n){var i=document.createElement(e);for(var a in t||{})if("text"===a)i.textContent=t[a];else if("on"===a)for(var o in t.on)i.addEventListener(o,t.on[o]);else i.setAttribute(a,t[a]);return(n||[]).forEach(function(e){e&&i.appendChild("string"==typeof e?document.createTextNode(e):e)}),i}function l(){try{return localStorage.getItem(e)}catch(e){return null}}function d(){try{localStorage.removeItem(e),localStorage.removeItem(t)}catch(e){}}function u(e,t){var n=(t=t||{}).headers||{};return!1!==t.auth&&l()&&(n.Authorization="Bearer "+l()),t.body&&(n["Content-Type"]="application/json"),fetch("https://acci-api.woo.moi"+e,{method:t.method||(t.body?"POST":"GET"),headers:n,body:t.body?JSON.stringify(t.body):void 0,credentials:"omit"})}function h(n){document.getElementById("who").hidden=!0,a.replaceChildren();var o=s("div",{class:"buttons"}),c=s("div",{class:"gate"},[s("h1",{text:i("Acci feedback","Acci 피드백")}),s("p",{text:i("Sign in with the Acci developer account to see what people sent.","Acci 개발자 계정으로 로그인하면 들어온 피드백을 볼 수 있어요.")}),o,n?s("p",{class:"note",text:n}):null]);a.appendChild(c),u("/health",{auth:!1}).then(function(e){return e.json()}).then(function(n){var a={google:i("Sign in with Google","Google로 로그인"),apple:i("Sign in with Apple","Apple로 로그인"),dev:"Test"};Object.keys(a).forEach(function(c){n.providers&&n.providers[c]&&o.appendChild(s("button",{class:"primary",text:a[c],on:{click:function(){!function(n,a){var o=window.open("","acci-sign-in","width=520,height=720");Array.prototype.forEach.call(a.children,function(e){e.disabled=!0});var c=(d=new Uint8Array(24),crypto.getRandomValues(d),Array.prototype.map.call(d,function(e){return("0"+e.toString(16)).slice(-2)}).join("")),r=Date.now(),l=s("p",{class:"note",text:i("Finish signing in in the new window…","새 창에서 로그인을 마쳐 주세요…")});var d;a.after(l),u("/v1/auth/start",{auth:!1,body:{provider:n,secret:c,scope:"feedback"}}).then(function(e){return e.json()}).then(function(n){if(!n.url)throw new Error("start");o&&!o.closed?o.location.href=n.url:window.location.href=n.url,function a(){u("/v1/auth/poll",{auth:!1,body:{id:n.id,secret:c}}).then(function(e){return e.ok?e.json():{state:"failed"}}).then(function(n){if("done"===n.state){try{localStorage.setItem(e,n.token),n.name&&localStorage.setItem(t,n.name)}catch(e){}try{o&&o.close()}catch(e){}return L(!0)}return"failed"===n.state?h("woo"===n.error?i("That account can't open Acci feedback. Only the Acci developer account can.","이 계정은 Acci 피드백을 볼 수 없어요. Acci 개발자 계정만 볼 수 있어요."):i("Sign-in stopped. Try again.","로그인이 멈췄어요. 다시 해 주세요.")):"expired"===n.state||Date.now()-r>6e5?h(i("Sign-in timed out. Try again.","로그인 시간이 지났어요. 다시 해 주세요.")):void setTimeout(a,2e3)}).catch(function(){setTimeout(a,4e3)})}()}).catch(function(){try{o&&o.close()}catch(e){}h(i("Couldn't start sign-in. Try again in a moment.","로그인을 시작하지 못했어요. 잠시 뒤에 다시 해 주세요."))})}(c,o)}}}))}),o.children.length||o.appendChild(s("p",{class:"msg",text:i("Sign-in is not available right now.","지금은 로그인할 수 없어요.")}))}).catch(function(){o.appendChild(s("p",{class:"msg",text:i("Couldn't reach the Acci server. Try again in a moment.","Acci 서버에 닿지 못했어요. 잠시 뒤에 다시 열어 주세요.")}))})}r(),window.addEventListener("hashchange",function(){r(),L(!0)}),document.getElementById("signOut").textContent=i("Sign out","로그아웃"),document.getElementById("signOut").addEventListener("click",function(){
+u("/v1/logout",{method:"POST",body:{}}).catch(function(){}).then(function(){d(),h()})});var f={};var p="IntersectionObserver"in window?new IntersectionObserver(function(e){e.forEach(function(e){e.isIntersecting&&(p.unobserve(e.target),e.target._show())})},{rootMargin:"600px 0px"}):null;function m(e,t){var n=s("img",{alt:i("Screenshot ","스크린샷 ")+t}),a=s("a",{target:"_blank",rel:"noopener"},[n]);return a._show=function(){(function(e,t){var n=e+"/"+t;return f[n]||(f[n]=u("/v1/feedback/"+n).then(function(e){if(!e.ok)throw 0;return e.blob()}).then(function(e){return URL.createObjectURL(e)}).catch(function(e){throw delete f[n],e})),f[n]})(e,t).then(function(e){n.src=e,a.href=e}).catch(function(){n.alt=i("(image missing)","(그림 없음)")})},p?p.observe(a):a._show(),a}var g=null;try{g=new Intl.DisplayNames([n?"ko":"en"],{type:"region"})}catch(e){}function v(e){if(!e)return"";var t=[e.country?g&&g.of(e.country)||e.country:null];return e.region&&e.region!==e.city&&t.push(e.region),e.city&&t.push(e.city),t.filter(Boolean).join(" · ")}var x={new:i("Not checked","아직 확인 안 함"),decision:i("Needs a decision","결정 필요"),todo:i("To do","할 일"),done:i("Applied","반영함")};function b(e){var t="done"===e.status&&"not_planned"===e.closedAs;return s("span",{class:"tag st-"+(t?"closed":e.status),title:e.issue?i("From the GitHub issue","GitHub 이슈 상태"):i("No issue yet","아직 이슈 없음"),text:t?i("Closed","닫음"):x[e.status]||e.status})}function k(e){return s("a",{href:"https://github.com/chikacho90/acci/pull/"+e.number,target:"_blank",rel:"noopener",title:e.title||"",text:"PR #"+e.number})}function y(e){var t=e.fix;if("done"===e.status&&t&&(t.summary||t.pr)){var n=s("div",{class:"head"},[i("Applied","반영됨")]);return t.pr&&(n.appendChild(document.createTextNode(" · ")),n.appendChild(k(t.pr))),s("div",{class:"fix done"},[n,t.summary?s("div",{class:"body",text:t.summary}):null])}if(!(e.note||t&&t.pr))return null;var a=s("div",{class:"head"},["decision"===e.status?i("Needs a decision","결정 필요"):i("Checked","확인함")]);if(t&&t.pr&&(a.appendChild(document.createTextNode(" · ")),a.appendChild(k(t.pr)),a.appendChild(document.createTextNode(t.pr.merged?"":" "+i("(open)","(진행 중)")))),!e.note)return s("div",{class:"fix"},[a]);var o=s("div",{class:"body clamp",text:e.note}),c=s("button",{class:"link",text:i("More","더 보기"),hidden:""});return c.addEventListener("click",function(){var e=o.classList.toggle("clamp");c.textContent=e?i("More","더 보기"):i("Less","접기")}),requestAnimationFrame(function(){o.scrollHeight>o.clientHeight+1&&(c.hidden=!1)}),s("div",{class:"fix"},[a,o,c])}var w={},C={},S={},A={};function E(e,t){var n=document.getElementById("f-"+e.id);if(n){var i=D(e);n.replaceWith(i);var a=t&&i.querySelector(t);a&&a.focus({preventScroll:!0})}}function T(e,t){A[e.id]||(A[e.id]=!0,S[e.id]="",t.decision=e.decision?e.decision.id:0,E(e),u("/v1/feedback/"+e.id+"/decide",{body:t}).then(function(e){return e.json().catch(function(){return{}}).then(function(t){return[e,t]})}).then(function(a){var o=a[0],r=a[1],s=e;if(delete A[e.id],401===o.status)return d(),h(i("Please sign in again.","다시 로그인해 주세요."));r.item&&(s=r.item,c.items=c.items.map(function(t){return t.id===e.id?s:t}),O={}),o.ok?(delete C[e.id],"choice"!==t.kind&&delete w[e.id]):S[e.id]=(n?r.message_ko:r.message)||i("Couldn't save it. Try again in a moment.","저장하지 못했어요. 잠시 뒤에 다시 해 주세요."),E(s,o.ok?".decide button":".decide textarea")}).catch(function(){delete A[e.id],S[e.id]=i("Couldn't reach the Acci server. What you wrote is still here.","Acci 서버에 닿지 못했어요. 적은 글은 그대로 있어요."),E(e,".decide textarea")}))}function I(e){var t=e.decision,n=e.decided,a=!!A[e.id];if(!e.canDecide&&!n)return null;var o=S[e.id]?s("p",{class:"err",role:"alert",text:S[e.id]}):null;if(n&&(!C[e.id]||!e.canDecide)){var c="choice"===n.kind&&t&&t.options[n.option-1],r="question"===n.kind;return s("div",{class:"decide done"+(r?" asked":""),role:"status"},[s("div",{class:"head",
+text:r?i("You asked. The answer will show up here.","물어봤어요. 답이 오면 여기에 보여요."):e.canDecide?i("Decided. Work starts soon.","정했어요. 곧 작업을 시작해요."):i("Decided. Work has started.","정했어요. 작업을 시작했어요.")}),s("div",{class:"body",text:c?c.label:n.text||""}),e.canDecide?s("button",{text:r?i("Decide now","바로 정하기"):i("Change","바꾸기"),on:{click:function(){C[e.id]=!0,E(e,".decide button")}}}):null,o])}var l=s("div",{class:"decide",role:"group","aria-label":i("Decide","결정하기")});l.appendChild(s("p",{class:"q",text:t?t.question:i("How should this be handled?","어떻게 할까요?")})),(t?t.options:[]).forEach(function(o,c){var r=s("button",{class:"opt","aria-pressed":String(!!n&&"choice"===n.kind&&n.option===c+1),on:{click:function(){T(e,{kind:"choice",option:c+1})}}},[s("b",{text:o.label}),t.recommended===c+1?s("span",{class:"rec",text:i("Recommended","추천")}):null,o.detail?s("span",{class:"d",text:o.detail}):null]);r.disabled=a,l.appendChild(r)});var d="t-"+e.id,u=s("textarea",{id:d,maxlength:"4000",rows:"2"});u.value=w[e.id]||"",u.disabled=a;var h=s("button",{text:i("Ask","물어보기"),on:{click:function(){T(e,{kind:"question",text:u.value})}}}),f=s("button",{class:"primary",text:i("Do it this way","이렇게 해 줘"),on:{click:function(){T(e,{kind:"instruction",text:u.value})}}});function p(){w[e.id]=u.value,h.disabled=f.disabled=a||!u.value.trim()}return u.addEventListener("input",p),p(),l.appendChild(s("label",{for:d,text:t?i("Something else, or a question","다른 의견이나 질문"):i("What to do, or a question","하고 싶은 것이나 질문")})),l.appendChild(u),l.appendChild(s("div",{class:"send"},[C[e.id]?s("button",{text:i("Cancel","그만두기"),on:{click:function(){delete C[e.id],S[e.id]="",E(e,".decide button")}}}):null,h,f])),a&&l.appendChild(s("p",{class:"contact",role:"status",text:i("Saving…","저장하는 중…")})),o&&l.appendChild(o),l}function D(e){var t,a,o=e.app||{},c=e.source||{},r=s("div",{class:"meta"},[s("time",{text:(t=e.at,new Date(t).toLocaleString(n?"ko-KR":"en-US",{timeZone:"Asia/Seoul",year:"numeric",month:"short",day:"numeric",hour:"2-digit",minute:"2-digit"}))}),b(e),e.woo?s("span",{class:"tag woo",title:i("Sent by woo: an instruction","woo가 보낸 것: 지시"),text:"woo"}):null,"crash"===e.kind?s("span",{class:"tag crash",text:i("Crash","멈춤 보고")}):null,"dev"===o.flavor?s("span",{class:"tag dev",text:"Dev"}):null,s("span",{text:["Acci",o.version,o.build&&"-"!==o.build?"("+o.build+")":""].filter(Boolean).join(" ")}),s("span",{text:[c.platform,e.os,e.model].filter(Boolean).join(" · ")}),c.via||c.channel?s("span",{text:[c.via,c.channel].filter(Boolean).join(" · ")}):null,e.place?s("span",{class:"place",title:i("Approximate place, from the network","네트워크로 본 대략의 곳"),text:v(e.place)}):null,e.issue?s("a",{href:"https://github.com/chikacho90/acci/issues/"+e.issue,target:"_blank",rel:"noopener",text:"#"+e.issue}):null]);"crash"===e.kind&&e.text.length>400?a=s("details",{},[s("summary",{text:e.text.split("\n")[0]}),s("pre",{text:e.text})]):a=s("p",{class:"text",text:e.text||i("(no text)","(글 없음)")});for(var l=s("div",{class:"shots"}),d=1;d<=(e.images||0);d++)l.appendChild(m(e.id,d));return s("article",{class:"item",id:"f-"+e.id},[r,a,e.decision&&"decision"===e.status?null:y(e),e.account?s("div",{class:"contact",text:i("Signed in as ","보낸 계정: ")+(e.account.email||i("(no email on the account)","(계정에 이메일 없음)"))}):e.at>=Date.parse("2026-12-21T00:00:00+09:00")?s("div",{class:"contact",text:i("Not signed in","로그인 안 함")}):null,e.contact?s("div",{class:"contact",text:i("Contact: ","연락처: ")+e.contact}):null,e.images?l:null,I(e)])}var j=0,O={},B=null;function L(e){if(!l())return h();var t=["kind","status","from"].map(function(e){return c[e]?e+"="+c[e]:""}).filter(Boolean).join("&"),n=++j,o=e?0:c.offset;if(e){var r=O[t];r?(c.items=r.items.slice(),c.offset=r.items.length,N(r.d)):(c.items=[],c.offset=0,B&&N(B,!0))}u("/v1/feedback"+("?limit=50&offset="+o+(t?"&"+t:""))).then(function(e){if(n===j){if(401===e.status)return d(),h(i("Please sign in again.","다시 로그인해 주세요."));if(403===e.status)return d(),
+h(i("That account can't open Acci feedback.","이 계정은 Acci 피드백을 볼 수 없어요."));if(!e.ok)throw 0;return e.json().then(function(e){n===j&&(c.items=(o?c.items.slice(0,o):[]).concat(e.items),c.offset=c.items.length,O[t]={items:c.items.slice(),d:e},B=e,N(e))})}}).catch(function(){n===j&&a.replaceChildren(s("p",{class:"msg",text:i("Couldn't load feedback. Try again in a moment.","피드백을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요.")}))})}function N(e,n){var r="";try{r=localStorage.getItem(t)||""}catch(e){}document.getElementById("whoName").textContent=r,document.getElementById("who").hidden=!1;var l=e.counts||{},d=function(e){return l[e]||0};function u(e,t,n){var i=s("div",{class:"tabs"+(n?" "+n:""),role:"group"});return t.forEach(function(t){i.appendChild(s("button",{"aria-pressed":String(c[e]===t[0]),text:t[1],on:{click:function(){c[e]!==t[0]&&(c[e]=t[0],function(){var e=new URLSearchParams;["status","from","kind"].forEach(function(t){c[t]&&e.set(t,c[t])});var t=e.toString();history.replaceState(null,"",t?"#"+t:location.pathname+location.search)}(),L(!0))}}}))}),i}var h=s("div",{class:"filters"},[u("status",[["",i("All","전체")+" "+d("all")]].concat(o.map(function(e){return[e,x[e]+" "+d(e)]}))),s("div",{class:"tabs small"},[u("from",[["",i("Everyone","모두")],["woo","woo"],["others",i("Others","다른 사람")]],"small"),s("span",{class:"sep"}),u("kind",[["",i("All kinds","모든 종류")],["feedback",i("Feedback","피드백")+" "+d("feedback")],["crash",i("Crashes","멈춤 보고")+" "+d("crash")]],"small")])]),f=s("div",{class:n?"list waiting":"list"});n?f.appendChild(s("p",{class:"empty",text:i("Loading…","불러오는 중…")})):c.items.forEach(function(e){f.appendChild(D(e))}),n||c.items.length||f.appendChild(s("p",{class:"empty",text:i("Nothing here yet.","아직 없어요.")})),a.replaceChildren(s("div",{class:"bar"},[s("h1",{text:i("Feedback","피드백")}),s("button",{text:i("Refresh","새로고침"),on:{click:function(){O={},L(!0)}}})]),h,f),e.more&&!n&&a.appendChild(s("button",{class:"more",text:i("Show more","더 보기"),on:{click:function(){L(!1)}}}))}L(!0)}();
 </script>
 </body>
 </html>
