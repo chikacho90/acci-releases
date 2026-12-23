@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.262.11",
+   "date": "2026-12-23T05:47:47Z",
+   "note": "The changelog window reads in your language.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.11/acci-dev-0.5.262.11-win-x64.zip",
+    "AcciDev-Setup-0.5.262.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.11/AcciDev-Setup-0.5.262.11.exe",
+    "AcciDev-0.5.262.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.11/AcciDev-0.5.262.11.dmg",
+    "AcciDev-0.5.262.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.11/AcciDev-0.5.262.11.zip"
+   },
+   "title": "The changelog window reads in your language",
+   "items": [
+    "The Changelog window shows the same words as the updates page, in English or Korean"
+   ],
+   "ko": {
+    "title": "변경 기록 창이 내 언어로 보여요",
+    "items": [
+     "변경 기록 창이 업데이트 내역 페이지와 같은 글을 영어나 한국어로 보여 줘요"
+    ]
+   }
+  },
+  {
    "v": "0.5.262.10",
    "date": "2026-12-23T05:28:14Z",
    "note": "The privacy policy says the site counts visits and 1 more",
@@ -2033,33 +2060,6 @@
     "title": "둥지섬 새끼리 겹치지 않아요",
     "items": [
      "새들이 서로 조금씩 거리를 둬요. 앞에 다른 새가 있으면 비켜 가고, 술래잡기를 해도 서로를 뚫고 지나가지 않고, 빈자리에 내려앉아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.6",
-   "date": "2026-12-21T01:48:02Z",
-   "note": "Birds' names stand out in Nest Island's lines.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.6/acci-dev-0.5.254.6-win-x64.zip",
-    "AcciDev-Setup-0.5.254.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.6/AcciDev-Setup-0.5.254.6.exe",
-    "AcciDev-0.5.254.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.6/AcciDev-0.5.254.6.dmg",
-    "AcciDev-0.5.254.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.6/AcciDev-0.5.254.6.zip"
-   },
-   "title": "Names stand out in Nest Island's lines",
-   "items": [
-    "A bird's name in the lines under Nest Island is bold and colored: blue for other birds, gold for yours."
-   ],
-   "ko": {
-    "title": "둥지섬 문구 속 새 이름이 눈에 띄어요",
-    "items": [
-     "둥지섬 아래 문구 속 새 이름이 굵은 색 글씨로 나와요: 다른 새는 파랑, 내 새는 금색이에요."
     ]
    }
   }
