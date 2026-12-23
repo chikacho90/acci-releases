@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.262.2",
-  "name": "Acci Dev 0.5.262.2",
+  "tag_name": "v0.5.262.3",
+  "name": "Acci Dev 0.5.262.3",
   "draft": false,
   "prerelease": false,
-  "body": "The bird always stands on its floor\n\n- [Mac] With two or more displays, the bird no longer floats above the bottom of the screen or shows only the top of its head.\n- [Mac] Opening Send Feedback while the bird was away could stop the launcher from showing until Acci was restarted. Fixed.\n- The bird flies between displays the way they are arranged, over the edge they share.\n- The bird stands only on the window you are using, and comes down as soon as you switch to another one.\n- The hearts when you stroke the bird are bigger and easier to see.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.2",
+  "body": "Read whole articles in the launcher: `define` now opens them right there.\n\n- `define` followed by a word shows the dictionary, Wikipedia, an AI summary and NamuWiki as rows you can reach with the arrow keys.\n- Enter opens the whole Wikipedia article or dictionary entry inside a taller launcher. Scroll with ↑↓, Space or Page Up/Down, and Esc returns to the same row.\n- The AI summary comes from the AI you connected, and only when you press Enter on it.\n- NamuWiki opens as its own page inside the launcher. The row appears for Korean words, or when Acci is in Korean.\n- ⌘↩ (Ctrl+Enter on Windows) still opens the page in your browser.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.2.dmg",
-    "size": 18795071,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.dmg",
-    "sha256": "beaffe7eb55d54c5b569c9aa844a87d68c7ec1da123027cc2021fad68e64dd1d"
+    "name": "AcciDev-0.5.262.3.zip",
+    "size": 15252665,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.zip",
+    "sha256": "291b28d6fac547e0f7920f692aea178de0ccb5d078f40f476cd834f7992fba5b"
    },
    {
-    "name": "AcciDev-0.5.262.2.zip",
-    "size": 15177921,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.zip",
-    "sha256": "bc036a753a9443ce5d8ced7e745f0cffbc8530c470aae827afbfa7baabb44b8a"
+    "name": "AcciDev-0.5.262.3.dmg",
+    "size": 18869841,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.dmg",
+    "sha256": "29d437f609785d4f536162d478f4d5149a73a24f5728b827500d21fb9c61477d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.262.2",
-  "name": "Acci Dev Windows 0.5.262.2",
+  "tag_name": "win-v0.5.262.3",
+  "name": "Acci Dev Windows 0.5.262.3",
   "draft": false,
   "prerelease": false,
-  "body": "The bird always stands on its floor\n\n- [Mac] With two or more displays, the bird no longer floats above the bottom of the screen or shows only the top of its head.\n- [Mac] Opening Send Feedback while the bird was away could stop the launcher from showing until Acci was restarted. Fixed.\n- The bird flies between displays the way they are arranged, over the edge they share.\n- The bird stands only on the window you are using, and comes down as soon as you switch to another one.\n- The hearts when you stroke the bird are bigger and easier to see.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.2",
+  "body": "Read whole articles in the launcher: `define` now opens them right there.\n\n- `define` followed by a word shows the dictionary, Wikipedia, an AI summary and NamuWiki as rows you can reach with the arrow keys.\n- Enter opens the whole Wikipedia article or dictionary entry inside a taller launcher. Scroll with ↑↓, Space or Page Up/Down, and Esc returns to the same row.\n- The AI summary comes from the AI you connected, and only when you press Enter on it.\n- NamuWiki opens as its own page inside the launcher. The row appears for Korean words, or when Acci is in Korean.\n- ⌘↩ (Ctrl+Enter on Windows) still opens the page in your browser.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.262.2-win-x64.zip",
-    "size": 104881322,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/acci-dev-0.5.262.2-win-x64.zip",
-    "sha256": "357a341cfe215a6a878f164c0070f4ceead2ee44cc316deeed7a1cc3530d24d6"
+    "name": "acci-dev-0.5.262.3-win-x64.zip",
+    "size": 104897900,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/acci-dev-0.5.262.3-win-x64.zip",
+    "sha256": "c1149079d33834958916f77c924a6da27e67df93c2dc4da7d17d839e052f23ce"
    },
    {
-    "name": "AcciDev-Setup-0.5.262.2.exe",
-    "size": 76234970,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/AcciDev-Setup-0.5.262.2.exe",
-    "sha256": "5bf2e63ce7c243a9b31ad8314fd91b8e3e274570cfefc7aa63e34221540a33e7"
+    "name": "AcciDev-Setup-0.5.262.3.exe",
+    "size": 76266427,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/AcciDev-Setup-0.5.262.3.exe",
+    "sha256": "594bfa946d8035fccbbd3e9123ab5740ced05a865a2eb0fe874d4fc64dfd4a2c"
    }
   ]
  }
