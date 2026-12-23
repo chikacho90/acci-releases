@@ -7,12 +7,14 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.263.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/acci-dev-0.5.263.1-win-x64.zip",
-    "AcciDev-Setup-0.5.263.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/AcciDev-Setup-0.5.263.1.exe"
+    "AcciDev-Setup-0.5.263.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/AcciDev-Setup-0.5.263.1.exe",
+    "AcciDev-0.5.263.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.dmg",
+    "AcciDev-0.5.263.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.zip"
    },
    "title": "Acci takes less room on your Mac and 1 more",
    "items": [
