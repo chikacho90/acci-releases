@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.263.5",
-  "name": "Acci Dev 0.5.263.5",
+  "tag_name": "v0.5.263.6",
+  "name": "Acci Dev 0.5.263.6",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.5",
+  "body": "Nest Island shows its level and how many birds the next one takes\n\n- The island's level sits next to its name, like Lv. 2.\n- The bar has one cell for each bird the next level takes, so you see how many came and how many are missing, with a count like 12 / 20 birds beside it.\n- Softer words, without the dark outline.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.263.5.dmg",
-    "size": 17775656,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.dmg",
-    "sha256": "be15f4e1364c6de8295d9846c982c9abf6824264dd266b5f8f616ec4bcf93aa1"
+    "name": "AcciDev-0.5.263.6.zip",
+    "size": 13920502,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.zip",
+    "sha256": "906cf12851d9128254b57670611dad71d3b843b312263046facdb873cfdd9edf"
    },
    {
-    "name": "AcciDev-0.5.263.5.zip",
-    "size": 13920385,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.zip",
-    "sha256": "b46548920d42bafd0635f539b97fab4fa79e8a3527d50756e4e555c3652fd45f"
+    "name": "AcciDev-0.5.263.6.dmg",
+    "size": 17775425,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.dmg",
+    "sha256": "60996afdc2bc157ea0f9d939639869f48d1acdd87767d833c71fb2d53ce54754"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.263.5",
-  "name": "Acci Dev Windows 0.5.263.5",
+  "tag_name": "win-v0.5.263.6",
+  "name": "Acci Dev Windows 0.5.263.6",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.5",
+  "body": "Nest Island shows its level and how many birds the next one takes\n\n- The island's level sits next to its name, like Lv. 2.\n- The bar has one cell for each bird the next level takes, so you see how many came and how many are missing, with a count like 12 / 20 birds beside it.\n- Softer words, without the dark outline.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.6",
   "assets": [
    {
-    "name": "acci-dev-0.5.263.5-win-x64.zip",
-    "size": 104498501,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/acci-dev-0.5.263.5-win-x64.zip",
-    "sha256": "4c6109da0c13df66235dc7d0179289a4362299ba45be32bd3dae61d163e66e43"
+    "name": "acci-dev-0.5.263.6-win-x64.zip",
+    "size": 104498624,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/acci-dev-0.5.263.6-win-x64.zip",
+    "sha256": "11d5506f759cff062e04c9af5a77b9b82ef9af317563a0b8c35b9db53435dabb"
    },
    {
-    "name": "AcciDev-Setup-0.5.263.5.exe",
-    "size": 75991890,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/AcciDev-Setup-0.5.263.5.exe",
-    "sha256": "f961dd8e05b531b30a1a97aa1f3ff64c1f6d374cede6aa94e06646bf2049084c"
+    "name": "AcciDev-Setup-0.5.263.6.exe",
+    "size": 75988242,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/AcciDev-Setup-0.5.263.6.exe",
+    "sha256": "abdb74ef795960960d2bdcf7e4d42fc4401ee9262205c8272b3236a4c9251790"
    }
   ]
  }
