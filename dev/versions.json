@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.262.5",
+   "date": "2026-12-23T04:42:57Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.5/acci-dev-0.5.262.5-win-x64.zip",
+    "AcciDev-Setup-0.5.262.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.5/AcciDev-Setup-0.5.262.5.exe",
+    "AcciDev-0.5.262.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.5/AcciDev-0.5.262.5.dmg",
+    "AcciDev-0.5.262.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.5/AcciDev-0.5.262.5.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.262.4",
    "date": "2026-12-23T04:32:43Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2031,23 +2051,6 @@
     "items": [
      "[윈도우] 기록이 몇 개뿐이어도 목록과 그림 미리보기가 잘리지 않아요."
     ]
-   }
-  },
-  {
-   "v": "0.5.254",
-   "date": "2026-12-21T08:30:30Z",
-   "note": "Send Feedback has its own page and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.254.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.dmg",
-    "Acci-0.5.254.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.254/Acci-0.5.254.zip",
-    "acci-0.5.254-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/acci-0.5.254-win-x64.zip",
-    "Acci-Setup-0.5.254.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.254/Acci-Setup-0.5.254.exe"
    }
   }
  ]
