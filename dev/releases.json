@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.262.7",
-  "name": "Acci Dev 0.5.262.7",
+  "tag_name": "v0.5.262.8",
+  "name": "Acci Dev 0.5.262.8",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions from the Store are safer to install\n\n- A new version that asks for more permissions or sites than the checked one waits for another check; until then you keep the version before.\n- An extension taken out of the Store turns off on the computers that have it, and Acci tells you.\n- Publish to Store in an extension's settings asks who gets it before anything is sent, only you first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.7",
+  "body": "The intro site is ready for the open beta and counts which links visitors come from.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.7.dmg",
-    "size": 18881046,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.dmg",
-    "sha256": "e416dcae013c8f8c312926119ca08d3720cbe3d8ad138b18bbae05d44e93028b"
+    "name": "AcciDev-0.5.262.8.zip",
+    "size": 15264450,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.zip",
+    "sha256": "20442b4a209989e94a3ba17cc611c6c421ed28efadc1d5e3379bdaf6641a00d2"
    },
    {
-    "name": "AcciDev-0.5.262.7.zip",
-    "size": 15264456,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.zip",
-    "sha256": "23b381a0abc41ae16274160a02d19eddd41321f704bc0ccb1d94f9ba8d2fe9ea"
+    "name": "AcciDev-0.5.262.8.dmg",
+    "size": 18881100,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.dmg",
+    "sha256": "4aacd4923295dc4ea5cd747222a4c6a41e0d4b155e962e219deb7db3d0bd86ae"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.262.7",
-  "name": "Acci Dev Windows 0.5.262.7",
+  "tag_name": "win-v0.5.262.8",
+  "name": "Acci Dev Windows 0.5.262.8",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions from the Store are safer to install\n\n- A new version that asks for more permissions or sites than the checked one waits for another check; until then you keep the version before.\n- An extension taken out of the Store turns off on the computers that have it, and Acci tells you.\n- Publish to Store in an extension's settings asks who gets it before anything is sent, only you first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.7",
+  "body": "The intro site is ready for the open beta and counts which links visitors come from.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.8",
   "assets": [
    {
-    "name": "acci-dev-0.5.262.7-win-x64.zip",
-    "size": 104904752,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/acci-dev-0.5.262.7-win-x64.zip",
-    "sha256": "8df337e1f4a376dee4b12699bb5c1936d366980575204d5a35c978c3b86e92bb"
+    "name": "acci-dev-0.5.262.8-win-x64.zip",
+    "size": 104904761,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/acci-dev-0.5.262.8-win-x64.zip",
+    "sha256": "a37050e18cbfe1452637cbbe35a67a03d61ee342f7e5092aa53e84fddf24eecf"
    },
    {
-    "name": "AcciDev-Setup-0.5.262.7.exe",
-    "size": 76271543,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/AcciDev-Setup-0.5.262.7.exe",
-    "sha256": "e13765189971e6c3c9d6f042f0d0fc78af71ae55dd719f3fa4dffb0053fbe25f"
+    "name": "AcciDev-Setup-0.5.262.8.exe",
+    "size": 76267071,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/AcciDev-Setup-0.5.262.8.exe",
+    "sha256": "44a6fc4f08d0148c2c9bbf0680ed02544baa3a25ff5a1636d695a16954b3e474"
    }
   ]
  }
