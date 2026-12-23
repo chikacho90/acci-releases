@@ -6,138 +6,97 @@
 <meta name="acci-web" content="https://acci-api.woo.moi/api/flock">
 <title>Nest Island</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<script>
-// The first paint is already in the app's language, with the panel where it stays and the clouds in the sky's light
-// (우 12-17 "처음 진입할 때 영어로 보이고 … 갑자기 화면 튀면서 박스크기도 바뀌고 한글로 바뀌는"): the app puts lang, title,
-// top and hour in the address, so nothing waits for the data to know them.
-(function () {
-  var q = new URLSearchParams(location.search), d = document.documentElement;
-  d.lang = q.get('lang') || (/^ko/.test(navigator.language || '') ? 'ko' : 'en');
-  document.title = q.get('title') || (d.lang === 'ko' ? '둥지섬' : 'Nest Island');
-  if (+q.get('top')) d.style.setProperty('--top', +q.get('top') + 'px');
-  var h = q.has('hour') ? +q.get('hour') : new Date().getHours() + new Date().getMinutes() / 60;
-  d.className = h >= 19.5 || h < 5 ? 'veil-night' : h >= 17.5 || h < 7 ? 'veil-dusk' : 'veil-day';
-  // the clouds part when the island is drawn (reveal below); if something breaks or the app never answers, they part anyway
-  var shown = false;
-  window.revealIsland = function () {
-    if (shown || !document.body) return; shown = true;
-    document.body.classList.add('ready');
-    var v = document.getElementById('veil');
-    if (v) { v.classList.add('open'); setTimeout(function () { v.remove(); }, 1800); }
-  };
-  addEventListener('error', function () { revealIsland(); });
-  addEventListener('unhandledrejection', function () { revealIsland(); });
-  setTimeout(function () { revealIsland(); }, 9000);
-})();
+<script>!function(){var e=new URLSearchParams(location.search),t=document.documentElement;t.lang=e.get("lang")||(/^ko/.test(navigator.language||"")?"ko":"en"),document.title=e.get("title")||("ko"===t.lang?"둥지섬":"Nest Island"),+e.get("top")&&t.style.setProperty("--top",+e.get("top")+"px");var n=e.has("hour")?+e.get("hour"):(new Date).getHours()+(new Date).getMinutes()/60;t.className=n>=19.5||n<5?"veil-night":n>=17.5||n<7?"veil-dusk":"veil-day";var a=!1;window.revealIsland=function(){if(!a&&document.body){a=!0,document.body.classList.add("ready");var e=document.getElementById("veil");e&&(e.classList.add("open"),setTimeout(function(){e.remove()},1800))}},addEventListener("error",function(){revealIsland()}),addEventListener("unhandledrejection",function(){revealIsland()}),setTimeout(function(){revealIsland()},9e3)}();
 </script>
 <style>
-  :root { --ink: #1d2433; --soft: rgba(29,36,51,.62); --glass: rgba(255,255,255,.72); --line: rgba(29,36,51,.1); --gold: #f2b01e; }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; height: 100%; overflow: hidden; font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); user-select: none; -webkit-user-select: none; }
-  #sky { position: fixed; inset: 0; transition: background 1.2s ease; }
-  #stars { position: fixed; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
-  #flash { position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
-  canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
-  canvas#c:active { cursor: grabbing; }
-  /* name tags over named birds (우 12-18): small pills, under the panels, never in the way of a click */
-  #tags { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
-  #tags .tag { position: absolute; left: 0; top: 0; padding: 2px 7px; border-radius: 9px; font-size: 11.5px; font-weight: 600; line-height: 1.35;
-    white-space: nowrap; color: #2b3550; background: rgba(255,255,255,.82); box-shadow: 0 2px 8px rgba(20,30,60,.16); transition: opacity .25s ease; will-change: transform; }
-  #tags .tag.me { background: #ffe9a6; color: #5a4300; }
-  #tags .tag.watched { background: #d6f1ff; color: #123c56; }
-  body.dark #tags .tag { background: rgba(20,26,48,.72); color: #eef2ff; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
-  body.dark #tags .tag.me { background: rgba(255,201,60,.85); color: #2b2100; }
-  body.dark #tags .tag.watched { background: rgba(143,216,255,.85); color: #0c2a3d; }
-  /* 우 12-21 #564 "3d 공간인 만큼 그냥 허공에 글자가 뜨면": no cards. Words sit straight on the scene, white with a soft shadow so they
-     read on the sky and on the island alike, day or night */
-  .panel { position: fixed; color: #fff; text-shadow: 0 1px 2px rgba(10,16,34,.5), 0 0 16px rgba(10,16,34,.35); }
-  body.dark { --soft: rgba(230,236,255,.66); --line: rgba(255,255,255,.12); }
-  /* the window's title bar sits over the page on a Mac, so the words start below its buttons */
-  #top { left: 22px; top: var(--top, 18px); max-width: calc(100vw - 44px); display: flex; align-items: flex-start; gap: 18px; flex-wrap: wrap; }
-  h1 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .01em; opacity: .92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .stats { display: flex; align-items: baseline; gap: 18px; margin-top: 2px; }
-  .stat { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
-  .stat .num { font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-  /* how many live here is the number to see first (우 12-23 "총 유저수가 돋보이도록"): the total large, the stage a size down, and the
-     eggs among them a small note after it */
-  .stat.lvl .num { font-size: 22px; }
-  .stat .note { font-size: 13px; font-weight: 700; margin-left: 6px; text-shadow: 0 1px 2px rgba(10,16,34,.75), 0 0 6px rgba(10,16,34,.55); }   /* small words, read over a white cloud too */
-  .stat .unit { font-size: 13px; font-weight: 700; opacity: .85; }
-  .stat .unit:empty, .stat .num:empty, .stat .note:empty { display: none; }
-  /* the stage (우 12-21 "게이지나 칸수 등으로 직관적으로 단계표시에서"): its number, then ten small cells filling toward the next stage;
-     how many more birds that takes is on hover or focus, not a line of its own */
-  .lvl { position: relative; cursor: default; outline: none; color: #ffd36b; }
-  .gauge { display: inline-flex; gap: 2px; margin-left: 6px; align-self: center; }
-  .gauge i { width: 6px; height: 10px; border-radius: 2px; background: rgba(255,255,255,.28); box-shadow: 0 1px 3px rgba(10,16,34,.25); transition: background .4s ease; }
-  .gauge i.on { background: #ffd36b; }
-  .tip { position: absolute; left: 0; top: calc(100% + 8px); width: 250px; padding: 8px 10px; border-radius: 10px; font-size: 12px; font-weight: 600; line-height: 1.4;
-    white-space: normal; color: #eef2ff; text-shadow: none; background: rgba(16,22,42,.86); box-shadow: 0 6px 20px rgba(10,16,34,.3);
-    opacity: 0; transform: translateY(-3px); pointer-events: none; transition: opacity .15s ease, transform .15s ease; z-index: 5; }
-  .tip b { display: block; color: #ffd36b; font-size: 13px; margin-bottom: 2px; }
-  .lvl:hover .tip, .lvl:focus .tip { opacity: 1; transform: none; }
-  .lvl:focus-visible .num { text-decoration: underline 2px; text-underline-offset: 4px; }
-  /* the bird the camera follows: one line, always there (empty on the whole island) so nothing below it moves (우 12-17) */
-  .follow { margin-top: 6px; height: 17px; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .92; }
-  /* the words keep one width whatever the camera is on (우 12-17 "ui가 갑자기 커지고 작아지고 하는게 거슬려") */
-  #top .info { width: 460px; max-width: 100%; flex: none; }
-  .cams { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
-  .cams button { all: unset; cursor: pointer; padding: 7px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap;
-    background: rgba(16,22,42,.26); color: #fff; text-shadow: none; }
-  .cams button:hover { background: rgba(16,22,42,.4); }
-  .cams button[aria-pressed="true"] { background: var(--gold); color: #3a2800; }
-  .cams button:disabled { cursor: default; opacity: .45; }
-  .cams button:focus-visible { box-shadow: 0 0 0 2px var(--gold); }
-  .cams svg { width: 12px; height: 12px; }
-  .cams kbd { font: inherit; font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 5px; background: rgba(255,255,255,.18); opacity: .85; }
-  .cams button[aria-pressed="true"] kbd { background: rgba(58,40,0,.14); }
-  /* what the birds are up to (우 12-21 "rpg 게임들에서 처럼 그냥 허공에 텍스트만 … 아래에서 밀고들어오고 위로 점점 사라지는"): a chat log
-     with no box. A new line comes in at the bottom and pushes the others up; the top fades out softly (mask), and each line fades
-     away on its own after a while */
-  #feed { left: 22px; bottom: 20px; width: min(380px, calc(100vw - 44px)); height: 132px; overflow: hidden; pointer-events: none;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 46%); mask-image: linear-gradient(to bottom, transparent 0, #000 46%); }
-  #feed ol { list-style: none; margin: 0; padding: 0; position: absolute; left: 0; right: 0; bottom: 0; will-change: transform; }
-  #feed li { font-size: 13.5px; font-weight: 600; line-height: 1.35; padding: 2px 0; transition: opacity .8s ease; }
-  #feed li.new { animation: rise .35s ease-out; }
-  /* a bird's own name in a line (우 12-21 "이름이 있는 새들은 이름에 색상강조"): the colors of the name tags over the birds, mine gold */
-  #feed b.nm { font-weight: 800; color: #9fe0ff; }
-  #feed b.nm.me { color: #ffd36b; }
-  @keyframes rise { from { opacity: 0; } }
-  #err { position: fixed; inset: 0; display: none; place-items: center; font-size: 15px; padding: 30px; text-align: center; z-index: 60; }
-
-  /* ---- opening: clouds over the island until it is drawn, then they part (우 12-17 "준비 시간이 필요하다면 차라리 로딩같은게
-     짧게 … 구름에 가려있다가 구름이 걷혀진다거나") ---- the panels stay hidden until then, so nothing on them changes in view */
-  body:not(.ready) .panel { opacity: 0; }
-  body.regrow { opacity: 0; transition: opacity .45s ease; }
-  body.ready .panel { transition: opacity .45s ease .5s; }
-  #veil { position: fixed; inset: 0; z-index: 50; overflow: hidden; background: linear-gradient(180deg, var(--v1) 0%, var(--v2) 100%); transition: opacity .7s ease .45s; }
-  .veil-day { --v1: #74bdee; --v2: #cbe7f8; --c: #ffffff; --c2: #dfeaf6; }
-  .veil-dusk { --v1: #e8977c; --v2: #f7d2a8; --c: #fff1e6; --c2: #efc6b4; }
-  .veil-night { --v1: #141c3a; --v2: #2f3b68; --c: #4c5888; --c2: #3a446f; }
-  #veil.open { opacity: 0; pointer-events: none; }
-  /* a blocky cloud (the island's clouds are voxel too): one cell, the rest of its cells drawn as shadows of it */
-  .cl { position: absolute; width: var(--u); height: var(--u); transition: transform 1.15s cubic-bezier(.55,0,.25,1), opacity .9s ease .25s; }
-  .cl i { position: absolute; inset: 0; animation: drift 3.2s ease-in-out infinite alternate; }
-  .cl i::before { content: ''; position: absolute; inset: 0;
-    box-shadow:
-      calc(var(--u)*2) 0 0 1px var(--c), calc(var(--u)*3) 0 0 1px var(--c), calc(var(--u)*4) 0 0 1px var(--c),
-      var(--u) var(--u) 0 1px var(--c), calc(var(--u)*2) var(--u) 0 1px var(--c), calc(var(--u)*3) var(--u) 0 1px var(--c), calc(var(--u)*4) var(--u) 0 1px var(--c), calc(var(--u)*5) var(--u) 0 1px var(--c),
-      0 calc(var(--u)*2) 0 1px var(--c2), var(--u) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*2) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*3) calc(var(--u)*2) 0 1px var(--c2),
-      calc(var(--u)*4) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*5) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*6) calc(var(--u)*2) 0 1px var(--c2); }
-  .cl.b i { animation-delay: -1.6s; }
-  @keyframes drift { from { transform: translateX(calc(var(--u) * -.25)); } to { transform: translateX(calc(var(--u) * .25)); } }
-  #veil.open .cl.l { transform: translateX(-75vw) scale(1.15); opacity: 0; }
-  #veil.open .cl.r { transform: translateX(75vw) scale(1.15); opacity: 0; }
-  @media (prefers-reduced-motion: reduce) { .cl i { animation: none; } .cl { transition: opacity .4s ease; } #veil.open .cl.l, #veil.open .cl.r { transform: none; } }
-  /* a phone (no keyboard): the key letters go, and the panel fits a narrow screen */
-  @media (hover: none) { .cams kbd { display: none; } }
-  @media (max-width: 520px) {
-    #top { left: 12px; right: 12px; top: var(--top, 10px); max-width: none; gap: 8px; }
-    #top .info { width: auto; flex: 1 1 100%; min-width: 0; }
-    .stat .num { font-size: 28px; } .stat.lvl .num { font-size: 20px; }
-    .stats { flex-wrap: wrap; gap: 2px 14px; }
-    .cams { flex-wrap: nowrap; } .cams button { padding: 7px 9px; }
-    #feed { left: 12px; bottom: 12px; width: calc(100vw - 24px); height: min(112px, 24vh); }
-  }
+:root { --ink: #1d2433; --soft: rgba(29,36,51,.62); --glass: rgba(255,255,255,.72); --line: rgba(29,36,51,.1); --gold: #f2b01e; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink); user-select: none; -webkit-user-select: none; }
+#sky { position: fixed; inset: 0; transition: background 1.2s ease; }
+#stars { position: fixed; inset: 0; opacity: 0; transition: opacity 1.2s ease; pointer-events: none; }
+#flash { position: fixed; inset: 0; background: #fff; opacity: 0; pointer-events: none; }
+canvas#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+canvas#c:active { cursor: grabbing; }
+#tags { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
+#tags .tag { position: absolute; left: 0; top: 0; padding: 2px 7px; border-radius: 9px; font-size: 11.5px; font-weight: 600; line-height: 1.35;
+white-space: nowrap; color: #2b3550; background: rgba(255,255,255,.82); box-shadow: 0 2px 8px rgba(20,30,60,.16); transition: opacity .25s ease; will-change: transform; }
+#tags .tag.me { background: #ffe9a6; color: #5a4300; }
+#tags .tag.watched { background: #d6f1ff; color: #123c56; }
+body.dark #tags .tag { background: rgba(20,26,48,.72); color: #eef2ff; box-shadow: 0 2px 8px rgba(0,0,0,.3); }
+body.dark #tags .tag.me { background: rgba(255,201,60,.85); color: #2b2100; }
+body.dark #tags .tag.watched { background: rgba(143,216,255,.85); color: #0c2a3d; }
+.panel { position: fixed; color: #fff; text-shadow: 0 1px 2px rgba(10,16,34,.5), 0 0 16px rgba(10,16,34,.35); }
+body.dark { --soft: rgba(230,236,255,.66); --line: rgba(255,255,255,.12); }
+#top { left: 22px; top: var(--top, 18px); max-width: calc(100vw - 44px); display: flex; align-items: flex-start; gap: 18px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .01em; opacity: .92; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stats { display: flex; align-items: baseline; gap: 18px; margin-top: 2px; }
+.stat { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
+.stat .num { font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.stat.lvl .num { font-size: 22px; }
+.stat .note { font-size: 13px; font-weight: 700; margin-left: 6px; text-shadow: 0 1px 2px rgba(10,16,34,.75), 0 0 6px rgba(10,16,34,.55); }
+.stat .unit { font-size: 13px; font-weight: 700; opacity: .85; }
+.stat .unit:empty, .stat .num:empty, .stat .note:empty { display: none; }
+.lvl { position: relative; cursor: default; outline: none; color: #ffd36b; }
+.gauge { display: inline-flex; gap: 2px; margin-left: 6px; align-self: center; }
+.gauge i { width: 6px; height: 10px; border-radius: 2px; background: rgba(255,255,255,.28); box-shadow: 0 1px 3px rgba(10,16,34,.25); transition: background .4s ease; }
+.gauge i.on { background: #ffd36b; }
+.tip { position: absolute; left: 0; top: calc(100% + 8px); width: 250px; padding: 8px 10px; border-radius: 10px; font-size: 12px; font-weight: 600; line-height: 1.4;
+white-space: normal; color: #eef2ff; text-shadow: none; background: rgba(16,22,42,.86); box-shadow: 0 6px 20px rgba(10,16,34,.3);
+opacity: 0; transform: translateY(-3px); pointer-events: none; transition: opacity .15s ease, transform .15s ease; z-index: 5; }
+.tip b { display: block; color: #ffd36b; font-size: 13px; margin-bottom: 2px; }
+.lvl:hover .tip, .lvl:focus .tip { opacity: 1; transform: none; }
+.lvl:focus-visible .num { text-decoration: underline 2px; text-underline-offset: 4px; }
+.follow { margin-top: 6px; height: 17px; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .92; }
+#top .info { width: 460px; max-width: 100%; flex: none; }
+.cams { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
+.cams button { all: unset; cursor: pointer; padding: 7px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap;
+background: rgba(16,22,42,.26); color: #fff; text-shadow: none; }
+.cams button:hover { background: rgba(16,22,42,.4); }
+.cams button[aria-pressed="true"] { background: var(--gold); color: #3a2800; }
+.cams button:disabled { cursor: default; opacity: .45; }
+.cams button:focus-visible { box-shadow: 0 0 0 2px var(--gold); }
+.cams svg { width: 12px; height: 12px; }
+.cams kbd { font: inherit; font-size: 11px; font-weight: 700; padding: 0 5px; border-radius: 5px; background: rgba(255,255,255,.18); opacity: .85; }
+.cams button[aria-pressed="true"] kbd { background: rgba(58,40,0,.14); }
+#feed { left: 22px; bottom: 20px; width: min(380px, calc(100vw - 44px)); height: 132px; overflow: hidden; pointer-events: none;
+-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 46%); mask-image: linear-gradient(to bottom, transparent 0, #000 46%); }
+#feed ol { list-style: none; margin: 0; padding: 0; position: absolute; left: 0; right: 0; bottom: 0; will-change: transform; }
+#feed li { font-size: 13.5px; font-weight: 600; line-height: 1.35; padding: 2px 0; transition: opacity .8s ease; }
+#feed li.new { animation: rise .35s ease-out; }
+#feed b.nm { font-weight: 800; color: #9fe0ff; }
+#feed b.nm.me { color: #ffd36b; }
+@keyframes rise { from { opacity: 0; } }
+#err { position: fixed; inset: 0; display: none; place-items: center; font-size: 15px; padding: 30px; text-align: center; z-index: 60; }
+body:not(.ready) .panel { opacity: 0; }
+body.regrow { opacity: 0; transition: opacity .45s ease; }
+body.ready .panel { transition: opacity .45s ease .5s; }
+#veil { position: fixed; inset: 0; z-index: 50; overflow: hidden; background: linear-gradient(180deg, var(--v1) 0%, var(--v2) 100%); transition: opacity .7s ease .45s; }
+.veil-day { --v1: #74bdee; --v2: #cbe7f8; --c: #ffffff; --c2: #dfeaf6; }
+.veil-dusk { --v1: #e8977c; --v2: #f7d2a8; --c: #fff1e6; --c2: #efc6b4; }
+.veil-night { --v1: #141c3a; --v2: #2f3b68; --c: #4c5888; --c2: #3a446f; }
+#veil.open { opacity: 0; pointer-events: none; }
+.cl { position: absolute; width: var(--u); height: var(--u); transition: transform 1.15s cubic-bezier(.55,0,.25,1), opacity .9s ease .25s; }
+.cl i { position: absolute; inset: 0; animation: drift 3.2s ease-in-out infinite alternate; }
+.cl i::before { content: ''; position: absolute; inset: 0;
+box-shadow:
+calc(var(--u)*2) 0 0 1px var(--c), calc(var(--u)*3) 0 0 1px var(--c), calc(var(--u)*4) 0 0 1px var(--c),
+var(--u) var(--u) 0 1px var(--c), calc(var(--u)*2) var(--u) 0 1px var(--c), calc(var(--u)*3) var(--u) 0 1px var(--c), calc(var(--u)*4) var(--u) 0 1px var(--c), calc(var(--u)*5) var(--u) 0 1px var(--c),
+0 calc(var(--u)*2) 0 1px var(--c2), var(--u) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*2) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*3) calc(var(--u)*2) 0 1px var(--c2),
+calc(var(--u)*4) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*5) calc(var(--u)*2) 0 1px var(--c2), calc(var(--u)*6) calc(var(--u)*2) 0 1px var(--c2); }
+.cl.b i { animation-delay: -1.6s; }
+@keyframes drift { from { transform: translateX(calc(var(--u) * -.25)); } to { transform: translateX(calc(var(--u) * .25)); } }
+#veil.open .cl.l { transform: translateX(-75vw) scale(1.15); opacity: 0; }
+#veil.open .cl.r { transform: translateX(75vw) scale(1.15); opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .cl i { animation: none; } .cl { transition: opacity .4s ease; } #veil.open .cl.l, #veil.open .cl.r { transform: none; } }
+@media (hover: none) { .cams kbd { display: none; } }
+@media (max-width: 520px) {
+#top { left: 12px; right: 12px; top: var(--top, 10px); max-width: none; gap: 8px; }
+#top .info { width: auto; flex: 1 1 100%; min-width: 0; }
+.stat .num { font-size: 28px; } .stat.lvl .num { font-size: 20px; }
+.stats { flex-wrap: wrap; gap: 2px 14px; }
+.cams { flex-wrap: nowrap; } .cams button { padding: 7px 9px; }
+#feed { left: 12px; bottom: 12px; width: calc(100vw - 24px); height: min(112px, 24vh); }
+}
 </style>
 </head>
 <body>
@@ -158,10 +117,7 @@
 <canvas id="c" aria-label="A voxel island in the sky with birds living on it"></canvas>
 <div id="tags" aria-hidden="true"></div>
 <div id="flash"></div>
-
 <div class="panel" id="top">
-  <!-- 우 12-21 #564: no card, the words float over the island. Only the name, the stage (a gauge toward the next, the rest on hover)
-       and how many birds, numbers large; the line under them is the bird the camera follows, empty on the whole island -->
   <div class="info">
     <h1 id="title"></h1>
     <div class="stats">
@@ -170,7 +126,6 @@
     </div>
     <div class="follow" id="about"></div>
   </div>
-  <!-- what the camera watches (우 12-17): my bird, another bird at random (a different one each press), or the whole island -->
   <div class="cams" role="group">
     <button id="mine" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M1 2h10L6 10z" fill="currentColor"/></svg><span></span><kbd>F</kbd></button>
     <button id="other" aria-pressed="false"><svg viewBox="0 0 12 12"><path d="M2 3h6V1l3 3-3 3V5H2zM10 9H4v2L1 8l3-3v2h6z" fill="currentColor"/></svg><span></span><kbd>R</kbd></button>
@@ -179,454 +134,10 @@
 </div>
 <div class="panel" id="feed"><ol id="log"></ol></div>
 <div id="err"></div>
-
-<script type="module">
-import * as THREE from './three.module.min.js';
-import { createWorld } from './sim.js';
-
-const $ = (id) => document.getElementById(id);
-// In a browser at acci-api.woo.moi/island/ (cloud/islandweb.mjs, 우 12-17 "둥지섬을 웹에서도 볼 수 있게"): the server marks the page
-// with <meta name="acci-web" content="/api/flock">, and the page reads everyone's birds from there itself. No bird of mine there.
-const WEB = document.querySelector('meta[name="acci-web"]')?.content || null;
-const birdsJson = fetch(WEB ? 'birds.json' : '/birds.json').then(r => r.json());
-
-// ---- the app (window.webkit on a Mac, chrome.webview on Windows); a browser gets a sample ----
-let seq = 0; const waiting = new Map();
-if (window.chrome?.webview) window.chrome.webview.addEventListener('message', (e) => {
-  const m = e.data; const w = waiting.get(m?.reply); if (!w) return; waiting.delete(m.reply); w(m.value);
-});
-function call(op, arg) {
-  if (window.webkit?.messageHandlers?.acci) return window.webkit.messageHandlers.acci.postMessage({ op, arg });
-  if (window.chrome?.webview) return new Promise((ok) => { const id = ++seq; waiting.set(id, ok); window.chrome.webview.postMessage({ id, op, arg }); });
-  if (WEB) return op === 'data' ? webData() : Promise.resolve(null);
-  return Promise.resolve(op === 'data' ? sample() : null);
-}
-// A browser test can ask for a crowd: /island/?eggs=30&birds=10&my=0 (eggs, other birds, my bird's stage or 'none').
-function sample() {
-  const ko0 = document.documentElement.lang === 'ko';
-  const q = new URLSearchParams(location.search), num = (k, d) => (q.has(k) ? Math.max(0, +q.get(k) || 0) : d);
-  const sp = ['magpie', 'sparrow', 'duck', 'parrot', 'pigeon', 'kestrel', 'quail', 'rook', 'cockatiel', 'penguin'];
-  const nEggs = num('eggs', -1), nBirds = num('birds', -1);
-  const birds = nEggs < 0 && nBirds < 0
-    ? Array.from({ length: 18 }, (_, i) => ({ species: sp[i % sp.length], stage: i % 6, known: i % 6 > 0 && i % 4 !== 1, days: i * 2,
-        ...(i % 3 === 0 ? { name: ['Kongi', '콩이', 'Archie'][i % 9 / 3 | 0], tag: String(1000 + i * 271) } : i % 3 === 1 ? { anon: true } : {}),
-        ...(i % 6 > 0 && i % 4 === 1 ? { group: ko0 ? '참새목' : 'Passeriformes' } : {}) }))
-    : [...Array.from({ length: Math.max(0, nEggs) }, (_, i) => ({ species: sp[(i * 3) % sp.length], stage: i % 4 === 3 ? 1 : 0, known: false })),
-       ...Array.from({ length: Math.max(0, nBirds) }, (_, i) => ({ species: sp[i % sp.length], stage: 2 + (i % 4), known: i % 3 !== 1 }))];
-  const my = q.get('my'), mine = my === 'none' ? null : { species: 'magpie', stage: my != null ? +my : 2, known: true, days: 6, name: 'Archie', tag: '4821' };
-  const total = birds.length + (mine ? 1 : 0), eggs = birds.filter(b => b.stage === 0).length + (mine && mine.stage === 0 ? 1 : 0);
-  const stage = q.has('stage') ? +q.get('stage') : total <= 8 ? 1 : total <= 19 ? 2 : total <= 34 ? 3 : total < 60 ? 4 : 5;
-  const next = [9, 20, 35, 60][stage - 1] ?? null;   // the app's FlockIsland.next / Flock.IslandNext
-  const ko = document.documentElement.lang === 'ko';
-  return { birds, mine, counts: { total, eggs, chicks: 0 }, stage, hour: q.has('hour') ? +q.get('hour') : new Date().getHours() + new Date().getMinutes() / 60,
-    weather: { kind: q.get('wx') || 'clear', temp: 12, place: ko ? '서울' : 'Seoul' }, top: 18, lang: ko ? 'ko' : 'en', title: ko ? '둥지섬' : 'Nest Island', next };
-}
-
-// ---- the web page's data: GET /api/flock (cloud/flock.mjs list) in the shape the app gives (IslandWindow.payload) ----
-// A species its owner hasn't found out comes as `look` (the species hashed, cloud/flock.mjs lookOf): found in birds.json the way the
-// app finds it (Flock.species(look:)). The kind found out is said as the app says it (Flock.kindText), English names from groups-en.json
-// (the app's BirdEN.groups).
-let looks = null, groupsEN = null;
-async function lookOf(id) {
-  const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('acci-look-v1:' + id));
-  return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('').slice(0, 12);
-}
-function kindText(k, ko) {
-  if (!k) return null;
-  if (k.genus) { const w = k.genus.split(' '); return ko ? w[0] : w[w.length - 1]; }
-  for (const g of [k.family, k.order]) if (g) return ko ? g : (groupsEN?.[g] || g);
-  return null;
-}
-const islandStage = (total) => total <= 8 ? 1 : total <= 19 ? 2 : total <= 34 ? 3 : total < 60 ? 4 : 5;   // FlockIsland.stage
-async function webData() {
-  const ko = document.documentElement.lang === 'ko';
-  const base = { mine: null, hour: new Date().getHours() + new Date().getMinutes() / 60, top: 18, lang: ko ? 'ko' : 'en', title: ko ? '둥지섬' : 'Nest Island' };
-  try {
-    if (!looks) {
-      const M = await birdsJson;
-      looks = new Map(await Promise.all((M.species || []).map(async (s) => [await lookOf(s.id), s.id])));
-    }
-    if (!ko && !groupsEN) groupsEN = await fetch('groups-en.json').then((r) => r.json()).catch(() => ({}));
-    const r = await fetch(WEB + '?limit=60', { cache: 'no-store' });
-    if (!r.ok) throw new Error('flock ' + r.status);
-    const o = await r.json();
-    const birds = (o.birds || []).map((b) => {
-      const species = b.species || looks.get(b.look);
-      if (!species) return null;
-      const d = { species, stage: b.stage | 0, known: b.known === true, days: b.days };
-      if (b.name) { d.name = b.name; if (b.tag) d.tag = b.tag; } else if (b.anon) d.anon = true;
-      const g = kindText(b.kind, ko); if (g) d.group = g;
-      return d;
-    }).filter(Boolean);
-    const total = o.total | 0, stage = islandStage(total);
-    return { ...base, birds, counts: { total, eggs: o.eggs | 0, chicks: o.chicks | 0 }, stage, next: [9, 20, 35, 60][stage - 1] ?? null };
-  } catch {
-    return { ...base, birds: [], failed: true, stage: 1 };
-  }
-}
-
-const KIND = ['egg', 'hatch', 'chick', 'stubby', 'young', 'adult'];
-const kindOf = (b) => KIND[Math.max(0, Math.min(5, b.stage | 0))] + '.' + b.species;
-// what the panel says of a bird the camera is on (우 12-17): its name as its owner shows it, its age, the kind its owner found out
-const infoOf = (b) => b ? { name: b.name || null, tag: b.tag || null, anon: b.anon === true, days: Number.isFinite(b.days) ? b.days : null, group: b.group || null } : null;
-// Sentences and the title follow the app's language (lang and title come in the address, and again in the data)
-let ko = document.documentElement.lang === 'ko';
-const T = (en, k) => ko ? k : en;
-const plural = (n, one, many) => n + ' ' + (n === 1 ? one : many);
-// everyone on the island, eggs too: the server's count covers the whole flock, which can be more than the birds it sent
-function islandTotal(d) {
-  const bs = d.birds || [];
-  return Math.max(bs.length + (d.mine ? 1 : 0), d.counts?.total || 0);
-}
-function counted(d) {
-  const bs = d.birds || [];
-  const all = bs.length + (d.mine ? 1 : 0);
-  const eggs = bs.filter(b => (b.stage | 0) === 0).length + (d.mine && (d.mine.stage | 0) === 0 ? 1 : 0);
-  // the server's counts cover the whole flock, which can be more than the birds it sent
-  const total = Math.max(all, d.counts?.total || 0), egg = Math.max(eggs, d.counts?.eggs || 0);
-  return { total, eggs: egg };
-}
-// large counts read with commas
-const count = (n) => n.toLocaleString('en-US');
-// the eggs among them, said apart (우 12-23 "그 중에서 부화를 기다리는 알이 몇알인지가 따로"); '' without any
-const eggLine = (n) => !n ? '' : T('including ' + count(n) + (n === 1 ? ' egg' : ' eggs') + ' waiting to hatch', '그중 부화를 기다리는 알 ' + count(n) + '개');
-function countLine(d) {
-  const { total, eggs } = counted(d);
-  if (!total) return T('No birds yet', '아직 새가 없어요');
-  // everyone who lives here, eggs too (우 12-23, before that eggs weren't counted as birds); no stage breakdown (우 12-12). Same words as Flock.countLine
-  return T(count(total) + (total === 1 ? ' bird' : ' birds'), '새 ' + count(total) + '마리') + (eggs ? ' · ' + eggLine(eggs) : '');
-}
-
-// ---- scene ----
-// Speed (우 12-17 "왜이렇게 버벅거려"): the page drew every frame of a 120 Hz display at twice the window's points with
-// 4x antialiasing and redrew the whole island's soft shadows each frame. Now: at most 60 frames a second, no extra
-// antialiasing on a Retina screen (twice the pixels already smooth the edges), the island's shadows
-// redrawn only when the light changes (the island does not move; birds have soft shadows of their own), and if frames
-// still come slowly the page draws fewer pixels.
-const canvas = $('c');
-const dpr = devicePixelRatio || 1;
-let renderer;
-try {
-  renderer = new THREE.WebGLRenderer({ canvas, antialias: dpr < 2, alpha: true, powerPreference: 'high-performance' });
-} catch (e) {
-  $('err').style.display = 'grid'; $('err').textContent = T('Nest Island needs 3D graphics (WebGL), which is turned off here.', '둥지섬은 3D 그래픽(WebGL)이 필요한데 여기서는 꺼져 있어요.');
-  $('veil').remove();
-  throw e;
-}
-let ratio = Math.min(dpr, 2);
-renderer.setPixelRatio(ratio);
-renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = true;
-renderer.outputColorSpace = THREE.SRGBColorSpace;
-renderer.setClearColor(0x000000, 0);
-
-let [M, D] = await Promise.all([birdsJson, call('data').then(d => d || sample())]);
-if (D.lang) ko = D.lang === 'ko';
-document.documentElement.lang = ko ? 'ko' : 'en';
-if (D.top) document.documentElement.style.setProperty('--top', D.top + 'px');
-const title = D.title || T('Nest Island', '둥지섬');
-document.title = title; $('title').textContent = $('title').title = title;
-// the island's level (1-5): its number large, ten cells filling from this stage's first count toward the next, and on hover or
-// focus how many more birds or eggs that takes (우 12-21 #564: no line of its own). Painted again when the flock changes.
-const STEPS = [0, 9, 20, 35, 60];   // where each stage starts (the app's FlockIsland.next / Flock.IslandNext, from 1)
-$('gauge').innerHTML = '<i></i>'.repeat(10);
-function paintLevel(D) {
-  const level = Math.max(1, Math.min(5, D.stage || 1));
-  $('levelNum').textContent = level;
-  $('levelPre').textContent = T('Lv', ''); $('levelUnit').textContent = T('', '단계');
-  const total = islandTotal(D), from = STEPS[level - 1], to = D.next || STEPS[level];
-  const part = level >= 5 ? 1 : D.failed || !to ? 0 : Math.max(0, Math.min(1, (total - from) / (to - from)));
-  $('gauge').querySelectorAll('i').forEach((c, i) => c.classList.toggle('on', i < Math.floor(part * 10 + 1e-9)));
-  const need = D.next && !D.failed ? D.next - total : null;
-  $('next').textContent = level >= 5 ? T('The island is as big as it gets', '가장 크게 자란 섬이에요')
-    : need > 0 ? T(`${plural(need, 'more bird', 'more birds')} to stage ${level + 1}`, `${need}마리 더 모이면 ${level + 1}단계`)
-    : T('Grows as more birds come', '새가 더 모이면 자라요');
-  $('levelAbout').textContent = T('It grows as more birds live here (eggs count too): a pond at 2, a stream and waterfall at 3, a second hill at 4, a huge tree at 5.',
-    '새가 많이 모일수록 섬이 자라요(알도 세요): 2단계 연못, 3단계 시내와 폭포, 4단계 언덕 하나 더, 5단계 아주 큰 나무.');
-  $('level').setAttribute('aria-label', T(`Stage ${level} of 5. `, `5단계 중 ${level}단계. `) + $('next').textContent);
-}
-paintLevel(D);
-canvas.setAttribute('aria-label', T('A voxel island in the sky with birds living on it', '새들이 사는 하늘의 복셀 섬'));
-const opened = performance.now(), hour0 = D.hour ?? 12;
-const hourNow = () => (hour0 + (performance.now() - opened) / 3600000) % 24;
-
-const world = createWorld(THREE, M, {
-  stage: Math.max(1, Math.min(5, D.stage || 1)), W: innerWidth, H: innerHeight, seed: 11 + (D.stage || 1),
-  pop: (D.birds || []).map(kindOf),
-  // whose owner has not found out the species yet: drawn as they are, never named (우 12-17 "오픈된 정보가 아니면 알려지면 안돼")
-  known: (D.birds || []).map((b) => b.known === true),
-  mine: D.mine ? kindOf(D.mine) : null,
-  mineKnown: D.mine ? D.mine.known !== false : true,
-  info: (D.birds || []).map(infoOf),
-  mineInfo: infoOf(D.mine),
-  hour: hourNow(),
-  weather: D.weather?.kind && D.weather.kind !== 'clear' ? D.weather.kind : null,
-  welcome: D.failed ? (WEB ? T('Could not reach the birds just now. Try again in a moment', '지금은 새들을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요')
-    : T('Could not reach the other birds, so only yours is here', '다른 새들을 불러오지 못해서 내 새만 있어요')) : null,
-  lang: ko ? 'ko' : 'en',
-});
-world.resize(innerWidth, innerHeight);
-if (!window.webkit?.messageHandlers?.acci && !window.chrome?.webview) window.island = world;   // a browser test can reach the world
-// how many live here, the number large: birds and eggs in one total, so it's everyone with a bird here (우 12-23 "총 유저수가 돋보이도록 알도
-// 포함해서"), and the eggs waiting to hatch among them as a small note
-function paintCount(D) {
-  const c = counted(D), fail = D.failed;
-  $('birdPre').textContent = fail ? '' : T('', '새');
-  $('birdNum').textContent = fail ? '' : count(c.total);
-  $('birdUnit').textContent = fail ? (WEB ? T('Could not reach the birds', '새들을 불러오지 못했어요') : T('Only your bird for now', '지금은 내 새만 있어요'))
-    : T(c.total === 1 ? 'bird' : 'birds', '마리');
-  $('eggNote').textContent = fail ? '' : eggLine(c.eggs);
-  $('count').title = fail ? $('birdUnit').textContent : countLine(D);
-}
-if (WEB) $('mine').style.display = 'none';   // a browser has no bird of its own
-paintCount(D);
-
-// ---- camera: my bird (F) · another bird at random (R, a different one each press) · the whole island (I) ----
-function paintButtons() {
-  const others = world.birds.filter((b) => !b.me && b.leaving == null).length;
-  $('mine').querySelector('span').textContent = world.me?.kind === 'egg' ? T('My egg', '내 알') : T('My bird', '내 새');
-  $('other').querySelector('span').textContent = T('Another bird', '다른 새');
-  $('whole').querySelector('span').textContent = T('Whole island', '섬 전체');
-  $('mine').disabled = !world.me;
-  $('mine').title = world.me ? T('Follow my bird (F)', '내 새 따라가기 (F)') : T("You don't have a bird yet, so there is none of yours here", '아직 내 새가 없어서 섬에도 없어요');
-  $('other').disabled = !others;
-  $('other').title = others ? T('Watch another bird, a different one each time (R)', '다른 새 구경하기, 누를 때마다 다른 새 (R)') : T('No other birds here yet', '아직 다른 새가 없어요');
-}
-paintButtons();
-$('whole').title = T('Show the whole island (I)', '섬 전체 보기 (I)');
-function paintCams() {
-  const t = world.view.target;
-  $('mine').setAttribute('aria-pressed', String(!!t && t === world.me));
-  $('other').setAttribute('aria-pressed', String(!!t && t !== world.me));
-  $('whole').setAttribute('aria-pressed', String(!t));
-  // the bird the camera follows, in one line: its name, what it is, how many days (우 12-17). Nothing on the whole island:
-  // no 'now watching …' and no R hint, the buttons already say both (우 12-21 #564)
-  const about = t ? world.nameLine(t) + ' · ' + world.aboutLine(t) : '';
-  $('about').textContent = $('about').title = about;
-}
-const watchMine = () => { if (!world.me) return; world.watch(world.view.target === world.me ? null : world.me); paintCams(); };
-const watchOther = () => { world.watchOther(); paintCams(); };
-const watchIsland = () => { world.watch(null); paintCams(); };
-$('mine').onclick = watchMine; $('other').onclick = watchOther; $('whole').onclick = watchIsland;
-paintCams();
-
-// drag to turn, scroll or pinch to zoom
-let drag = null, hover = null;
-// every input moves view.goal; the world eases the camera toward it each frame, so turning and zooming glide
-const goal = world.view.goal;
-const ZMIN = 0.6, ZMAX = 4, clampZoom = (z) => Math.max(ZMIN, Math.min(ZMAX, z));
-// fingers on the canvas (우 12-17 "웹버전은 확대도 안되네", on a phone): one drags to turn, two pinch to zoom. The canvas has
-// touch-action: none, so the page itself never zooms or scrolls and every finger comes here.
-const fingers = new Map();
-let pinch = null;
-const spread = () => { const [a, b] = [...fingers.values()]; return Math.hypot(a[0] - b[0], a[1] - b[1]) || 1; };
-canvas.addEventListener('pointerdown', (e) => {
-  fingers.set(e.pointerId, [e.clientX, e.clientY]);
-  canvas.setPointerCapture(e.pointerId);
-  if (fingers.size === 2) { pinch = { d: spread(), zoom: goal.zoom }; drag = null; return; }   // a pinch is never a tap
-  if (fingers.size === 1) drag = { x: e.clientX, y: e.clientY, az: goal.az, el: goal.el, moved: false };
-});
-canvas.addEventListener('pointermove', (e) => {
-  if (fingers.has(e.pointerId)) fingers.set(e.pointerId, [e.clientX, e.clientY]);
-  if (pinch && fingers.size >= 2) { goal.zoom = clampZoom(pinch.zoom * spread() / pinch.d); return; }
-  if (drag) {
-    if (Math.hypot(e.clientX - drag.x, e.clientY - drag.y) > 5) drag.moved = true;
-    if (drag.moved) { goal.az = drag.az - (e.clientX - drag.x) * 0.006; goal.el = Math.max(0.25, Math.min(1.1, drag.el + (e.clientY - drag.y) * 0.004)); world.turned(); }
-    return;
-  }
-  if (e.pointerType === 'mouse') hover = [e.clientX, e.clientY];   // looked up at most 10 times a second, not on every mouse move
-});
-canvas.addEventListener('pointerleave', () => { hover = null; canvas.style.cursor = ''; });
-const lift = (e) => {
-  fingers.delete(e.pointerId);
-  if (pinch) { if (fingers.size < 2) pinch = null; drag = null; return false; }   // the fingers of a pinch end without a tap
-  return true;
-};
-canvas.addEventListener('pointercancel', (e) => { lift(e); drag = null; });
-// a click (not a drag) on a bird or an egg: it answers; a click on mine also brings the camera to it
-canvas.addEventListener('pointerup', (e) => {
-  if (!lift(e)) return;
-  const was = drag; drag = null;
-  if (!was || was.moved) return;
-  const b = world.pick(e.clientX, e.clientY);
-  if (!b) return;
-  world.poke(b);
-  if (b.me && world.view.target !== b) { world.watch(b); paintCams(); }
-});
-// Safari's own pinch (gesture events) would zoom the whole page around the panels
-for (const g of ['gesturestart', 'gesturechange']) document.addEventListener(g, (e) => e.preventDefault());
-canvas.addEventListener('wheel', (e) => { e.preventDefault(); goal.zoom = clampZoom(goal.zoom * Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0015))); }, { passive: false });   // ctrlKey: a trackpad pinch
-// the window fills its screen: the Mac's full screen (or the page's own)
-const fullScreen = () => !!document.fullscreenElement || (Math.abs(innerWidth - screen.width) < 2 && Math.abs(innerHeight - screen.height) < 2);
-addEventListener('keydown', (e) => {
-  if (e.metaKey || e.ctrlKey || e.altKey) { if ((e.metaKey || e.ctrlKey) && e.key === 'w') call('close'); return; }
-  // esc steps back: from a bird to the whole island, then closes the window. In full screen (우 12-17 "전체화면으로 실행중에
-  // 섬 전체를 보려고 esc를 눌렀더니 전체화면도 같이 풀리는"): the step back to the whole island is the page's, so the key
-  // stops here (preventDefault: the Mac window then doesn't take it as "leave full screen"); on the whole island it isn't
-  // the page's, so the window leaves full screen as any app's would, and it doesn't close. I is the whole island in one key.
-  if (e.key === 'Escape') {
-    if (world.view.target) { e.preventDefault(); watchIsland(); }
-    else if (!fullScreen()) { e.preventDefault(); call('close'); }
-  }
-  else if (e.code === 'KeyI') { e.preventDefault(); watchIsland(); }   // by key position, so a Korean keyboard (ㅑ) works too
-  else if (e.code === 'KeyF') watchMine();   // (ㄹ, ㄱ)
-  else if (e.code === 'KeyR') watchOther();
-  else if (e.key === 'ArrowLeft') { goal.az += 0.12; world.turned(); }
-  else if (e.key === 'ArrowRight') { goal.az -= 0.12; world.turned(); }
-  else if (e.key === '=' || e.key === '+') goal.zoom = clampZoom(goal.zoom * 1.15);
-  else if (e.key === '-') goal.zoom = clampZoom(goal.zoom / 1.15);
-});
-
-// ---- sky ----
-const stars = $('stars'), sctx = stars.getContext('2d');
-function paintStars() {
-  stars.width = innerWidth; stars.height = innerHeight; sctx.clearRect(0, 0, innerWidth, innerHeight);
-  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < 160; i++) { const x = r() * innerWidth, y = r() * innerHeight * 0.75, z = r() < 0.15 ? 3 : 2; sctx.fillStyle = `rgba(255,255,255,${0.35 + r() * 0.6})`; sctx.fillRect(Math.round(x), Math.round(y), z, z); }
-}
-let painted = '';
-function paintSky() {
-  const key = world.sky.join() + world.night.toFixed(2);
-  if (key === painted) return; painted = key;
-  $('sky').style.background = `linear-gradient(180deg, ${world.sky[0]} 0%, ${world.sky[1]} 100%)`;
-  const cloudy = world.weather && world.weather !== 'clear';
-  stars.style.opacity = cloudy ? 0 : Math.max(0, Math.min(1, world.night));
-  document.body.classList.toggle('dark', world.night > 0.45);
-}
-
-// ---- feed: a chat log with no box (우 12-21 #564). The newest line comes in at the bottom and pushes the others up (the list
-// slides by the new line's height), lines fade away on their own after LIFE seconds, and the top of the strip is masked soft.
-const LIFE = 16, FADE = 4;
-const lines = new Map();   // event time → its <li>
-function paintFeed() {
-  const ev = world.events, log = $('log'), now = world.time;
-  const keep = new Set(ev.map((e) => e.at));
-  for (const [at, li] of lines) if (!keep.has(at) || now - at > LIFE + 1) { li.remove(); lines.delete(at); }
-  let added = 0;
-  for (const e of [...ev].reverse()) {   // oldest first, so the newest ends up at the bottom
-    if (lines.has(e.at) || now - e.at > LIFE) continue;
-    const li = document.createElement('li');
-    // a bird's own name gets its own colored piece; everything goes in as text, never as markup
-    for (const p of e.parts || [{ t: e.text }]) {
-      if (!p.name) { li.append(p.t); continue; }
-      const b = document.createElement('b'); b.className = p.me ? 'nm me' : 'nm'; b.textContent = p.t; li.append(b);
-    }
-    li.className = 'new'; log.appendChild(li); lines.set(e.at, li); added += 1;
-  }
-  if (added && log.children.length > added) {
-    // push in from below: start the list as far down as the new lines are tall, then let it glide up
-    let h = 0; for (let i = log.children.length - added; i < log.children.length; i++) h += log.children[i].offsetHeight;
-    log.style.transition = 'none'; log.style.transform = `translateY(${h}px)`;
-    void log.offsetHeight;
-    log.style.transition = 'transform .35s ease-out'; log.style.transform = '';
-  }
-  for (const [at, li] of lines) {
-    const o = Math.max(0, Math.min(1, (LIFE - (now - at)) / FADE)).toFixed(2);
-    if (li.style.opacity !== o) li.style.opacity = o;
-  }
-}
-
-addEventListener('resize', () => { renderer.setSize(innerWidth, innerHeight, false); world.resize(innerWidth, innerHeight); paintStars(); renderer.shadowMap.needsUpdate = true; });
-renderer.setSize(innerWidth, innerHeight, false);
-paintStars();
-
-// ---- keeping up while the window stays open (우 12-17 "이미 틀어놓은 둥지섬에는 반영이 안되나보네? 즉 리프레시가 안되나보네?"):
-// the page used to ask the app for the flock once, when it opened. Now it asks again every 45 seconds while it is on
-// screen, and when it comes back to the front. New birds and eggs pop in, birds that left shrink away, a bird that grew
-// changes in place (world.sync), and the count, level and buttons follow. If the island reached a new stage, its land
-// has to be built again: the page fades and opens once more behind the clouds. ----
-let asking = false, lastAsk = performance.now();
-const sampled = (d) => (d.counts?.total || 0) > (d.birds || []).length + (d.mine ? 1 : 0);   // the server sent a sample of a bigger flock
-const sameCounts = (a, b) => ['total', 'eggs', 'chicks'].every((k) => (a.counts?.[k] || 0) === (b.counts?.[k] || 0));
-function regrow() {
-  const u = new URL(location.href); u.searchParams.set('hour', hourNow().toFixed(2));
-  document.body.classList.add('regrow'); setTimeout(() => location.replace(u.href), 500);
-}
-async function refresh() {
-  if (asking) return;
-  asking = true; lastAsk = performance.now();
-  let d = null;
-  try { d = await call('data'); } catch { d = null; }
-  asking = false;
-  if (!d || d.failed) return;   // can't reach the flock just now: keep what is on screen
-  if ((d.stage || 1) !== (D.stage || 1)) return regrow();
-  // a sample of a bigger flock comes back mixed differently each time: change the birds only when the counts or mine did
-  const mineSame = (d.mine ? kindOf(d.mine) : null) === (D.mine ? kindOf(D.mine) : null) && (d.mine?.known !== false) === (D.mine?.known !== false);
-  if (D.failed || !sampled(d) || !sameCounts(d, D) || !mineSame) {
-    world.sync((d.birds || []).map(kindOf), d.mine ? kindOf(d.mine) : null, d.mine ? d.mine.known !== false : true, (d.birds || []).map((b) => b.known === true),
-      (d.birds || []).map(infoOf), infoOf(d.mine));
-  } else world.setMineInfo(infoOf(d.mine));   // only my bird's name or age may have changed: nothing moves
-  const wxWas = D.weather?.kind || 'clear', wxNow = d.weather?.kind || 'clear';
-  if (wxNow !== wxWas) { world.setWeather(wxNow === 'clear' ? null : wxNow); renderer.shadowMap.needsUpdate = true; }
-  D = { ...d, hour: D.hour };
-  paintLevel(D); paintCount(D); paintButtons(); paintCams();
-}
-setInterval(() => { if (!document.hidden) refresh(); }, 45000);
-const comeBack = () => { if (!document.hidden && performance.now() - lastAsk > 10000) refresh(); };
-document.addEventListener('visibilitychange', comeBack); addEventListener('focus', comeBack);
-
-// ---- name tags over named birds (우 12-18 "이름 있는 새마다 머리 위에"): sim.js says where, this keeps one small label per bird.
-// Mine and the watched bird first, then the nearer ones; a tag that would land on one already placed is left out this frame.
-const tagLayer = $('tags'), tagEls = new Map();
-function paintTags() {
-  const list = world.tags ? world.tags() : [];
-  list.sort((a, b) => (b.me - a.me) || (b.watched - a.watched) || (a.depth - b.depth));
-  const placed = [], seen = new Set();
-  for (const t of list) {
-    let el = tagEls.get(t.bird);
-    if (!el) { el = document.createElement('div'); el.className = 'tag'; tagLayer.appendChild(el); el._w = 0; tagEls.set(t.bird, el); }
-    const html = escapeTag(t.text);   // the name alone, no #tag (우 12-20 "태그는 안보이게, 이름만")
-    if (el._html !== html) { el.innerHTML = html; el._html = html; el._w = el.offsetWidth; el._h = el.offsetHeight; }
-    el.classList.toggle('me', t.me); el.classList.toggle('watched', t.watched && !t.me);
-    const w = el._w || 60, h = el._h || 18, x = Math.round(t.x - w / 2), y = Math.round(t.y - h - 2);
-    const box = [x - 2, y - 1, x + w + 2, y + h + 1];
-    const clash = !t.me && !t.watched && placed.some((p) => box[0] < p[2] && box[2] > p[0] && box[1] < p[3] && box[3] > p[1]);
-    seen.add(t.bird);
-    const op = clash ? 0 : (t.hidden && !t.me && !t.watched ? 0.4 : 1) * t.fade;
-    if (!clash) placed.push(box);
-    if (el._x !== x || el._y !== y) { el.style.transform = 'translate(' + x + 'px,' + y + 'px)'; el._x = x; el._y = y; }
-    const o = op.toFixed(2);
-    if (el._o !== o) { el.style.opacity = o; el._o = o; }
-  }
-  for (const [b, el] of tagEls) if (!seen.has(b)) { el.remove(); tagEls.delete(b); }
-}
-const escapeTag = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-
-// ---- the loop: at most about 60 frames a second, evenly spaced; the island's shadows drawn only when the light changes
-// (the birds have their own soft shadows), fewer pixels if frames still come slowly ----
-// A fast display (120 Hz and up) asks for a frame every ~8 ms: those draw every other one. Anything near 60 Hz draws
-// every frame it is asked for; the old cap (next frame no sooner than 16.7 ms later) dropped one frame in about thirty
-// on a display running a little over 60 Hz, which read as a hitch while turning the camera.
-let last = performance.now(), lastHour = -1e9, lastHover = 0, flashShown = -1;
-let ask = { prev: performance.now(), avg: 16.7, odd: false };
-let slow = { since: performance.now() + 2500, sum: 0, n: 0 };   // the first moments (building, first draw) don't count
-// the clouds part once the island has been drawn twice (the first frame builds the shaders), with every label already set
-let drawn = 0;
-const reveal = () => window.revealIsland();
-renderer.setAnimationLoop((now) => {
-  const iv = now - ask.prev; ask.prev = now;
-  if (iv > 2 && iv < 50) ask.avg += (iv - ask.avg) * 0.1;
-  if (ask.avg < 11) { ask.odd = !ask.odd; if (ask.odd) return; }
-  const gap = now - last, dt = Math.min(0.1, gap / 1000); last = now;
-  if (now - lastHour > 20000) { lastHour = now; const h = hourNow(); world.setHour(h); renderer.shadowMap.needsUpdate = true; }
-  world.update(dt);
-  if (hover && now - lastHover > 100) { lastHover = now; canvas.style.cursor = world.pick(hover[0], hover[1]) ? 'pointer' : ''; hover = null; }
-  renderer.render(world.scene, world.cam);
-  paintTags();
-  const fl = Math.round((world.flash || 0) * 35) / 100;
-  if (fl !== flashShown) { flashShown = fl; $('flash').style.opacity = fl; }
-  paintSky(); paintFeed();
-  if (drawn < 2 && ++drawn === 2) reveal();
-  // still slow (over 3 seconds the frames average below ~40 a second): draw fewer pixels, down to one per point
-  if (now > slow.since && gap < 250 && !document.hidden) {
-    slow.sum += gap; slow.n++;
-    if (now - slow.since > 3000) {
-      if (slow.sum / slow.n > 25 && ratio > 1) { ratio = Math.max(1, ratio - 0.25); renderer.setPixelRatio(ratio); renderer.setSize(innerWidth, innerHeight, false); }
-      slow = { since: now, sum: 0, n: 0 };
-    }
-  }
-});
-call('ready');
+<script type="module">import*as e from"./three.module.min.js";import{createWorld as t}from"./sim.js";const n=e=>document.getElementById(e),o=document.querySelector('meta[name="acci-web"]')?.content||null,a=fetch(o?"birds.json":"/birds.json").then(e=>e.json());let i=0;const r=new Map;function s(e,t){return window.webkit?.messageHandlers?.acci?window.webkit.messageHandlers.acci.postMessage({op:e,arg:t}):window.chrome?.webview?new Promise(n=>{const o=++i;r.set(o,n),window.chrome.webview.postMessage({id:o,op:e,arg:t})}):o?"data"===e?async function(){const e="ko"===document.documentElement.lang,t={mine:null,hour:(new Date).getHours()+(new Date).getMinutes()/60,top:18,lang:e?"ko":"en",title:e?"둥지섬":"Nest Island"};try{if(!c){const e=await a;c=new Map(await Promise.all((e.species||[]).map(async e=>[await h(e.id),e.id])))}e||d||(d=await fetch("groups-en.json").then(e=>e.json()).catch(()=>({})));const n=await fetch(o+"?limit=60",{cache:"no-store"});if(!n.ok)throw new Error("flock "+n.status);const i=await n.json(),r=(i.birds||[]).map(t=>{const n=t.species||c.get(t.look);if(!n)return null;const o={species:n,stage:0|t.stage,known:!0===t.known,days:t.days};t.name?(o.name=t.name,t.tag&&(o.tag=t.tag)):t.anon&&(o.anon=!0);const a=function(e,t){if(!e)return null;if(e.genus){const n=e.genus.split(" ");return t?n[0]:n[n.length-1]}for(const n of[e.family,e.order])if(n)return t?n:d?.[n]||n;return null}(t.kind,e);return a&&(o.group=a),o}).filter(Boolean),s=0|i.total,l=m(s);return{...t,birds:r,counts:{total:s,eggs:0|i.eggs,chicks:0|i.chicks},stage:l,next:[9,20,35,60][l-1]??null}}catch{return{...t,birds:[],failed:!0,stage:1}}}():Promise.resolve(null):Promise.resolve("data"===e?l():null)}function l(){const e="ko"===document.documentElement.lang,t=new URLSearchParams(location.search),n=(e,n)=>t.has(e)?Math.max(0,+t.get(e)||0):n,o=["magpie","sparrow","duck","parrot","pigeon","kestrel","quail","rook","cockatiel","penguin"],a=n("eggs",-1),i=n("birds",-1),r=a<0&&i<0?Array.from({length:18},(t,n)=>({species:o[n%o.length],stage:n%6,known:n%6>0&&n%4!=1,days:2*n,...n%3==0?{name:["Kongi","콩이","Archie"][n%9/3|0],tag:String(1e3+271*n)}:n%3==1?{anon:!0}:{},...n%6>0&&n%4==1?{group:e?"참새목":"Passeriformes"}:{}})):[...Array.from({length:Math.max(0,a)},(e,t)=>({species:o[3*t%o.length],stage:t%4==3?1:0,known:!1})),...Array.from({length:Math.max(0,i)},(e,t)=>({species:o[t%o.length],stage:2+t%4,known:t%3!=1}))],s=t.get("my"),l="none"===s?null:{species:"magpie",stage:null!=s?+s:2,known:!0,days:6,name:"Archie",tag:"4821"},c=r.length+(l?1:0),d=r.filter(e=>0===e.stage).length+(l&&0===l.stage?1:0),h=t.has("stage")?+t.get("stage"):c<=8?1:c<=19?2:c<=34?3:c<60?4:5,m=[9,20,35,60][h-1]??null,u="ko"===document.documentElement.lang;return{birds:r,mine:l,counts:{total:c,eggs:d,chicks:0},stage:h,hour:t.has("hour")?+t.get("hour"):(new Date).getHours()+(new Date).getMinutes()/60,weather:{kind:t.get("wx")||"clear",temp:12,place:u?"서울":"Seoul"},top:18,lang:u?"ko":"en",title:u?"둥지섬":"Nest Island",next:m}}window.chrome?.webview&&window.chrome.webview.addEventListener("message",e=>{const t=e.data,n=r.get(t?.reply);n&&(r.delete(t.reply),n(t.value))});let c=null,d=null;async function h(e){const t=await crypto.subtle.digest("SHA-256",(new TextEncoder).encode("acci-look-v1:"+e));return[...new Uint8Array(t)].map(e=>e.toString(16).padStart(2,"0")).join("").slice(0,12)}const m=e=>e<=8?1:e<=19?2:e<=34?3:e<60?4:5;const u=["egg","hatch","chick","stubby","young","adult"],g=e=>u[Math.max(0,Math.min(5,0|e.stage))]+"."+e.species,p=e=>e?{name:e.name||null,tag:e.tag||null,anon:!0===e.anon,days:Number.isFinite(e.days)?e.days:null,group:e.group||null}:null;let w="ko"===document.documentElement.lang;const f=(e,t)=>w?t:e;function y(e){const t=e.birds||[],n=t.length+(e.mine?1:0),o=t.filter(e=>!(0|e.stage)).length+(!e.mine||0|e.mine.stage?0:1);return{total:Math.max(n,e.counts?.total||0),eggs:Math.max(o,e.counts?.eggs||0)}}
+const b=e=>e.toLocaleString("en-US"),v=e=>e?f("including "+b(e)+(1===e?" egg":" eggs")+" waiting to hatch","그중 부화를 기다리는 알 "+b(e)+"개"):"";const k=n("c"),x=devicePixelRatio||1;let M;try{M=new e.WebGLRenderer({canvas:k,antialias:x<2,alpha:!0,powerPreference:"high-performance"})}catch(e){throw n("err").style.display="grid",n("err").textContent=f("Nest Island needs 3D graphics (WebGL), which is turned off here.","둥지섬은 3D 그래픽(WebGL)이 필요한데 여기서는 꺼져 있어요."),n("veil").remove(),e}let C=Math.min(x,2);M.setPixelRatio(C),M.shadowMap.enabled=!0,M.shadowMap.type=e.PCFSoftShadowMap,M.shadowMap.autoUpdate=!1,M.shadowMap.needsUpdate=!0,M.outputColorSpace=e.SRGBColorSpace,M.setClearColor(0,0);let[L,S]=await Promise.all([a,s("data").then(e=>e||l())]);S.lang&&(w="ko"===S.lang),document.documentElement.lang=w?"ko":"en",S.top&&document.documentElement.style.setProperty("--top",S.top+"px");const E=S.title||f("Nest Island","둥지섬");document.title=E,n("title").textContent=n("title").title=E;const z=[0,9,20,35,60];function H(e){const t=Math.max(1,Math.min(5,e.stage||1));n("levelNum").textContent=t,n("levelPre").textContent=f("Lv",""),n("levelUnit").textContent=f("","단계");const o=function(e){const t=e.birds||[];return Math.max(t.length+(e.mine?1:0),e.counts?.total||0)}(e),a=z[t-1],i=e.next||z[t],r=t>=5?1:e.failed||!i?0:Math.max(0,Math.min(1,(o-a)/(i-a)));n("gauge").querySelectorAll("i").forEach((e,t)=>e.classList.toggle("on",t<Math.floor(10*r+1e-9)));const s=e.next&&!e.failed?e.next-o:null;var l,c,d;n("next").textContent=t>=5?f("The island is as big as it gets","가장 크게 자란 섬이에요"):s>0?f(`${l=s,c="more bird",d="more birds",l+" "+(1===l?c:d)} to stage ${t+1}`,`${s}마리 더 모이면 ${t+1}단계`):f("Grows as more birds come","새가 더 모이면 자라요"),n("levelAbout").textContent=f("It grows as more birds live here (eggs count too): a pond at 2, a stream and waterfall at 3, a second hill at 4, a huge tree at 5.","새가 많이 모일수록 섬이 자라요(알도 세요): 2단계 연못, 3단계 시내와 폭포, 4단계 언덕 하나 더, 5단계 아주 큰 나무."),n("level").setAttribute("aria-label",f(`Stage ${t} of 5. `,`5단계 중 ${t}단계. `)+n("next").textContent)}n("gauge").innerHTML="<i></i>".repeat(10),H(S),k.setAttribute("aria-label",f("A voxel island in the sky with birds living on it","새들이 사는 하늘의 복셀 섬"));const A=performance.now(),I=S.hour??12,W=()=>(I+(performance.now()-A)/36e5)%24,P=t(e,L,{stage:Math.max(1,Math.min(5,S.stage||1)),W:innerWidth,H:innerHeight,seed:11+(S.stage||1),pop:(S.birds||[]).map(g),known:(S.birds||[]).map(e=>!0===e.known),mine:S.mine?g(S.mine):null,mineKnown:!S.mine||!1!==S.mine.known,info:(S.birds||[]).map(p),mineInfo:p(S.mine),hour:W(),weather:S.weather?.kind&&"clear"!==S.weather.kind?S.weather.kind:null,welcome:S.failed?o?f("Could not reach the birds just now. Try again in a moment","지금은 새들을 불러오지 못했어요. 잠시 뒤에 다시 열어 주세요"):f("Could not reach the other birds, so only yours is here","다른 새들을 불러오지 못해서 내 새만 있어요"):null,lang:w?"ko":"en"});function N(e){const t=y(e),a=e.failed;n("birdPre").textContent=a?"":f("","새"),n("birdNum").textContent=a?"":b(t.total),n("birdUnit").textContent=a?o?f("Could not reach the birds","새들을 불러오지 못했어요"):f("Only your bird for now","지금은 내 새만 있어요"):f(1===t.total?"bird":"birds","마리"),n("eggNote").textContent=a?"":v(t.eggs),n("count").title=a?n("birdUnit").textContent:function(e){const{total:t,eggs:n}=y(e);return t?f(b(t)+(1===t?" bird":" birds"),"새 "+b(t)+"마리")+(n?" · "+v(n):""):f("No birds yet","아직 새가 없어요")}(e)}function R(){const e=P.birds.filter(e=>!e.me&&null==e.leaving).length;n("mine").querySelector("span").textContent="egg"===P.me?.kind?f("My egg","내 알"):f("My bird","내 새"),n("other").querySelector("span").textContent=f("Another bird","다른 새"),n("whole").querySelector("span").textContent=f("Whole island","섬 전체"),n("mine").disabled=!P.me,n("mine").title=P.me?f("Follow my bird (F)","내 새 따라가기 (F)"):f("You don't have a bird yet, so there is none of yours here","아직 내 새가 없어서 섬에도 없어요"),n("other").disabled=!e,
+n("other").title=e?f("Watch another bird, a different one each time (R)","다른 새 구경하기, 누를 때마다 다른 새 (R)"):f("No other birds here yet","아직 다른 새가 없어요")}function _(){const e=P.view.target;n("mine").setAttribute("aria-pressed",String(!!e&&e===P.me)),n("other").setAttribute("aria-pressed",String(!!e&&e!==P.me)),n("whole").setAttribute("aria-pressed",String(!e));const t=e?P.nameLine(e)+" · "+P.aboutLine(e):"";n("about").textContent=n("about").title=t}P.resize(innerWidth,innerHeight),window.webkit?.messageHandlers?.acci||window.chrome?.webview||(window.island=P),o&&(n("mine").style.display="none"),N(S),R(),n("whole").title=f("Show the whole island (I)","섬 전체 보기 (I)");const U=()=>{P.me&&(P.watch(P.view.target===P.me?null:P.me),_())},j=()=>{P.watchOther(),_()},D=()=>{P.watch(null),_()};n("mine").onclick=U,n("other").onclick=j,n("whole").onclick=D,_();let K=null,F=null;const Y=P.view.goal,$=e=>Math.max(.6,Math.min(4,e)),q=new Map;let T=null;const X=()=>{const[e,t]=[...q.values()];return Math.hypot(e[0]-t[0],e[1]-t[1])||1};k.addEventListener("pointerdown",e=>{if(q.set(e.pointerId,[e.clientX,e.clientY]),k.setPointerCapture(e.pointerId),2===q.size)return T={d:X(),zoom:Y.zoom},void(K=null);1===q.size&&(K={x:e.clientX,y:e.clientY,az:Y.az,el:Y.el,moved:!1})}),k.addEventListener("pointermove",e=>{if(q.has(e.pointerId)&&q.set(e.pointerId,[e.clientX,e.clientY]),!(T&&q.size>=2))return K?(Math.hypot(e.clientX-K.x,e.clientY-K.y)>5&&(K.moved=!0),void(K.moved&&(Y.az=K.az-.006*(e.clientX-K.x),Y.el=Math.max(.25,Math.min(1.1,K.el+.004*(e.clientY-K.y))),P.turned()))):void("mouse"===e.pointerType&&(F=[e.clientX,e.clientY]));Y.zoom=$(T.zoom*X()/T.d)}),k.addEventListener("pointerleave",()=>{F=null,k.style.cursor=""});const G=e=>(q.delete(e.pointerId),!T||(q.size<2&&(T=null),K=null,!1));k.addEventListener("pointercancel",e=>{G(e),K=null}),k.addEventListener("pointerup",e=>{if(!G(e))return;const t=K;if(K=null,!t||t.moved)return;const n=P.pick(e.clientX,e.clientY);n&&(P.poke(n),n.me&&P.view.target!==n&&(P.watch(n),_()))});for(const e of["gesturestart","gesturechange"])document.addEventListener(e,e=>e.preventDefault());k.addEventListener("wheel",e=>{e.preventDefault(),Y.zoom=$(Y.zoom*Math.exp(-e.deltaY*(e.ctrlKey?.01:.0015)))},{passive:!1});addEventListener("keydown",e=>{e.metaKey||e.ctrlKey||e.altKey?(e.metaKey||e.ctrlKey)&&"w"===e.key&&s("close"):"Escape"===e.key?P.view.target?(e.preventDefault(),D()):document.fullscreenElement||Math.abs(innerWidth-screen.width)<2&&Math.abs(innerHeight-screen.height)<2||(e.preventDefault(),s("close")):"KeyI"===e.code?(e.preventDefault(),D()):"KeyF"===e.code?U():"KeyR"===e.code?j():"ArrowLeft"===e.key?(Y.az+=.12,P.turned()):"ArrowRight"===e.key?(Y.az-=.12,P.turned()):"="===e.key||"+"===e.key?Y.zoom=$(1.15*Y.zoom):"-"===e.key&&(Y.zoom=$(Y.zoom/1.15))});const B=n("stars"),O=B.getContext("2d");function J(){B.width=innerWidth,B.height=innerHeight,O.clearRect(0,0,innerWidth,innerHeight);let e=7;const t=()=>(e=16807*e%2147483647)/2147483647;for(let e=0;e<160;e++){const e=t()*innerWidth,n=t()*innerHeight*.75,o=t()<.15?3:2;O.fillStyle=`rgba(255,255,255,${.35+.6*t()})`,O.fillRect(Math.round(e),Math.round(n),o,o)}}let Q="";const V=new Map;addEventListener("resize",()=>{M.setSize(innerWidth,innerHeight,!1),P.resize(innerWidth,innerHeight),J(),M.shadowMap.needsUpdate=!0}),M.setSize(innerWidth,innerHeight,!1),J();let Z=!1,ee=performance.now();async function te(){if(Z)return;Z=!0,ee=performance.now();let e=null;try{e=await s("data")}catch{e=null}if(Z=!1,!e||e.failed)return;if((e.stage||1)!==(S.stage||1))return function(){const e=new URL(location.href);e.searchParams.set("hour",W().toFixed(2)),document.body.classList.add("regrow"),setTimeout(()=>location.replace(e.href),500)}();const t=(e.mine?g(e.mine):null)===(S.mine?g(S.mine):null)&&!1!==e.mine?.known==(!1!==S.mine?.known);var n,o;!S.failed&&(e=>(e.counts?.total||0)>(e.birds||[]).length+(e.mine?1:0))(e)&&(n=e,o=S,
+["total","eggs","chicks"].every(e=>(n.counts?.[e]||0)===(o.counts?.[e]||0)))&&t?P.setMineInfo(p(e.mine)):P.sync((e.birds||[]).map(g),e.mine?g(e.mine):null,!e.mine||!1!==e.mine.known,(e.birds||[]).map(e=>!0===e.known),(e.birds||[]).map(p),p(e.mine));const a=S.weather?.kind||"clear",i=e.weather?.kind||"clear";i!==a&&(P.setWeather("clear"===i?null:i),M.shadowMap.needsUpdate=!0),S={...e,hour:S.hour},H(S),N(S),R(),_()}setInterval(()=>{document.hidden||te()},45e3);const ne=()=>{!document.hidden&&performance.now()-ee>1e4&&te()};document.addEventListener("visibilitychange",ne),addEventListener("focus",ne);const oe=n("tags"),ae=new Map;const ie=e=>String(e).replace(/[&<>"]/g,e=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[e]));let re=performance.now(),se=-1e9,le=0,ce=-1,de={prev:performance.now(),avg:16.7,odd:!1},he={since:performance.now()+2500,sum:0,n:0},me=0;M.setAnimationLoop(e=>{const t=e-de.prev;if(de.prev=e,t>2&&t<50&&(de.avg+=.1*(t-de.avg)),de.avg<11&&(de.odd=!de.odd,de.odd))return;const o=e-re,a=Math.min(.1,o/1e3);if(re=e,e-se>2e4){se=e;const t=W();P.setHour(t),M.shadowMap.needsUpdate=!0}P.update(a),F&&e-le>100&&(le=e,k.style.cursor=P.pick(F[0],F[1])?"pointer":"",F=null),M.render(P.scene,P.cam),function(){const e=P.tags?P.tags():[];e.sort((e,t)=>t.me-e.me||t.watched-e.watched||e.depth-t.depth);const t=[],n=new Set;for(const o of e){let e=ae.get(o.bird);e||(e=document.createElement("div"),e.className="tag",oe.appendChild(e),e._w=0,ae.set(o.bird,e));const a=ie(o.text);e._html!==a&&(e.innerHTML=a,e._html=a,e._w=e.offsetWidth,e._h=e.offsetHeight),e.classList.toggle("me",o.me),e.classList.toggle("watched",o.watched&&!o.me);const i=e._w||60,r=e._h||18,s=Math.round(o.x-i/2),l=Math.round(o.y-r-2),c=[s-2,l-1,s+i+2,l+r+1],d=!o.me&&!o.watched&&t.some(e=>c[0]<e[2]&&c[2]>e[0]&&c[1]<e[3]&&c[3]>e[1]);n.add(o.bird);const h=d?0:(!o.hidden||o.me||o.watched?1:.4)*o.fade;d||t.push(c),e._x===s&&e._y===l||(e.style.transform="translate("+s+"px,"+l+"px)",e._x=s,e._y=l);const m=h.toFixed(2);e._o!==m&&(e.style.opacity=m,e._o=m)}for(const[e,t]of ae)n.has(e)||(t.remove(),ae.delete(e))}();const i=Math.round(35*(P.flash||0))/100;i!==ce&&(ce=i,n("flash").style.opacity=i),function(){const e=P.sky.join()+P.night.toFixed(2);if(e===Q)return;Q=e,n("sky").style.background=`linear-gradient(180deg, ${P.sky[0]} 0%, ${P.sky[1]} 100%)`;const t=P.weather&&"clear"!==P.weather;B.style.opacity=t?0:Math.max(0,Math.min(1,P.night)),document.body.classList.toggle("dark",P.night>.45)}(),function(){const e=P.events,t=n("log"),o=P.time,a=new Set(e.map(e=>e.at));for(const[e,t]of V)(!a.has(e)||o-e>17)&&(t.remove(),V.delete(e));let i=0;for(const n of[...e].reverse()){if(V.has(n.at)||o-n.at>16)continue;const e=document.createElement("li");for(const t of n.parts||[{t:n.text}]){if(!t.name){e.append(t.t);continue}const n=document.createElement("b");n.className=t.me?"nm me":"nm",n.textContent=t.t,e.append(n)}e.className="new",t.appendChild(e),V.set(n.at,e),i+=1}if(i&&t.children.length>i){let e=0;for(let n=t.children.length-i;n<t.children.length;n++)e+=t.children[n].offsetHeight;t.style.transition="none",t.style.transform=`translateY(${e}px)`,t.offsetHeight,t.style.transition="transform .35s ease-out",t.style.transform=""}for(const[e,t]of V){const n=Math.max(0,Math.min(1,(16-(o-e))/4)).toFixed(2);t.style.opacity!==n&&(t.style.opacity=n)}}(),me<2&&2===++me&&window.revealIsland(),e>he.since&&o<250&&!document.hidden&&(he.sum+=o,he.n++,e-he.since>3e3&&(he.sum/he.n>25&&C>1&&(C=Math.max(1,C-.25),M.setPixelRatio(C),M.setSize(innerWidth,innerHeight,!1)),he={since:e,sum:0,n:0}))}),s("ready");
 </script>
 </body>
 </html>
