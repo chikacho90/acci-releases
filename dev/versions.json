@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.262.1",
+   "date": "2026-12-23T03:18:11Z",
+   "note": "The feedback page shows options to decide on",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.1/acci-dev-0.5.262.1-win-x64.zip",
+    "AcciDev-Setup-0.5.262.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.1/AcciDev-Setup-0.5.262.1.exe",
+    "AcciDev-0.5.262.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.dmg",
+    "AcciDev-0.5.262.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.zip"
+   },
+   "items": [
+    "The owner's feedback page lists options with a recommendation on items that need a decision, and takes other instructions or questions."
+   ]
+  },
+  {
    "v": "0.5.261.3",
    "date": "2026-12-22T12:06:19Z",
    "note": "Your bird brings AI answers to the launcher",
@@ -2013,33 +2033,6 @@
     "title": "검색 결과가 친 말과 맞게 나와요",
     "items": [
      "[맥] 결과 목록이 첫 글자 때의 줄을 그대로 보여 주던 것을 고쳤어요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.19",
-   "date": "2026-12-18T18:49:59Z",
-   "note": "The shortcut check in About and General now agree, and both say what the launcher shortcut clashes with.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.dmg",
-    "AcciDev-0.5.253.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.19/AcciDev-0.5.253.19.zip"
-   },
-   "title": "About and General agree on shortcut clashes",
-   "items": [
-    "[Mac] About no longer warns about a macOS shortcut Acci already turned off",
-    "Both screens name what the launcher shortcut clashes with, and Fix opens the way to move the other key"
-   ],
-   "ko": {
-    "title": "정보와 일반이 단축키 겹침을 똑같이 알려 줘요",
-    "items": [
-     "[맥] 아치가 이미 꺼 둔 macOS 단축키로는 더 이상 겹친다고 하지 않아요",
-     "두 화면 모두 런처 단축키가 무엇과 겹치는지 알려 주고, 고치기를 누르면 그 키를 옮기는 곳이 열려요"
     ]
    }
   }
