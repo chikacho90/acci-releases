@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.262.3",
-  "name": "Acci Dev 0.5.262.3",
+  "tag_name": "v0.5.262.4",
+  "name": "Acci Dev 0.5.262.4",
   "draft": false,
   "prerelease": false,
-  "body": "Read whole articles in the launcher: `define` now opens them right there.\n\n- `define` followed by a word shows the dictionary, Wikipedia, an AI summary and NamuWiki as rows you can reach with the arrow keys.\n- Enter opens the whole Wikipedia article or dictionary entry inside a taller launcher. Scroll with ↑↓, Space or Page Up/Down, and Esc returns to the same row.\n- The AI summary comes from the AI you connected, and only when you press Enter on it.\n- NamuWiki opens as its own page inside the launcher. The row appears for Korean words, or when Acci is in Korean.\n- ⌘↩ (Ctrl+Enter on Windows) still opens the page in your browser.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.3",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.3.dmg",
-    "size": 18869841,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.dmg",
-    "sha256": "29d437f609785d4f536162d478f4d5149a73a24f5728b827500d21fb9c61477d"
+    "name": "AcciDev-0.5.262.4.zip",
+    "size": 15252685,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.4/AcciDev-0.5.262.4.zip",
+    "sha256": "7fa84bc2dd726963372c9dd2f337d0395e8089061235367654ed7aa4564a6b66"
    },
    {
-    "name": "AcciDev-0.5.262.3.zip",
-    "size": 15252665,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.zip",
-    "sha256": "291b28d6fac547e0f7920f692aea178de0ccb5d078f40f476cd834f7992fba5b"
+    "name": "AcciDev-0.5.262.4.dmg",
+    "size": 18869830,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.4/AcciDev-0.5.262.4.dmg",
+    "sha256": "31ec1fca13fe43596d790cd972fbd9d990a270a7504ab086302a121ae7fde9e6"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.262.3",
-  "name": "Acci Dev Windows 0.5.262.3",
+  "tag_name": "win-v0.5.262.4",
+  "name": "Acci Dev Windows 0.5.262.4",
   "draft": false,
   "prerelease": false,
-  "body": "Read whole articles in the launcher: `define` now opens them right there.\n\n- `define` followed by a word shows the dictionary, Wikipedia, an AI summary and NamuWiki as rows you can reach with the arrow keys.\n- Enter opens the whole Wikipedia article or dictionary entry inside a taller launcher. Scroll with ↑↓, Space or Page Up/Down, and Esc returns to the same row.\n- The AI summary comes from the AI you connected, and only when you press Enter on it.\n- NamuWiki opens as its own page inside the launcher. The row appears for Korean words, or when Acci is in Korean.\n- ⌘↩ (Ctrl+Enter on Windows) still opens the page in your browser.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.3",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.262.3-win-x64.zip",
-    "size": 104897900,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/acci-dev-0.5.262.3-win-x64.zip",
-    "sha256": "c1149079d33834958916f77c924a6da27e67df93c2dc4da7d17d839e052f23ce"
+    "name": "acci-dev-0.5.262.4-win-x64.zip",
+    "size": 104897914,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.4/acci-dev-0.5.262.4-win-x64.zip",
+    "sha256": "90f442d76be2dc49fc24295f899ab22db2f020e12cc3831ac01d7e2d09ef0ef6"
    },
    {
-    "name": "AcciDev-Setup-0.5.262.3.exe",
-    "size": 76266427,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/AcciDev-Setup-0.5.262.3.exe",
-    "sha256": "594bfa946d8035fccbbd3e9123ab5740ced05a865a2eb0fe874d4fc64dfd4a2c"
+    "name": "AcciDev-Setup-0.5.262.4.exe",
+    "size": 76249296,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.4/AcciDev-Setup-0.5.262.4.exe",
+    "sha256": "08b12eb3181414c6ba8d354734f02cdd6d586fa3a8cb366ecb58857b7370de8f"
    }
   ]
  }
