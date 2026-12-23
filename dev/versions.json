@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.262.7",
+   "date": "2026-12-23T05:01:01Z",
+   "note": "Extensions from the Store are safer to install",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/acci-dev-0.5.262.7-win-x64.zip",
+    "AcciDev-Setup-0.5.262.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/AcciDev-Setup-0.5.262.7.exe",
+    "AcciDev-0.5.262.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.dmg",
+    "AcciDev-0.5.262.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.zip"
+   },
+   "title": "Extensions from the Store are safer",
+   "items": [
+    "A new version that asks for more permissions or sites is checked again before you get it",
+    "An extension taken out of the Store turns off by itself, and Acci tells you",
+    "Publish to Store asks who gets your extension before sending it"
+   ],
+   "ko": {
+    "title": "스토어 확장을 더 안심하고 받아요",
+    "items": [
+     "더 많은 권한이나 사이트를 요구하는 새 버전은 다시 확인을 거친 뒤에 나와요",
+     "스토어에서 내려간 확장은 저절로 꺼지고, Acci가 알려 줘요",
+     "'스토어에 올리기'는 보내기 전에 누가 받을지 먼저 물어봐요"
+    ]
+   }
+  },
+  {
    "v": "0.5.262.6",
    "date": "2026-12-23T04:54:00Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -8,7 +39,7 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
     "AcciDev-0.5.262.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.6/AcciDev-0.5.262.6.dmg",
@@ -2016,33 +2047,6 @@
     "items": [
      "작게·보통·크게를 고르면 가로 폭만이 아니라 글씨·아이콘·줄·여백·검색창까지 런처 전체가 같은 비율로 작아지고 커져요.",
      "작게는 보통의 85%, 크게는 120%예요. 보통은 전과 같아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.2",
-   "date": "2026-12-20T18:45:23Z",
-   "note": "[Windows] Long notices in Account and AI settings now wrap inside their card instead of being cut off and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.254.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.dmg",
-    "AcciDev-0.5.254.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.2/AcciDev-0.5.254.2.zip"
-   },
-   "title": "[Windows] Long notices no longer get cut off and 1 more",
-   "items": [
-    "[Windows] The bird-picking notice in Account wraps inside its card",
-    "The label over each named bird on Nest Island shows just its name, without the #number."
-   ],
-   "ko": {
-    "title": "[윈도우] 긴 안내 문구가 잘리지 않아요, 둥지섬에 이름만 보여요",
-    "items": [
-     "[윈도우] Account의 새 고르기 안내가 카드 안에서 줄바꿈돼요",
-     "둥지섬 새 머리 위에 #번호 없이 이름만 보여요."
     ]
    }
   }
