@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.262.13",
-   "date": "2026-12-23T06:05:40Z",
-   "note": "Nest Island's screen is easier to read",
+   "v": "0.5.263.1",
+   "date": "2026-12-23T06:14:07Z",
+   "note": "The Mac app is about 7 MB smaller, One talk that goes on, and a memory you can see",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,8 +11,25 @@
     "win": true
    },
    "files": {
+    "acci-dev-0.5.263.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/acci-dev-0.5.263.1-win-x64.zip",
+    "AcciDev-Setup-0.5.263.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/AcciDev-Setup-0.5.263.1.exe"
+   }
+  },
+  {
+   "v": "0.5.262.13",
+   "date": "2026-12-23T06:05:40Z",
+   "note": "Nest Island's screen is easier to read",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
     "acci-dev-0.5.262.13-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/acci-dev-0.5.262.13-win-x64.zip",
-    "AcciDev-Setup-0.5.262.13.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/AcciDev-Setup-0.5.262.13.exe"
+    "AcciDev-Setup-0.5.262.13.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/AcciDev-Setup-0.5.262.13.exe",
+    "AcciDev-0.5.262.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.13/AcciDev-0.5.262.13.dmg",
+    "AcciDev-0.5.262.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.13/AcciDev-0.5.262.13.zip"
    },
    "title": "Nest Island at a glance",
    "items": [
@@ -2037,37 +2054,6 @@
      "배는 초록 밥그릇과 초록 칸으로 바뀌어 네 줄이 모두 다른 색이에요",
      "기운은 달 대신 번개로 보여요",
      "새가 아프면 맨 위에 빨간 십자와 함께 아픔 줄이 나와 어떻게 낫게 하는지 알려 줘요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.10",
-   "date": "2026-12-21T04:42:47Z",
-   "note": "The status card faces you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.10/acci-dev-0.5.254.10-win-x64.zip",
-    "AcciDev-Setup-0.5.254.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.10/AcciDev-Setup-0.5.254.10.exe",
-    "AcciDev-0.5.254.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.dmg",
-    "AcciDev-0.5.254.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.10/AcciDev-0.5.254.10.zip"
-   },
-   "title": "The status card faces you",
-   "items": [
-    "The icons and blocks on the status card are drawn straight on instead of tilted",
-    "Belly now shows a bowl of rice, on the card and in the hungry bubble over the bird",
-    "Clean now shows in a clear sky blue with a little shine"
-   ],
-   "ko": {
-    "title": "상태 카드가 정면으로",
-    "items": [
-     "상태 카드의 아이콘과 칸이 기울지 않고 정면으로 보여요",
-     "배는 밥그릇으로 바뀌었어요. 카드와 새 머리 위 배고픔 풍선 모두요",
-     "깨끗함은 반짝임이 있는 맑은 하늘색이 됐어요"
     ]
    }
   }
