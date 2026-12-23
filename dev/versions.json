@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.262.10",
+   "date": "2026-12-23T05:28:14Z",
+   "note": "The privacy policy says the site counts visits and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/acci-dev-0.5.262.10-win-x64.zip",
+    "AcciDev-Setup-0.5.262.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/AcciDev-Setup-0.5.262.10.exe",
+    "AcciDev-0.5.262.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.dmg",
+    "AcciDev-0.5.262.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.zip"
+   },
+   "title": "The privacy policy says the site counts visits and 1 more",
+   "items": [
+    "The website now counts visits and where they came from, without keeping IP addresses. The privacy policy says so.",
+    "Every press of Space is a wing beat: press again to climb, let go to glide",
+    "Turn in the air with ← and →, and run again right after landing",
+    "↓ drops off a window, and the bird can fly over to your other screens"
+   ],
+   "ko": {
+    "title": "개인정보 처리방침에 사이트 방문 집계를 적었어요, 내 새 조작하기에서 자유롭게 날 수 있어요",
+    "items": [
+     "소개 사이트에 온 수와 어디서 왔는지를 세요. IP 주소는 남기지 않고, 개인정보 처리방침에도 적었어요.",
+     "스페이스를 누를 때마다 날갯짓해요. 연달아 누르면 더 높이 오르고, 떼면 미끄러지듯 내려와요",
+     "공중에서도 ← →로 방향을 바꾸고, 내려앉자마자 다시 달려요",
+     "↓로 창에서 내려오고, 옆이나 위아래 화면으로도 날아가요"
+    ]
+   }
+  },
+  {
    "v": "0.5.262.9",
    "date": "2026-12-23T05:20:41Z",
    "note": "Nest Island shows how many birds live there in one big number",
@@ -2029,26 +2062,6 @@
      "둥지섬 아래 문구 속 새 이름이 굵은 색 글씨로 나와요: 다른 새는 파랑, 내 새는 금색이에요."
     ]
    }
-  },
-  {
-   "v": "0.5.254.5",
-   "date": "2026-12-20T19:01:57Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/acci-dev-0.5.254.5-win-x64.zip",
-    "AcciDev-Setup-0.5.254.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.5/AcciDev-Setup-0.5.254.5.exe",
-    "AcciDev-0.5.254.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.dmg",
-    "AcciDev-0.5.254.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.5/AcciDev-0.5.254.5.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
