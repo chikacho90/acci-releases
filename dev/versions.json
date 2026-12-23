@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.262.9",
+   "date": "2026-12-23T05:20:41Z",
+   "note": "Nest Island shows how many birds live there in one big number",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/acci-dev-0.5.262.9-win-x64.zip",
+    "AcciDev-Setup-0.5.262.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/AcciDev-Setup-0.5.262.9.exe",
+    "AcciDev-0.5.262.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.dmg",
+    "AcciDev-0.5.262.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.zip"
+   },
+   "title": "Nest Island counts everyone in one number",
+   "items": [
+    "The big number at the top now includes eggs, with the eggs waiting to hatch noted next to it."
+   ],
+   "ko": {
+    "title": "둥지섬에 사는 새가 모두 몇 마리인지 한눈에 보여요",
+    "items": [
+     "위쪽 큰 숫자가 이제 알까지 더한 총 새 수예요. 그중 부화를 기다리는 알이 몇 개인지는 옆에 따로 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.262.8",
    "date": "2026-12-23T05:12:09Z",
    "note": "The intro site is ready for the open beta and counts which links visitors come from.",
@@ -2021,24 +2048,6 @@
    },
    "items": [
     "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.254.4",
-   "date": "2026-12-20T18:58:38Z",
-   "note": "Developer-only: install or reinstall the other Acci app from either one on Windows.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.254.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.dmg",
-    "AcciDev-0.5.254.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.4/AcciDev-0.5.254.4.zip"
-   },
-   "items": [
-    "[Windows] woo commands to install and reinstall Acci Dev from Acci, and Acci from Acci Dev, for the developer account."
    ]
   }
  ]
