@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.12.zip",
-    "size": 14897579,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.zip",
-    "sha256": "357dc581bad56fa91b0992e405491e8ff8f0655e897e6c53d300b29af288c0a4"
-   },
-   {
     "name": "AcciDev-0.5.262.12.dmg",
     "size": 18756904,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.dmg",
     "sha256": "7a98081ca133116a375bcfb16bbc443267b4cb2d6b160d53dd336a9fb634a388"
+   },
+   {
+    "name": "AcciDev-0.5.262.12.zip",
+    "size": 14897579,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.zip",
+    "sha256": "357dc581bad56fa91b0992e405491e8ff8f0655e897e6c53d300b29af288c0a4"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.262.12",
-  "name": "Acci Dev Windows 0.5.262.12",
+  "tag_name": "win-v0.5.262.13",
+  "name": "Acci Dev Windows 0.5.262.13",
   "draft": false,
   "prerelease": false,
-  "body": "The launcher works out what you mean\n\n- Type anything the way you'd say it. A question goes to your AI, something to look up goes to the web, and “make me something that…” starts a new extension, all without switching to an AI mode first.\n- If it read you wrong, press Tab. The same words are read another way, and the launcher remembers your pick next time.\n- Say what's wrong with an extension you made (“the lunch picker is broken, fix it”) and you land in its chat with those words already said.\n- Tab on the empty launcher still talks to your AI.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.12",
+  "body": "Nest Island's screen is easier to read\n\n- The island's name and stage read as one title, with one bar toward the next stage and how many more birds that takes.\n- Everyone who lives there is one large number, with how many of them are eggs under it.\n- The buttons for my bird, another bird and the whole island are at the bottom middle, with the bird you follow named just above them.\n- Words stay readable when a white cloud passes behind them, and grow a little in a large window.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.13",
   "assets": [
    {
-    "name": "acci-dev-0.5.262.12-win-x64.zip",
-    "size": 104746598,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/acci-dev-0.5.262.12-win-x64.zip",
-    "sha256": "467dee70a9a65f9a959e923ec8726875dd16abacf9be9f26e949ef3f4ef69e63"
+    "name": "acci-dev-0.5.262.13-win-x64.zip",
+    "size": 104747342,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/acci-dev-0.5.262.13-win-x64.zip",
+    "sha256": "e91e5597708d3ccf1e966ebc50ded3eb7661398b0c43c6d834beb1cbcff51d2e"
    },
    {
-    "name": "AcciDev-Setup-0.5.262.12.exe",
-    "size": 76175843,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/AcciDev-Setup-0.5.262.12.exe",
-    "sha256": "20d737097eda2e378077808c72d6bafd66651de0982ec61e2b76dcbec3df32c9"
+    "name": "AcciDev-Setup-0.5.262.13.exe",
+    "size": 76174605,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/AcciDev-Setup-0.5.262.13.exe",
+    "sha256": "e430009bbc4e2aaee23e7d0cda11c101642dabe44623b99f536ce880a6a1f969"
    }
   ]
  }
