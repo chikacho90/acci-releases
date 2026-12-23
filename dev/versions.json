@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.263.6",
+   "date": "2026-12-23T07:24:48Z",
+   "note": "Nest Island shows its level and how many birds the next one takes",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/acci-dev-0.5.263.6-win-x64.zip",
+    "AcciDev-Setup-0.5.263.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/AcciDev-Setup-0.5.263.6.exe",
+    "AcciDev-0.5.263.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.dmg",
+    "AcciDev-0.5.263.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.zip"
+   },
+   "title": "Nest Island has levels",
+   "items": [
+    "The island's level sits next to its name, like Lv. 2.",
+    "The bar has one cell for each bird the next level takes, with a count like 12 / 20 birds beside it."
+   ],
+   "ko": {
+    "title": "둥지섬에 레벨이 보여요",
+    "items": [
+     "둥지섬 이름 옆에 Lv. 2처럼 레벨이 나와요.",
+     "막대가 다음 레벨까지 필요한 마리 수만큼 칸으로 나뉘고, 옆에 12 / 20 마리처럼 나와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.263.5",
    "date": "2026-12-23T07:01:54Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2017,33 +2046,6 @@
     "title": "사용 통계 안내",
     "items": [
      "로그인하면 사용 통계가 계정과 함께 모여요. 로그인 버튼 아래 작은 글로 알려 드려요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.15",
-   "date": "2026-12-21T06:01:55Z",
-   "note": "Your bird's row in Settings › Account shows your bird as it looks now.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.15-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.15/acci-dev-0.5.254.15-win-x64.zip",
-    "AcciDev-Setup-0.5.254.15.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.15/AcciDev-Setup-0.5.254.15.exe",
-    "AcciDev-0.5.254.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.15/AcciDev-0.5.254.15.dmg",
-    "AcciDev-0.5.254.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.15/AcciDev-0.5.254.15.zip"
-   },
-   "title": "Your bird's row shows your bird",
-   "items": [
-    "Settings › Account › My Birds now draws your bird as it looks today, like your profile picture."
-   ],
-   "ko": {
-    "title": "내 새 줄에 내 새가 보여요",
-    "items": [
-     "설정 › 계정 › 내 새에 프로필 사진처럼 지금 모습 그대로의 내 새가 보여요."
     ]
    }
   }
