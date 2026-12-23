@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.262.13",
+   "date": "2026-12-23T06:05:40Z",
+   "note": "Nest Island's screen is easier to read",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.13-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/acci-dev-0.5.262.13-win-x64.zip",
+    "AcciDev-Setup-0.5.262.13.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/AcciDev-Setup-0.5.262.13.exe"
+   },
+   "title": "Nest Island at a glance",
+   "items": [
+    "The island's stage, how many birds live there and how many are eggs now read at a glance.",
+    "My bird, Another bird and Whole island moved to the bottom middle.",
+    "Words stay readable over white clouds."
+   ],
+   "ko": {
+    "title": "둥지섬이 한눈에 읽혀요",
+    "items": [
+     "섬이 몇 단계인지, 새가 모두 몇 마리인지, 그중 알이 몇 개인지 한눈에 보여요.",
+     "내 새·다른 새·섬 전체 버튼이 아래 가운데로 옮겨졌어요.",
+     "흰 구름이 뒤로 지나가도 글자가 잘 읽혀요."
+    ]
+   }
+  },
+  {
    "v": "0.5.262.12",
    "date": "2026-12-23T05:58:37Z",
    "note": "The launcher works out what you mean",
@@ -310,6 +339,23 @@
    "items": [
     "The owner's feedback page lists options with a recommendation on items that need a decision, and takes other instructions or questions."
    ]
+  },
+  {
+   "v": "0.5.262",
+   "date": "2026-12-23T06:05:03Z",
+   "note": "Fly your bird freely in Control My Bird and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.262.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.dmg",
+    "Acci-0.5.262.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.zip",
+    "acci-0.5.262-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/acci-0.5.262-win-x64.zip",
+    "Acci-Setup-0.5.262.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/Acci-Setup-0.5.262.exe"
+   }
   },
   {
    "v": "0.5.261.3",
@@ -2022,48 +2068,6 @@
      "상태 카드의 아이콘과 칸이 기울지 않고 정면으로 보여요",
      "배는 밥그릇으로 바뀌었어요. 카드와 새 머리 위 배고픔 풍선 모두요",
      "깨끗함은 반짝임이 있는 맑은 하늘색이 됐어요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.9",
-   "date": "2026-12-21T03:36:27Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.9/acci-dev-0.5.254.9-win-x64.zip",
-    "AcciDev-Setup-0.5.254.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.9/AcciDev-Setup-0.5.254.9.exe"
-   }
-  },
-  {
-   "v": "0.5.254.8",
-   "date": "2026-12-21T03:28:18Z",
-   "note": "Eggs on Nest Island stay in their nests.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.8/acci-dev-0.5.254.8-win-x64.zip",
-    "AcciDev-Setup-0.5.254.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.8/AcciDev-Setup-0.5.254.8.exe",
-    "AcciDev-0.5.254.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.8/AcciDev-0.5.254.8.dmg",
-    "AcciDev-0.5.254.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.8/AcciDev-0.5.254.8.zip"
-   },
-   "title": "Eggs stay in their nests on Nest Island",
-   "items": [
-    "Eggs and hatchlings no longer swap nests each time you open Nest Island."
-   ],
-   "ko": {
-    "title": "둥지섬 알이 제 둥지에 그대로 있어요",
-    "items": [
-     "둥지섬을 열 때마다 알과 갓 깬 새가 다른 둥지로 옮겨 가던 것을 고쳤어요."
     ]
    }
   }
