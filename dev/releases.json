@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.262.9",
-  "name": "Acci Dev 0.5.262.9",
+  "tag_name": "v0.5.262.10",
+  "name": "Acci Dev 0.5.262.10",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island shows how many birds live there in one big number\n\n- The number at the top of Nest Island now counts everyone, eggs too, and says how many of them are eggs waiting to hatch.\n- The line at the bottom left no longer repeats the total; it only tells what the birds are up to.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.9",
+  "body": "The privacy policy says the site counts visits and 1 more\n\n- The website counts visits and where they came from, without keeping IP addresses.\n- Control mode: each press of Space (or ↑) is one wing beat. Press again and again to climb, and let go to glide down.\n- Control mode: ← and → turn the bird in the air too, and it runs faster on the ground. Shift is faster still.\n- Control mode: no more pause after landing. The bird runs or jumps again right away.\n- Control mode: ↓ drops off the window it stands on. With Show Bird on all screens, it flies over to the screen next to, above or below.\n- Eggs, chicks and birds that can't fly move as before.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.9.dmg",
-    "size": 18882091,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.dmg",
-    "sha256": "de924deff1479eeb217848d50e5cfb41fcd7be1d1b7a6ca6e98c1cbcf8f4ad42"
+    "name": "AcciDev-0.5.262.10.zip",
+    "size": 15288261,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.zip",
+    "sha256": "016b8941c2c6363573c9808dbd1cebfdf0d3b2a355dfdbe49812712839c3a3cd"
    },
    {
-    "name": "AcciDev-0.5.262.9.zip",
-    "size": 15264794,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.zip",
-    "sha256": "2583ab5c265f5a02afae812031eff4b71045416803cf3857ede9e8907721ac02"
+    "name": "AcciDev-0.5.262.10.dmg",
+    "size": 18903843,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.dmg",
+    "sha256": "c886511586cef75c1c54bda1bf56574258946a5a403dc4dbfe4566b6f868ad66"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.262.9",
-  "name": "Acci Dev Windows 0.5.262.9",
+  "tag_name": "win-v0.5.262.10",
+  "name": "Acci Dev Windows 0.5.262.10",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island shows how many birds live there in one big number\n\n- The number at the top of Nest Island now counts everyone, eggs too, and says how many of them are eggs waiting to hatch.\n- The line at the bottom left no longer repeats the total; it only tells what the birds are up to.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.9",
+  "body": "The privacy policy says the site counts visits and 1 more\n\n- The website counts visits and where they came from, without keeping IP addresses.\n- Control mode: each press of Space (or ↑) is one wing beat. Press again and again to climb, and let go to glide down.\n- Control mode: ← and → turn the bird in the air too, and it runs faster on the ground. Shift is faster still.\n- Control mode: no more pause after landing. The bird runs or jumps again right away.\n- Control mode: ↓ drops off the window it stands on. With Show Bird on all screens, it flies over to the screen next to, above or below.\n- Eggs, chicks and birds that can't fly move as before.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.262.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.262.9-win-x64.zip",
-    "size": 104905094,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/acci-dev-0.5.262.9-win-x64.zip",
-    "sha256": "834a0717aa5630e3cf72765ca8e5b197211274a8a310a9274d4661b7fc71bfd5"
+    "name": "acci-dev-0.5.262.10-win-x64.zip",
+    "size": 104912601,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/acci-dev-0.5.262.10-win-x64.zip",
+    "sha256": "a5b1a74b3756ffc71fbd4edacef0767f0674f24e599bb39866a80d24d0ac1dfb"
    },
    {
-    "name": "AcciDev-Setup-0.5.262.9.exe",
-    "size": 76265803,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/AcciDev-Setup-0.5.262.9.exe",
-    "sha256": "b275650543061b12e499601b7de48762f8e605c0c0460a6053a628a363b069c8"
+    "name": "AcciDev-Setup-0.5.262.10.exe",
+    "size": 76267211,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/AcciDev-Setup-0.5.262.10.exe",
+    "sha256": "3c3da97e9c573ab9565ef02b5226b1c3d6c9d0e5c6fcad5521c59e2adfef746e"
    }
   ]
  }
