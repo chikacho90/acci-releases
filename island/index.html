@@ -58,9 +58,12 @@
   .stats { display: flex; align-items: baseline; gap: 18px; margin-top: 2px; }
   .stat { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; }
   .stat .num { font-size: 34px; font-weight: 800; line-height: 1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
-  .stat .num.egg { font-size: 22px; margin-left: 8px; }
+  /* how many live here is the number to see first (우 12-23 "총 유저수가 돋보이도록"): the total large, the stage a size down, and the
+     eggs among them a small note after it */
+  .stat.lvl .num { font-size: 22px; }
+  .stat .note { font-size: 13px; font-weight: 700; margin-left: 6px; text-shadow: 0 1px 2px rgba(10,16,34,.75), 0 0 6px rgba(10,16,34,.55); }   /* small words, read over a white cloud too */
   .stat .unit { font-size: 13px; font-weight: 700; opacity: .85; }
-  .stat .unit:empty, .stat .num:empty { display: none; }
+  .stat .unit:empty, .stat .num:empty, .stat .note:empty { display: none; }
   /* the stage (우 12-21 "게이지나 칸수 등으로 직관적으로 단계표시에서"): its number, then ten small cells filling toward the next stage;
      how many more birds that takes is on hover or focus, not a line of its own */
   .lvl { position: relative; cursor: default; outline: none; color: #ffd36b; }
@@ -76,7 +79,7 @@
   /* the bird the camera follows: one line, always there (empty on the whole island) so nothing below it moves (우 12-17) */
   .follow { margin-top: 6px; height: 17px; font-size: 13px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: .92; }
   /* the words keep one width whatever the camera is on (우 12-17 "ui가 갑자기 커지고 작아지고 하는게 거슬려") */
-  #top .info { width: 300px; flex: none; }
+  #top .info { width: 460px; max-width: 100%; flex: none; }
   .cams { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
   .cams button { all: unset; cursor: pointer; padding: 7px 10px; border-radius: 10px; font-size: 13px; font-weight: 700; display: inline-flex; gap: 6px; align-items: center; white-space: nowrap;
     background: rgba(16,22,42,.26); color: #fff; text-shadow: none; }
@@ -130,7 +133,8 @@
   @media (max-width: 520px) {
     #top { left: 12px; right: 12px; top: var(--top, 10px); max-width: none; gap: 8px; }
     #top .info { width: auto; flex: 1 1 100%; min-width: 0; }
-    .stat .num { font-size: 28px; }
+    .stat .num { font-size: 28px; } .stat.lvl .num { font-size: 20px; }
+    .stats { flex-wrap: wrap; gap: 2px 14px; }
     .cams { flex-wrap: nowrap; } .cams button { padding: 7px 9px; }
     #feed { left: 12px; bottom: 12px; width: calc(100vw - 24px); height: min(112px, 24vh); }
   }
@@ -162,7 +166,7 @@
     <h1 id="title"></h1>
     <div class="stats">
       <span class="stat lvl" id="level" tabindex="0"><span class="unit" id="levelPre"></span><span class="num" id="levelNum"></span><span class="unit" id="levelUnit"></span><span class="gauge" id="gauge"></span><span class="tip" id="levelTip" role="tooltip"><b id="next"></b><span id="levelAbout"></span></span></span>
-      <span class="stat" id="count"><span class="num" id="birdNum"></span><span class="unit" id="birdUnit"></span><span class="num egg" id="eggNum"></span><span class="unit" id="eggUnit"></span></span>
+      <span class="stat" id="count"><span class="unit" id="birdPre"></span><span class="num" id="birdNum"></span><span class="unit" id="birdUnit"></span><span class="note" id="eggNote"></span></span>
     </div>
     <div class="follow" id="about"></div>
   </div>
@@ -280,14 +284,17 @@ function counted(d) {
   const eggs = bs.filter(b => (b.stage | 0) === 0).length + (d.mine && (d.mine.stage | 0) === 0 ? 1 : 0);
   // the server's counts cover the whole flock, which can be more than the birds it sent
   const total = Math.max(all, d.counts?.total || 0), egg = Math.max(eggs, d.counts?.eggs || 0);
-  return { total, eggs: egg, birds: total - egg };
+  return { total, eggs: egg };
 }
+// large counts read with commas
+const count = (n) => n.toLocaleString('en-US');
+// the eggs among them, said apart (우 12-23 "그 중에서 부화를 기다리는 알이 몇알인지가 따로"); '' without any
+const eggLine = (n) => !n ? '' : T('including ' + count(n) + (n === 1 ? ' egg' : ' eggs') + ' waiting to hatch', '그중 부화를 기다리는 알 ' + count(n) + '개');
 function countLine(d) {
-  const { total, eggs: egg, birds } = counted(d);
+  const { total, eggs } = counted(d);
   if (!total) return T('No birds yet', '아직 새가 없어요');
-  if (!birds) return T(plural(egg, 'egg', 'eggs') + ' in the nests', '둥지에 알 ' + egg + '개');
-  // just birds and eggs, no stage breakdown (우 12-12 "1 bird만 나오면 되지 괄호하고 1 chick 이런건 안나와도 될 듯"); same words as Flock.countLine
-  return T(plural(birds, 'bird', 'birds') + (egg ? ' · ' + plural(egg, 'egg', 'eggs') : ''), '새 ' + birds + '마리' + (egg ? ' · 알 ' + egg + '개' : ''));
+  // everyone who lives here, eggs too (우 12-23, before that eggs weren't counted as birds); no stage breakdown (우 12-12). Same words as Flock.countLine
+  return T(count(total) + (total === 1 ? ' bird' : ' birds'), '새 ' + count(total) + '마리') + (eggs ? ' · ' + eggLine(eggs) : '');
 }
 
 // ---- scene ----
@@ -360,14 +367,15 @@ const world = createWorld(THREE, M, {
 });
 world.resize(innerWidth, innerHeight);
 if (!window.webkit?.messageHandlers?.acci && !window.chrome?.webview) window.island = world;   // a browser test can reach the world
-// how many live here, numbers large (우 12-21 #564): birds, and eggs beside them when there are any (eggs aren't counted as birds, 우 12-11)
+// how many live here, the number large: birds and eggs in one total, so it's everyone with a bird here (우 12-23 "총 유저수가 돋보이도록 알도
+// 포함해서"), and the eggs waiting to hatch among them as a small note
 function paintCount(D) {
   const c = counted(D), fail = D.failed;
-  $('birdNum').textContent = fail ? '' : c.birds;
+  $('birdPre').textContent = fail ? '' : T('', '새');
+  $('birdNum').textContent = fail ? '' : count(c.total);
   $('birdUnit').textContent = fail ? (WEB ? T('Could not reach the birds', '새들을 불러오지 못했어요') : T('Only your bird for now', '지금은 내 새만 있어요'))
-    : ko ? '마리' : (c.birds === 1 ? 'bird' : 'birds');
-  $('eggNum').textContent = fail || !c.eggs ? '' : c.eggs;
-  $('eggUnit').textContent = fail || !c.eggs ? '' : ko ? '알' : (c.eggs === 1 ? 'egg' : 'eggs');
+    : T(c.total === 1 ? 'bird' : 'birds', '마리');
+  $('eggNote').textContent = fail ? '' : eggLine(c.eggs);
   $('count').title = fail ? $('birdUnit').textContent : countLine(D);
 }
 if (WEB) $('mine').style.display = 'none';   // a browser has no bird of its own
