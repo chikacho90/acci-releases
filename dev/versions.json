@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.262.6",
+   "date": "2026-12-23T04:54:00Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.262.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.6/AcciDev-0.5.262.6.dmg",
+    "AcciDev-0.5.262.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.6/AcciDev-0.5.262.6.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.262.5",
    "date": "2026-12-23T04:42:57Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2025,31 +2043,6 @@
     "items": [
      "[윈도우] Account의 새 고르기 안내가 카드 안에서 줄바꿈돼요",
      "둥지섬 새 머리 위에 #번호 없이 이름만 보여요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.1",
-   "date": "2026-12-20T18:38:49Z",
-   "note": "Clipboard History on Windows opens at full height.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.254.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.1/AcciDev-0.5.254.1.dmg",
-    "AcciDev-0.5.254.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.1/AcciDev-0.5.254.1.zip"
-   },
-   "title": "Clipboard History opens at full height on Windows",
-   "items": [
-    "[Windows] With only a few clips, the list and the picture preview are no longer cut off."
-   ],
-   "ko": {
-    "title": "윈도우 클립보드 기록이 제 크기로 열려요",
-    "items": [
-     "[윈도우] 기록이 몇 개뿐이어도 목록과 그림 미리보기가 잘리지 않아요."
     ]
    }
   }
