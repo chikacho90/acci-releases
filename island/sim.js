@@ -2203,7 +2203,7 @@ export function createWorld(THREE, M, opts = {}) {
   if (opts.weather) setWeather(opts.weather, true);
   if (opts.hour != null) setHour(opts.hour); else setLight(opts.light || 'day');
   fit(); place(1);
-  // the first lines in the feed
-  say(opts.welcome || tr(birds.length + ' birds call this island home', '이 섬에 새 ' + birds.length + '마리가 살아요'), true);
+  // the feed says what the birds do; how many live here is at the top of the page (우 12-23). Only a word from the page (it could not reach the birds) opens it
+  if (opts.welcome) say(opts.welcome, true);
   return world;
 }
