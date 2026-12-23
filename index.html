@@ -5,13 +5,37 @@
 <script>
 // 한국어 브라우저는 한국어판으로(우 12-14). 위쪽 언어 링크로 고른 것은 기억해 그대로 연다.
 (function () { try { var c = localStorage.getItem('acci-lang'), l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
-  if (c ? c === 'ko' : /^ko\b/i.test(l)) location.replace('ko/' + location.search + location.hash); } catch (e) {} })();
+  if (c ? c === 'ko' : /^ko\b/i.test(l)) {
+    // The Korean page can't see where they came from after this hop, so it goes along as ?f= (우 12-23, counted there once).
+    window.toKo = true; var q = location.search, r = ''; try { r = new URL(document.referrer).hostname; } catch (e) {}
+    if (!/[?&]f=/.test(q) && r !== location.hostname) q += (q ? '&' : '?') + 'f=' + encodeURIComponent(r || 'direct');
+    location.replace('ko/' + q + location.hash);
+  } } catch (e) {} })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Acci</title>
-<meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. Turn on the Claude Code or Codex you are already signed in to and it uses them as they are. Closed beta for Mac and Windows.">
-<meta name="robots" content="noindex">
-<link rel="alternate" hreflang="ko" href="ko/">
+<!--closed--><title>Acci</title><!--/closed--><!--open <title>Acci: a launcher for Mac and Windows</title> open-->
+<!--closed--><meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. Turn on the Claude Code or Codex you are already signed in to and it uses them as they are. Closed beta for Mac and Windows."><!--/closed-->
+<!--open <meta name="description" content="Acci is a launcher that finds, calculates and asks AI with one hotkey. Turn on the Claude Code or Codex you are already signed in to and it uses them as they are. Open beta for Mac and Windows, free."> open-->
+<!--closed--><meta name="robots" content="noindex">
+<link rel="alternate" hreflang="ko" href="ko/"><!--/closed-->
+<!--open
+<link rel="canonical" href="https://acci.woo.moi/">
+<link rel="alternate" hreflang="en" href="https://acci.woo.moi/">
+<link rel="alternate" hreflang="ko" href="https://acci.woo.moi/ko/">
+<link rel="alternate" hreflang="x-default" href="https://acci.woo.moi/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Acci">
+<meta property="og:title" content="Acci: one hotkey, everything at hand">
+<meta property="og:description" content="A free launcher for Mac and Windows. A bird lives on it.">
+<meta property="og:url" content="https://acci.woo.moi/">
+<meta property="og:image" content="https://acci.woo.moi/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Acci launcher answering 12*34+5, with a small voxel magpie standing on it">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+open-->
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
@@ -512,7 +536,7 @@
 <main class="wrap">
   <div class="hero" data-tab="home">
     <div>
-      <div class="eyebrow"><i></i>Closed beta · Mac and Windows</div>
+      <div class="eyebrow"><i></i><!--closed-->Closed beta · Mac and Windows<!--/closed--><!--open Open beta · Mac and Windows open--></div>
       <h1>One hotkey,<br>everything at hand.</h1>
       <p class="sub">A launcher that grows with you.</p>
       <p class="lead">Open apps, do math and currency, arrange windows, find files. And when you need something it can’t do yet, describe it and AI builds the extension for you. <span class="tagb">Beta</span></p>
@@ -689,7 +713,7 @@
     <div class="sh">
       <div class="lab">Updates</div>
       <h2>Shaped by your feedback, almost every day</h2>
-      <p>During the closed beta we read every note and ship fixes fast. The app tells you when a new version is out, and one Enter installs it.</p>
+      <p><!--closed-->During the closed beta we read<!--/closed--><!--open During the open beta we read open--> every note and ship fixes fast. The app tells you when a new version is out, and one Enter installs it.</p>
     </div>
     <div class="fbbox">
       <div class="fbbar"><img class="mk" src="icon.svg" alt=""><code>feedback</code><span class="t">The search results feel out of order</span><kbd>↩</kbd></div>
@@ -722,7 +746,15 @@
 (async () => {
   // Where downloads come from (우 12-21): a press tells the Acci server once, only which button. The server keeps the rough
   // place (country, city) the network shows and never the address (cloud/growth.mjs click). The download itself goes on as before.
-  const told = kind => { try { navigator.sendBeacon('https://acci-api.woo.moi/v1/dl', JSON.stringify({ kind })); } catch {} };
+  // Which link brought them (우 12-23): the ?f= code on our own posts, else the site they came from (its name only). One visit and
+  // the button they press are counted by it (cloud/growth.mjs visit); nothing is kept in the browser. Links inside the site don't count.
+  const tell = (path, o) => { if (location.hostname === 'acci.woo.moi') try { navigator.sendBeacon('https://acci-api.woo.moi/v1/' + path, JSON.stringify(o)); } catch {} };
+  const f = new URLSearchParams(location.search).get('f') || '';
+  let ref = ''; try { ref = new URL(document.referrer).hostname; } catch {}
+  const inside = ref === location.hostname, by = { f, ref: inside ? '' : ref };
+  if ((f || !inside) && !window.toKo) tell('visit', { ...by, lang: document.documentElement.lang });
+  const lang = document.querySelector('a.lang'); if (lang && (f || by.ref)) lang.search = '?f=' + encodeURIComponent(f || by.ref);
+  const told = kind => tell('dl', { kind, ...by });
   document.getElementById('mac-btn').addEventListener('click', () => told('mac'));
   document.getElementById('win-btn').addEventListener('click', () => told('windows'));
   const ua = navigator.userAgent;
