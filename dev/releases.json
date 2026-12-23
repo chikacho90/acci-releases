@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.263.1",
-  "name": "Acci Dev 0.5.263.1",
+  "tag_name": "v0.5.263.2",
+  "name": "Acci Dev 0.5.263.2",
   "draft": false,
   "prerelease": false,
-  "body": "The Mac app is about 7 MB smaller, One talk that goes on, and a memory you can see\n\n- [Mac] Acci takes less room on your disk.\n- No more separate AI chats. Whatever you say in the launcher goes on in one talk, so “what was that restaurant from last week?” just works.\n- Acci keeps short notes about what you tell it, and says so under the answer. Open Memory to see them, forget one, search past talk or erase everything. It all stays on your computer, and talk goes by itself after 90 days.\n- Passwords, card numbers and resident numbers are never kept.\n- While talking, say “fix the lunch picker” or “put it in the store” and the AI takes you there. Nothing is published before you say yes.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.1",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.263.1.dmg",
-    "size": 17698634,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.dmg",
-    "sha256": "6a0e70bf805bd09522ff53fc40dc254eed977c1af1981b3c3c733856b2365cf6"
+    "name": "AcciDev-0.5.263.2.zip",
+    "size": 13845427,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.zip",
+    "sha256": "1dc957056843b400b069aec8ff4b78b2261fc17616aa3df773685a99845d72e3"
    },
    {
-    "name": "AcciDev-0.5.263.1.zip",
-    "size": 13845424,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.zip",
-    "sha256": "06ce3d8de4fbd579d7264eea8cb5beb7457a45306550300e0bba0a86358239e4"
+    "name": "AcciDev-0.5.263.2.dmg",
+    "size": 17698615,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.dmg",
+    "sha256": "271dc065729420c9d508fe645378eeb78ea19f4d80151ffe7ba72eff5f1d0ce7"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.263.2",
-  "name": "Acci Dev Windows 0.5.263.2",
+  "tag_name": "win-v0.5.263.3",
+  "name": "Acci Dev Windows 0.5.263.3",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.2",
+  "body": "Control My Bird has a playground: put out trees, crates, mushrooms, pinwheels and rings, and play on them\n\n- Control mode: with a bird that can fly, press P (or choose Playground in the bird's right-click menu) and a playground opens on the desktop. It stays closed until you open it, and everything goes away when control ends.\n- Five pieces: a persimmon tree to perch on, crates to push and stack, a mushroom to bounce on, a pinwheel whose wind lifts the bird, and rings to fly through.\n- Arrange it your way: 1 to 5 pick up a new piece, E picks up and puts down, X removes. Or drag pieces with the mouse. It opens the same way next time.\n- Little missions to try, with no timer. Each one you do leaves a flower on the ground. You can turn them off.\n- While you control the bird, it can now stand on top of any window you can see, not only the one in use.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.263.2-win-x64.zip",
-    "size": 104469377,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/acci-dev-0.5.263.2-win-x64.zip",
-    "sha256": "cec9aa90df632f7ed0aa915dfb266249456ee1ab5294d5b244da0d2f08243fe3"
+    "name": "acci-dev-0.5.263.3-win-x64.zip",
+    "size": 104497790,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/acci-dev-0.5.263.3-win-x64.zip",
+    "sha256": "27641bb0ef71d6ba49e60ef3a6a6445fbef9a32ed67b41a6740294d43ebf14f0"
    },
    {
-    "name": "AcciDev-Setup-0.5.263.2.exe",
-    "size": 75978446,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/AcciDev-Setup-0.5.263.2.exe",
-    "sha256": "876d65060226b4ea040509b9d0ba28daf263d5e8d050a805c5f78b116cc8fc4e"
+    "name": "AcciDev-Setup-0.5.263.3.exe",
+    "size": 75973111,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/AcciDev-Setup-0.5.263.3.exe",
+    "sha256": "03597b664ce306deea65f3de80a3fb1888acbe101cc5003c0c4959e3645b262c"
    }
   ]
  }
