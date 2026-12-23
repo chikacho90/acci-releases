@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.263.2",
+   "date": "2026-12-23T06:26:14Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/acci-dev-0.5.263.2-win-x64.zip",
+    "AcciDev-Setup-0.5.263.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/AcciDev-Setup-0.5.263.2.exe"
+   }
+  },
+  {
    "v": "0.5.263.1",
    "date": "2026-12-23T06:14:07Z",
    "note": "The Mac app is about 7 MB smaller, One talk that goes on, and a memory you can see",
@@ -2041,37 +2056,6 @@
      "feedback을 치고 Enter를 누르면 피드백 보내기 칸이 열려요. 빈 칸에 적고 ⌘V(윈도우는 Ctrl+V)로 스크린샷도 붙여요.",
      "Enter를 누르면 '이대로 보낼까요?'라고 한 번 물어보고, 한 번 더 Enter면 보내져요. Esc는 더 고치기예요.",
      "답장 받을 연락처 칸은 없어졌어요. 로그인해 있으면 계정 이메일이 같이 가요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.11",
-   "date": "2026-12-21T05:00:09Z",
-   "note": "Clearer status icons.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.11/acci-dev-0.5.254.11-win-x64.zip",
-    "AcciDev-Setup-0.5.254.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.11/AcciDev-Setup-0.5.254.11.exe",
-    "AcciDev-0.5.254.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.dmg",
-    "AcciDev-0.5.254.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.11/AcciDev-0.5.254.11.zip"
-   },
-   "title": "Clearer status icons",
-   "items": [
-    "Belly is now a green rice bowl with green blocks, so all four rows have their own colour",
-    "Energy is shown as a lightning bolt instead of a moon",
-    "When your bird is sick, a Sick row with a red cross tells you how to help it get better"
-   ],
-   "ko": {
-    "title": "상태 아이콘이 더 잘 보여요",
-    "items": [
-     "배는 초록 밥그릇과 초록 칸으로 바뀌어 네 줄이 모두 다른 색이에요",
-     "기운은 달 대신 번개로 보여요",
-     "새가 아프면 맨 위에 빨간 십자와 함께 아픔 줄이 나와 어떻게 낫게 하는지 알려 줘요"
     ]
    }
   }
