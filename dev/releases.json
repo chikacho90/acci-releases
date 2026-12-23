@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.262.1",
-  "name": "Acci Dev 0.5.262.1",
+  "tag_name": "v0.5.262.2",
+  "name": "Acci Dev 0.5.262.2",
   "draft": false,
   "prerelease": false,
-  "body": "The feedback page shows options to decide on\n\n- The owner's feedback page lists options with a recommendation on items that need a decision, and takes other instructions or questions.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.1",
+  "body": "The bird always stands on its floor\n\n- [Mac] With two or more displays, the bird no longer floats above the bottom of the screen or shows only the top of its head.\n- [Mac] Opening Send Feedback while the bird was away could stop the launcher from showing until Acci was restarted. Fixed.\n- The bird flies between displays the way they are arranged, over the edge they share.\n- The bird stands only on the window you are using, and comes down as soon as you switch to another one.\n- The hearts when you stroke the bird are bigger and easier to see.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.262.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.262.1.dmg",
-    "size": 18790465,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.dmg",
-    "sha256": "e91e8376db450bd650698e0bc6a740c3480078909846251ba3501b15bd34052b"
+    "name": "AcciDev-0.5.262.2.zip",
+    "size": 15177921,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.zip",
+    "sha256": "bc036a753a9443ce5d8ced7e745f0cffbc8530c470aae827afbfa7baabb44b8a"
    },
    {
-    "name": "AcciDev-0.5.262.1.zip",
-    "size": 15173679,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.zip",
-    "sha256": "d4b0398c7f655a43cdc5d6a5ab70451c33bae75e24663244d2c2e091bd127c74"
+    "name": "AcciDev-0.5.262.2.dmg",
+    "size": 18795071,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.dmg",
+    "sha256": "beaffe7eb55d54c5b569c9aa844a87d68c7ec1da123027cc2021fad68e64dd1d"
    }
   ]
  },
