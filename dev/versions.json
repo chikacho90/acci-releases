@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.263.7",
+   "date": "2026-12-23T09:20:01Z",
+   "note": "Poops no longer float in mid-air, and the bird leaves the feedback window quickly",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.7/acci-dev-0.5.263.7-win-x64.zip",
+    "AcciDev-Setup-0.5.263.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.7/AcciDev-Setup-0.5.263.7.exe",
+    "AcciDev-0.5.263.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.7/AcciDev-0.5.263.7.dmg",
+    "AcciDev-0.5.263.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.7/AcciDev-0.5.263.7.zip"
+   },
+   "title": "Bird fixes",
+   "items": [
+    "A poop left floating (displays waking from sleep, the Dock moving, or the window it was on moving away) now drops to the floor below it.",
+    "When you close the feedback window without sending, the bird flies straight down to a nearby spot, as quickly as it flew up."
+   ],
+   "ko": {
+    "title": "새 고침",
+    "items": [
+     "디스플레이가 잠들었다 깨거나 Dock·창이 움직여 허공에 뜬 똥이 이제 바로 아래 바닥으로 내려와요.",
+     "피드백 창을 보내지 않고 닫으면 새가 올라탈 때처럼 빠르게 가까운 곳으로 날아 내려앉아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.263.6",
    "date": "2026-12-23T07:24:48Z",
    "note": "Nest Island shows its level and how many birds the next one takes",
@@ -2019,33 +2048,6 @@
     "title": "내 새는 모든 기기에서 함께",
     "items": [
      "로그인하면 내 새 줄에 '이 맥에' 대신 '모든 기기에서 함께'라고 나와요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.16",
-   "date": "2026-12-21T06:10:52Z",
-   "note": "A note on usage statistics under the sign-in buttons.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.16-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/acci-dev-0.5.254.16-win-x64.zip",
-    "AcciDev-Setup-0.5.254.16.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.16/AcciDev-Setup-0.5.254.16.exe",
-    "AcciDev-0.5.254.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.dmg",
-    "AcciDev-0.5.254.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.16/AcciDev-0.5.254.16.zip"
-   },
-   "title": "A note on usage statistics",
-   "items": [
-    "When you sign in, usage statistics are kept with your account. A short note under the sign-in buttons now says so."
-   ],
-   "ko": {
-    "title": "사용 통계 안내",
-    "items": [
-     "로그인하면 사용 통계가 계정과 함께 모여요. 로그인 버튼 아래 작은 글로 알려 드려요."
     ]
    }
   }
