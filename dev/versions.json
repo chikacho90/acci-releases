@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.262.8",
+   "date": "2026-12-23T05:12:09Z",
+   "note": "The intro site is ready for the open beta and counts which links visitors come from.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/acci-dev-0.5.262.8-win-x64.zip",
+    "AcciDev-Setup-0.5.262.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/AcciDev-Setup-0.5.262.8.exe",
+    "AcciDev-0.5.262.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.dmg",
+    "AcciDev-0.5.262.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.zip"
+   },
+   "items": []
+  },
+  {
    "v": "0.5.262.7",
    "date": "2026-12-23T05:01:01Z",
    "note": "Extensions from the Store are safer to install",
@@ -2022,33 +2040,6 @@
    "items": [
     "[Windows] woo commands to install and reinstall Acci Dev from Acci, and Acci from Acci Dev, for the developer account."
    ]
-  },
-  {
-   "v": "0.5.254.3",
-   "date": "2026-12-20T18:51:58Z",
-   "note": "Launcher size now scales the whole launcher.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.254.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.dmg",
-    "AcciDev-0.5.254.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.3/AcciDev-0.5.254.3.zip"
-   },
-   "title": "Launcher size scales everything",
-   "items": [
-    "Small, Medium and Large now shrink or grow the whole launcher together: text, icons, rows, spacing and the search field, not just its width.",
-    "Small is 85% and Large is 120% of Medium. Medium looks the same as before."
-   ],
-   "ko": {
-    "title": "런처 크기가 전체 비율로 바뀌어요",
-    "items": [
-     "작게·보통·크게를 고르면 가로 폭만이 아니라 글씨·아이콘·줄·여백·검색창까지 런처 전체가 같은 비율로 작아지고 커져요.",
-     "작게는 보통의 85%, 크게는 120%예요. 보통은 전과 같아요."
-    ]
-   }
   }
  ]
 }
