@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.261",
-  "name": "Acci 0.5.261",
+  "tag_name": "v0.5.262",
+  "name": "Acci 0.5.262",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird delivers your feedback and 2 more\n\n- Your bird delivers your feedback\n- Your bird brings AI answers\n- Define shows more than a dictionary\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.261",
+  "body": "Fly your bird freely in Control My Bird and 2 more\n\n- Fly your bird freely in Control My Bird\n- Nest Island counts everyone in one number\n- Extensions from the Store are safer\n- Plus 9 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.262",
   "assets": [
    {
-    "name": "Acci-0.5.261.dmg",
-    "size": 18731660,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.dmg",
-    "sha256": "357b1bf1256578d9c03baab3feba66972220e58d75685ddae6165990fabc2dc7"
+    "name": "Acci-0.5.262.zip",
+    "size": 14851982,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.zip",
+    "sha256": "5f0bb27424febb2b781fd9cb0b22a47442fc8b9180f3079f7e4bf455598536cd"
    },
    {
-    "name": "Acci-0.5.261.zip",
-    "size": 15135259,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.zip",
-    "sha256": "9dfcf3227b7caa02e89bd29c26812f25d1f18bda9b377101e8bcb84bdc7dbed7"
+    "name": "Acci-0.5.262.dmg",
+    "size": 18676513,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.dmg",
+    "sha256": "e87496ab02ce7c51b5418bc382605f8f70fb31e531cb665408bb1f8e0a426200"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.261",
-  "name": "Windows 0.5.261",
+  "tag_name": "win-v0.5.262",
+  "name": "Windows 0.5.262",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird delivers your feedback and 2 more\n\n- Your bird delivers your feedback\n- Your bird brings AI answers\n- Define shows more than a dictionary\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.261",
+  "body": "Fly your bird freely in Control My Bird and 2 more\n\n- Fly your bird freely in Control My Bird\n- Nest Island counts everyone in one number\n- Extensions from the Store are safer\n- Plus 9 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.262",
   "assets": [
    {
-    "name": "acci-0.5.261-win-x64.zip",
-    "size": 104864161,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/acci-0.5.261-win-x64.zip",
-    "sha256": "0f0e08e4ab8fa3e4eca6ccb79e43e77fd98bfde279667bad31b29bb07410afb7"
+    "name": "acci-0.5.262-win-x64.zip",
+    "size": 104722850,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/acci-0.5.262-win-x64.zip",
+    "sha256": "68fc3fe41ade102e3fc52d3531f422bc37f39da7b7f6b98b9bfc9812f1773039"
    },
    {
-    "name": "Acci-Setup-0.5.261.exe",
-    "size": 76166024,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/Acci-Setup-0.5.261.exe",
-    "sha256": "bc39ea10bf70d20eaf54b9890c577da0a32e6797d025c27a47e6f0ae0ec41ac7"
+    "name": "Acci-Setup-0.5.262.exe",
+    "size": 76118088,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/Acci-Setup-0.5.262.exe",
+    "sha256": "52334fad1053bf54d9cebf9cfa08f8308117f6823cf77c7249dcceb96aff8ed0"
    }
   ],
   "pulled": [
