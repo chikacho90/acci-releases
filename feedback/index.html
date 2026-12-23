@@ -15,6 +15,8 @@
   그 토큰으로 acci-api.woo.moi/v1/feedback을 불러 목록과 그림을 그린다(cloud/feedback.mjs). 토큰은 이 브라우저 localStorage에만, 30일.
   우 12-22 "이미 반영한 것. 결정 필요해서 아직 처리하지 못한 것. 아직 확인하지 않은것 들을 필터로": 상태 탭(전체·아직 확인 안 함·결정 필요·할 일·반영함,
   GitHub 이슈 상태에서 온다, cloud/feedback-gh.mjs syncStatus), 보낸 사람(전체·woo·다른 사람), 종류(전체·피드백·멈춤 보고). 고른 것은 주소 #에 남는다.
+  우 12-23 "결정필요들에는 밑에 옵션이 … 추천은 뭔지 … 눌러서 결정을 … 다른 의견을 입력할 수 있는 옵션도": decideBox. 옵션을 누르면 바로 정해지고
+  (시작하기 전까지 바꿀 수 있음), 글 칸은 '이렇게 해 줘'(지시)와 '물어보기'(질문) 두 단추. POST /v1/feedback/<id>/decide.
 -->
 <style>
   :root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; --soft: #efede8; --gold: #f2b33d; --red: #d4493b; --blue: #2f6fd6; --green: #2e9d5b; }
@@ -60,6 +62,24 @@
   .fix .body.clamp { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .fix a { color: var(--blue); text-decoration: none; }
   .fix button.link { border: 0; background: none; padding: 0; color: var(--blue); font-size: 12.5px; }
+  .decide { margin-top: 12px; border: 1px solid color-mix(in srgb, var(--gold) 60%, transparent); border-radius: 12px; padding: 14px; }
+  .decide .q { white-space: pre-wrap; overflow-wrap: anywhere; font-weight: 600; font-size: 15px; margin: 0 0 12px; }
+  .decide .opt { display: block; width: 100%; text-align: left; padding: 11px 14px; margin-bottom: 8px; background: var(--card); }
+  .decide .opt b { font-weight: 600; font-size: 14.5px; }
+  .decide .opt span.d { display: block; color: var(--muted); font-size: 13.5px; margin-top: 2px; overflow-wrap: anywhere; }
+  .decide .opt .rec { display: inline-block; margin-left: 7px; border-radius: 99px; padding: 0 8px; font-size: 11.5px; font-weight: 600; background: var(--gold); color: #17161a; }
+  .decide .opt[aria-pressed="true"] { border-color: var(--green); box-shadow: inset 0 0 0 1px var(--green); }
+  .decide label { display: block; font-size: 13px; color: var(--muted); margin: 12px 0 5px; }
+  .decide textarea { display: block; width: 100%; min-height: 64px; resize: vertical; font: inherit; font-size: 16px; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; }
+  .decide .send { display: flex; gap: 8px; justify-content: flex-end; flex-wrap: wrap; margin-top: 8px; }
+  .decide .err { color: var(--red); font-size: 13.5px; margin: 10px 0 0; }
+  .decide.done { border-color: color-mix(in srgb, var(--green) 45%, transparent); }
+  .decide.done .head { font-weight: 600; font-size: 12.5px; color: var(--green); margin-bottom: 3px; }
+  .decide.done.asked { border-color: color-mix(in srgb, var(--blue) 45%, transparent); }
+  .decide.done.asked .head { color: var(--blue); }
+  .decide.done .body { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14.5px; }
+  .decide.done button { margin-top: 10px; padding: 5px 12px; font-size: 13px; }
+  .decide :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
   .filters { display: flex; flex-direction: column; gap: 8px; margin-bottom: 18px; }
   .filters .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
   .filters .tabs.small button { padding: 3px 10px; font-size: 12px; }
@@ -232,6 +252,62 @@
     requestAnimationFrame(function () { if (body.scrollHeight > body.clientHeight + 1) more.hidden = false; });
     return el('div', { class: 'fix' }, [hd, body, more]);
   }
+  // 결정 필요 (우 12-23): 물음·옵션은 GitHub 댓글에서 온 글이라 글로만 넣는다. 적던 글은 다시 그려도, 실패해도 남는다(drafts).
+  var drafts = {}, editing = {}, errs = {}, sending = {};
+  function redraw(f, focus) {
+    var old = document.getElementById('f-' + f.id); if (!old) return;
+    var fresh = card(f); old.replaceWith(fresh);
+    var to = focus && fresh.querySelector(focus); if (to) to.focus({ preventScroll: true });
+  }
+  function answer(f, body) {
+    if (sending[f.id]) return;
+    sending[f.id] = true; errs[f.id] = ''; body.decision = f.decision ? f.decision.id : 0;
+    redraw(f);
+    api('/v1/feedback/' + f.id + '/decide', { body: body }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return [r, j]; }); }).then(function (x) {
+      var r = x[0], j = x[1], now = f;
+      delete sending[f.id];
+      if (r.status === 401) { forget(); return gate(T('Please sign in again.', '다시 로그인해 주세요.')); }
+      if (j.item) { now = j.item; state.items = state.items.map(function (i) { return i.id === f.id ? now : i; }); cache = {}; }
+      if (r.ok) { delete editing[f.id]; if (body.kind !== 'choice') delete drafts[f.id]; }
+      else errs[f.id] = (ko ? j.message_ko : j.message) || T("Couldn't save it. Try again in a moment.", '저장하지 못했어요. 잠시 뒤에 다시 해 주세요.');
+      redraw(now, r.ok ? '.decide button' : '.decide textarea');
+    }).catch(function () {
+      delete sending[f.id]; errs[f.id] = T("Couldn't reach the Acci server. What you wrote is still here.", 'Acci 서버에 닿지 못했어요. 적은 글은 그대로 있어요.');
+      redraw(f, '.decide textarea');
+    });
+  }
+  function decideBox(f) {
+    var q = f.decision, d = f.decided, busy = !!sending[f.id];
+    if (!f.canDecide && !d) return null;
+    var err = errs[f.id] ? el('p', { class: 'err', role: 'alert', text: errs[f.id] }) : null;
+    if (d && !(editing[f.id] && f.canDecide)) {
+      var opt = d.kind === 'choice' && q && q.options[d.option - 1], ask = d.kind === 'question';
+      return el('div', { class: 'decide done' + (ask ? ' asked' : ''), role: 'status' }, [
+        el('div', { class: 'head', text: ask ? T('You asked. The answer will show up here.', '물어봤어요. 답이 오면 여기에 보여요.') : f.canDecide ? T('Decided. Work starts soon.', '정했어요. 곧 작업을 시작해요.') : T('Decided. Work has started.', '정했어요. 작업을 시작했어요.') }),
+        el('div', { class: 'body', text: opt ? opt.label : d.text || '' }),
+        f.canDecide ? el('button', { text: ask ? T('Decide now', '바로 정하기') : T('Change', '바꾸기'), on: { click: function () { editing[f.id] = true; redraw(f, '.decide button'); } } }) : null, err]);
+    }
+    var box = el('div', { class: 'decide', role: 'group', 'aria-label': T('Decide', '결정하기') });
+    box.appendChild(el('p', { class: 'q', text: q ? q.question : T('How should this be handled?', '어떻게 할까요?') }));
+    (q ? q.options : []).forEach(function (o, i) {
+      var b = el('button', { class: 'opt', 'aria-pressed': String(!!d && d.kind === 'choice' && d.option === i + 1), on: { click: function () { answer(f, { kind: 'choice', option: i + 1 }); } } }, [
+        el('b', { text: o.label }), q.recommended === i + 1 ? el('span', { class: 'rec', text: T('Recommended', '추천') }) : null, o.detail ? el('span', { class: 'd', text: o.detail }) : null]);
+      b.disabled = busy; box.appendChild(b);
+    });
+    var tid = 't-' + f.id, ta = el('textarea', { id: tid, maxlength: '4000', rows: '2' });
+    ta.value = drafts[f.id] || ''; ta.disabled = busy;
+    var ask2 = el('button', { text: T('Ask', '물어보기'), on: { click: function () { answer(f, { kind: 'question', text: ta.value }); } } });
+    var tell = el('button', { class: 'primary', text: T('Do it this way', '이렇게 해 줘'), on: { click: function () { answer(f, { kind: 'instruction', text: ta.value }); } } });
+    function sync() { drafts[f.id] = ta.value; ask2.disabled = tell.disabled = busy || !ta.value.trim(); }
+    ta.addEventListener('input', sync); sync();
+    box.appendChild(el('label', { for: tid, text: q ? T('Something else, or a question', '다른 의견이나 질문') : T('What to do, or a question', '하고 싶은 것이나 질문') }));
+    box.appendChild(ta);
+    box.appendChild(el('div', { class: 'send' }, [
+      editing[f.id] ? el('button', { text: T('Cancel', '그만두기'), on: { click: function () { delete editing[f.id]; errs[f.id] = ''; redraw(f, '.decide button'); } } }) : null, ask2, tell]));
+    if (busy) box.appendChild(el('p', { class: 'contact', role: 'status', text: T('Saving…', '저장하는 중…') }));
+    if (err) box.appendChild(err);
+    return box;
+  }
   function card(f) {
     var app = f.app || {}, src = f.source || {};
     var meta = el('div', { class: 'meta' }, [
@@ -252,11 +328,11 @@
     } else body = el('p', { class: 'text', text: f.text || T('(no text)', '(글 없음)') });
     var shots = el('div', { class: 'shots' });
     for (var n = 1; n <= (f.images || 0); n++) shots.appendChild(shot(f.id, n));
-    return el('article', { class: 'item' }, [meta, body, fixBox(f),
+    return el('article', { class: 'item', id: 'f-' + f.id }, [meta, body, f.decision && f.status === 'decision' ? null : fixBox(f),
       f.account ? el('div', { class: 'contact', text: T('Signed in as ', '보낸 계정: ') + (f.account.email || T('(no email on the account)', '(계정에 이메일 없음)')) })
         : f.at >= Date.parse('2026-12-21T00:00:00+09:00') ? el('div', { class: 'contact', text: T('Not signed in', '로그인 안 함') }) : null,
       f.contact ? el('div', { class: 'contact', text: T('Contact: ', '연락처: ') + f.contact }) : null,
-      f.images ? shots : null]);
+      f.images ? shots : null, decideBox(f)]);
   }
   // 우 12-22 "같은 피드백이 여러개 반복", "필터 반응이 안 좋아": 거르기를 빨리 여러 번 누르면 답이 여럿 와서 서로 이어 붙었다.
   // 이제 마지막에 보낸 물음의 답만 쓰고(seq), 거르기마다 받은 답을 기억해 바로 그리고(cache) 뒤에서 새로 받는다.
