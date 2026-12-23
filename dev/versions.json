@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.262.2",
+   "date": "2026-12-23T03:26:07Z",
+   "note": "The bird always stands on its floor",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/acci-dev-0.5.262.2-win-x64.zip",
+    "AcciDev-Setup-0.5.262.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/AcciDev-Setup-0.5.262.2.exe"
+   },
+   "title": "The bird always stands on its floor",
+   "items": [
+    "[Mac] With two or more displays, the bird no longer floats above the bottom of the screen or shows only the top of its head.",
+    "[Mac] Opening Send Feedback while the bird was away could stop the launcher from showing until Acci was restarted. Fixed.",
+    "The bird flies between displays the way they are arranged, over the edge they share.",
+    "The bird stands only on the window you are using, and comes down as soon as you switch to another one.",
+    "The hearts when you stroke the bird are bigger and easier to see."
+   ],
+   "ko": {
+    "title": "새가 늘 바닥에 제대로 서요",
+    "items": [
+     "[맥] 모니터가 둘 이상일 때 새가 바닥 위에 떠 있거나 머리 윗부분만 보이던 것을 고쳤어요.",
+     "[맥] 새가 나가 있을 때 피드백 보내기를 열면 Acci를 다시 켤 때까지 런처가 안 뜨기도 하던 것을 고쳤어요.",
+     "새가 모니터 배치대로, 맞닿은 쪽을 지나 날아다녀요.",
+     "새는 지금 쓰는 창에만 올라서고, 다른 창으로 바꾸면 바로 내려와요.",
+     "쓰다듬을 때 나오는 하트가 더 크고 잘 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.262.1",
    "date": "2026-12-23T03:18:11Z",
    "note": "The feedback page shows options to decide on",
@@ -2008,31 +2041,6 @@
     "items": [
      "둥지섬 아래 문구에 새 이름이 같이 나와요: \"아기 까치 아치가 날갯짓을 연습해요\". 종을 아직 모르는 새는 \"아기 새 아치가 …\"처럼 종 없이, 이름을 숨기거나 이름이 없는 새는 이름 없이 나와요.",
      "내 새 문구도 종을 알게 되면 종이, 그리고 이름이 나와요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.253.20",
-   "date": "2026-12-18T18:57:07Z",
-   "note": "The launcher's list shows the results for what you typed again.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {
-    "AcciDev-0.5.253.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.dmg",
-    "AcciDev-0.5.253.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.253.20/AcciDev-0.5.253.20.zip"
-   },
-   "title": "Search results match what you type",
-   "items": [
-    "[Mac] The results list no longer keeps showing the rows from your first letter"
-   ],
-   "ko": {
-    "title": "검색 결과가 친 말과 맞게 나와요",
-    "items": [
-     "[맥] 결과 목록이 첫 글자 때의 줄을 그대로 보여 주던 것을 고쳤어요"
     ]
    }
   }
