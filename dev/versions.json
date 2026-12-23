@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.263.5",
+   "date": "2026-12-23T07:01:54Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/acci-dev-0.5.263.5-win-x64.zip",
+    "AcciDev-Setup-0.5.263.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/AcciDev-Setup-0.5.263.5.exe",
+    "AcciDev-0.5.263.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.dmg",
+    "AcciDev-0.5.263.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.263.4",
    "date": "2026-12-23T06:39:23Z",
    "note": "The daily anonymous numbers now count games opened",
@@ -2024,37 +2044,6 @@
     "title": "내 새 줄에 내 새가 보여요",
     "items": [
      "설정 › 계정 › 내 새에 프로필 사진처럼 지금 모습 그대로의 내 새가 보여요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.14",
-   "date": "2026-12-21T05:43:37Z",
-   "note": "Usernames are now unique and written in English letters",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.14-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.14/acci-dev-0.5.254.14-win-x64.zip",
-    "AcciDev-Setup-0.5.254.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.14/AcciDev-Setup-0.5.254.14.exe",
-    "AcciDev-0.5.254.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.14/AcciDev-0.5.254.14.dmg",
-    "AcciDev-0.5.254.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.14/AcciDev-0.5.254.14.zip"
-   },
-   "title": "Usernames are unique and in English letters",
-   "items": [
-    "Usernames use English letters, numbers, _ and . so friends can find you by name, and no two people share one.",
-    "Settings › Account tells you as you type whether a name can be used.",
-    "If your username has other characters, you'll be asked to pick a new one, with a suggestion ready."
-   ],
-   "ko": {
-    "title": "유저네임은 겹치지 않는 영문 이름이에요",
-    "items": [
-     "유저네임은 영어 알파벳·숫자·_ . 로 쓰고 한 사람만 쓸 수 있어요. 친구가 이름으로 찾을 수 있어요.",
-     "설정 › 계정에서 이름을 치는 동안 쓸 수 있는지 바로 알려 줘요.",
-     "지금 이름에 한글 같은 다른 글자가 있으면 새 이름을 정해 달라고 물어요. 추천 이름도 같이 보여요."
     ]
    }
   }
