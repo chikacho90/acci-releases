@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.263.2",
-   "date": "2026-12-23T06:26:14Z",
-   "note": "Stability fixes. Nothing changes for you.",
+   "v": "0.5.263.3",
+   "date": "2026-12-23T06:33:32Z",
+   "note": "Control My Bird has a playground: put out trees, crates, mushrooms, pinwheels and rings, and play on them",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,9 +11,29 @@
     "win": true
    },
    "files": {
-    "acci-dev-0.5.263.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/acci-dev-0.5.263.2-win-x64.zip",
-    "AcciDev-Setup-0.5.263.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/AcciDev-Setup-0.5.263.2.exe"
+    "acci-dev-0.5.263.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/acci-dev-0.5.263.3-win-x64.zip",
+    "AcciDev-Setup-0.5.263.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/AcciDev-Setup-0.5.263.3.exe"
    }
+  },
+  {
+   "v": "0.5.263.2",
+   "date": "2026-12-23T06:26:14Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/acci-dev-0.5.263.2-win-x64.zip",
+    "AcciDev-Setup-0.5.263.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/AcciDev-Setup-0.5.263.2.exe",
+    "AcciDev-0.5.263.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.dmg",
+    "AcciDev-0.5.263.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
   },
   {
    "v": "0.5.263.1",
@@ -2025,37 +2045,6 @@
      "Bird·AI·Games·Ranking·친구에 아직 다듬는 중이라는 Beta 표시가 붙어요.",
      "친구는 이제 설정 › 계정 안에 있어요.",
      "날씨처럼 런처 홈 줄을 내는 확장도 기본으로 섞여 나와요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.254.12",
-   "date": "2026-12-21T05:26:51Z",
-   "note": "Send Feedback now has its own page, and asks once before it sends.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/acci-dev-0.5.254.12-win-x64.zip",
-    "AcciDev-Setup-0.5.254.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.12/AcciDev-Setup-0.5.254.12.exe",
-    "AcciDev-0.5.254.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.dmg",
-    "AcciDev-0.5.254.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.12/AcciDev-0.5.254.12.zip"
-   },
-   "title": "Send Feedback has its own page",
-   "items": [
-    "Type feedback and press Enter to open Send Feedback, write in the empty field and paste screenshots with ⌘V (Ctrl+V on Windows).",
-    "Enter asks \"Send it as it is?\" once, Enter again sends it, Esc goes back to editing.",
-    "There's no contact field anymore. When you're signed in, your account email goes with it."
-   ],
-   "ko": {
-    "title": "피드백 보내기가 따로 칸이 생겼어요",
-    "items": [
-     "feedback을 치고 Enter를 누르면 피드백 보내기 칸이 열려요. 빈 칸에 적고 ⌘V(윈도우는 Ctrl+V)로 스크린샷도 붙여요.",
-     "Enter를 누르면 '이대로 보낼까요?'라고 한 번 물어보고, 한 번 더 Enter면 보내져요. Esc는 더 고치기예요.",
-     "답장 받을 연락처 칸은 없어졌어요. 로그인해 있으면 계정 이메일이 같이 가요."
     ]
    }
   }
