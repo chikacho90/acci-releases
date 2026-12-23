@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.263.2",
-  "name": "Acci Dev 0.5.263.2",
+  "tag_name": "v0.5.263.4",
+  "name": "Acci Dev 0.5.263.4",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.2",
+  "body": "The daily anonymous numbers now count games opened\n\n- The once-a-day anonymous signal now also says which games were opened and how many times. A game someone made is counted only as \"a made game\", never by its name. Scores, play time and what's on screen are not sent.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.263.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.263.2.zip",
-    "size": 13845427,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.zip",
-    "sha256": "1dc957056843b400b069aec8ff4b78b2261fc17616aa3df773685a99845d72e3"
+    "name": "AcciDev-0.5.263.4.zip",
+    "size": 13920379,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.zip",
+    "sha256": "7a7ad3151c23f2a30b56cefc2ceb7f4b1a662e2a9315f087bc4dd99131a40658"
    },
    {
-    "name": "AcciDev-0.5.263.2.dmg",
-    "size": 17698615,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.dmg",
-    "sha256": "271dc065729420c9d508fe645378eeb78ea19f4d80151ffe7ba72eff5f1d0ce7"
+    "name": "AcciDev-0.5.263.4.dmg",
+    "size": 17775664,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.dmg",
+    "sha256": "3d1de483a46aad154ef2faa5dd0d1cb4e422f17c9ee760284a55ce6cd823f349"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.263.3",
-  "name": "Acci Dev Windows 0.5.263.3",
+  "tag_name": "win-v0.5.263.4",
+  "name": "Acci Dev Windows 0.5.263.4",
   "draft": false,
   "prerelease": false,
-  "body": "Control My Bird has a playground: put out trees, crates, mushrooms, pinwheels and rings, and play on them\n\n- Control mode: with a bird that can fly, press P (or choose Playground in the bird's right-click menu) and a playground opens on the desktop. It stays closed until you open it, and everything goes away when control ends.\n- Five pieces: a persimmon tree to perch on, crates to push and stack, a mushroom to bounce on, a pinwheel whose wind lifts the bird, and rings to fly through.\n- Arrange it your way: 1 to 5 pick up a new piece, E picks up and puts down, X removes. Or drag pieces with the mouse. It opens the same way next time.\n- Little missions to try, with no timer. Each one you do leaves a flower on the ground. You can turn them off.\n- While you control the bird, it can now stand on top of any window you can see, not only the one in use.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.3",
+  "body": "The daily anonymous numbers now count games opened\n\n- The once-a-day anonymous signal now also says which games were opened and how many times. A game someone made is counted only as \"a made game\", never by its name. Scores, play time and what's on screen are not sent.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.263.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.263.3-win-x64.zip",
-    "size": 104497790,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/acci-dev-0.5.263.3-win-x64.zip",
-    "sha256": "27641bb0ef71d6ba49e60ef3a6a6445fbef9a32ed67b41a6740294d43ebf14f0"
+    "name": "acci-dev-0.5.263.4-win-x64.zip",
+    "size": 104498492,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/acci-dev-0.5.263.4-win-x64.zip",
+    "sha256": "06aafc1b2dad2cf95807ca2165eff8f216455e99aab865da92a17033eca71296"
    },
    {
-    "name": "AcciDev-Setup-0.5.263.3.exe",
-    "size": 75973111,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/AcciDev-Setup-0.5.263.3.exe",
-    "sha256": "03597b664ce306deea65f3de80a3fb1888acbe101cc5003c0c4959e3645b262c"
+    "name": "AcciDev-Setup-0.5.263.4.exe",
+    "size": 75999231,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/AcciDev-Setup-0.5.263.4.exe",
+    "sha256": "499b609f8355d867a2e49be2c9b6e08ea056a72cec3aa2e2e5f8475ec2117aa2"
    }
   ]
  }
