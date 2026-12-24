@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.263.8",
+   "date": "2026-12-24T09:18:11Z",
+   "note": "Poop no longer floats in mid-air after the display wakes",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.8/acci-dev-0.5.263.8-win-x64.zip",
+    "AcciDev-Setup-0.5.263.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.8/AcciDev-Setup-0.5.263.8.exe",
+    "AcciDev-0.5.263.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.8/AcciDev-0.5.263.8.dmg",
+    "AcciDev-0.5.263.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.8/AcciDev-0.5.263.8.zip"
+   },
+   "title": "Poop lands right away after the display wakes",
+   "items": [
+    "When the display wakes or the screen layout changes, poop left in mid-air drops to the floor right away."
+   ],
+   "ko": {
+    "title": "화면이 깨어나면 똥이 바로 바닥으로",
+    "items": [
+     "화면이 깨어나거나 화면 배치가 바뀌면 허공에 남은 똥이 1분을 기다리지 않고 바로 바닥으로 내려와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.263.7",
    "date": "2026-12-23T09:20:01Z",
    "note": "Poops no longer float in mid-air, and the bird leaves the feedback window quickly",
@@ -2023,33 +2050,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.254.17",
-   "date": "2026-12-21T06:21:45Z",
-   "note": "Your signed-in bird is described as living on all your devices.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.17-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.17/acci-dev-0.5.254.17-win-x64.zip",
-    "AcciDev-Setup-0.5.254.17.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.17/AcciDev-Setup-0.5.254.17.exe",
-    "AcciDev-0.5.254.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.17/AcciDev-0.5.254.17.dmg",
-    "AcciDev-0.5.254.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.17/AcciDev-0.5.254.17.zip"
-   },
-   "title": "Your bird is on all your devices",
-   "items": [
-    "When you're signed in, My Birds says your bird is on all your devices instead of only this Mac or PC."
-   ],
-   "ko": {
-    "title": "내 새는 모든 기기에서 함께",
-    "items": [
-     "로그인하면 내 새 줄에 '이 맥에' 대신 '모든 기기에서 함께'라고 나와요."
-    ]
-   }
   }
  ]
 }
