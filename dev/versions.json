@@ -7,13 +7,18 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.264.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/acci-dev-0.5.264.5-win-x64.zip",
-    "AcciDev-Setup-0.5.264.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/AcciDev-Setup-0.5.264.5.exe"
-   }
+    "AcciDev-Setup-0.5.264.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/AcciDev-Setup-0.5.264.5.exe",
+    "AcciDev-0.5.264.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.dmg",
+    "AcciDev-0.5.264.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.zip"
+   },
+   "items": [
+    "Developer version list says why an old version has no file"
+   ]
   },
   {
    "v": "0.5.264.4",
