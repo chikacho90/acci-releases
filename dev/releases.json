@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.264.6",
-  "name": "Acci Dev 0.5.264.6",
+  "tag_name": "v0.5.264.7",
+  "name": "Acci Dev 0.5.264.7",
   "draft": false,
   "prerelease": false,
-  "body": "Server only: nothing changes in the app.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.6",
+  "body": "Your bird grows day by day, even while you're away\n\n- Your bird now gets ready for its next stage as the days go by, however long you use your computer.\n- It grows when you click it, and the days toward the stage after that start then.\n- Hide your bird, or stay away for more than a day, and it won't get hungry or sick. You'll find it as you left it.\n- Time together, which counts for your bond and the rankings, adds up only while your bird is out.\n- A bird you already have may be ready to grow right away. Click it to see.\n- The privacy notice on our site now describes Nest Island as it works: your bird is always there with everyone's, and you can hide its name in Settings › Bird.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.264.6.dmg",
-    "size": 17784836,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.dmg",
-    "sha256": "d1a3fcfe6bac5754989011327a42f1592830b60183829173ef36f7e263c3c39f"
+    "name": "AcciDev-0.5.264.7.zip",
+    "size": 13928776,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.7/AcciDev-0.5.264.7.zip",
+    "sha256": "8a706f9854d1dfae26273dc8cb7420392e73c184363929526f29c6866cbee790"
    },
    {
-    "name": "AcciDev-0.5.264.6.zip",
-    "size": 13925310,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.zip",
-    "sha256": "e8363378b2b076ffde0e0fc678ddf9cdb8bfcedb4f4a305298d37659633cc662"
+    "name": "AcciDev-0.5.264.7.dmg",
+    "size": 17787308,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.7/AcciDev-0.5.264.7.dmg",
+    "sha256": "903dd806ba4bea043531f97872dae9ff59edebf5881ba9d0c6345bbf14af2a85"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.264.6",
-  "name": "Acci Dev Windows 0.5.264.6",
+  "tag_name": "win-v0.5.264.7",
+  "name": "Acci Dev Windows 0.5.264.7",
   "draft": false,
   "prerelease": false,
-  "body": "Server only: nothing changes in the app.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.6",
+  "body": "Your bird grows day by day, even while you're away\n\n- Your bird now gets ready for its next stage as the days go by, however long you use your computer.\n- It grows when you click it, and the days toward the stage after that start then.\n- Hide your bird, or stay away for more than a day, and it won't get hungry or sick. You'll find it as you left it.\n- Time together, which counts for your bond and the rankings, adds up only while your bird is out.\n- A bird you already have may be ready to grow right away. Click it to see.\n- The privacy notice on our site now describes Nest Island as it works: your bird is always there with everyone's, and you can hide its name in Settings › Bird.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.7",
   "assets": [
    {
-    "name": "acci-dev-0.5.264.6-win-x64.zip",
-    "size": 104502144,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.6/acci-dev-0.5.264.6-win-x64.zip",
-    "sha256": "cd12dc4e0aa6f788e0731851513ca18690815a73e6a28bca4461344fe6252064"
+    "name": "acci-dev-0.5.264.7-win-x64.zip",
+    "size": 104503709,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.7/acci-dev-0.5.264.7-win-x64.zip",
+    "sha256": "9746ee224dee63afc938c0121d64e4e054196cca4f24dc82e0312d3ffda17129"
    },
    {
-    "name": "AcciDev-Setup-0.5.264.6.exe",
-    "size": 75997521,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.6/AcciDev-Setup-0.5.264.6.exe",
-    "sha256": "0a0bf6b67df9816b0844fe4834d77e7cbb9ffe33e90c0391d299dce07bb3dd02"
+    "name": "AcciDev-Setup-0.5.264.7.exe",
+    "size": 75985604,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.7/AcciDev-Setup-0.5.264.7.exe",
+    "sha256": "316533024189d20f96768444628b619be40c6702ae40ca94ee551e7c81055c09"
    }
   ]
  }
