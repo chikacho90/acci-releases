@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.264.1",
+   "date": "2026-12-26T08:58:37Z",
+   "note": "Contact us on the website, The privacy page says exactly what others see of your bird",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/acci-dev-0.5.264.1-win-x64.zip",
+    "AcciDev-Setup-0.5.264.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/AcciDev-Setup-0.5.264.1.exe",
+    "AcciDev-0.5.264.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.dmg",
+    "AcciDev-0.5.264.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.zip"
+   },
+   "title": "Contact us on the website",
+   "items": [
+    "If Acci won't open, you can now tell us on the website, with no sign-in. The link is under the download buttons."
+   ],
+   "ko": {
+    "title": "웹사이트에서도 문의할 수 있어요",
+    "items": [
+     "앱이 안 열릴 때도 소개 사이트에서 로그인 없이 알려 줄 수 있어요. 내려받기 버튼 아래에 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.263.8",
    "date": "2026-12-24T09:18:11Z",
    "note": "Poop no longer floats in mid-air after the display wakes",
@@ -2014,39 +2041,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.254.19",
-   "date": "2026-12-21T07:08:22Z",
-   "note": "Store is now the one place to get both extensions and games.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.19-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.19/acci-dev-0.5.254.19-win-x64.zip",
-    "AcciDev-Setup-0.5.254.19.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.19/AcciDev-Setup-0.5.254.19.exe",
-    "AcciDev-0.5.254.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.19/AcciDev-0.5.254.19.dmg",
-    "AcciDev-0.5.254.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.19/AcciDev-0.5.254.19.zip"
-   },
-   "title": "Get extensions and games in one Store",
-   "items": [
-    "Store has two categories, Extensions and Games. Press Tab to switch between them.",
-    "Games is part of Acci itself, like Store. Type ‘games’ to see the games you have.",
-    "In Settings, your games have their own Games group after the extensions, each with Play, See in Store and Remove.",
-    "Create Extension sits with the extensions in Settings. When AI is off, it asks you to turn AI on first."
-   ],
-   "ko": {
-    "title": "확장과 게임을 스토어 한 곳에서 받아요",
-    "items": [
-     "스토어에 확장·게임 두 칸이 있어요. Tab으로 오가요.",
-     "게임은 스토어처럼 Acci 자체 기능이에요. ‘games’를 치면 받은 게임이 나와요.",
-     "설정 왼쪽 목록에 확장 다음으로 게임 묶음이 생겼어요. 게임마다 하기·스토어에서 보기·지우기가 있어요.",
-     "확장 만들기는 설정의 확장 목록에 있어요. AI가 꺼져 있으면 AI를 먼저 켜라고 알려 줘요."
-    ]
-   }
   }
  ]
 }
