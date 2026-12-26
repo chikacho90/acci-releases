@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.264.4",
-  "name": "Acci Dev 0.5.264.4",
+  "tag_name": "v0.5.264.5",
+  "name": "Acci Dev 0.5.264.5",
   "draft": false,
   "prerelease": false,
-  "body": "Server only: nothing changes in the app.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.4",
+  "body": "Small fixes behind the scenes.\n\n- Developer version list says why an old version has no file\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.264.4.dmg",
-    "size": 17784743,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.dmg",
-    "sha256": "5c0c5ad8bf1316db0dd056bfaf6423062956db6d0b40eb578f1fc5a12556d12d"
+    "name": "AcciDev-0.5.264.5.zip",
+    "size": 13925295,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.zip",
+    "sha256": "ca88741d2346bf0333b24c34e206b218a45291a791517071bd81902ef7be43c9"
    },
    {
-    "name": "AcciDev-0.5.264.4.zip",
-    "size": 13925198,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.zip",
-    "sha256": "1383e7749a1028d3b378775398c2ee618f25fc1c70dbfa9f4241dfacc89b3b7a"
+    "name": "AcciDev-0.5.264.5.dmg",
+    "size": 17784879,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.dmg",
+    "sha256": "69d5cee75e5f2256fe7226202469ddd325ca43825990d153332cef9f0002d187"
    }
   ]
  },
