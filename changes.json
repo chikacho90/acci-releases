@@ -1,6 +1,26 @@
 {
  "entries": [
   {
+   "v": "0.5.263",
+   "date": "2026-12-26",
+   "title": "A playground for your bird in Control My Bird and 2 more",
+   "items": [
+    "A playground for your bird in Control My Bird",
+    "One talk that goes on, and a memory you can see",
+    "The launcher works out what you mean",
+    "Plus 8 smaller improvements and bug fixes."
+   ],
+   "ko": {
+    "title": "내 새 조작하기에 놀이터가 생겼어요 외 2가지",
+    "items": [
+     "내 새 조작하기에 놀이터가 생겼어요",
+     "하나로 이어지는 대화, 볼 수 있는 기억",
+     "아무 말이나 쳐도 알아들어요",
+     "그 밖에 작은 개선과 버그 수정 8가지가 들어 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.262",
    "date": "2026-12-23",
    "title": "Fly your bird freely in Control My Bird and 2 more",
