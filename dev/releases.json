@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.264.4.zip",
-    "size": 13925198,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.zip",
-    "sha256": "1383e7749a1028d3b378775398c2ee618f25fc1c70dbfa9f4241dfacc89b3b7a"
-   },
-   {
     "name": "AcciDev-0.5.264.4.dmg",
     "size": 17784743,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.dmg",
     "sha256": "5c0c5ad8bf1316db0dd056bfaf6423062956db6d0b40eb578f1fc5a12556d12d"
+   },
+   {
+    "name": "AcciDev-0.5.264.4.zip",
+    "size": 13925198,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.zip",
+    "sha256": "1383e7749a1028d3b378775398c2ee618f25fc1c70dbfa9f4241dfacc89b3b7a"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.264.4",
-  "name": "Acci Dev Windows 0.5.264.4",
+  "tag_name": "win-v0.5.264.5",
+  "name": "Acci Dev Windows 0.5.264.5",
   "draft": false,
   "prerelease": false,
-  "body": "Server only: nothing changes in the app.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.4",
+  "body": "Small fixes behind the scenes.\n\n- Developer version list says why an old version has no file\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.264.4-win-x64.zip",
-    "size": 104502095,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/acci-dev-0.5.264.4-win-x64.zip",
-    "sha256": "c3907d8d9d3930051e13b1def28eab2a90678310435ac57cb0db35427c50a03a"
+    "name": "acci-dev-0.5.264.5-win-x64.zip",
+    "size": 104502133,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/acci-dev-0.5.264.5-win-x64.zip",
+    "sha256": "86b2d36a7d017f9f96815693685ce51ddf2c19d7bfef7a15310906c486f5f641"
    },
    {
-    "name": "AcciDev-Setup-0.5.264.4.exe",
-    "size": 75996000,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/AcciDev-Setup-0.5.264.4.exe",
-    "sha256": "faa5c00ea541c020c2b32db127c8e2cf9bb3cfe82f47d0e98c5d160b40d0c991"
+    "name": "AcciDev-Setup-0.5.264.5.exe",
+    "size": 76006150,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/AcciDev-Setup-0.5.264.5.exe",
+    "sha256": "a93e2b4bdb47f2aa57d8f3fa0ab07a5261d8c797ff2c112cb7f3e50976102014"
    }
   ]
  }
