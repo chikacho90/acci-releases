@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.264.5",
+   "date": "2026-12-26T11:06:00Z",
+   "note": "Small fixes behind the scenes.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/acci-dev-0.5.264.5-win-x64.zip",
+    "AcciDev-Setup-0.5.264.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/AcciDev-Setup-0.5.264.5.exe"
+   }
+  },
+  {
    "v": "0.5.264.4",
    "date": "2026-12-26T11:00:07Z",
    "note": "Server only: nothing changes in the app.",
@@ -2037,33 +2052,6 @@
     "items": [
      "쓰는 동안 칸 아래 줄이 없어요. Enter면 '이대로 보낼까요?', 한 번 더 Enter면 보내져요",
      "스크린샷은 ⌘V(윈도우 Ctrl+V)로 붙이고, 빈 칸에서 Backspace로 마지막 것을 빼요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.255.1",
-   "date": "2026-12-21T08:40:16Z",
-   "note": "Design principle lines on the launcher home now read as plain sentences.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.255.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.1/acci-dev-0.5.255.1-win-x64.zip",
-    "AcciDev-Setup-0.5.255.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.1/AcciDev-Setup-0.5.255.1.exe",
-    "AcciDev-0.5.255.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.1/AcciDev-0.5.255.1.dmg",
-    "AcciDev-0.5.255.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.1/AcciDev-0.5.255.1.zip"
-   },
-   "title": "Clearer design principle lines",
-   "items": [
-    "Design principle lines on the launcher home now read as full sentences that say who or what each principle comes from."
-   ],
-   "ko": {
-    "title": "디자인 원칙 줄이 더 읽기 쉬워졌어요",
-    "items": [
-     "런처 홈의 디자인 원칙 줄이 ‘게슈탈트 법칙에 따르면, 선으로 이어진 것은 한 묶음으로 보여요’처럼 누구 말인지, 어떤 법칙인지 한 문장으로 나와요."
     ]
    }
   }
