@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.264.3",
+   "date": "2026-12-26T09:13:32Z",
+   "note": "Usage statistics can be turned off",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.3/acci-dev-0.5.264.3-win-x64.zip",
+    "AcciDev-Setup-0.5.264.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.3/AcciDev-Setup-0.5.264.3.exe",
+    "AcciDev-0.5.264.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.3/AcciDev-0.5.264.3.dmg",
+    "AcciDev-0.5.264.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.3/AcciDev-0.5.264.3.zip"
+   },
+   "title": "Usage statistics can be turned off",
+   "items": [
+    "Once a day Acci sends usage statistics to get better. You can now turn them off in Settings › General, and then nothing is sent.",
+    "Names of the apps you open are sent only if you turn that on.",
+    "The first run says this in one line, with the switch right there."
+   ],
+   "ko": {
+    "title": "사용 통계를 끌 수 있어요",
+    "items": [
+     "Acci는 더 나아지려고 하루에 한 번 사용 통계를 보내요. 이제 설정 › 일반에서 끌 수 있고, 끄면 아무것도 보내지 않아요.",
+     "연 앱 이름은 켠 사람 것만 보내요.",
+     "처음 켤 때 한 줄로 알리고, 그 자리에서 끌 수 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.264.2",
    "date": "2026-12-26T09:07:37Z",
    "note": "Your egg hatches on day one, and your bird flies within the week",
@@ -2034,26 +2065,6 @@
     "acci-0.5.255-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/acci-0.5.255-win-x64.zip",
     "Acci-Setup-0.5.255.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/Acci-Setup-0.5.255.exe"
    }
-  },
-  {
-   "v": "0.5.254.21",
-   "date": "2026-12-21T08:16:52Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.21-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.21/acci-dev-0.5.254.21-win-x64.zip",
-    "AcciDev-Setup-0.5.254.21.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.21/AcciDev-Setup-0.5.254.21.exe",
-    "AcciDev-0.5.254.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.21/AcciDev-0.5.254.21.dmg",
-    "AcciDev-0.5.254.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.21/AcciDev-0.5.254.21.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
