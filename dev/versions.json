@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.264.4",
+   "date": "2026-12-26T11:00:07Z",
+   "note": "Server only: nothing changes in the app.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/acci-dev-0.5.264.4-win-x64.zip",
+    "AcciDev-Setup-0.5.264.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/AcciDev-Setup-0.5.264.4.exe",
+    "AcciDev-0.5.264.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.dmg",
+    "AcciDev-0.5.264.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.zip"
+   },
+   "items": []
+  },
+  {
    "v": "0.5.264.3",
    "date": "2026-12-26T09:13:32Z",
    "note": "Usage statistics can be turned off",
@@ -2047,23 +2065,6 @@
     "items": [
      "런처 홈의 디자인 원칙 줄이 ‘게슈탈트 법칙에 따르면, 선으로 이어진 것은 한 묶음으로 보여요’처럼 누구 말인지, 어떤 법칙인지 한 문장으로 나와요."
     ]
-   }
-  },
-  {
-   "v": "0.5.255",
-   "date": "2026-12-22T01:29:28Z",
-   "note": "Find out your bird's kind one stage at a time and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.255.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.255/Acci-0.5.255.dmg",
-    "Acci-0.5.255.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.255/Acci-0.5.255.zip",
-    "acci-0.5.255-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/acci-0.5.255-win-x64.zip",
-    "Acci-Setup-0.5.255.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.255/Acci-Setup-0.5.255.exe"
    }
   }
  ]
