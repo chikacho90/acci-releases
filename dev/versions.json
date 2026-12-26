@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.264.2",
+   "date": "2026-12-26T09:07:37Z",
+   "note": "Your egg hatches on day one, and your bird flies within the week",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/acci-dev-0.5.264.2-win-x64.zip",
+    "AcciDev-Setup-0.5.264.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/AcciDev-Setup-0.5.264.2.exe",
+    "AcciDev-0.5.264.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.dmg",
+    "AcciDev-0.5.264.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.zip"
+   },
+   "title": "Your egg hatches on day one",
+   "items": [
+    "An egg now hatches on the first day, sooner the more time you spend together.",
+    "Most birds fly for the first time on the third or fourth day. Bigger birds take a little longer.",
+    "Each species still grows at its own pace, and growing all the way up is as long a journey as before.",
+    "A bird you already have may be ready to grow right away. Touch it to see."
+   ],
+   "ko": {
+    "title": "알이 첫날 깨어나요",
+    "items": [
+     "알이 받은 첫날 깨어나요. 함께 있는 시간이 길수록 더 빨리요.",
+     "새들은 대부분 사나흘째에 처음 날아요. 큰 새는 조금 더 걸려요.",
+     "종마다 자라는 빠르기는 여전히 다르고, 다 자라기까지의 긴 시간은 그대로예요.",
+     "이미 키우던 새는 바로 자랄 준비가 됐을 수 있어요. 새를 눌러 보세요."
+    ]
+   }
+  },
+  {
    "v": "0.5.264.1",
    "date": "2026-12-26T08:58:37Z",
    "note": "Contact us on the website, The privacy page says exactly what others see of your bird",
@@ -2017,26 +2050,6 @@
     "AcciDev-Setup-0.5.254.21.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.21/AcciDev-Setup-0.5.254.21.exe",
     "AcciDev-0.5.254.21.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.21/AcciDev-0.5.254.21.dmg",
     "AcciDev-0.5.254.21.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.21/AcciDev-0.5.254.21.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.254.20",
-   "date": "2026-12-21T07:29:23Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.20-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/acci-dev-0.5.254.20-win-x64.zip",
-    "AcciDev-Setup-0.5.254.20.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.20/AcciDev-Setup-0.5.254.20.exe",
-    "AcciDev-0.5.254.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.dmg",
-    "AcciDev-0.5.254.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.20/AcciDev-0.5.254.20.zip"
    },
    "items": [
     "Small fixes under the hood."
