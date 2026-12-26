@@ -215,6 +215,23 @@
    }
   },
   {
+   "v": "0.5.263",
+   "date": "2026-12-26T04:24:35Z",
+   "note": "A playground for your bird in Control My Bird and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.263.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.263/Acci-0.5.263.dmg",
+    "Acci-0.5.263.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.263/Acci-0.5.263.zip",
+    "acci-0.5.263-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.263/acci-0.5.263-win-x64.zip",
+    "Acci-Setup-0.5.263.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.263/Acci-Setup-0.5.263.exe"
+   }
+  },
+  {
    "v": "0.5.262.13",
    "date": "2026-12-23T06:05:40Z",
    "note": "Nest Island's screen is easier to read",
@@ -2030,26 +2047,6 @@
      "확장 만들기는 설정의 확장 목록에 있어요. AI가 꺼져 있으면 AI를 먼저 켜라고 알려 줘요."
     ]
    }
-  },
-  {
-   "v": "0.5.254.18",
-   "date": "2026-12-21T06:27:50Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.254.18-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.18/acci-dev-0.5.254.18-win-x64.zip",
-    "AcciDev-Setup-0.5.254.18.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.254.18/AcciDev-Setup-0.5.254.18.exe",
-    "AcciDev-0.5.254.18.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.18/AcciDev-0.5.254.18.dmg",
-    "AcciDev-0.5.254.18.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.254.18/AcciDev-0.5.254.18.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
