@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.264.1",
-  "name": "Acci Dev 0.5.264.1",
+  "tag_name": "v0.5.264.2",
+  "name": "Acci Dev 0.5.264.2",
   "draft": false,
   "prerelease": false,
-  "body": "Contact us on the website, The privacy page says exactly what others see of your bird\n\n- If Acci won't open, you can tell us on the website, with no sign-in.\n- The privacy policy now says what Nest Island and the ranking show: only the bird, with the name you gave it, and where to hide that name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.1",
+  "body": "Your egg hatches on day one, and your bird flies within the week\n\n- An egg now hatches on the first day, sooner the more time you spend together.\n- After hatching, most birds take off for the first time on the third or fourth day. Bigger birds take a little longer.\n- Each species still grows at its own pace, and growing all the way up is as long a journey as before.\n- A bird you already have may be ready to grow right away. Touch it to see.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.264.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.264.1.zip",
-    "size": 13921935,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.zip",
-    "sha256": "b73a81b7d2d0e4888d4416f4c462a2052c3ada65623b2b018b9de9c697a55d6e"
+    "name": "AcciDev-0.5.264.2.zip",
+    "size": 13922226,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.zip",
+    "sha256": "eee6cc4d0fd2861dc5a8962eca0e218881e3668a90e93f869b5aa49f3d467aa2"
    },
    {
-    "name": "AcciDev-0.5.264.1.dmg",
-    "size": 17777752,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.dmg",
-    "sha256": "41a026b636ac745eec8332b2d3f09eb8091839e3394e6ded003f74edd1fc643c"
+    "name": "AcciDev-0.5.264.2.dmg",
+    "size": 17778618,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.dmg",
+    "sha256": "1cd0a62ea68af6f3fd1e896e20508bba848513583125bdbdea82f6b85da21c36"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.264.1",
-  "name": "Acci Dev Windows 0.5.264.1",
+  "tag_name": "win-v0.5.264.2",
+  "name": "Acci Dev Windows 0.5.264.2",
   "draft": false,
   "prerelease": false,
-  "body": "Contact us on the website, The privacy page says exactly what others see of your bird\n\n- If Acci won't open, you can tell us on the website, with no sign-in.\n- The privacy policy now says what Nest Island and the ranking show: only the bird, with the name you gave it, and where to hide that name.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.1",
+  "body": "Your egg hatches on day one, and your bird flies within the week\n\n- An egg now hatches on the first day, sooner the more time you spend together.\n- After hatching, most birds take off for the first time on the third or fourth day. Bigger birds take a little longer.\n- Each species still grows at its own pace, and growing all the way up is as long a journey as before.\n- A bird you already have may be ready to grow right away. Touch it to see.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.264.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.264.1-win-x64.zip",
-    "size": 104499886,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/acci-dev-0.5.264.1-win-x64.zip",
-    "sha256": "6061e2c695c7889f7558f61ef6580e7a8d865daee1e565044f0a73cb85543d9c"
+    "name": "acci-dev-0.5.264.2-win-x64.zip",
+    "size": 104500455,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/acci-dev-0.5.264.2-win-x64.zip",
+    "sha256": "2e299af349f8dfd121e60a8b0fab62cde75a88aa5027ed6a15c03353e9e150fc"
    },
    {
-    "name": "AcciDev-Setup-0.5.264.1.exe",
-    "size": 75973986,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/AcciDev-Setup-0.5.264.1.exe",
-    "sha256": "b0ff97aeda8abfba14ce0ee6e0e0d67ea5b5a62ca37a45256d00d35a1a0631fe"
+    "name": "AcciDev-Setup-0.5.264.2.exe",
+    "size": 75986216,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/AcciDev-Setup-0.5.264.2.exe",
+    "sha256": "56e1501c9f7b3faa5ccc8b1a766f03e1d49b8217c71aa9bae8d54861ab1fd303"
    }
   ]
  }
