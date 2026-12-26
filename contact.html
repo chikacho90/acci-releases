@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Acci</title>
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #d9d6cf; --card: #fff; --red: #c23b2e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #34333a; --card: #151518; --red: #ff7a6b; } }
+* { box-sizing: border-box; } [hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere;
+font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
+main { max-width: 600px; margin: 0 auto; padding: 48px 22px 80px; }
+h1 { font-size: 28px; line-height: 1.3; margin: 0 0 6px; } h2 { font-size: 16px; margin: 28px 0 6px; }
+.muted { color: var(--muted); font-size: 14px; } a { color: inherit; }
+ul { margin: 0; padding-left: 20px; font-size: 15px; } li { margin: 4px 0; }
+form { margin-top: 32px; padding-top: 8px; border-top: 1px solid var(--line); }
+fieldset { border: 0; margin: 22px 0 0; padding: 0; } legend, .lab { display: block; padding: 0; margin: 0 0 8px; font-weight: 600; font-size: 15px; }
+.lab { margin-top: 22px; } .lab span { font-weight: 400; color: var(--muted); font-size: 14px; }
+.pick { display: flex; flex-wrap: wrap; gap: 8px; }
+.pick label { position: relative; cursor: pointer; } .pick input { position: absolute; opacity: 0; inset: 0; width: 100%; height: 100%; margin: 0; cursor: pointer; }
+.pick span { display: block; padding: 10px 16px; min-height: 44px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); font-size: 15px; }
+.pick input:checked + span { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.pick input:focus-visible + span, button:focus-visible, textarea:focus-visible, input[type=file]:focus-visible { outline: 2px solid #2f6fd6; outline-offset: 2px; }
+textarea { display: block; width: 100%; min-height: 150px; resize: vertical; padding: 12px 14px; font: inherit; font-size: 16px; color: var(--fg); background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
+input[type=file] { font: inherit; font-size: 15px; max-width: 100%; color: var(--muted); }
+button { font: inherit; font-weight: 600; cursor: pointer; min-height: 48px; padding: 0 26px; border: 0; border-radius: 12px; background: var(--fg); color: var(--bg); }
+button:disabled { opacity: .55; cursor: default; }
+.err { color: var(--red); font-size: 15px; margin: 14px 0 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Contact Acci</h1>
+  <p class="muted"><a href="./">Acci</a> · <a href="ko/contact.html" lang="ko">한국어</a></p>
+  <div id="ask">
+    <p>If Acci won't open, or something isn't right, tell us here. You don't need to sign in.</p>
+    <h2>Try this first</h2>
+    <ul>
+      <li><b>Mac:</b> Acci needs macOS 26 or later.</li>
+      <li><b>Windows:</b> If “Windows protected your PC” shows, press More info › Run anyway.</li>
+      <li><b>It runs, but no window shows:</b> press the Acci icon in the menu bar (Mac) or the tray (Windows).</li>
+    </ul>
+    <form id="form" novalidate data-sending="Sending…" data-empty="Write a few words first." data-many="Up to 4 pictures, 8 MB each." data-fail="It didn't go through. What you wrote is still here, so please try again in a little while.">
+      <fieldset><legend>What is it about?</legend><div class="pick"><label><input type="radio" name="what" value="open"><span>The app won't open</span></label><label><input type="radio" name="what" value="bug"><span>Something is wrong</span></label><label><input type="radio" name="what" value="idea"><span>An idea or a question</span></label></div></fieldset>
+      <fieldset><legend>Your computer</legend><div class="pick"><label><input type="radio" name="platform" value="mac"><span>Mac</span></label><label><input type="radio" name="platform" value="windows"><span>Windows</span></label><label><input type="radio" name="platform" value=""><span>Something else</span></label></div></fieldset>
+      <label class="lab" for="text">What happened?</label>
+      <textarea id="text" maxlength="5000" placeholder="What did you do, and what did you see?"></textarea>
+      <label class="lab" for="image">Pictures <span>Up to 4, PNG or JPEG</span></label>
+      <input id="image" type="file" accept="image/png,image/jpeg" multiple>
+      <p class="muted">Your words and pictures, the kind of computer, and the rough place the network shows go with it. We read every note but don’t reply, so please leave out phone numbers and passwords. <a href="privacy.html">Privacy policy</a></p>
+      <button id="send">Send</button>
+      <p class="err" id="err" role="alert" hidden></p>
+    </form>
+  </div>
+  <div id="done" tabindex="-1" hidden>
+    <h2>Thank you, we got it.</h2>
+    <p>We read every note and fix things in the next versions.</p>
+    <button type="button" id="again">Send another</button>
+  </div>
+</main>
+<script src="contact.js"></script>
+</body>
+</html>
