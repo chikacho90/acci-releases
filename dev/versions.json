@@ -1,6 +1,22 @@
 {
  "versions": [
   {
+   "v": "0.5.264.6",
+   "date": "2026-12-26T16:55:11Z",
+   "note": "Server only: nothing changes in the app.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.264.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.dmg",
+    "AcciDev-0.5.264.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.zip"
+   },
+   "items": []
+  },
+  {
    "v": "0.5.264.5",
    "date": "2026-12-26T11:06:00Z",
    "note": "Small fixes behind the scenes.",
@@ -2030,35 +2046,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.255.2",
-   "date": "2026-12-21T08:58:28Z",
-   "note": "Send Feedback is just the field now: write, press Enter, confirm, done.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.255.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.2/acci-dev-0.5.255.2-win-x64.zip",
-    "AcciDev-Setup-0.5.255.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.255.2/AcciDev-Setup-0.5.255.2.exe",
-    "AcciDev-0.5.255.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.2/AcciDev-0.5.255.2.dmg",
-    "AcciDev-0.5.255.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.255.2/AcciDev-0.5.255.2.zip"
-   },
-   "title": "Send Feedback is just the field",
-   "items": [
-    "No rows under the field while you write: Enter asks \"Send it as it is?\", Enter again sends",
-    "Paste screenshots with ⌘V (Windows: Ctrl+V), Backspace on the empty field takes the last one off"
-   ],
-   "ko": {
-    "title": "피드백 보내기가 칸 하나로 깔끔해졌어요",
-    "items": [
-     "쓰는 동안 칸 아래 줄이 없어요. Enter면 '이대로 보낼까요?', 한 번 더 Enter면 보내져요",
-     "스크린샷은 ⌘V(윈도우 Ctrl+V)로 붙이고, 빈 칸에서 Backspace로 마지막 것을 빼요"
-    ]
-   }
   }
  ]
 }
