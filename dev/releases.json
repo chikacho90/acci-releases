@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.265.2",
-  "name": "Acci Dev 0.5.265.2",
+  "tag_name": "v0.5.265.3",
+  "name": "Acci Dev 0.5.265.3",
   "draft": false,
   "prerelease": false,
-  "body": "Mini-games now have their own place in the launcher, with two new games.\n\n- Type `minigame` and press Enter to see the mini-games. Enter plays one, and each game shows its ranking beside the list.\n- New: Splat Street 3D, a chase down a sign-lined street with a stolen fish bun, and Nest Grow, where eggs grow into birds until sunset.\n- Acci Run moved into Minigames, so the Bird commands are shorter. The Store's games are now only the ones that open in the game window.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.2",
+  "body": "The usage statistics section is gone from Settings\n\n- The usage statistics section is gone from Settings › General and from the first run. If you turned statistics off, they stay off.\n- Usage statistics no longer include the names of apps you open, and none are sent from Europe.\n- The privacy notice on our site is updated to match.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.265.2.dmg",
-    "size": 18163302,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.dmg",
-    "sha256": "13f0e5083d6ee9fc6fb33621eace7a7c2df108bb887ddc5e1b58f500fe7d4154"
+    "name": "AcciDev-0.5.265.3.zip",
+    "size": 14284198,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.zip",
+    "sha256": "5dd577ed3f12b9a5d6f59fd15444886bb81d0b835d192f201d7d04a3f4d14cb1"
    },
    {
-    "name": "AcciDev-0.5.265.2.zip",
-    "size": 14283510,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.zip",
-    "sha256": "c90ce75e8d11e41dc8e3ef5d71de11fbd8e0a019b94af0a4864b263ca1de5a88"
+    "name": "AcciDev-0.5.265.3.dmg",
+    "size": 18164805,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.dmg",
+    "sha256": "a5b474e6b337d325c46c91758da8272be1b7a37dc3e6636665c149ff2ca17a23"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.265.2",
-  "name": "Acci Dev Windows 0.5.265.2",
+  "tag_name": "win-v0.5.265.3",
+  "name": "Acci Dev Windows 0.5.265.3",
   "draft": false,
   "prerelease": false,
-  "body": "Mini-games now have their own place in the launcher, with two new games.\n\n- Type `minigame` and press Enter to see the mini-games. Enter plays one, and each game shows its ranking beside the list.\n- New: Splat Street 3D, a chase down a sign-lined street with a stolen fish bun, and Nest Grow, where eggs grow into birds until sunset.\n- Acci Run moved into Minigames, so the Bird commands are shorter. The Store's games are now only the ones that open in the game window.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.2",
+  "body": "The usage statistics section is gone from Settings\n\n- The usage statistics section is gone from Settings › General and from the first run. If you turned statistics off, they stay off.\n- Usage statistics no longer include the names of apps you open, and none are sent from Europe.\n- The privacy notice on our site is updated to match.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.265.2-win-x64.zip",
-    "size": 104840049,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/acci-dev-0.5.265.2-win-x64.zip",
-    "sha256": "90a77ee3007b58fb0e9b1421e53666da761df72b08c0cdb0268b2c9f635ad11a"
+    "name": "acci-dev-0.5.265.3-win-x64.zip",
+    "size": 104839551,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/acci-dev-0.5.265.3-win-x64.zip",
+    "sha256": "f505766ec59fb89ebac8e08f64b5134edba12d32b7ee74cc8229aabb8a57cc89"
    },
    {
-    "name": "AcciDev-Setup-0.5.265.2.exe",
-    "size": 76299398,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/AcciDev-Setup-0.5.265.2.exe",
-    "sha256": "9c7353a1bd6e81eeb75870a6c5709c137b42c421b0f5d407f0de03d509e03f8b"
+    "name": "AcciDev-Setup-0.5.265.3.exe",
+    "size": 76303683,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/AcciDev-Setup-0.5.265.3.exe",
+    "sha256": "7db2b887714044607f32c1e23e0f8d5a367fcc5a0c76bed4ea0b95bb0a86164c"
    }
   ]
  }
