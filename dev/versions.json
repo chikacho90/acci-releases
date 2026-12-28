@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.266.7",
+   "date": "2026-12-28T09:32:24Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.266.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.7/acci-dev-0.5.266.7-win-x64.zip",
+    "AcciDev-Setup-0.5.266.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.7/AcciDev-Setup-0.5.266.7.exe",
+    "AcciDev-0.5.266.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.7/AcciDev-0.5.266.7.dmg",
+    "AcciDev-0.5.266.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.7/AcciDev-0.5.266.7.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.266.6",
    "date": "2026-12-28T09:21:39Z",
    "note": "Visit a friend, bird to bird (Windows, Acci Dev only for now)",
@@ -1713,21 +1733,6 @@
    },
    "files": {},
    "items": []
-  },
-  {
-   "v": "0.5.256.17",
-   "date": "2026-12-22T06:28:31Z",
-   "note": "The daily usage signal also says which Nest Island bird is on the device, so usage counts stay accurate.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "The daily usage signal now includes your bird's public Nest Island id, so a device and its bird are counted as one person."
-   ]
   }
  ]
 }
