@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.9",
-  "name": "Acci Dev 0.5.267.9",
+  "tag_name": "v0.5.267.10",
+  "name": "Acci Dev 0.5.267.10",
   "draft": false,
   "prerelease": false,
-  "body": "New to Acci? The empty launcher now shows four things to try.\n\n- The empty launcher shows four things to try: open an app, do some math, convert money, visit Nest Island. Click one and the word is typed for you, so next time you know what to type. They go away as you try them.\n- Click the empty field to open suggestions, as ↓ does\n- [Mac] Find apps with English names by their Korean names too\n\n<!-- ko -->\n\n빈 런처에서 바로 눌러 볼 것 네 개\n\n- Acci가 처음이면 빈 런처에 눌러 볼 것 네 개가 보여요. 누르면 칠 말을 대신 쳐 줘요.\n- 빈 칸을 클릭해도 추천 목록이 열려요. ↓와 같아요\n- [맥] 영어 이름 앱을 한글로 쳐도 찾아요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.9",
+  "body": "The intro site shows asking the way the app does it\n\n- The AI page now asks in the same field you find apps with. No Tab and no separate mode.\n\n<!-- ko -->\n\n소개 사이트가 묻는 법을 앱 그대로 보여 줘요\n\n- AI 페이지에서 앱을 찾는 칸에 그대로 물어봐요. Tab도 따로 켜는 모드도 없어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.9.zip",
-    "size": 14655437,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.9/AcciDev-0.5.267.9.zip",
-    "sha256": "1fae9a40106148d79487c9d3cd1cd793e8435ed6b8e24517db6648677f2b6789"
+    "name": "AcciDev-0.5.267.10.zip",
+    "size": 14655445,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.10/AcciDev-0.5.267.10.zip",
+    "sha256": "eede79c6c70a45b697d8d86e856e5656618551762daadc6776bdd4563b453163"
    },
    {
-    "name": "AcciDev-0.5.267.9.dmg",
-    "size": 18517509,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.9/AcciDev-0.5.267.9.dmg",
-    "sha256": "da41491a91b3ce44c6911529a3f252892927d6ca3be15b296eddfbc1c3f0f9da"
+    "name": "AcciDev-0.5.267.10.dmg",
+    "size": 18517489,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.10/AcciDev-0.5.267.10.dmg",
+    "sha256": "c8e3dd576c2e860cdeb855a6879f14091b572c350abb97e62933733f0a723932"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.9",
-  "name": "Acci Dev Windows 0.5.267.9",
+  "tag_name": "win-v0.5.267.10",
+  "name": "Acci Dev Windows 0.5.267.10",
   "draft": false,
   "prerelease": false,
-  "body": "New to Acci? The empty launcher now shows four things to try.\n\n- The empty launcher shows four things to try: open an app, do some math, convert money, visit Nest Island. Click one and the word is typed for you, so next time you know what to type. They go away as you try them.\n- Click the empty field to open suggestions, as ↓ does\n- [Mac] Find apps with English names by their Korean names too\n\n<!-- ko -->\n\n빈 런처에서 바로 눌러 볼 것 네 개\n\n- Acci가 처음이면 빈 런처에 눌러 볼 것 네 개가 보여요. 누르면 칠 말을 대신 쳐 줘요.\n- 빈 칸을 클릭해도 추천 목록이 열려요. ↓와 같아요\n- [맥] 영어 이름 앱을 한글로 쳐도 찾아요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.9",
+  "body": "The intro site shows asking the way the app does it\n\n- The AI page now asks in the same field you find apps with. No Tab and no separate mode.\n\n<!-- ko -->\n\n소개 사이트가 묻는 법을 앱 그대로 보여 줘요\n\n- AI 페이지에서 앱을 찾는 칸에 그대로 물어봐요. Tab도 따로 켜는 모드도 없어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.9-win-x64.zip",
-    "size": 104948030,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.9/acci-dev-0.5.267.9-win-x64.zip",
-    "sha256": "efc11d43f91ac8878cb22def89ba9379c8baba5dbeaa08bce4b7c3ccb08e2a27"
+    "name": "acci-dev-0.5.267.10-win-x64.zip",
+    "size": 104948028,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.10/acci-dev-0.5.267.10-win-x64.zip",
+    "sha256": "c465b9da25f91a6e64b26c1493b83c9c46daa41a23309c161224ded5a6596fb7"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.9.exe",
-    "size": 76404868,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.9/AcciDev-Setup-0.5.267.9.exe",
-    "sha256": "881e1d392f19e1f6521a1b651b6cd0b7f86b2da430a6bcc20b5d76831c506456"
+    "name": "AcciDev-Setup-0.5.267.10.exe",
+    "size": 76382367,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.10/AcciDev-Setup-0.5.267.10.exe",
+    "sha256": "3052519c69ed6ee440133e5f7a9643858e9ca4de172ae150ec6c469467782809"
    }
   ]
  }
