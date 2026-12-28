@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.265.5",
-  "name": "Acci Dev 0.5.265.5",
+  "tag_name": "v0.5.265.6",
+  "name": "Acci Dev 0.5.265.6",
   "draft": false,
   "prerelease": false,
-  "body": "The weather where you are is back on Nest Island.\n\n- Top right, on the line of the island's name: a small picture, the temperature and your city. On a phone it is one short line, so it hides little of the island.\n- On the web island your browser asks for your location first. Say no and the island is as it was, without the weather.\n- On a phone the island now fills the screen under the notch and the home bar, and the words keep clear of them.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.5",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.265.5.dmg",
-    "size": 18179009,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.dmg",
-    "sha256": "c1f04e0b0a446bf513a05f85572052e880811df81324696edce3157534d6344d"
+    "name": "AcciDev-0.5.265.6.zip",
+    "size": 14294679,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.6/AcciDev-0.5.265.6.zip",
+    "sha256": "b3534955d92a9a067c186ae13abbff061680a74c3a23843bde7d340ac8bac11d"
    },
    {
-    "name": "AcciDev-0.5.265.5.zip",
-    "size": 14294678,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.zip",
-    "sha256": "48f6ad8871b914a08c99e28ea900619e3fd5e955e4ce0e6f7bb6c3e85efa8b2b"
+    "name": "AcciDev-0.5.265.6.dmg",
+    "size": 18179045,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.6/AcciDev-0.5.265.6.dmg",
+    "sha256": "5d8671c22941282d9735848c6c0700da6f2266457ad0f333731e33fd045e7d7b"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.265.5",
-  "name": "Acci Dev Windows 0.5.265.5",
+  "tag_name": "win-v0.5.265.6",
+  "name": "Acci Dev Windows 0.5.265.6",
   "draft": false,
   "prerelease": false,
-  "body": "The weather where you are is back on Nest Island.\n\n- Top right, on the line of the island's name: a small picture, the temperature and your city. On a phone it is one short line, so it hides little of the island.\n- On the web island your browser asks for your location first. Say no and the island is as it was, without the weather.\n- On a phone the island now fills the screen under the notch and the home bar, and the words keep clear of them.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.5",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.6",
   "assets": [
    {
-    "name": "acci-dev-0.5.265.5-win-x64.zip",
-    "size": 104849542,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/acci-dev-0.5.265.5-win-x64.zip",
-    "sha256": "395706176b9fd120e59fea0c2da252b01e59aa6afab131dd1426a109000ea753"
+    "name": "acci-dev-0.5.265.6-win-x64.zip",
+    "size": 104849551,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.6/acci-dev-0.5.265.6-win-x64.zip",
+    "sha256": "dce5e3397947f303c58d950f3e10075bd5094a92202b8f9408684da0ce66a8a1"
    },
    {
-    "name": "AcciDev-Setup-0.5.265.5.exe",
-    "size": 76311736,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/AcciDev-Setup-0.5.265.5.exe",
-    "sha256": "c1137374f34affe975a92dc77c9ab4bb588e5a918b4c71a9afd1720d8873e748"
+    "name": "AcciDev-Setup-0.5.265.6.exe",
+    "size": 76329075,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.6/AcciDev-Setup-0.5.265.6.exe",
+    "sha256": "65489b1174f6164613e3511ef730b00577e26f7f939de0c8975bfc02b907e24e"
    }
   ]
  }
