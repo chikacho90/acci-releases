@@ -1,6 +1,32 @@
 {
  "versions": [
   {
+   "v": "0.5.267.12",
+   "date": "2026-12-28T12:29:34Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.12/acci-dev-0.5.267.12-win-x64.zip",
+    "AcciDev-Setup-0.5.267.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.12/AcciDev-Setup-0.5.267.12.exe",
+    "AcciDev-0.5.267.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.12/AcciDev-0.5.267.12.dmg",
+    "AcciDev-0.5.267.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.12/AcciDev-0.5.267.12.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.11",
    "date": "2026-12-28T12:13:12Z",
    "note": "Double-click your bird to open the launcher.",
@@ -1774,30 +1800,6 @@
     "title": "새가 모니터 배치대로 오가요",
     "items": [
      "[맥] 다른 화면으로 갈 때 두 화면이 맞닿은 변으로 나가 맞은편 같은 자리로 들어와요. 위아래로 놓인 화면도요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.258.1",
-   "date": "2026-12-22T09:22:31Z",
-   "note": "Settings sync keeps changes from every Mac",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Settings sync keeps both changes",
-   "items": [
-    "[Mac] Two Macs changing different parts of a setting no longer overwrite each other",
-    "An AI chat that couldn't be saved now says so"
-   ],
-   "ko": {
-    "title": "설정 싱크가 두 기기의 변경을 다 지켜요",
-    "items": [
-     "[맥] 두 맥에서 같은 설정의 다른 부분을 바꾸면 둘 다 남아요",
-     "AI 대화를 저장하지 못하면 답 아래에 알려요"
     ]
    }
   }
