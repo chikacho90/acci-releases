@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.8",
-  "name": "Acci Dev 0.5.267.8",
+  "tag_name": "v0.5.267.9",
+  "name": "Acci Dev 0.5.267.9",
   "draft": false,
   "prerelease": false,
-  "body": "The actions menu in the launcher stays open until you close it and 2 more\n\n- Fixed the actions menu (⌘K, Ctrl+K on Windows) closing right after it opened. It now stays until you pick an action or close it.\n- [Windows] When something can't be done, the reason after it (no connection, a missing file, too slow) follows Acci's language instead of always being English.\n- [Mac] File dialogs and macOS's own messages inside Acci follow the language picked in Settings › General.\n- The store says in English what it didn't accept when Acci is in English.\n- The manual (the round button at the bottom left › Manual, or type `manual`) opens in English when Acci is in English. It was in Korean only.\n\n<!-- ko -->\n\n동작 창이 열린 채 있어요, 안 된 까닭도 Acci 언어로 알려 줘요, 영어 설명서가 생겼어요\n\n- 런처의 동작 창(⌘K, 윈도우는 Ctrl+K)이 열리자마자 닫히던 문제를 고쳤어요. 이제 동작을 고르거나 직접 닫을 때까지 떠 있어요.\n- [윈도우] 오류 뒤에 붙는 까닭이 늘 영어로 나오지 않고 Acci 언어를 따라요.\n- [맥] Acci 안에서 뜨는 파일 고르기 창이 설정 › 일반에서 고른 언어를 따라요.\n- Acci가 영어일 때는 설명서도 영어로 열려요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.8",
+  "body": "New to Acci? The empty launcher now shows four things to try.\n\n- The empty launcher shows four things to try: open an app, do some math, convert money, visit Nest Island. Click one and the word is typed for you, so next time you know what to type. They go away as you try them.\n- Click the empty field to open suggestions, as ↓ does\n- [Mac] Find apps with English names by their Korean names too\n\n<!-- ko -->\n\n빈 런처에서 바로 눌러 볼 것 네 개\n\n- Acci가 처음이면 빈 런처에 눌러 볼 것 네 개가 보여요. 누르면 칠 말을 대신 쳐 줘요.\n- 빈 칸을 클릭해도 추천 목록이 열려요. ↓와 같아요\n- [맥] 영어 이름 앱을 한글로 쳐도 찾아요\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.9",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.8.dmg",
-    "size": 18493161,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.8/AcciDev-0.5.267.8.dmg",
-    "sha256": "83b84a7447e90e2c7655cee95bbfb58770dc9cd7b0756eea942887699c6b197a"
+    "name": "AcciDev-0.5.267.9.zip",
+    "size": 14655437,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.9/AcciDev-0.5.267.9.zip",
+    "sha256": "1fae9a40106148d79487c9d3cd1cd793e8435ed6b8e24517db6648677f2b6789"
    },
    {
-    "name": "AcciDev-0.5.267.8.zip",
-    "size": 14628546,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.8/AcciDev-0.5.267.8.zip",
-    "sha256": "031034d9d763ecdad53963358bf4fbaf9a262d5f7ba55d1a158183ef1f27794e"
+    "name": "AcciDev-0.5.267.9.dmg",
+    "size": 18517509,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.9/AcciDev-0.5.267.9.dmg",
+    "sha256": "da41491a91b3ce44c6911529a3f252892927d6ca3be15b296eddfbc1c3f0f9da"
    }
   ]
  },
