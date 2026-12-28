@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.265.7",
+   "date": "2026-12-28T05:25:49Z",
+   "note": "The store speaks Korean when Acci does.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.265.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.7/AcciDev-0.5.265.7.dmg",
+    "AcciDev-0.5.265.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.7/AcciDev-0.5.265.7.zip"
+   },
+   "title": "The store speaks your language",
+   "items": [
+    "With Acci in Korean, extensions in the store describe themselves and their commands in Korean, before and after you install them.",
+    "Extensions made in the launcher are written in both English and Korean."
+   ],
+   "ko": {
+    "title": "스토어 설명이 한국어로 나와요",
+    "items": [
+     "Acci가 한국어면 스토어의 확장 설명과 명령 뜻도 한국어로 나와요. 이름은 영어 그대로이고, 한국어로 쳐도 찾아져요.",
+     "런처에서 만드는 확장은 이제 한국어와 영어를 함께 담아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.265.6",
    "date": "2026-12-28T04:59:06Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1680,34 +1707,6 @@
     "items": [
      "알 확률이 적색목록 등급마다 차례로 떨어져요: 관심대상 55%, 준위협 25%, 취약 12%, 위기 6%, 위급 2%.",
      "같은 등급의 새는 그 확률을 똑같이 나눠 가져서, 위기에 놓인 새가 예전보다 훨씬 자주 깨어나요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.4",
-   "date": "2026-12-22T03:49:35Z",
-   "note": "Nest Island's words now float over the island.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Nest Island's words float over the island",
-   "items": [
-    "No more cards: the island name, its stage and how many birds live there float over the scene, numbers large.",
-    "The stage has a gauge toward the next stage. Hover it to see how many more birds it takes.",
-    "What the birds are up to scrolls up from the bottom left like a chat log and fades away at the top.",
-    "Lines that repeated the buttons and the always-on mouse guide are gone."
-   ],
-   "ko": {
-    "title": "둥지섬 글자가 섬 위에 떠요",
-    "items": [
-     "카드 배경이 없어지고 섬 이름, 단계, 새 수가 섬 위에 떠요. 숫자는 크게 보여요.",
-     "단계 옆 게이지로 다음 단계까지 얼마나 남았는지 보여요. 마우스를 올리면 몇 마리 더 모여야 하는지 나와요.",
-     "새들 소식은 왼쪽 아래에서 채팅처럼 아래에서 올라오고 위로 가며 흐려져요.",
-     "버튼과 겹치던 안내 줄과 늘 떠 있던 마우스 안내를 뺐어요."
     ]
    }
   }
