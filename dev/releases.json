@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.10",
-  "name": "Acci Dev 0.5.267.10",
+  "tag_name": "v0.5.267.11",
+  "name": "Acci Dev 0.5.267.11",
   "draft": false,
   "prerelease": false,
-  "body": "The intro site shows asking the way the app does it\n\n- The AI page now asks in the same field you find apps with. No Tab and no separate mode.\n\n<!-- ko -->\n\n소개 사이트가 묻는 법을 앱 그대로 보여 줘요\n\n- AI 페이지에서 앱을 찾는 칸에 그대로 물어봐요. Tab도 따로 켜는 모드도 없어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.10",
+  "body": "Double-click your bird to open the launcher.\n\n- Double-click your bird and the launcher opens. Three clicks still make it dizzy.\n- Right-click your bird: Open Launcher is at the top, with its shortcut next to it\n\n<!-- ko -->\n\n새를 두 번 누르면 런처가 열려요\n\n- 새를 빠르게 두 번 누르면 런처가 열려요. 세 번 누르면 여전히 어지러워해요.\n- 새를 우클릭하면 맨 위에 '런처 열기'가 있고 옆에 단축키가 보여요\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.10.dmg",
-    "size": 18517489,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.10/AcciDev-0.5.267.10.dmg",
-    "sha256": "c8e3dd576c2e860cdeb855a6879f14091b572c350abb97e62933733f0a723932"
+    "name": "AcciDev-0.5.267.11.zip",
+    "size": 14664100,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.zip",
+    "sha256": "9429bf7b1a8ad62095eb7a8032f32c123e8519d1b55c22f24c22fd69c3daa58f"
    },
    {
-    "name": "AcciDev-0.5.267.10.zip",
-    "size": 14655445,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.10/AcciDev-0.5.267.10.zip",
-    "sha256": "eede79c6c70a45b697d8d86e856e5656618551762daadc6776bdd4563b453163"
+    "name": "AcciDev-0.5.267.11.dmg",
+    "size": 18521858,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.dmg",
+    "sha256": "4d7409250e29f3c7828fee9356b90f0578552b5bca63b1c6c33c8c238fa3f4db"
    }
   ]
  },
