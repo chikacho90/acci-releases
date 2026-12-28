@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.265.9",
+   "date": "2026-12-28T05:50:54Z",
+   "note": "Typing bird shows one row now, and its commands come in sets",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.265.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.9/acci-dev-0.5.265.9-win-x64.zip",
+    "AcciDev-Setup-0.5.265.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.9/AcciDev-Setup-0.5.265.9.exe",
+    "AcciDev-0.5.265.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.9/AcciDev-0.5.265.9.dmg",
+    "AcciDev-0.5.265.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.9/AcciDev-0.5.265.9.zip"
+   },
+   "title": "Bird commands in sets",
+   "items": [
+    "Type bird and there is one Bird row. Press Enter or space for everything your bird can do, in four short groups",
+    "Bird commands are named in sets, like Bird Screen: All and Bird Size: Small, and each says in a few words what it does",
+    "Typing a command still finds it straight away, without the colon too: bird screen all. Old names like roam all keep working",
+    "Type bird screen or bird size to see the whole set, with the one in use marked"
+   ],
+   "ko": {
+    "title": "새 명령을 세트로 정리했어요",
+    "items": [
+     "bird를 치면 Bird 한 줄만 나와요. Enter나 스페이스를 누르면 새로 할 수 있는 일이 네 묶음으로 짧게 나와요",
+     "새 명령 이름을 Bird Screen: All, Bird Size: Small처럼 세트로 맞추고, 옆에 무엇을 하는지 짧게 적었어요",
+     "명령 이름을 치면 지금처럼 바로 나와요. 콜론 없이 bird screen all이라고 쳐도 되고, roam all 같은 옛 이름으로도 찾아요",
+     "bird screen이나 bird size를 치면 그 세트가 모두 나오고, 지금 쓰는 것에 표시가 있어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.265.8",
    "date": "2026-12-28T05:36:23Z",
    "note": "Your bird keeps an eye on your AI tasks.",
@@ -1694,28 +1727,6 @@
      "첫 알을 받을 때 로그인 없이 받기와 로그인하고 받기 두 가지가 나와요. 방향키나 마우스로 고르면 무엇이 다른지 알려 줘요.",
      "런처 단축키를 다른 앱도 쓰면 온보딩이 멈추지 않아요. 그 키를 아치에 쓰거나, 다른 키를 고르거나, 온보딩을 연 채로 그 앱에서 바꿀 수 있어요.",
      "다른 앱에서 꺼 둔 단축키는 이제 겹침으로 보이지 않아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.7",
-   "date": "2026-12-22T04:03:10Z",
-   "note": "Your bird always lives on Nest Island.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {},
-   "title": "Your bird is always on Nest Island",
-   "items": [
-    "The Show my bird on Nest Island switch is gone, so your bird always lives on the island. You can still choose whether others see its name."
-   ],
-   "ko": {
-    "title": "내 새는 늘 둥지섬에 있어요",
-    "items": [
-     "‘둥지섬에 내 새 보이기’ 스위치를 없앴어요. 내 새는 늘 둥지섬에 살고, 다른 사람에게 이름을 보일지만 고를 수 있어요."
     ]
    }
   }
