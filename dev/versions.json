@@ -11,6 +11,8 @@
     "win": true
    },
    "files": {
+    "acci-dev-0.5.266.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.3/acci-dev-0.5.266.3-win-x64.zip",
+    "AcciDev-Setup-0.5.266.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.3/AcciDev-Setup-0.5.266.3.exe",
     "AcciDev-0.5.266.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.dmg",
     "AcciDev-0.5.266.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.zip"
    },
