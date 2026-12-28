@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.266.2",
+   "date": "2026-12-28T07:47:28Z",
+   "note": "Installing an update closes the launcher right away.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.266.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.2/AcciDev-0.5.266.2.dmg",
+    "AcciDev-0.5.266.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.2/AcciDev-0.5.266.2.zip"
+   },
+   "title": "Updates no longer keep the launcher open",
+   "items": [
+    "Press Enter on an update and the launcher closes while Acci downloads and restarts, so you can keep working.",
+    "[Mac] Crash reports send only what a fix needs, with no user names in file paths."
+   ],
+   "ko": {
+    "title": "업데이트할 때 런처가 바로 닫혀요",
+    "items": [
+     "업데이트에서 엔터를 누르면 런처가 바로 닫히고, 아치가 내려받아 다시 켜지는 동안 하던 일을 계속할 수 있어요.",
+     "[맥] 멈춤 보고에는 고치는 데 필요한 것만 담겨요. 파일 경로의 사용자 이름은 빠져요."
+    ]
+   }
+  },
+  {
    "v": "0.5.266.1",
    "date": "2026-12-28T07:24:26Z",
    "note": "The launcher can't get stuck over a message any more.",
@@ -1707,28 +1734,6 @@
    },
    "files": {},
    "items": []
-  },
-  {
-   "v": "0.5.256.12",
-   "date": "2026-12-22T04:51:05Z",
-   "note": "Acci on the egg adoption screen has the new closed beak too.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Acci's new beak on the adoption screen",
-   "items": [
-    "On the egg adoption screen, Acci the magpie now has the same closed beak as every other bird, and still opens it to carry your egg."
-   ],
-   "ko": {
-    "title": "알 분양 화면의 아치도 새 부리예요",
-    "items": [
-     "알 분양 화면에서 안내하는 까치 아치도 다른 새들처럼 다문 새 부리예요. 알을 물 때는 그대로 부리를 벌려요."
-    ]
-   }
   }
  ]
 }
