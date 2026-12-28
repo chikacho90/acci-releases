@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.4",
-  "name": "Acci Dev 0.5.267.4",
+  "tag_name": "v0.5.267.5",
+  "name": "Acci Dev 0.5.267.5",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island is back in your bird's right-click menu.\n\n- Right-click your bird or your egg and choose Visit Nest Island to go see everyone's birds. Typing island in the launcher still works too.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.4",
+  "body": "Screens keep to one language, Visit a friend, bird to bird (Mac, Acci Dev only for now)\n\n- [Mac] The Edit menu (Undo, Copy, Paste …) follows Acci's language.\n- AI effort levels (Low, Medium, High …) are shown in Acci's language in Settings, the chat menu and the chat tag.\n- Dates and times such as \"3 minutes ago\" follow the language picked in Acci, not the system's.\n- Page titles and screen reader labels of the first-run screens, the games window and minigames follow Acci's language.\n- The notes inside config.json come in one language, English or Korean.\n- Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.\n- When a friend's bird comes to you, yours flies over to greet it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.4.dmg",
-    "size": 18340453,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.4/AcciDev-0.5.267.4.dmg",
-    "sha256": "7cdb1599ff0d7bb099523a889559f853fb6253b575177ae503b4be3938c3f6c5"
+    "name": "AcciDev-0.5.267.5.zip",
+    "size": 14600385,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.5/AcciDev-0.5.267.5.zip",
+    "sha256": "733e1fdf45a965699d186d8d70b6adeb69e0dca40088ec75aa4768c99f2f5d13"
    },
    {
-    "name": "AcciDev-0.5.267.4.zip",
-    "size": 14488028,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.4/AcciDev-0.5.267.4.zip",
-    "sha256": "80a6cb2bf433a55b3e105348807b40b13ba4e3f73c10b95c99869a9f962857d3"
+    "name": "AcciDev-0.5.267.5.dmg",
+    "size": 18464265,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.5/AcciDev-0.5.267.5.dmg",
+    "sha256": "903412885756fd22fdcb6b940771ff46f3f41b041881cc8844e4de511f8cdfea"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.4",
-  "name": "Acci Dev Windows 0.5.267.4",
+  "tag_name": "win-v0.5.267.5",
+  "name": "Acci Dev Windows 0.5.267.5",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island is back in your bird's right-click menu.\n\n- Right-click your bird or your egg and choose Visit Nest Island to go see everyone's birds. Typing island in the launcher still works too.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.4",
+  "body": "Screens keep to one language, Visit a friend, bird to bird (Mac, Acci Dev only for now)\n\n- [Mac] The Edit menu (Undo, Copy, Paste …) follows Acci's language.\n- AI effort levels (Low, Medium, High …) are shown in Acci's language in Settings, the chat menu and the chat tag.\n- Dates and times such as \"3 minutes ago\" follow the language picked in Acci, not the system's.\n- Page titles and screen reader labels of the first-run screens, the games window and minigames follow Acci's language.\n- The notes inside config.json come in one language, English or Korean.\n- Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.\n- When a friend's bird comes to you, yours flies over to greet it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.4-win-x64.zip",
-    "size": 104936979,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.4/acci-dev-0.5.267.4-win-x64.zip",
-    "sha256": "26f00340baa7b5a68ed5d94e32d6ef64fe4f64215d46fbc61a4f98f87e13b53a"
+    "name": "acci-dev-0.5.267.5-win-x64.zip",
+    "size": 104938200,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.5/acci-dev-0.5.267.5-win-x64.zip",
+    "sha256": "435401714f8469e2b3997881c1d7c4527d4f92c5eb6005b9d875ca83972c9204"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.4.exe",
-    "size": 76383098,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.4/AcciDev-Setup-0.5.267.4.exe",
-    "sha256": "2f975fe44efd6a1b05f6b783a93abe90fee25d82dd16407911b5a065a94f6bf9"
+    "name": "AcciDev-Setup-0.5.267.5.exe",
+    "size": 76408743,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.5/AcciDev-Setup-0.5.267.5.exe",
+    "sha256": "b6a2ef636c36cdecdf1c188aa76e2398634c45c22a3c1704ffe6541f7807679b"
    }
   ]
  }
