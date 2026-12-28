@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.266.4",
-  "name": "Acci Dev 0.5.266.4",
+  "tag_name": "v0.5.266.5",
+  "name": "Acci Dev 0.5.266.5",
   "draft": false,
   "prerelease": false,
-  "body": "The account server can carry a visit between two friends' birds.\n\n- The server part of visiting a friend's bird, not used by the app yet\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.266.4",
+  "body": "woo birds shows whose bird each one is, and lists the longest-kept birds first.\n\n- `woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.266.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.266.4.dmg",
-    "size": 18339657,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.dmg",
-    "sha256": "f23296e9b8db2ad4dc7bc8ee1107f21daac1bac6c9a5434826ca7ea85ea5b49c"
+    "name": "AcciDev-0.5.266.5.zip",
+    "size": 14488171,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.zip",
+    "sha256": "2dee7da182a4297af63a9a74afc3415ad89b147d9fdb128ea6af8561d6138834"
    },
    {
-    "name": "AcciDev-0.5.266.4.zip",
-    "size": 14487394,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.zip",
-    "sha256": "ece96fe8de38021835310e827985c1f3bd99dc09640dabd5c2da5a020d9c270c"
+    "name": "AcciDev-0.5.266.5.dmg",
+    "size": 18340639,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.dmg",
+    "sha256": "a75b78a0ff4c38c8b3a01a0f1853bf54ef445fbf6251d177afa58bafd3ce3277"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.266.4",
-  "name": "Acci Dev Windows 0.5.266.4",
+  "tag_name": "win-v0.5.266.5",
+  "name": "Acci Dev Windows 0.5.266.5",
   "draft": false,
   "prerelease": false,
-  "body": "The account server can carry a visit between two friends' birds.\n\n- The server part of visiting a friend's bird, not used by the app yet\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.266.4",
+  "body": "woo birds shows whose bird each one is, and lists the longest-kept birds first.\n\n- `woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.266.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.266.4-win-x64.zip",
-    "size": 104899714,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/acci-dev-0.5.266.4-win-x64.zip",
-    "sha256": "21651b67fabbfe2df9ec5bce99d4e8ec4e1db07c075fa5163d69df62b061806d"
+    "name": "acci-dev-0.5.266.5-win-x64.zip",
+    "size": 104899867,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/acci-dev-0.5.266.5-win-x64.zip",
+    "sha256": "ea5236035d1c761cbc71516469c7a37fd3395ec97b19ebe273246740d83e6ef8"
    },
    {
-    "name": "AcciDev-Setup-0.5.266.4.exe",
-    "size": 76362042,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/AcciDev-Setup-0.5.266.4.exe",
-    "sha256": "1c3c72a5f249403be1fe8ffdec5a74342c268d0bc118714d290df9b1183e7127"
+    "name": "AcciDev-Setup-0.5.266.5.exe",
+    "size": 76358009,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/AcciDev-Setup-0.5.266.5.exe",
+    "sha256": "deec828a07676ff74c925bbf8c288e94570f75c03e561a675e070def86d85513"
    }
   ]
  }
