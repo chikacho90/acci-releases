@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.265.3.zip",
-    "size": 14284198,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.zip",
-    "sha256": "5dd577ed3f12b9a5d6f59fd15444886bb81d0b835d192f201d7d04a3f4d14cb1"
-   },
-   {
     "name": "AcciDev-0.5.265.3.dmg",
     "size": 18164805,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.dmg",
     "sha256": "a5b474e6b337d325c46c91758da8272be1b7a37dc3e6636665c149ff2ca17a23"
+   },
+   {
+    "name": "AcciDev-0.5.265.3.zip",
+    "size": 14284198,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.zip",
+    "sha256": "5dd577ed3f12b9a5d6f59fd15444886bb81d0b835d192f201d7d04a3f4d14cb1"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.265.3",
-  "name": "Acci Dev Windows 0.5.265.3",
+  "tag_name": "win-v0.5.265.4",
+  "name": "Acci Dev Windows 0.5.265.4",
   "draft": false,
   "prerelease": false,
-  "body": "The usage statistics section is gone from Settings\n\n- The usage statistics section is gone from Settings › General and from the first run. If you turned statistics off, they stay off.\n- Usage statistics no longer include the names of apps you open, and none are sent from Europe.\n- The privacy notice on our site is updated to match.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.3",
+  "body": "The mini-games speak your language.\n\n- Splat Street 3D and Nest Grow now show their words in English, or in Korean when Acci is set to Korean.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.265.3-win-x64.zip",
-    "size": 104839551,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/acci-dev-0.5.265.3-win-x64.zip",
-    "sha256": "f505766ec59fb89ebac8e08f64b5134edba12d32b7ee74cc8229aabb8a57cc89"
+    "name": "acci-dev-0.5.265.4-win-x64.zip",
+    "size": 104842054,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/acci-dev-0.5.265.4-win-x64.zip",
+    "sha256": "3c65ac51b4089a7ee1c2bb01d04b9ee773075eb2a9112b8beba5002e45942dd1"
    },
    {
-    "name": "AcciDev-Setup-0.5.265.3.exe",
-    "size": 76303683,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/AcciDev-Setup-0.5.265.3.exe",
-    "sha256": "7db2b887714044607f32c1e23e0f8d5a367fcc5a0c76bed4ea0b95bb0a86164c"
+    "name": "AcciDev-Setup-0.5.265.4.exe",
+    "size": 76307070,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/AcciDev-Setup-0.5.265.4.exe",
+    "sha256": "1d76104f2f814bd2c1f2675afc9f239ce14fea29a91f8b9ead836bb1c24b1f01"
    }
   ]
  }
