@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.11",
-  "name": "Acci Dev 0.5.267.11",
+  "tag_name": "v0.5.267.12",
+  "name": "Acci Dev 0.5.267.12",
   "draft": false,
   "prerelease": false,
-  "body": "Double-click your bird to open the launcher.\n\n- Double-click your bird and the launcher opens. Three clicks still make it dizzy.\n- Right-click your bird: Open Launcher is at the top, with its shortcut next to it\n\n<!-- ko -->\n\n새를 두 번 누르면 런처가 열려요\n\n- 새를 빠르게 두 번 누르면 런처가 열려요. 세 번 누르면 여전히 어지러워해요.\n- 새를 우클릭하면 맨 위에 '런처 열기'가 있고 옆에 단축키가 보여요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.11",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.11.dmg",
-    "size": 18521858,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.dmg",
-    "sha256": "4d7409250e29f3c7828fee9356b90f0578552b5bca63b1c6c33c8c238fa3f4db"
+    "name": "AcciDev-0.5.267.12.zip",
+    "size": 14664091,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.12/AcciDev-0.5.267.12.zip",
+    "sha256": "e85e0fc76c1ad16892632c8b23688cbe897a8f57e64842f4175cc85390776e78"
    },
    {
-    "name": "AcciDev-0.5.267.11.zip",
-    "size": 14664100,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.zip",
-    "sha256": "9429bf7b1a8ad62095eb7a8032f32c123e8519d1b55c22f24c22fd69c3daa58f"
+    "name": "AcciDev-0.5.267.12.dmg",
+    "size": 18521842,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.12/AcciDev-0.5.267.12.dmg",
+    "sha256": "eeea2b6f82b6870289709619c4bc7cefde230dc2eb885ac2872ee58f210b3423"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.11",
-  "name": "Acci Dev Windows 0.5.267.11",
+  "tag_name": "win-v0.5.267.12",
+  "name": "Acci Dev Windows 0.5.267.12",
   "draft": false,
   "prerelease": false,
-  "body": "Double-click your bird to open the launcher.\n\n- Double-click your bird and the launcher opens. Three clicks still make it dizzy.\n- Right-click your bird: Open Launcher is at the top, with its shortcut next to it\n\n<!-- ko -->\n\n새를 두 번 누르면 런처가 열려요\n\n- 새를 빠르게 두 번 누르면 런처가 열려요. 세 번 누르면 여전히 어지러워해요.\n- 새를 우클릭하면 맨 위에 '런처 열기'가 있고 옆에 단축키가 보여요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.11",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.12",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.11-win-x64.zip",
-    "size": 104949054,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.11/acci-dev-0.5.267.11-win-x64.zip",
-    "sha256": "b787281ce1a73461315700adbfd81befb23c480317bdc4c694888109d6c8a515"
+    "name": "acci-dev-0.5.267.12-win-x64.zip",
+    "size": 104949069,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.12/acci-dev-0.5.267.12-win-x64.zip",
+    "sha256": "9a62e5aa823d9f212fb9b9c523a454d1e73ec1992f1a4cb903f79de7c5012bdd"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.11.exe",
-    "size": 76394640,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.11/AcciDev-Setup-0.5.267.11.exe",
-    "sha256": "ff3088b852260a00b18551085c9a1a8149817a12998d51e6d9bb27e6ce79d9bf"
+    "name": "AcciDev-Setup-0.5.267.12.exe",
+    "size": 76409882,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.12/AcciDev-Setup-0.5.267.12.exe",
+    "sha256": "ff9ebfdd2c0ca7c6b5046ebde8f103e321e1800245079fe49d4044fea2e65faa"
    }
   ]
  }
