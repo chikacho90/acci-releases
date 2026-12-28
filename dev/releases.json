@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.13",
-  "name": "Acci Dev 0.5.267.13",
+  "tag_name": "v0.5.267.14",
+  "name": "Acci Dev 0.5.267.14",
   "draft": false,
   "prerelease": false,
-  "body": "One field for searching and asking AI\n\n- Type a question in the launcher and asking AI comes to the top. Type a name and it finds the app, file or command. Tab on an empty field no longer opens a separate AI mode.\n- With words typed, Tab still reads them another way when the launcher guessed wrong.\n- What you talked about before is in Memory: type `memory`.\n- If no AI is connected yet, \"Connect an AI\" shows on the right of the empty field. Press ↓ to open it.\n\n<!-- ko -->\n\n찾는 것도 AI에게 묻는 것도 한 칸에서\n\n- 런처에 궁금한 걸 치면 AI에게 묻기가 맨 위로 와요. 이름을 치면 앱, 파일, 명령을 찾아요. 빈 칸에서 Tab을 눌러 따로 들어가던 AI 모드는 없앴어요.\n- 글을 쳤는데 다르게 읽혔으면 지금처럼 Tab을 눌러 바꿔요.\n- 전에 나눈 얘기는 기억에 있어요. `기억`이라고 치면 나와요.\n- 아직 연결한 AI가 없으면 빈 칸 오른쪽에 \"AI 연결하기\"가 보여요. ↓를 누르면 열려요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.13",
+  "body": "Keep Acci on the Windows taskbar, one click away and 2 more\n\n- [Windows] Type `pin` to keep Acci on the taskbar. Windows asks first, and then one click on the icon opens the launcher. Needs a recent Windows 11.\n- [Windows] Type `bluetooth`, `printer` or `wi-fi` and that page of Windows Settings opens. Everyday words work too, like `headphones`, `wallpaper` or `uninstall`.\n- Ask on the first screen and the magpie flies off and comes back with the answer.\n\n<!-- ko -->\n\n작업 표시줄에 Acci 두기, 런처에서 바로 여는 윈도우 설정, 소개 사이트가 새로 시작해요\n\n- [윈도우] ‘고정’을 치면 Acci를 작업 표시줄에 둘 수 있어요. 윈도우가 먼저 물어보고, 그다음부터 아이콘을 누르면 런처가 열려요. 최근 윈도우 11에서 돼요.\n- [윈도우] ‘블루투스’, ‘프린터’, ‘와이파이’를 치면 그 설정이 바로 열려요. ‘이어폰’, ‘배경화면’, ‘프로그램 삭제’처럼 평소 쓰는 말로도 돼요.\n- 첫 화면에서 물어보면 까치가 날아갔다가 답을 물고 돌아와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.14",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.13.dmg",
-    "size": 18610026,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.13/AcciDev-0.5.267.13.dmg",
-    "sha256": "ba7b57d7288cace9f052bc3bf10ac1c62d3585081897cf4e26006e589fd65f24"
+    "name": "AcciDev-0.5.267.14.zip",
+    "size": 14736227,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.zip",
+    "sha256": "38e611b5e6467df6d3a47f5a9274e21a0b5643875b44093f898a86e8616edd2f"
    },
    {
-    "name": "AcciDev-0.5.267.13.zip",
-    "size": 14735794,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.13/AcciDev-0.5.267.13.zip",
-    "sha256": "11f2d34349fcba7d021b971cefc8897ac69e3e473bd8e3dc3898e0bf9d973ea5"
+    "name": "AcciDev-0.5.267.14.dmg",
+    "size": 18610374,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.dmg",
+    "sha256": "118ffe5378007b70e8bda78082e35e7902a5a526c4831dc5a102e749abe1fcf2"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.13",
-  "name": "Acci Dev Windows 0.5.267.13",
+  "tag_name": "win-v0.5.267.14",
+  "name": "Acci Dev Windows 0.5.267.14",
   "draft": false,
   "prerelease": false,
-  "body": "One field for searching and asking AI\n\n- Type a question in the launcher and asking AI comes to the top. Type a name and it finds the app, file or command. Tab on an empty field no longer opens a separate AI mode.\n- With words typed, Tab still reads them another way when the launcher guessed wrong.\n- What you talked about before is in Memory: type `memory`.\n- If no AI is connected yet, \"Connect an AI\" shows on the right of the empty field. Press ↓ to open it.\n\n<!-- ko -->\n\n찾는 것도 AI에게 묻는 것도 한 칸에서\n\n- 런처에 궁금한 걸 치면 AI에게 묻기가 맨 위로 와요. 이름을 치면 앱, 파일, 명령을 찾아요. 빈 칸에서 Tab을 눌러 따로 들어가던 AI 모드는 없앴어요.\n- 글을 쳤는데 다르게 읽혔으면 지금처럼 Tab을 눌러 바꿔요.\n- 전에 나눈 얘기는 기억에 있어요. `기억`이라고 치면 나와요.\n- 아직 연결한 AI가 없으면 빈 칸 오른쪽에 \"AI 연결하기\"가 보여요. ↓를 누르면 열려요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.13",
+  "body": "Keep Acci on the Windows taskbar, one click away and 2 more\n\n- [Windows] Type `pin` to keep Acci on the taskbar. Windows asks first, and then one click on the icon opens the launcher. Needs a recent Windows 11.\n- [Windows] Type `bluetooth`, `printer` or `wi-fi` and that page of Windows Settings opens. Everyday words work too, like `headphones`, `wallpaper` or `uninstall`.\n- Ask on the first screen and the magpie flies off and comes back with the answer.\n\n<!-- ko -->\n\n작업 표시줄에 Acci 두기, 런처에서 바로 여는 윈도우 설정, 소개 사이트가 새로 시작해요\n\n- [윈도우] ‘고정’을 치면 Acci를 작업 표시줄에 둘 수 있어요. 윈도우가 먼저 물어보고, 그다음부터 아이콘을 누르면 런처가 열려요. 최근 윈도우 11에서 돼요.\n- [윈도우] ‘블루투스’, ‘프린터’, ‘와이파이’를 치면 그 설정이 바로 열려요. ‘이어폰’, ‘배경화면’, ‘프로그램 삭제’처럼 평소 쓰는 말로도 돼요.\n- 첫 화면에서 물어보면 까치가 날아갔다가 답을 물고 돌아와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.14",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.13-win-x64.zip",
-    "size": 104967597,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.13/acci-dev-0.5.267.13-win-x64.zip",
-    "sha256": "94a2b7a5dd4acced350314ff352e6c5d61b291e1789268f2d29fc418629d3cd7"
+    "name": "acci-dev-0.5.267.14-win-x64.zip",
+    "size": 104976678,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/acci-dev-0.5.267.14-win-x64.zip",
+    "sha256": "a2b910097b09cab0b309829fa12232c7d49c4a51ef43ac1d53b72660c164a02c"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.13.exe",
-    "size": 76407185,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.13/AcciDev-Setup-0.5.267.13.exe",
-    "sha256": "54e003763efd43a3a941bb4242b81494619fc7efb34b341e8fb31fe1e2359e57"
+    "name": "AcciDev-Setup-0.5.267.14.exe",
+    "size": 76407278,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/AcciDev-Setup-0.5.267.14.exe",
+    "sha256": "1436d48a2ff8188c8e0176c01806711d1832f0f66e80c32cda253203907f9bff"
    }
   ]
  }
