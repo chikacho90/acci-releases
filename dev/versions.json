@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.267.14",
+   "date": "2026-12-28T12:58:14Z",
+   "note": "Keep Acci on the Windows taskbar, one click away and 2 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.14-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/acci-dev-0.5.267.14-win-x64.zip",
+    "AcciDev-Setup-0.5.267.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/AcciDev-Setup-0.5.267.14.exe",
+    "AcciDev-0.5.267.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.dmg",
+    "AcciDev-0.5.267.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.zip"
+   },
+   "title": "Keep Acci on the taskbar, Windows settings from the launcher",
+   "items": [
+    "[Windows] Type ‘pin’ to keep Acci on the taskbar. Windows asks first, and then one click opens the launcher. Needs a recent Windows 11.",
+    "[Windows] Type ‘bluetooth’, ‘printer’ or ‘wi-fi’ and that page of Windows Settings opens. Everyday words work too, like ‘headphones’, ‘wallpaper’ or ‘uninstall’."
+   ],
+   "ko": {
+    "title": "작업 표시줄에 Acci 두기, 런처에서 바로 여는 윈도우 설정",
+    "items": [
+     "[윈도우] ‘고정’을 치면 Acci를 작업 표시줄에 둘 수 있어요. 윈도우가 먼저 물어보고, 그다음부터 아이콘을 누르면 런처가 열려요. 최근 윈도우 11에서 돼요.",
+     "[윈도우] ‘블루투스’, ‘프린터’, ‘와이파이’를 치면 그 설정이 바로 열려요. ‘이어폰’, ‘배경화면’, ‘프로그램 삭제’처럼 평소 쓰는 말로도 돼요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.13",
    "date": "2026-12-28T12:40:14Z",
    "note": "One field for searching and asking AI",
@@ -1783,30 +1812,6 @@
     "items": [
      "런처를 닫으면 새가 스스로 빠르게 내려가요",
      "새를 놓으면 처음엔 떨어지다가 땅 앞에서 날개를 펴요. 다 자랄수록 사뿐히 앉아요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.258.3",
-   "date": "2026-12-22T09:41:27Z",
-   "note": "The calculator converts units",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "The calculator converts units",
-   "items": [
-    "Type 1 inch, 72f, 5 lb to kg or 100 km/h mph and get the answer right away",
-    "Length, weight, area, volume, speed, temperature, data and time"
-   ],
-   "ko": {
-    "title": "계산기가 단위를 바꿔 줘요",
-    "items": [
-     "1인치, 30평, 72f, 5 lb to kg, 1인치는 몇 cm처럼 치면 바로 답이 나와요",
-     "길이·무게·넓이·부피·속도·온도·데이터·시간, 평·근·돈 같은 단위도 돼요"
     ]
    }
   }
