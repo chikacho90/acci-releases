@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.3",
-  "name": "Acci Dev 0.5.267.3",
+  "tag_name": "v0.5.267.4",
+  "name": "Acci Dev 0.5.267.4",
   "draft": false,
   "prerelease": false,
-  "body": "The About window and the manual say what Acci does\n\n- About Acci and the manual now open with the same line: ask, and a bird brings it back.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.3",
+  "body": "Nest Island is back in your bird's right-click menu.\n\n- Right-click your bird or your egg and choose Visit Nest Island to go see everyone's birds. Typing island in the launcher still works too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.3.dmg",
-    "size": 18340710,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.3/AcciDev-0.5.267.3.dmg",
-    "sha256": "2604c7c69359998129f8168f5975f75124755b75a501f448e5c99c3fc8715271"
+    "name": "AcciDev-0.5.267.4.zip",
+    "size": 14488028,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.4/AcciDev-0.5.267.4.zip",
+    "sha256": "80a6cb2bf433a55b3e105348807b40b13ba4e3f73c10b95c99869a9f962857d3"
    },
    {
-    "name": "AcciDev-0.5.267.3.zip",
-    "size": 14488217,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.3/AcciDev-0.5.267.3.zip",
-    "sha256": "aeb2b49b4903146fc9676ba4db96967d1f4e15b39738c8578949f9bc13c4e41f"
+    "name": "AcciDev-0.5.267.4.dmg",
+    "size": 18340453,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.4/AcciDev-0.5.267.4.dmg",
+    "sha256": "7cdb1599ff0d7bb099523a889559f853fb6253b575177ae503b4be3938c3f6c5"
    }
   ]
  },
