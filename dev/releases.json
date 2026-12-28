@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.16",
-  "name": "Acci Dev 0.5.267.16",
+  "tag_name": "v0.5.267.17",
+  "name": "Acci Dev 0.5.267.17",
   "draft": false,
   "prerelease": false,
-  "body": "Command names and typing now follow your system language.\n\n- Command, extension and settings names show in your system language, like the rest of Acci. The other language's names still find them.\n- The launcher opens in the same language as the names: Korean typing on a Korean system, English everywhere else. Words typed with the wrong keyboard still find the right thing.\n- Prefer it as it was? Settings › Launcher › Typing › Always English keeps English typing and English names\n\n<!-- ko -->\n\n명령 이름과 입력이 시스템 언어를 따라요\n\n- 명령·확장·설정 이름이 시스템 언어로 보여요. 영어 이름으로 쳐도 그대로 찾아요.\n- 런처도 이름과 같은 언어로 열려서 바로 한국어로 칠 수 있어요.\n- 예전처럼 쓰려면 설정 › 런처 › 입력에서 '항상 영어'를 고르세요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.16",
+  "body": "Move your bird around Nest Island yourself: arrow keys to walk, Space to fly, Shift to go faster.\n\n- Nest Island: your bird goes where you tell it. ← ↑ ↓ → (or W A S D) move it the way you see it on screen, Space beats its wings (hold it to keep climbing), Shift is faster. It can land on the grass, the pond, rocks, treetops and the little islands around.\n- There is nothing to switch on. Leave the keys alone for four seconds and your bird goes back to its own day; press one again and it's yours again.\n- Chicks and birds that can't fly jump, and once more in the air. An egg leans and hops in its nest.\n- Q and E turn the camera now (← → did before). Dragging still works, and the camera no longer turns by itself while you move the bird.\n- Fixed: sparrows, owls, penguins and other birds with a low tail hardly walked on the island, and eggs didn't rock in their nests.\n\n<!-- ko -->\n\n둥지섬에서 내 새를 직접 움직여요: 방향키로 걷고, 스페이스로 날고, Shift로 더 빨리 가요.\n\n- 둥지섬: 새가 시키는 대로 움직여요. ← ↑ ↓ →(또는 W A S D)를 누르면 화면에 보이는 그 방향으로 가고, 스페이스를 누르면 날갯짓하고(누르고 있으면 계속 올라가요), Shift를 누르면 더 빨라요. 풀밭, 연못, 바위, 나무 위, 둘레의 작은 섬에 내려앉을 수 있어요.\n- 따로 켤 것은 없어요. 4초쯤 가만히 두면 새가 원래 하던 대로 지내고, 다시 누르면 바로 따라와요.\n- 새끼와 못 나는 새는 뛰고, 공중에서 한 번 더 뛰어요. 알은 둥지에서 기우뚱하고 콩 뛰어요.\n- 카메라는 이제 ← → 대신 Q와 E로 돌려요. 끌어서 돌리기는 그대로고, 새를 움직이는 동안에는 카메라가 스스로 돌지 않아요.\n- 고침: 참새, 올빼미, 펭귄처럼 꼬리가 낮은 새가 섬에서 거의 못 걷던 것과 알이 둥지에서 흔들리지 않던 것을 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.17",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.16.dmg",
-    "size": 18637369,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.dmg",
-    "sha256": "beb2e7c65b3cd255f36fb38ecbb8ec0afeef3eab12a2b3a1021f6e85c5a982ea"
+    "name": "AcciDev-0.5.267.17.zip",
+    "size": 14768607,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.17/AcciDev-0.5.267.17.zip",
+    "sha256": "116c500dd756e82d832151d7693a5c52b6e2d1138202be98ae39397ceca19f46"
    },
    {
-    "name": "AcciDev-0.5.267.16.zip",
-    "size": 14763149,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.zip",
-    "sha256": "ec7d01156f4990ec62174b58a0511c7110b266220f39387a63cd005bcc069a0d"
+    "name": "AcciDev-0.5.267.17.dmg",
+    "size": 18642530,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.17/AcciDev-0.5.267.17.dmg",
+    "sha256": "8dce2a9d612fb06f4c1c392872cdb0d65ff152a8f5195432ff1f9285ce5de133"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.16",
-  "name": "Acci Dev Windows 0.5.267.16",
+  "tag_name": "win-v0.5.267.17",
+  "name": "Acci Dev Windows 0.5.267.17",
   "draft": false,
   "prerelease": false,
-  "body": "Command names and typing now follow your system language.\n\n- Command, extension and settings names show in your system language, like the rest of Acci. The other language's names still find them.\n- The launcher opens in the same language as the names: Korean typing on a Korean system, English everywhere else. Words typed with the wrong keyboard still find the right thing.\n- Prefer it as it was? Settings › Launcher › Typing › Always English keeps English typing and English names\n\n<!-- ko -->\n\n명령 이름과 입력이 시스템 언어를 따라요\n\n- 명령·확장·설정 이름이 시스템 언어로 보여요. 영어 이름으로 쳐도 그대로 찾아요.\n- 런처도 이름과 같은 언어로 열려서 바로 한국어로 칠 수 있어요.\n- 예전처럼 쓰려면 설정 › 런처 › 입력에서 '항상 영어'를 고르세요\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.16",
+  "body": "Move your bird around Nest Island yourself: arrow keys to walk, Space to fly, Shift to go faster.\n\n- Nest Island: your bird goes where you tell it. ← ↑ ↓ → (or W A S D) move it the way you see it on screen, Space beats its wings (hold it to keep climbing), Shift is faster. It can land on the grass, the pond, rocks, treetops and the little islands around.\n- There is nothing to switch on. Leave the keys alone for four seconds and your bird goes back to its own day; press one again and it's yours again.\n- Chicks and birds that can't fly jump, and once more in the air. An egg leans and hops in its nest.\n- Q and E turn the camera now (← → did before). Dragging still works, and the camera no longer turns by itself while you move the bird.\n- Fixed: sparrows, owls, penguins and other birds with a low tail hardly walked on the island, and eggs didn't rock in their nests.\n\n<!-- ko -->\n\n둥지섬에서 내 새를 직접 움직여요: 방향키로 걷고, 스페이스로 날고, Shift로 더 빨리 가요.\n\n- 둥지섬: 새가 시키는 대로 움직여요. ← ↑ ↓ →(또는 W A S D)를 누르면 화면에 보이는 그 방향으로 가고, 스페이스를 누르면 날갯짓하고(누르고 있으면 계속 올라가요), Shift를 누르면 더 빨라요. 풀밭, 연못, 바위, 나무 위, 둘레의 작은 섬에 내려앉을 수 있어요.\n- 따로 켤 것은 없어요. 4초쯤 가만히 두면 새가 원래 하던 대로 지내고, 다시 누르면 바로 따라와요.\n- 새끼와 못 나는 새는 뛰고, 공중에서 한 번 더 뛰어요. 알은 둥지에서 기우뚱하고 콩 뛰어요.\n- 카메라는 이제 ← → 대신 Q와 E로 돌려요. 끌어서 돌리기는 그대로고, 새를 움직이는 동안에는 카메라가 스스로 돌지 않아요.\n- 고침: 참새, 올빼미, 펭귄처럼 꼬리가 낮은 새가 섬에서 거의 못 걷던 것과 알이 둥지에서 흔들리지 않던 것을 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.17",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.16-win-x64.zip",
-    "size": 104982050,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/acci-dev-0.5.267.16-win-x64.zip",
-    "sha256": "93a0ea1d6c5337571f162b05a51ab585e2c6a4cf1f3585116b3cf90522ac6ab1"
+    "name": "acci-dev-0.5.267.17-win-x64.zip",
+    "size": 104987501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.17/acci-dev-0.5.267.17-win-x64.zip",
+    "sha256": "683ec003325b48cda338b0c619c2d3f27fa894d8eb9e39e93fbd72d7fefec842"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.16.exe",
-    "size": 76426284,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/AcciDev-Setup-0.5.267.16.exe",
-    "sha256": "8f5ddfc30277cabec9966ca3c85be7feec08a7434ebeb21e424ca30602533d6b"
+    "name": "AcciDev-Setup-0.5.267.17.exe",
+    "size": 76440205,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.17/AcciDev-Setup-0.5.267.17.exe",
+    "sha256": "aa9183e4878370ac9a0f7d92f9d3364078847aa7d0ddc7c118acdb2f09be1cb1"
    }
   ]
  }
