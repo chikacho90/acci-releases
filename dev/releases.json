@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.267.3",
-  "name": "Acci Dev Windows 0.5.267.3",
+  "tag_name": "win-v0.5.267.4",
+  "name": "Acci Dev Windows 0.5.267.4",
   "draft": false,
   "prerelease": false,
-  "body": "The About window and the manual say what Acci does\n\n- About Acci and the manual now open with the same line: ask, and a bird brings it back.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.3",
+  "body": "Nest Island is back in your bird's right-click menu.\n\n- Right-click your bird or your egg and choose Visit Nest Island to go see everyone's birds. Typing island in the launcher still works too.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.4",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.3-win-x64.zip",
-    "size": 104936878,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.3/acci-dev-0.5.267.3-win-x64.zip",
-    "sha256": "c8aab4635a44b10cf6551e9b9e3d29f53d6d6ee60293acae968f5cd0d0a484fd"
+    "name": "acci-dev-0.5.267.4-win-x64.zip",
+    "size": 104936979,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.4/acci-dev-0.5.267.4-win-x64.zip",
+    "sha256": "26f00340baa7b5a68ed5d94e32d6ef64fe4f64215d46fbc61a4f98f87e13b53a"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.3.exe",
-    "size": 76391914,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.3/AcciDev-Setup-0.5.267.3.exe",
-    "sha256": "a4ee8d1b619e87f266a47c16fa01a43903b1cfb9241f0b53a0c4caa2357645ef"
+    "name": "AcciDev-Setup-0.5.267.4.exe",
+    "size": 76383098,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.4/AcciDev-Setup-0.5.267.4.exe",
+    "sha256": "2f975fe44efd6a1b05f6b783a93abe90fee25d82dd16407911b5a065a94f6bf9"
    }
   ]
  }
