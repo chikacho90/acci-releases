@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.17",
-  "name": "Acci Dev 0.5.267.17",
+  "tag_name": "v0.5.267.18",
+  "name": "Acci Dev 0.5.267.18",
   "draft": false,
   "prerelease": false,
-  "body": "Move your bird around Nest Island yourself: arrow keys to walk, Space to fly, Shift to go faster.\n\n- Nest Island: your bird goes where you tell it. ← ↑ ↓ → (or W A S D) move it the way you see it on screen, Space beats its wings (hold it to keep climbing), Shift is faster. It can land on the grass, the pond, rocks, treetops and the little islands around.\n- There is nothing to switch on. Leave the keys alone for four seconds and your bird goes back to its own day; press one again and it's yours again.\n- Chicks and birds that can't fly jump, and once more in the air. An egg leans and hops in its nest.\n- Q and E turn the camera now (← → did before). Dragging still works, and the camera no longer turns by itself while you move the bird.\n- Fixed: sparrows, owls, penguins and other birds with a low tail hardly walked on the island, and eggs didn't rock in their nests.\n\n<!-- ko -->\n\n둥지섬에서 내 새를 직접 움직여요: 방향키로 걷고, 스페이스로 날고, Shift로 더 빨리 가요.\n\n- 둥지섬: 새가 시키는 대로 움직여요. ← ↑ ↓ →(또는 W A S D)를 누르면 화면에 보이는 그 방향으로 가고, 스페이스를 누르면 날갯짓하고(누르고 있으면 계속 올라가요), Shift를 누르면 더 빨라요. 풀밭, 연못, 바위, 나무 위, 둘레의 작은 섬에 내려앉을 수 있어요.\n- 따로 켤 것은 없어요. 4초쯤 가만히 두면 새가 원래 하던 대로 지내고, 다시 누르면 바로 따라와요.\n- 새끼와 못 나는 새는 뛰고, 공중에서 한 번 더 뛰어요. 알은 둥지에서 기우뚱하고 콩 뛰어요.\n- 카메라는 이제 ← → 대신 Q와 E로 돌려요. 끌어서 돌리기는 그대로고, 새를 움직이는 동안에는 카메라가 스스로 돌지 않아요.\n- 고침: 참새, 올빼미, 펭귄처럼 꼬리가 낮은 새가 섬에서 거의 못 걷던 것과 알이 둥지에서 흔들리지 않던 것을 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.17",
+  "body": "On Nest Island, every species has its own size now, from the egg on.\n\n- Nest Island: birds stand at their real relative sizes. A sparrow is small, an eagle is big, an ostrich looks over them all, and you can tell the eggs and chicks apart by size too.\n- The difference is softened a little, so the smallest birds are still easy to see and the biggest don't hide the rest.\n- In a nest, big eggs sit at the back and small ones in front. Yours may have changed places in its nest once.\n- Your bird on the desktop keeps the size you picked in Settings.\n\n<!-- ko -->\n\n둥지섬의 새가 알부터 종마다 제 크기예요.\n\n- 둥지섬: 새들이 실제 크기 차이대로 서 있어요. 참새는 작고, 독수리는 크고, 타조는 모두를 내려다봐요. 알과 새끼도 크기로 구별돼요.\n- 차이는 조금 줄여서 보여 줘요. 가장 작은 새도 잘 보이고, 가장 큰 새도 다른 새를 가리지 않아요.\n- 둥지 안에서는 큰 알이 뒤에, 작은 알이 앞에 놓여요. 내 알의 자리가 둥지 안에서 한 번 바뀌었을 수 있어요.\n- 바탕화면의 내 새는 설정에서 고른 크기 그대로예요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.17.dmg",
-    "size": 18642530,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.17/AcciDev-0.5.267.17.dmg",
-    "sha256": "8dce2a9d612fb06f4c1c392872cdb0d65ff152a8f5195432ff1f9285ce5de133"
+    "name": "AcciDev-0.5.267.18.zip",
+    "size": 14769967,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.18/AcciDev-0.5.267.18.zip",
+    "sha256": "11db52d25ff138bf1d0bccdb2c0555ffe4c87b0dfe2129fcf567b41b9c434357"
    },
    {
-    "name": "AcciDev-0.5.267.17.zip",
-    "size": 14768607,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.17/AcciDev-0.5.267.17.zip",
-    "sha256": "116c500dd756e82d832151d7693a5c52b6e2d1138202be98ae39397ceca19f46"
+    "name": "AcciDev-0.5.267.18.dmg",
+    "size": 18644261,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.18/AcciDev-0.5.267.18.dmg",
+    "sha256": "27ee1aadd4baa3df742df898cfdf5e14e2c40f9be082638ce837960a43a4c141"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.17",
-  "name": "Acci Dev Windows 0.5.267.17",
+  "tag_name": "win-v0.5.267.18",
+  "name": "Acci Dev Windows 0.5.267.18",
   "draft": false,
   "prerelease": false,
-  "body": "Move your bird around Nest Island yourself: arrow keys to walk, Space to fly, Shift to go faster.\n\n- Nest Island: your bird goes where you tell it. ← ↑ ↓ → (or W A S D) move it the way you see it on screen, Space beats its wings (hold it to keep climbing), Shift is faster. It can land on the grass, the pond, rocks, treetops and the little islands around.\n- There is nothing to switch on. Leave the keys alone for four seconds and your bird goes back to its own day; press one again and it's yours again.\n- Chicks and birds that can't fly jump, and once more in the air. An egg leans and hops in its nest.\n- Q and E turn the camera now (← → did before). Dragging still works, and the camera no longer turns by itself while you move the bird.\n- Fixed: sparrows, owls, penguins and other birds with a low tail hardly walked on the island, and eggs didn't rock in their nests.\n\n<!-- ko -->\n\n둥지섬에서 내 새를 직접 움직여요: 방향키로 걷고, 스페이스로 날고, Shift로 더 빨리 가요.\n\n- 둥지섬: 새가 시키는 대로 움직여요. ← ↑ ↓ →(또는 W A S D)를 누르면 화면에 보이는 그 방향으로 가고, 스페이스를 누르면 날갯짓하고(누르고 있으면 계속 올라가요), Shift를 누르면 더 빨라요. 풀밭, 연못, 바위, 나무 위, 둘레의 작은 섬에 내려앉을 수 있어요.\n- 따로 켤 것은 없어요. 4초쯤 가만히 두면 새가 원래 하던 대로 지내고, 다시 누르면 바로 따라와요.\n- 새끼와 못 나는 새는 뛰고, 공중에서 한 번 더 뛰어요. 알은 둥지에서 기우뚱하고 콩 뛰어요.\n- 카메라는 이제 ← → 대신 Q와 E로 돌려요. 끌어서 돌리기는 그대로고, 새를 움직이는 동안에는 카메라가 스스로 돌지 않아요.\n- 고침: 참새, 올빼미, 펭귄처럼 꼬리가 낮은 새가 섬에서 거의 못 걷던 것과 알이 둥지에서 흔들리지 않던 것을 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.17",
+  "body": "On Nest Island, every species has its own size now, from the egg on.\n\n- Nest Island: birds stand at their real relative sizes. A sparrow is small, an eagle is big, an ostrich looks over them all, and you can tell the eggs and chicks apart by size too.\n- The difference is softened a little, so the smallest birds are still easy to see and the biggest don't hide the rest.\n- In a nest, big eggs sit at the back and small ones in front. Yours may have changed places in its nest once.\n- Your bird on the desktop keeps the size you picked in Settings.\n\n<!-- ko -->\n\n둥지섬의 새가 알부터 종마다 제 크기예요.\n\n- 둥지섬: 새들이 실제 크기 차이대로 서 있어요. 참새는 작고, 독수리는 크고, 타조는 모두를 내려다봐요. 알과 새끼도 크기로 구별돼요.\n- 차이는 조금 줄여서 보여 줘요. 가장 작은 새도 잘 보이고, 가장 큰 새도 다른 새를 가리지 않아요.\n- 둥지 안에서는 큰 알이 뒤에, 작은 알이 앞에 놓여요. 내 알의 자리가 둥지 안에서 한 번 바뀌었을 수 있어요.\n- 바탕화면의 내 새는 설정에서 고른 크기 그대로예요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.18",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.17-win-x64.zip",
-    "size": 104987501,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.17/acci-dev-0.5.267.17-win-x64.zip",
-    "sha256": "683ec003325b48cda338b0c619c2d3f27fa894d8eb9e39e93fbd72d7fefec842"
+    "name": "acci-dev-0.5.267.18-win-x64.zip",
+    "size": 104988880,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.18/acci-dev-0.5.267.18-win-x64.zip",
+    "sha256": "a9f3dd7516fa4d24ea4d2d8e12f616f133721aca9e73785da65d4229437c4a63"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.17.exe",
-    "size": 76440205,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.17/AcciDev-Setup-0.5.267.17.exe",
-    "sha256": "aa9183e4878370ac9a0f7d92f9d3364078847aa7d0ddc7c118acdb2f09be1cb1"
+    "name": "AcciDev-Setup-0.5.267.18.exe",
+    "size": 76427047,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.18/AcciDev-Setup-0.5.267.18.exe",
+    "sha256": "3152af26b6dbf135fc23724fc68cdd01cc38d43b736636d692f573d5a878dbb2"
    }
   ]
  }
