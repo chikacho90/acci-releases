@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.267.1",
+   "date": "2026-12-28T09:48:23Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.1/acci-dev-0.5.267.1-win-x64.zip",
+    "AcciDev-Setup-0.5.267.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.1/AcciDev-Setup-0.5.267.1.exe",
+    "AcciDev-0.5.267.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.1/AcciDev-0.5.267.1.dmg",
+    "AcciDev-0.5.267.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.1/AcciDev-0.5.267.1.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.266.7",
    "date": "2026-12-28T09:32:24Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1707,36 +1727,6 @@
    "items": [
     "Developer-only commands show only while signed in with the developer account, in both apps, and nowhere else."
    ]
-  },
-  {
-   "v": "0.5.256.19",
-   "date": "2026-12-22T06:44:51Z",
-   "note": "If you already use another window manager, Acci leaves its keys alone.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Acci leaves your window manager's keys alone",
-   "items": [
-    "Window Management doesn't take its shortcuts until you allow Accessibility.",
-    "On a fresh install, Window Management starts off if another window manager is already on your computer. Turn it on any time.",
-    "If your window keys overlap with another window manager, a tip shows you where to change them.",
-    "[Windows] Win + arrow keys are left to your snapping tool when it already uses them.",
-    "Turned-off extensions stop listening entirely, including Clipboard History."
-   ],
-   "ko": {
-    "title": "쓰던 창 관리 앱의 키를 건드리지 않아요",
-    "items": [
-     "손쉬운 사용을 허용하기 전에는 창 관리 단축키를 잡지 않아요.",
-     "새로 깔 때 다른 창 관리 앱이 있으면 창 관리는 꺼진 채로 시작해요. 언제든 켤 수 있어요.",
-     "창 관리 키가 다른 창 관리 앱과 겹치면 바꾸는 곳을 팁으로 알려 줘요.",
-     "[윈도우] 스냅 도구가 이미 쓰는 윈도우 키 + 방향키는 그 도구에 맡겨요.",
-     "끈 확장은 클립보드 기록까지 아무것도 듣지 않아요."
-    ]
-   }
   }
  ]
 }
