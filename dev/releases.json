@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.265.11",
-  "name": "Acci Dev 0.5.265.11",
+  "tag_name": "v0.5.266.1",
+  "name": "Acci Dev 0.5.266.1",
   "draft": false,
   "prerelease": false,
-  "body": "The privacy page now covers the web island's weather.\n\n- If you allow your location on the web island, your rough location is used only to ask for the weather, and it isn't sent to Acci's server.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.11",
+  "body": "The launcher can't get stuck over a message any more.\n\n- [Mac] A message with buttons (an update, a crash report, a release) no longer stops the rest of Acci while it is up. The launcher opened over it had no cursor, didn't close with Esc or a click elsewhere, and covered the message's buttons.\n- While it is open, the launcher checks its own cursor and keyboard: a missing cursor comes back, and without the keyboard it closes by itself.\n- A message that comes while you are typing in the launcher waits until you close it.\n- [Windows] Esc closes a message.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.266.1",
   "assets": [
    {
-    "name": "AcciDev-0.5.265.11.dmg",
-    "size": 18309538,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.dmg",
-    "sha256": "46f8db90eaf12d5024064e13e0b7bdfe0de8d89fd8762b78e348b11f35c41aea"
+    "name": "AcciDev-0.5.266.1.zip",
+    "size": 14482049,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.1/AcciDev-0.5.266.1.zip",
+    "sha256": "d7a8887fc9d6cf941b4982c01933471b9a42f1bc7c45dfcbcd04a6073117b177"
    },
    {
-    "name": "AcciDev-0.5.265.11.zip",
-    "size": 14459947,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.zip",
-    "sha256": "e1f34111d63c66317c5ee604464d2ceff1a48cf797e1dc65af6d18593b41d64c"
+    "name": "AcciDev-0.5.266.1.dmg",
+    "size": 18333308,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.1/AcciDev-0.5.266.1.dmg",
+    "sha256": "89188dd11ded1555540b67f85649151b831c3f68d3267dcefd9a3e125c65603f"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.265.11",
-  "name": "Acci Dev Windows 0.5.265.11",
+  "tag_name": "win-v0.5.266.1",
+  "name": "Acci Dev Windows 0.5.266.1",
   "draft": false,
   "prerelease": false,
-  "body": "The privacy page now covers the web island's weather.\n\n- If you allow your location on the web island, your rough location is used only to ask for the weather, and it isn't sent to Acci's server.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.11",
+  "body": "The launcher can't get stuck over a message any more.\n\n- [Mac] A message with buttons (an update, a crash report, a release) no longer stops the rest of Acci while it is up. The launcher opened over it had no cursor, didn't close with Esc or a click elsewhere, and covered the message's buttons.\n- While it is open, the launcher checks its own cursor and keyboard: a missing cursor comes back, and without the keyboard it closes by itself.\n- A message that comes while you are typing in the launcher waits until you close it.\n- [Windows] Esc closes a message.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.266.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.265.11-win-x64.zip",
-    "size": 104897964,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/acci-dev-0.5.265.11-win-x64.zip",
-    "sha256": "484fe276efb291c8271a6604db27686bff4c4a45b98d4ea8b8d320a687b34f5b"
+    "name": "acci-dev-0.5.266.1-win-x64.zip",
+    "size": 104899454,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.1/acci-dev-0.5.266.1-win-x64.zip",
+    "sha256": "3c11c0fde731c068de55f6b6f3259897cbb84112793681af76e1543645c34cbc"
    },
    {
-    "name": "AcciDev-Setup-0.5.265.11.exe",
-    "size": 76365252,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/AcciDev-Setup-0.5.265.11.exe",
-    "sha256": "534adef43e7d30d938290410140b841693202724d3a4759c0b2d633d9270e77e"
+    "name": "AcciDev-Setup-0.5.266.1.exe",
+    "size": 76358726,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.1/AcciDev-Setup-0.5.266.1.exe",
+    "sha256": "ad7a4602668cb028cc395fe7477c849478f903982e0647ba82bdccd2e0d52eef"
    }
   ]
  }
