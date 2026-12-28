@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Acci</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root { --bg: #f7f6f3; --fg: #17161a; --muted: #6b6a72; --line: #e3e1dc; --card: #fff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0d0d0f; --fg: #f2f1ee; --muted: #a09fa7; --line: #26252b; --card: #151518; } }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body { margin: 0; display: flex; flex-direction: column; height: 100vh; height: 100dvh; background: var(--bg); color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased; word-break: keep-all;
+font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif; }
+header { flex: none; display: flex; align-items: center; gap: 10px; min-height: 52px; border-bottom: 1px solid var(--line);
+padding: env(safe-area-inset-top) max(16px, env(safe-area-inset-right)) 0 max(16px, env(safe-area-inset-left)); }
+header .home { display: flex; align-items: center; gap: 9px; text-decoration: none; color: inherit; }
+header img { width: 24px; height: 24px; border-radius: 6px; box-shadow: 0 0 0 1px var(--line); }
+header b { font-size: 15px; }
+header .end { margin-left: auto; display: flex; gap: 8px; }
+button { font: inherit; cursor: pointer; border: 1px solid var(--line); background: var(--card); color: var(--fg); border-radius: 10px; padding: 9px 16px; min-height: 44px; }
+header button { padding: 5px 12px; min-height: 36px; font-size: 13.5px; }
+button:hover { border-color: var(--muted); }
+button:focus-visible, a:focus-visible { outline: 2px solid #2f6fd6; outline-offset: 2px; }
+button.primary { background: var(--fg); color: var(--bg); border-color: var(--fg); font-weight: 600; }
+button:disabled { opacity: .5; cursor: default; }
+main { flex: 1; min-height: 0; display: flex; }
+iframe { flex: 1; width: 100%; height: 100%; border: 0; display: block; background: var(--bg); }
+.gate { margin: auto; text-align: center; padding: 24px 20px 12vh; max-width: 460px; }
+.gate h1 { font-size: 27px; letter-spacing: -.02em; margin: 0 0 10px; }
+.gate p { color: var(--muted); margin: 0 0 24px; }
+.gate .buttons { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.gate .note { margin: 18px 0 0; font-size: 14px; }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="../"><img src="../icon.svg" alt=""><b>Acci</b></a>
+  <div class="end"><button id="all" hidden></button><button id="signOut" hidden></button></div>
+</header>
+<main id="main"></main>
+<script>!function(){"use strict";var t="https://acci-api.woo.moi",n=t+"/v1/designs/f/",e="acci-feedback-token",i="acci-feedback-name",a=/^ko\b/i.test(navigator.languages&&navigator.languages[0]||navigator.language||"");document.documentElement.lang=a?"ko":"en";var o=function(t,n){return a?n:t},c=document.getElementById("main"),r=document.getElementById("all"),l=document.getElementById("signOut"),s=null,u=0,d=0,h=!1;function g(t,n,e){var i=document.createElement(t);for(var a in n||{})"text"===a?i.textContent=n[a]:"click"===a?i.addEventListener("click",n[a]):i.setAttribute(a,n[a]);return(e||[]).forEach(function(t){t&&i.appendChild(t)}),i}function p(){try{return localStorage.getItem(e)}catch(t){return null}}function f(){try{localStorage.removeItem(e),localStorage.removeItem(i)}catch(t){}}function m(n,e,i){var a={};return i&&p()&&(a.Authorization="Bearer "+p()),e&&(a["Content-Type"]="application/json"),fetch(t+n,{method:e?"POST":"GET",headers:a,body:e?JSON.stringify(e):void 0,credentials:"/v1/designs/open"===n?"include":"omit"})}function v(t,n,e){s=null,r.hidden=!0,c.replaceChildren(g("div",{class:"gate"},[g("h1",{text:t}),n?g("p",{text:n}):null].concat(e||[])))}function y(t){l.hidden=!0;var n=g("div",{class:"buttons"});v(o("Sign in to open this page","로그인이 필요해요"),o("Only the Acci developer account can open it.","Acci 개발자 계정만 볼 수 있는 페이지예요."),[n,t?g("p",{class:"note",role:"status",text:t}):null]),m("/health").then(function(t){return t.json()}).then(function(t){var a={google:o("Sign in with Google","Google로 로그인"),apple:o("Sign in with Apple","Apple로 로그인"),dev:"Test"};Object.keys(a).forEach(function(c){t.providers&&t.providers[c]&&n.appendChild(g("button",{class:"primary",text:a[c],click:function(){!function(t,n){var a=window.open("","acci-sign-in","width=520,height=720");Array.prototype.forEach.call(n.children,function(t){t.disabled=!0});var c=(l=new Uint8Array(24),crypto.getRandomValues(l),Array.prototype.map.call(l,function(t){return("0"+t.toString(16)).slice(-2)}).join("")),r=Date.now();var l;n.after(g("p",{class:"note",role:"status",text:o("Finish signing in in the new window…","새 창에서 로그인을 마쳐 주세요…")})),m("/v1/auth/start",{provider:t,secret:c,scope:"feedback"}).then(function(t){return t.json()}).then(function(t){if(!t.url)throw new Error("start");a&&!a.closed?a.location.href=t.url:(n.nextSibling.remove(),n.after(g("p",{class:"note"},[g("a",{href:t.url,target:"_blank",rel:"noopener",text:o("Open the sign-in window","로그인 창 열기")})]))),function n(){m("/v1/auth/poll",{id:t.id,secret:c}).then(function(t){return t.ok?t.json():{state:"failed"}}).then(function(t){if("done"===t.state){try{localStorage.setItem(e,t.token),t.name&&localStorage.setItem(i,t.name)}catch(t){}try{a&&a.close()}catch(t){}return A()}return"failed"===t.state?y("woo"===t.error?o("That account can't open this page.","이 계정으로는 볼 수 없어요. 다른 계정으로 로그인해 주세요."):o("Sign-in stopped. Try again.","로그인이 멈췄어요. 다시 해 주세요.")):"expired"===t.state||Date.now()-r>6e5?y(o("Sign-in timed out. Try again.","로그인 시간이 지났어요. 다시 해 주세요.")):void setTimeout(n,2e3)}).catch(function(){setTimeout(n,4e3)})}()}).catch(function(){try{a&&a.close()}catch(t){}y(o("Couldn't start sign-in. Try again in a moment.","로그인을 시작하지 못했어요. 잠시 뒤에 다시 해 주세요."))})}(c,n)}}))}),n.children.length||n.appendChild(g("p",{text:o("Sign-in is not available right now.","지금은 로그인할 수 없어요.")}))}).catch(function(){n.appendChild(g("p",{text:o("Couldn't reach the Acci server. Try again in a moment.","Acci 서버에 닿지 못했어요. 잠시 뒤에 다시 열어 주세요.")}))})}function w(){var t=location.hash.slice(1);return/^[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*$/.test(t)?t+"/":""}function b(t){v(o("Couldn't open it","열지 못했어요"),t,[g("div",{class:"buttons"},[g("button",{class:"primary",text:o("Try again","다시 열기"),click:A})])])}function A(){if(!p())return y();v(o("Opening…","여는 중이에요…")),m("/v1/designs/open",null,!0).then(function(t){return 401===t.status?(f(),y(o("Please sign in again.","다시 로그인해 주세요."))):403===t.status?(f(),
+y(o("That account can't open this page.","이 계정으로는 볼 수 없어요. 다른 계정으로 로그인해 주세요."))):t.ok?function(){l.hidden=!1,u=d=0;var t=s=g("iframe",{src:n+w(),title:"Acci",allow:"fullscreen; autoplay; clipboard-write"});t.addEventListener("load",function(){u++,setTimeout(function(){if(!(s!==t||d>=u))return h?void b(o("Your browser is blocking cookies for woo.moi. Allow them and try again.","브라우저가 woo.moi의 쿠키를 막고 있어요. 허용한 뒤 다시 열어 주세요.")):(h=!0,A())},2500)}),c.replaceChildren(t)}():(l.hidden=!1,b(o("Nothing here yet. Try again in a minute.","아직 준비하는 중이에요. 1분쯤 뒤에 다시 열어 주세요.")))}).catch(function(){b(o("Couldn't reach the Acci server. Try again in a moment.","Acci 서버에 닿지 못했어요. 잠시 뒤에 다시 열어 주세요."))})}function k(){s&&(s.src=n+w())}r.textContent=o("See all","전체 보기"),l.textContent=o("Sign out","로그아웃"),l.addEventListener("click",function(){l.disabled=!0,m("/v1/logout",{},!0).catch(function(){}).then(function(){l.disabled=!1,f(),y()})}),window.addEventListener("message",function(n){if(n.origin===t&&s&&n.source===s.contentWindow&&n.data&&"string"==typeof n.data.designs){var e=n.data.designs.replace(/\/$/,"");e&&!/^[A-Za-z0-9_-]+(\/[A-Za-z0-9_-]+)*$/.test(e)||(d++,h=!1,r.hidden=!e,history.replaceState(null,"",e?"#"+e:location.pathname+location.search),document.title="string"==typeof n.data.title&&n.data.title?n.data.title.slice(0,80):"Acci")}}),r.addEventListener("click",function(){history.pushState(null,"",location.pathname+location.search),k()}),window.addEventListener("hashchange",k),A()}();
+</script>
+</body>
+</html>
