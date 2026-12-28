@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.266.5",
+   "date": "2026-12-28T08:55:39Z",
+   "note": "woo birds shows whose bird each one is, and lists the longest-kept birds first.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.266.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.dmg",
+    "AcciDev-0.5.266.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.zip"
+   },
+   "items": [
+    "`woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first."
+   ]
+  },
+  {
    "v": "0.5.266.4",
    "date": "2026-12-28T08:17:24Z",
    "note": "The account server can carry a visit between two friends' birds.",
@@ -1707,34 +1725,6 @@
     "title": "검색에 앱이 한 번만 나와요",
     "items": [
      "[맥] 앱은 설치된 곳의 것 한 줄만 나와요. 다른 폴더의 옛 복사본(풀어 둔 다운로드, 백업, 설치 디스크)과 앱 꾸러미 안 파일이 더는 결과를 채우지 않아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.15",
-   "date": "2026-12-22T06:13:37Z",
-   "note": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Clipboard history and the launcher keep the keyboard straight",
-   "items": [
-    "Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.",
-    "Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.",
-    "A picked entry pastes into the window that was in front when the launcher came up.",
-    "[Mac] Picking up or nudging your bird no longer makes it jump for a frame."
-   ],
-   "ko": {
-    "title": "클립보드 기록과 런처가 키보드를 헷갈리지 않아요",
-    "items": [
-     "클립보드 기록을 닫으면(esc나 단축키 한 번 더) 쓰던 창(피드백 창 같은)으로 키보드가 돌아가요.",
-     "런처 검색에서 연 클립보드 기록은 그 검색으로 돌아가고, AI 대화 위에서 열면 대화는 그대로 두고 고른 것이 대화 칸에 들어가요.",
-     "고른 기록은 런처를 열기 전에 앞에 있던 창에 붙여넣어져요.",
-     "[맥] 새를 들거나 살짝 옮길 때 한 프레임 튀던 게 없어졌어요."
     ]
    }
   }
