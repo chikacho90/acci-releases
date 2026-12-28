@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.267.6",
+   "date": "2026-12-28T11:01:39Z",
+   "note": "Clipboard history always lets you out",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.6/AcciDev-0.5.267.6.dmg",
+    "AcciDev-0.5.267.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.6/AcciDev-0.5.267.6.zip"
+   },
+   "title": "Clipboard history always lets you out",
+   "items": [
+    "The launcher could keep opening on clipboard history, with Esc only closing it. That can't happen anymore.",
+    "Esc in clipboard history goes one step back: to what you were in, or to the launcher's home. Its shortcut again still closes it at once."
+   ],
+   "ko": {
+    "title": "클립보드 히스토리에 갇히지 않아요",
+    "items": [
+     "런처를 열 때마다 클립보드 히스토리가 나오고 esc를 누르면 그냥 닫히던 문제를 고쳤어요. 이제 다시 생기지 않아요.",
+     "클립보드 히스토리에서 esc를 누르면 한 단계 앞으로 가요. 보던 화면이나 런처 첫 화면이에요. 단축키를 다시 누르면 지금처럼 바로 닫혀요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.5",
    "date": "2026-12-28T10:49:59Z",
    "note": "Screens keep to one language, Visit a friend, bird to bird (Mac, Acci Dev only for now)",
@@ -1735,18 +1762,6 @@
      "[윈도우] 파일 검색이 새 파일과 이름이 딱 맞는 오래된 파일도 찾아요"
     ]
    }
-  },
-  {
-   "v": "0.5.257",
-   "date": "2026-12-22T08:26:29Z",
-   "note": "The bird no longer closes the launcher and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {}
   }
  ]
 }
