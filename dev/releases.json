@@ -1,0 +1,46 @@
+[
+ {
+  "tag_name": "v0.5.265.2",
+  "name": "Acci Dev 0.5.265.2",
+  "draft": false,
+  "prerelease": false,
+  "body": "Mini-games now have their own place in the launcher, with two new games.\n\n- Type `minigame` and press Enter to see the mini-games. Enter plays one, and each game shows its ranking beside the list.\n- New: Splat Street 3D, a chase down a sign-lined street with a stolen fish bun, and Nest Grow, where eggs grow into birds until sunset.\n- Acci Run moved into Minigames, so the Bird commands are shorter. The Store's games are now only the ones that open in the game window.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.2",
+  "assets": [
+   {
+    "name": "AcciDev-0.5.265.2.dmg",
+    "size": 18163302,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.dmg",
+    "sha256": "13f0e5083d6ee9fc6fb33621eace7a7c2df108bb887ddc5e1b58f500fe7d4154"
+   },
+   {
+    "name": "AcciDev-0.5.265.2.zip",
+    "size": 14283510,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.zip",
+    "sha256": "c90ce75e8d11e41dc8e3ef5d71de11fbd8e0a019b94af0a4864b263ca1de5a88"
+   }
+  ]
+ },
+ {
+  "tag_name": "win-v0.5.265.2",
+  "name": "Acci Dev Windows 0.5.265.2",
+  "draft": false,
+  "prerelease": false,
+  "body": "Mini-games now have their own place in the launcher, with two new games.\n\n- Type `minigame` and press Enter to see the mini-games. Enter plays one, and each game shows its ranking beside the list.\n- New: Splat Street 3D, a chase down a sign-lined street with a stolen fish bun, and Nest Grow, where eggs grow into birds until sunset.\n- Acci Run moved into Minigames, so the Bird commands are shorter. The Store's games are now only the ones that open in the game window.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.2",
+  "assets": [
+   {
+    "name": "acci-dev-0.5.265.2-win-x64.zip",
+    "size": 104840049,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/acci-dev-0.5.265.2-win-x64.zip",
+    "sha256": "90a77ee3007b58fb0e9b1421e53666da761df72b08c0cdb0268b2c9f635ad11a"
+   },
+   {
+    "name": "AcciDev-Setup-0.5.265.2.exe",
+    "size": 76299398,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/AcciDev-Setup-0.5.265.2.exe",
+    "sha256": "9c7353a1bd6e81eeb75870a6c5709c137b42c421b0f5d407f0de03d509e03f8b"
+   }
+  ]
+ }
+]

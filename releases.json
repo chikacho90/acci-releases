@@ -1,0 +1,52 @@
+[
+ {
+  "tag_name": "v0.5.264",
+  "name": "Acci 0.5.264",
+  "draft": false,
+  "prerelease": false,
+  "body": "Your bird grows day by day, even while you're away and 2 more\n\n- Your bird grows day by day, even while you're away\n- Usage statistics can be turned off\n- Your egg hatches on day one\n- Plus 7 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.264",
+  "assets": [
+   {
+    "name": "Acci-0.5.264.dmg",
+    "size": 17723379,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.dmg",
+    "sha256": "b1a89e8f956b30334c0543d4c2faa23d6fbe02c078abed11e74a21332bf95320"
+   },
+   {
+    "name": "Acci-0.5.264.zip",
+    "size": 13896132,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.zip",
+    "sha256": "5998d0b0b3487604e947ce90a13872b8da631ae61fe4927d6125d762a8f2938c"
+   }
+  ],
+  "pulled": [
+   "0.5.239"
+  ]
+ },
+ {
+  "tag_name": "win-v0.5.264",
+  "name": "Windows 0.5.264",
+  "draft": false,
+  "prerelease": false,
+  "body": "Your bird grows day by day, even while you're away and 2 more\n\n- Your bird grows day by day, even while you're away\n- Usage statistics can be turned off\n- Your egg hatches on day one\n- Plus 7 smaller improvements and bug fixes.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.264",
+  "assets": [
+   {
+    "name": "acci-0.5.264-win-x64.zip",
+    "size": 104489007,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/acci-0.5.264-win-x64.zip",
+    "sha256": "a1f6a9ed585791d63000abe07e4093fc512c8b1442751309b4554dee27fb19b3"
+   },
+   {
+    "name": "Acci-Setup-0.5.264.exe",
+    "size": 75938544,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/Acci-Setup-0.5.264.exe",
+    "sha256": "4baf8ea2531caab116eadf4ac9657deab15ef44b36d6f0233320838be314aaa4"
+   }
+  ],
+  "pulled": [
+   "0.5.239"
+  ]
+ }
+]

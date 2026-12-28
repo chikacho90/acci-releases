@@ -1,0 +1,1881 @@
+{
+ "versions": [
+  {
+   "v": "0.5.265.2",
+   "date": "2026-12-28T03:51:18Z",
+   "note": "Mini-games now have their own place in the launcher, with two new games.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.265.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/acci-dev-0.5.265.2-win-x64.zip",
+    "AcciDev-Setup-0.5.265.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/AcciDev-Setup-0.5.265.2.exe",
+    "AcciDev-0.5.265.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.dmg",
+    "AcciDev-0.5.265.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.zip"
+   },
+   "title": "Minigames: Splat Street 3D and Nest Grow",
+   "items": [
+    "Type minigame to see the mini-games, play one with Enter, and see its ranking beside the list",
+    "Two new games: Splat Street 3D and Nest Grow",
+    "Acci Run lives here now, so the Bird commands are shorter"
+   ],
+   "ko": {
+    "title": "미니게임: 뿌직 거리 3D와 쑥쑥 둥지",
+    "items": [
+     "minigame을 치면 미니게임 목록이 나와요. Enter로 하고, 목록 옆에서 랭킹을 봐요",
+     "새 게임 둘: 뿌직 거리 3D, 쑥쑥 둥지",
+     "아치런도 여기로 옮겨서 Bird 명령이 짧아졌어요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.265.1",
+   "date": "2026-12-28T03:45:15Z",
+   "note": "Server only: nothing changes in the app.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.265.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.1/acci-dev-0.5.265.1-win-x64.zip",
+    "AcciDev-Setup-0.5.265.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.1/AcciDev-Setup-0.5.265.1.exe",
+    "AcciDev-0.5.265.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.1/AcciDev-0.5.265.1.dmg",
+    "AcciDev-0.5.265.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.1/AcciDev-0.5.265.1.zip"
+   },
+   "items": []
+  },
+  {
+   "v": "0.5.264.10",
+   "date": "2026-12-28T03:03:25Z",
+   "note": "The bird's right-click menu is short now: just what you do with your bird.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.10/acci-dev-0.5.264.10-win-x64.zip",
+    "AcciDev-Setup-0.5.264.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.10/AcciDev-Setup-0.5.264.10.exe",
+    "AcciDev-0.5.264.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.10/AcciDev-0.5.264.10.dmg",
+    "AcciDev-0.5.264.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.10/AcciDev-0.5.264.10.zip"
+   },
+   "title": "A shorter menu for your bird",
+   "items": [
+    "Right-click your bird and you see only what you do with it: feed, wash, play, a closer look, controlling it and following the cursor.",
+    "One line under its name tells you what it wants right now.",
+    "Size, where it plays and the other settings are under Bird Settings, and Acci Run opens from the launcher."
+   ],
+   "ko": {
+    "title": "새 우클릭 메뉴가 짧아졌어요",
+    "items": [
+     "새를 우클릭하면 먹이 주기·씻기기·놀아 주기·자세히 보기·조작하기·커서 따라오기처럼 새와 하는 것만 나와요.",
+     "이름 밑 한 줄로 지금 무엇을 바라는지 알려 줘요.",
+     "크기·놀 곳 같은 설정은 '새 설정'에 있고, 아치런은 런처에서 열어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264.9",
+   "date": "2026-12-28T02:47:15Z",
+   "note": "The intro site says what you need to use your AI",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.9/acci-dev-0.5.264.9-win-x64.zip",
+    "AcciDev-Setup-0.5.264.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.9/AcciDev-Setup-0.5.264.9.exe",
+    "AcciDev-0.5.264.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.9/AcciDev-0.5.264.9.dmg",
+    "AcciDev-0.5.264.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.9/AcciDev-0.5.264.9.zip"
+   },
+   "title": "The intro site says what you need to use your AI",
+   "items": [
+    "The AI page now says you need Claude Code or Codex installed and signed in on your computer.",
+    "The picture of Nest Island shows only as many birds as live there now."
+   ],
+   "ko": {
+    "title": "소개 사이트가 AI를 쓰려면 무엇이 필요한지 알려 줘요",
+    "items": [
+     "이 컴퓨터에 Claude Code나 Codex가 설치돼 있고 로그인돼 있어야 한다고 적었어요.",
+     "둥지섬 그림에는 지금 섬에 사는 만큼만 새가 보여요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264.8",
+   "date": "2026-12-28T01:49:00Z",
+   "note": "The feedback inbox can take pictures with an answer.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.8/acci-dev-0.5.264.8-win-x64.zip",
+    "AcciDev-Setup-0.5.264.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.8/AcciDev-Setup-0.5.264.8.exe",
+    "AcciDev-0.5.264.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.8/AcciDev-0.5.264.8.dmg",
+    "AcciDev-0.5.264.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.8/AcciDev-0.5.264.8.zip"
+   },
+   "items": [
+    "In the \"Something else, or a question\" box on the feedback page you can paste a copied image, drop one in, or tap Add image, up to 4. Each shows as a small picture with × to take it off, and it goes along with Ask or Do it this way."
+   ]
+  },
+  {
+   "v": "0.5.264.7",
+   "date": "2026-12-26T17:13:15Z",
+   "note": "Your bird grows day by day, even while you're away",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.7/acci-dev-0.5.264.7-win-x64.zip",
+    "AcciDev-Setup-0.5.264.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.7/AcciDev-Setup-0.5.264.7.exe",
+    "AcciDev-0.5.264.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.7/AcciDev-0.5.264.7.dmg",
+    "AcciDev-0.5.264.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.7/AcciDev-0.5.264.7.zip"
+   },
+   "title": "Your bird grows day by day, even while you're away",
+   "items": [
+    "Your bird now gets ready for its next stage as the days go by, however long you use your computer. It grows when you click it.",
+    "Hide your bird, or stay away for more than a day, and it won't get hungry or sick. You'll find it as you left it.",
+    "A bird you already have may be ready to grow right away. Click it to see.",
+    "The privacy notice on our site now describes Nest Island as it works: your bird is always there with everyone's, and you can hide its name in Settings › Bird."
+   ],
+   "ko": {
+    "title": "새가 날마다 자라요, 안 쓰는 동안에도",
+    "items": [
+     "컴퓨터를 얼마나 쓰든 날이 지나면 다음 단계로 자랄 준비가 돼요. 새를 누르면 그때 자라요.",
+     "새를 숨기거나 하루 넘게 자리를 비워도 배고프거나 아프지 않아요. 돌아오면 두고 간 모습 그대로예요.",
+     "지금 키우는 새는 바로 자랄 준비가 되어 있을 수도 있어요. 눌러 보세요.",
+     "사이트의 개인정보 안내에서 둥지섬 설명을 실제와 맞췄어요. 내 새는 늘 모두의 새와 함께 나오고, 새 이름은 설정 › Bird에서 숨길 수 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264.6",
+   "date": "2026-12-26T16:55:11Z",
+   "note": "Server only: nothing changes in the app.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.6/acci-dev-0.5.264.6-win-x64.zip",
+    "AcciDev-Setup-0.5.264.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.6/AcciDev-Setup-0.5.264.6.exe",
+    "AcciDev-0.5.264.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.dmg",
+    "AcciDev-0.5.264.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.6/AcciDev-0.5.264.6.zip"
+   },
+   "items": []
+  },
+  {
+   "v": "0.5.264.5",
+   "date": "2026-12-26T11:06:00Z",
+   "note": "Small fixes behind the scenes.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/acci-dev-0.5.264.5-win-x64.zip",
+    "AcciDev-Setup-0.5.264.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.5/AcciDev-Setup-0.5.264.5.exe",
+    "AcciDev-0.5.264.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.dmg",
+    "AcciDev-0.5.264.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.5/AcciDev-0.5.264.5.zip"
+   },
+   "items": [
+    "Developer version list says why an old version has no file"
+   ]
+  },
+  {
+   "v": "0.5.264.4",
+   "date": "2026-12-26T11:00:07Z",
+   "note": "Server only: nothing changes in the app.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/acci-dev-0.5.264.4-win-x64.zip",
+    "AcciDev-Setup-0.5.264.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.4/AcciDev-Setup-0.5.264.4.exe",
+    "AcciDev-0.5.264.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.dmg",
+    "AcciDev-0.5.264.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.4/AcciDev-0.5.264.4.zip"
+   },
+   "items": []
+  },
+  {
+   "v": "0.5.264.3",
+   "date": "2026-12-26T09:13:32Z",
+   "note": "Usage statistics can be turned off",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.3/acci-dev-0.5.264.3-win-x64.zip",
+    "AcciDev-Setup-0.5.264.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.3/AcciDev-Setup-0.5.264.3.exe",
+    "AcciDev-0.5.264.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.3/AcciDev-0.5.264.3.dmg",
+    "AcciDev-0.5.264.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.3/AcciDev-0.5.264.3.zip"
+   },
+   "title": "Usage statistics can be turned off",
+   "items": [
+    "Once a day Acci sends usage statistics to get better. You can now turn them off in Settings › General, and then nothing is sent.",
+    "Names of the apps you open are sent only if you turn that on.",
+    "The first run says this in one line, with the switch right there."
+   ],
+   "ko": {
+    "title": "사용 통계를 끌 수 있어요",
+    "items": [
+     "Acci는 더 나아지려고 하루에 한 번 사용 통계를 보내요. 이제 설정 › 일반에서 끌 수 있고, 끄면 아무것도 보내지 않아요.",
+     "연 앱 이름은 켠 사람 것만 보내요.",
+     "처음 켤 때 한 줄로 알리고, 그 자리에서 끌 수 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264.2",
+   "date": "2026-12-26T09:07:37Z",
+   "note": "Your egg hatches on day one, and your bird flies within the week",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/acci-dev-0.5.264.2-win-x64.zip",
+    "AcciDev-Setup-0.5.264.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.2/AcciDev-Setup-0.5.264.2.exe",
+    "AcciDev-0.5.264.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.dmg",
+    "AcciDev-0.5.264.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.2/AcciDev-0.5.264.2.zip"
+   },
+   "title": "Your egg hatches on day one",
+   "items": [
+    "An egg now hatches on the first day, sooner the more time you spend together.",
+    "Most birds fly for the first time on the third or fourth day. Bigger birds take a little longer.",
+    "Each species still grows at its own pace, and growing all the way up is as long a journey as before.",
+    "A bird you already have may be ready to grow right away. Touch it to see."
+   ],
+   "ko": {
+    "title": "알이 첫날 깨어나요",
+    "items": [
+     "알이 받은 첫날 깨어나요. 함께 있는 시간이 길수록 더 빨리요.",
+     "새들은 대부분 사나흘째에 처음 날아요. 큰 새는 조금 더 걸려요.",
+     "종마다 자라는 빠르기는 여전히 다르고, 다 자라기까지의 긴 시간은 그대로예요.",
+     "이미 키우던 새는 바로 자랄 준비가 됐을 수 있어요. 새를 눌러 보세요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264.1",
+   "date": "2026-12-26T08:58:37Z",
+   "note": "Contact us on the website, The privacy page says exactly what others see of your bird",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.264.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/acci-dev-0.5.264.1-win-x64.zip",
+    "AcciDev-Setup-0.5.264.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.264.1/AcciDev-Setup-0.5.264.1.exe",
+    "AcciDev-0.5.264.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.dmg",
+    "AcciDev-0.5.264.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.264.1/AcciDev-0.5.264.1.zip"
+   },
+   "title": "Contact us on the website",
+   "items": [
+    "If Acci won't open, you can now tell us on the website, with no sign-in. The link is under the download buttons."
+   ],
+   "ko": {
+    "title": "웹사이트에서도 문의할 수 있어요",
+    "items": [
+     "앱이 안 열릴 때도 소개 사이트에서 로그인 없이 알려 줄 수 있어요. 내려받기 버튼 아래에 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.264",
+   "date": "2026-12-28T03:28:56Z",
+   "note": "Your bird grows day by day, even while you're away and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.264.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.dmg",
+    "Acci-0.5.264.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.zip",
+    "acci-0.5.264-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/acci-0.5.264-win-x64.zip",
+    "Acci-Setup-0.5.264.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/Acci-Setup-0.5.264.exe"
+   }
+  },
+  {
+   "v": "0.5.263.8",
+   "date": "2026-12-24T09:18:11Z",
+   "note": "Poop no longer floats in mid-air after the display wakes",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.8/acci-dev-0.5.263.8-win-x64.zip",
+    "AcciDev-Setup-0.5.263.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.8/AcciDev-Setup-0.5.263.8.exe",
+    "AcciDev-0.5.263.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.8/AcciDev-0.5.263.8.dmg",
+    "AcciDev-0.5.263.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.8/AcciDev-0.5.263.8.zip"
+   },
+   "title": "Poop lands right away after the display wakes",
+   "items": [
+    "When the display wakes or the screen layout changes, poop left in mid-air drops to the floor right away."
+   ],
+   "ko": {
+    "title": "화면이 깨어나면 똥이 바로 바닥으로",
+    "items": [
+     "화면이 깨어나거나 화면 배치가 바뀌면 허공에 남은 똥이 1분을 기다리지 않고 바로 바닥으로 내려와요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.263.7",
+   "date": "2026-12-23T09:20:01Z",
+   "note": "Poops no longer float in mid-air, and the bird leaves the feedback window quickly",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.7/acci-dev-0.5.263.7-win-x64.zip",
+    "AcciDev-Setup-0.5.263.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.7/AcciDev-Setup-0.5.263.7.exe",
+    "AcciDev-0.5.263.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.7/AcciDev-0.5.263.7.dmg",
+    "AcciDev-0.5.263.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.7/AcciDev-0.5.263.7.zip"
+   },
+   "title": "Bird fixes",
+   "items": [
+    "A poop left floating (displays waking from sleep, the Dock moving, or the window it was on moving away) now drops to the floor below it.",
+    "When you close the feedback window without sending, the bird flies straight down to a nearby spot, as quickly as it flew up."
+   ],
+   "ko": {
+    "title": "새 고침",
+    "items": [
+     "디스플레이가 잠들었다 깨거나 Dock·창이 움직여 허공에 뜬 똥이 이제 바로 아래 바닥으로 내려와요.",
+     "피드백 창을 보내지 않고 닫으면 새가 올라탈 때처럼 빠르게 가까운 곳으로 날아 내려앉아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.263.6",
+   "date": "2026-12-23T07:24:48Z",
+   "note": "Nest Island shows its level and how many birds the next one takes",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/acci-dev-0.5.263.6-win-x64.zip",
+    "AcciDev-Setup-0.5.263.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.6/AcciDev-Setup-0.5.263.6.exe",
+    "AcciDev-0.5.263.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.dmg",
+    "AcciDev-0.5.263.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.6/AcciDev-0.5.263.6.zip"
+   },
+   "title": "Nest Island has levels",
+   "items": [
+    "The island's level sits next to its name, like Lv. 2.",
+    "The bar has one cell for each bird the next level takes, with a count like 12 / 20 birds beside it."
+   ],
+   "ko": {
+    "title": "둥지섬에 레벨이 보여요",
+    "items": [
+     "둥지섬 이름 옆에 Lv. 2처럼 레벨이 나와요.",
+     "막대가 다음 레벨까지 필요한 마리 수만큼 칸으로 나뉘고, 옆에 12 / 20 마리처럼 나와요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.263.5",
+   "date": "2026-12-23T07:01:54Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/acci-dev-0.5.263.5-win-x64.zip",
+    "AcciDev-Setup-0.5.263.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.5/AcciDev-Setup-0.5.263.5.exe",
+    "AcciDev-0.5.263.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.dmg",
+    "AcciDev-0.5.263.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.5/AcciDev-0.5.263.5.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
+   "v": "0.5.263.4",
+   "date": "2026-12-23T06:39:23Z",
+   "note": "The daily anonymous numbers now count games opened",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/acci-dev-0.5.263.4-win-x64.zip",
+    "AcciDev-Setup-0.5.263.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.4/AcciDev-Setup-0.5.263.4.exe",
+    "AcciDev-0.5.263.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.dmg",
+    "AcciDev-0.5.263.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.4/AcciDev-0.5.263.4.zip"
+   },
+   "title": "The daily anonymous numbers now count games opened",
+   "items": [
+    "The once-a-day anonymous signal now also says which games were opened and how many times. A game someone made is counted only as \"a made game\", never by its name. Scores, play time and what's on screen are not sent."
+   ],
+   "ko": {
+    "title": "하루 익명 숫자에 게임을 연 횟수도 세요",
+    "items": [
+     "하루 한 번 보내는 익명 신호에 어떤 게임을 몇 번 열었는지도 보내요. 누가 만든 게임은 이름 없이 '만든 게임'으로만 세요. 점수, 플레이 시간, 화면 내용은 보내지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.263.3",
+   "date": "2026-12-23T06:33:32Z",
+   "note": "Control My Bird has a playground: put out trees, crates, mushrooms, pinwheels and rings, and play on them",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/acci-dev-0.5.263.3-win-x64.zip",
+    "AcciDev-Setup-0.5.263.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.3/AcciDev-Setup-0.5.263.3.exe"
+   },
+   "title": "A playground for your bird in Control My Bird",
+   "items": [
+    "Press P while you control a bird that can fly, and put out trees, crates, mushrooms, pinwheels and rings",
+    "Perch, push, stack, bounce, ride the wind, and try little missions",
+    "While you control it, the bird can stand on top of any window you can see"
+   ],
+   "ko": {
+    "title": "내 새 조작하기에 놀이터가 생겼어요",
+    "items": [
+     "날 수 있는 새를 조작하다가 P를 누르면 나무, 상자, 버섯, 바람개비, 고리를 놓을 수 있어요",
+     "올라앉고, 밀고, 쌓고, 튀고, 바람을 타면서 작은 미션도 해 보세요",
+     "조작하는 동안에는 보이는 창 어디에나 올라설 수 있어요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.263.2",
+   "date": "2026-12-23T06:26:14Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/acci-dev-0.5.263.2-win-x64.zip",
+    "AcciDev-Setup-0.5.263.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.2/AcciDev-Setup-0.5.263.2.exe",
+    "AcciDev-0.5.263.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.dmg",
+    "AcciDev-0.5.263.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.2/AcciDev-0.5.263.2.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
+   "v": "0.5.263.1",
+   "date": "2026-12-23T06:14:07Z",
+   "note": "The Mac app is about 7 MB smaller, One talk that goes on, and a memory you can see",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.263.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/acci-dev-0.5.263.1-win-x64.zip",
+    "AcciDev-Setup-0.5.263.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.263.1/AcciDev-Setup-0.5.263.1.exe",
+    "AcciDev-0.5.263.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.dmg",
+    "AcciDev-0.5.263.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.263.1/AcciDev-0.5.263.1.zip"
+   },
+   "title": "Acci takes less room on your Mac and 1 more",
+   "items": [
+    "[Mac] The app is about 7 MB smaller",
+    "No more separate AI chats. Whatever you say goes on in one talk, so “what was that restaurant from last week?” just works.",
+    "Acci notes what you tell it about yourself. Open Memory to see it, forget it, search past talk or erase it all. It stays on your computer.",
+    "Say “fix the lunch picker” or “put it in the store” while talking and the AI takes you there."
+   ],
+   "ko": {
+    "title": "맥에서 Acci가 자리를 덜 차지해요, 하나로 이어지는 대화, 볼 수 있는 기억",
+    "items": [
+     "[맥] 앱이 7MB쯤 작아졌어요",
+     "이제 AI 채팅을 따로 만들지 않아요. 런처에서 한 말이 하나로 이어져서, “지난주에 말한 식당 뭐였지”라고 물어도 찾아 줘요.",
+     "나에 대해 말해 준 걸 기억해요. ‘기억’에서 보고, 잊게 하고, 지난 얘기를 찾고, 모두 지울 수 있어요. 전부 이 컴퓨터에만 있어요.",
+     "얘기하다가 “엔빵 고쳐줘”, “그거 스토어에 올려줘”라고 하면 바로 그 확장으로 넘어가요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.263",
+   "date": "2026-12-26T04:24:35Z",
+   "note": "A playground for your bird in Control My Bird and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.263.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.263/Acci-0.5.263.dmg",
+    "Acci-0.5.263.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.263/Acci-0.5.263.zip",
+    "acci-0.5.263-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.263/acci-0.5.263-win-x64.zip",
+    "Acci-Setup-0.5.263.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.263/Acci-Setup-0.5.263.exe"
+   }
+  },
+  {
+   "v": "0.5.262.13",
+   "date": "2026-12-23T06:05:40Z",
+   "note": "Nest Island's screen is easier to read",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.13-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/acci-dev-0.5.262.13-win-x64.zip",
+    "AcciDev-Setup-0.5.262.13.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.13/AcciDev-Setup-0.5.262.13.exe",
+    "AcciDev-0.5.262.13.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.13/AcciDev-0.5.262.13.dmg",
+    "AcciDev-0.5.262.13.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.13/AcciDev-0.5.262.13.zip"
+   },
+   "title": "Nest Island at a glance",
+   "items": [
+    "The island's stage, how many birds live there and how many are eggs now read at a glance.",
+    "My bird, Another bird and Whole island moved to the bottom middle.",
+    "Words stay readable over white clouds."
+   ],
+   "ko": {
+    "title": "둥지섬이 한눈에 읽혀요",
+    "items": [
+     "섬이 몇 단계인지, 새가 모두 몇 마리인지, 그중 알이 몇 개인지 한눈에 보여요.",
+     "내 새·다른 새·섬 전체 버튼이 아래 가운데로 옮겨졌어요.",
+     "흰 구름이 뒤로 지나가도 글자가 잘 읽혀요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.12",
+   "date": "2026-12-23T05:58:37Z",
+   "note": "The launcher works out what you mean",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/acci-dev-0.5.262.12-win-x64.zip",
+    "AcciDev-Setup-0.5.262.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.12/AcciDev-Setup-0.5.262.12.exe",
+    "AcciDev-0.5.262.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.dmg",
+    "AcciDev-0.5.262.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.12/AcciDev-0.5.262.12.zip"
+   },
+   "title": "The launcher works out what you mean",
+   "items": [
+    "Type anything the way you'd say it: questions go to your AI, look-ups to the web, and “make me something that…” starts a new extension.",
+    "Read wrong? Tab reads the same words another way, and your pick is remembered.",
+    "Name an extension you made and say what to change, and you land in its chat with those words said."
+   ],
+   "ko": {
+    "title": "아무 말이나 쳐도 알아들어요",
+    "items": [
+     "말하듯 치면 돼요. 질문은 AI에게, 찾을 거리는 웹으로, “…하는 거 만들어줘”는 새 확장 만들기로 가요.",
+     "다르게 읽혔으면 Tab을 눌러요. 같은 말을 다른 뜻으로 읽고, 고른 건 다음에도 기억해요.",
+     "내가 만든 확장 이름을 부르며 고칠 걸 말하면, 그 대화가 열리고 말이 바로 전해져요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.11",
+   "date": "2026-12-23T05:47:47Z",
+   "note": "The changelog window reads in your language.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.11/acci-dev-0.5.262.11-win-x64.zip",
+    "AcciDev-Setup-0.5.262.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.11/AcciDev-Setup-0.5.262.11.exe",
+    "AcciDev-0.5.262.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.11/AcciDev-0.5.262.11.dmg",
+    "AcciDev-0.5.262.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.11/AcciDev-0.5.262.11.zip"
+   },
+   "title": "The changelog window reads in your language",
+   "items": [
+    "The Changelog window shows the same words as the updates page, in English or Korean"
+   ],
+   "ko": {
+    "title": "변경 기록 창이 내 언어로 보여요",
+    "items": [
+     "변경 기록 창이 업데이트 내역 페이지와 같은 글을 영어나 한국어로 보여 줘요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.10",
+   "date": "2026-12-23T05:28:14Z",
+   "note": "The privacy policy says the site counts visits and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/acci-dev-0.5.262.10-win-x64.zip",
+    "AcciDev-Setup-0.5.262.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.10/AcciDev-Setup-0.5.262.10.exe",
+    "AcciDev-0.5.262.10.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.dmg",
+    "AcciDev-0.5.262.10.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.10/AcciDev-0.5.262.10.zip"
+   },
+   "title": "The privacy policy says the site counts visits and 1 more",
+   "items": [
+    "The website now counts visits and where they came from, without keeping IP addresses. The privacy policy says so.",
+    "Every press of Space is a wing beat: press again to climb, let go to glide",
+    "Turn in the air with ← and →, and run again right after landing",
+    "↓ drops off a window, and the bird can fly over to your other screens"
+   ],
+   "ko": {
+    "title": "개인정보 처리방침에 사이트 방문 집계를 적었어요, 내 새 조작하기에서 자유롭게 날 수 있어요",
+    "items": [
+     "소개 사이트에 온 수와 어디서 왔는지를 세요. IP 주소는 남기지 않고, 개인정보 처리방침에도 적었어요.",
+     "스페이스를 누를 때마다 날갯짓해요. 연달아 누르면 더 높이 오르고, 떼면 미끄러지듯 내려와요",
+     "공중에서도 ← →로 방향을 바꾸고, 내려앉자마자 다시 달려요",
+     "↓로 창에서 내려오고, 옆이나 위아래 화면으로도 날아가요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.9",
+   "date": "2026-12-23T05:20:41Z",
+   "note": "Nest Island shows how many birds live there in one big number",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/acci-dev-0.5.262.9-win-x64.zip",
+    "AcciDev-Setup-0.5.262.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.9/AcciDev-Setup-0.5.262.9.exe",
+    "AcciDev-0.5.262.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.dmg",
+    "AcciDev-0.5.262.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.9/AcciDev-0.5.262.9.zip"
+   },
+   "title": "Nest Island counts everyone in one number",
+   "items": [
+    "The big number at the top now includes eggs, with the eggs waiting to hatch noted next to it."
+   ],
+   "ko": {
+    "title": "둥지섬에 사는 새가 모두 몇 마리인지 한눈에 보여요",
+    "items": [
+     "위쪽 큰 숫자가 이제 알까지 더한 총 새 수예요. 그중 부화를 기다리는 알이 몇 개인지는 옆에 따로 보여요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.8",
+   "date": "2026-12-23T05:12:09Z",
+   "note": "The intro site is ready for the open beta and counts which links visitors come from.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/acci-dev-0.5.262.8-win-x64.zip",
+    "AcciDev-Setup-0.5.262.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.8/AcciDev-Setup-0.5.262.8.exe",
+    "AcciDev-0.5.262.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.dmg",
+    "AcciDev-0.5.262.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.8/AcciDev-0.5.262.8.zip"
+   },
+   "items": []
+  },
+  {
+   "v": "0.5.262.7",
+   "date": "2026-12-23T05:01:01Z",
+   "note": "Extensions from the Store are safer to install",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/acci-dev-0.5.262.7-win-x64.zip",
+    "AcciDev-Setup-0.5.262.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.7/AcciDev-Setup-0.5.262.7.exe",
+    "AcciDev-0.5.262.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.dmg",
+    "AcciDev-0.5.262.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.7/AcciDev-0.5.262.7.zip"
+   },
+   "title": "Extensions from the Store are safer",
+   "items": [
+    "A new version that asks for more permissions or sites is checked again before you get it",
+    "An extension taken out of the Store turns off by itself, and Acci tells you",
+    "Publish to Store asks who gets your extension before sending it"
+   ],
+   "ko": {
+    "title": "스토어 확장을 더 안심하고 받아요",
+    "items": [
+     "더 많은 권한이나 사이트를 요구하는 새 버전은 다시 확인을 거친 뒤에 나와요",
+     "스토어에서 내려간 확장은 저절로 꺼지고, Acci가 알려 줘요",
+     "'스토어에 올리기'는 보내기 전에 누가 받을지 먼저 물어봐요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.6",
+   "date": "2026-12-23T04:54:00Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.262.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.6/AcciDev-0.5.262.6.dmg",
+    "AcciDev-0.5.262.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.6/AcciDev-0.5.262.6.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
+   "v": "0.5.262.5",
+   "date": "2026-12-23T04:42:57Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.5/acci-dev-0.5.262.5-win-x64.zip",
+    "AcciDev-Setup-0.5.262.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.5/AcciDev-Setup-0.5.262.5.exe",
+    "AcciDev-0.5.262.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.5/AcciDev-0.5.262.5.dmg",
+    "AcciDev-0.5.262.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.5/AcciDev-0.5.262.5.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
+   "v": "0.5.262.4",
+   "date": "2026-12-23T04:32:43Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.4/acci-dev-0.5.262.4-win-x64.zip",
+    "AcciDev-Setup-0.5.262.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.4/AcciDev-Setup-0.5.262.4.exe",
+    "AcciDev-0.5.262.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.4/AcciDev-0.5.262.4.dmg",
+    "AcciDev-0.5.262.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.4/AcciDev-0.5.262.4.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
+   "v": "0.5.262.3",
+   "date": "2026-12-23T03:41:45Z",
+   "note": "Read whole articles in the launcher: `define` now opens them right there.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/acci-dev-0.5.262.3-win-x64.zip",
+    "AcciDev-Setup-0.5.262.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.3/AcciDev-Setup-0.5.262.3.exe",
+    "AcciDev-0.5.262.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.dmg",
+    "AcciDev-0.5.262.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.3/AcciDev-0.5.262.3.zip"
+   },
+   "title": "Read whole articles in the launcher",
+   "items": [
+    "Type define and a word, then press Enter on Wikipedia, the dictionary or NamuWiki to read all of it without leaving the launcher.",
+    "Your connected AI can summarize the word too, when you press Enter on its row.",
+    "Esc returns to the same row. ⌘↩ (Ctrl+Enter on Windows) opens the browser."
+   ],
+   "ko": {
+    "title": "런처 안에서 문서 전체를 읽어요",
+    "items": [
+     "define 뒤에 낱말을 치고 위키백과·사전·나무위키 줄에서 Enter하면 런처 안에서 전체 내용을 읽어요.",
+     "연결한 AI의 요약도 그 줄에서 Enter하면 볼 수 있어요.",
+     "Esc는 보던 줄로 돌아가고, ⌘↩(윈도우는 Ctrl+Enter)는 브라우저로 열어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.2",
+   "date": "2026-12-23T03:26:07Z",
+   "note": "The bird always stands on its floor",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/acci-dev-0.5.262.2-win-x64.zip",
+    "AcciDev-Setup-0.5.262.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.2/AcciDev-Setup-0.5.262.2.exe",
+    "AcciDev-0.5.262.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.dmg",
+    "AcciDev-0.5.262.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.2/AcciDev-0.5.262.2.zip"
+   },
+   "title": "The bird always stands on its floor",
+   "items": [
+    "[Mac] With two or more displays, the bird no longer floats above the bottom of the screen or shows only the top of its head.",
+    "[Mac] Opening Send Feedback while the bird was away could stop the launcher from showing until Acci was restarted. Fixed.",
+    "The bird flies between displays the way they are arranged, over the edge they share.",
+    "The bird stands only on the window you are using, and comes down as soon as you switch to another one.",
+    "The hearts when you stroke the bird are bigger and easier to see."
+   ],
+   "ko": {
+    "title": "새가 늘 바닥에 제대로 서요",
+    "items": [
+     "[맥] 모니터가 둘 이상일 때 새가 바닥 위에 떠 있거나 머리 윗부분만 보이던 것을 고쳤어요.",
+     "[맥] 새가 나가 있을 때 피드백 보내기를 열면 Acci를 다시 켤 때까지 런처가 안 뜨기도 하던 것을 고쳤어요.",
+     "새가 모니터 배치대로, 맞닿은 쪽을 지나 날아다녀요.",
+     "새는 지금 쓰는 창에만 올라서고, 다른 창으로 바꾸면 바로 내려와요.",
+     "쓰다듬을 때 나오는 하트가 더 크고 잘 보여요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.262.1",
+   "date": "2026-12-23T03:18:11Z",
+   "note": "The feedback page shows options to decide on",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.262.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.1/acci-dev-0.5.262.1-win-x64.zip",
+    "AcciDev-Setup-0.5.262.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.262.1/AcciDev-Setup-0.5.262.1.exe",
+    "AcciDev-0.5.262.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.dmg",
+    "AcciDev-0.5.262.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.262.1/AcciDev-0.5.262.1.zip"
+   },
+   "items": [
+    "The owner's feedback page lists options with a recommendation on items that need a decision, and takes other instructions or questions."
+   ]
+  },
+  {
+   "v": "0.5.262",
+   "date": "2026-12-23T06:05:03Z",
+   "note": "Fly your bird freely in Control My Bird and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.262.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.dmg",
+    "Acci-0.5.262.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.262/Acci-0.5.262.zip",
+    "acci-0.5.262-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/acci-0.5.262-win-x64.zip",
+    "Acci-Setup-0.5.262.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.262/Acci-Setup-0.5.262.exe"
+   }
+  },
+  {
+   "v": "0.5.261.3",
+   "date": "2026-12-22T12:06:19Z",
+   "note": "Your bird brings AI answers to the launcher",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.261.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.3/acci-dev-0.5.261.3-win-x64.zip",
+    "AcciDev-Setup-0.5.261.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.261.3/AcciDev-Setup-0.5.261.3.exe"
+   },
+   "title": "Your bird brings AI answers",
+   "items": [
+    "Opening the launcher no longer makes your bird hop onto it. It keeps doing what it was doing, so feed, play and wash start right away.",
+    "When an AI answer takes a moment, a bird that can fly leaves the screen to fetch it, lands on the launcher with a letter and drops it in.",
+    "Fixed a bird stuck at the bottom of a display with only its head showing after you touched it in the air."
+   ],
+   "ko": {
+    "title": "새가 AI 답을 물어다 줘요",
+    "items": [
+     "런처를 열어도 이제 새가 올라타지 않아요. 하던 걸 계속하니까 밥 주기, 놀아 주기, 씻기기도 바로 돼요.",
+     "AI 답이 조금 걸리면 날 수 있는 새가 화면 밖으로 날아가서, 답이 나올 때 편지를 물고 런처에 앉아 툭 내려놓아요.",
+     "날고 있는 새를 만지면 화면 아래에 머리만 보인 채 멈추던 문제를 고쳤어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.261.2",
+   "date": "2026-12-22T11:52:37Z",
+   "note": "Define shows more than a dictionary",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Define shows more than a dictionary",
+   "items": [
+    "Type define and a word or idea: the dictionary meaning and a Wikipedia overview show together, with your AI one row away.",
+    "The kind you pick, dictionary, Wikipedia or AI, goes first next time.",
+    "A single word typed alone has a row that opens its meaning and overview."
+   ],
+   "ko": {
+    "title": "define이 사전 말고도 보여 줘요",
+    "items": [
+     "define 뒤에 낱말이나 개념을 치면 사전의 뜻과 위키백과 개요가 함께 나오고, AI에게도 바로 물을 수 있어요.",
+     "사전, 위키백과, AI 중 고른 종류가 다음엔 맨 위로 와요.",
+     "낱말 하나만 쳐도 ‘뜻·개요 보기’ 줄로 바로 열 수 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.261.1",
+   "date": "2026-12-22T11:12:22Z",
+   "note": "Your bird takes your feedback and flies off with it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird delivers your feedback",
+   "items": [
+    "A bird that can fly sits on the Send Feedback window and peeks at what you write",
+    "When you send, the window folds into a letter, and the bird bows and flies off with it",
+    "If it couldn't be sent, the letter unfolds again with your words still there"
+   ],
+   "ko": {
+    "title": "새가 피드백을 전해 줘요",
+    "items": [
+     "날 수 있는 새가 피드백 창에 올라앉아 뭐라고 쓰는지 기웃거려요",
+     "보내면 창이 편지로 접히고, 새가 꾸벅 인사하고 가지고 날아가요",
+     "못 보냈으면 편지가 다시 펴지고 쓰던 글이 그대로 있어요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.261",
+   "date": "2026-12-22T12:26:59Z",
+   "note": "Your bird delivers your feedback and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.261.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.dmg",
+    "Acci-0.5.261.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.261/Acci-0.5.261.zip",
+    "acci-0.5.261-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/acci-0.5.261-win-x64.zip",
+    "Acci-Setup-0.5.261.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.261/Acci-Setup-0.5.261.exe"
+   }
+  },
+  {
+   "v": "0.5.260.1",
+   "date": "2026-12-22T10:32:33Z",
+   "note": "Shortcut clashes are easier to sort out.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Shortcut clashes are easier to sort out",
+   "items": [
+    "[Mac] The clash window reads another app's shortcut as it is set right now, not its default.",
+    "[Mac] When the keys you move something to also open another app, the clash window says so and has a button to open that app and change it there.",
+    "[Mac] Settings › General updates its clash warning at once after you move a shortcut."
+   ],
+   "ko": {
+    "title": "단축키 겹침을 풀기 쉬워졌어요",
+    "items": [
+     "[맥] 겹침 창이 다른 앱 단축키를 기본값이 아니라 지금 정해 둔 값으로 읽어요.",
+     "[맥] 옮길 키가 다른 앱도 연다면 겹침 창이 알려 주고, 그 앱을 열어 바꿀 수 있는 버튼이 있어요.",
+     "[맥] 단축키를 옮기면 설정 › 일반의 겹침 경고가 바로 바뀌어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.260",
+   "date": "2026-12-22T11:04:14Z",
+   "note": "Shortcut clashes are easier to sort out and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.260.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.dmg",
+    "Acci-0.5.260.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.260/Acci-0.5.260.zip",
+    "acci-0.5.260-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/acci-0.5.260-win-x64.zip",
+    "Acci-Setup-0.5.260.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.260/Acci-Setup-0.5.260.exe"
+   }
+  },
+  {
+   "v": "0.5.259.4",
+   "date": "2026-12-22T10:18:51Z",
+   "note": "A dropped bird falls, then opens its wings just above the ground",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird opens its wings just above the ground",
+   "items": [
+    "A dropped bird falls fast, then opens its wings near the ground; good fliers land softly, young ones may tumble"
+   ],
+   "ko": {
+    "title": "새가 땅 바로 앞에서 날개를 펴요",
+    "items": [
+     "놓은 새는 빠르게 떨어지다가 땅 앞에서 낙하산처럼 날개를 펴요. 잘 나는 새는 사뿐히, 어린 새는 넘어지기도 해요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.259.3",
+   "date": "2026-12-22T10:12:27Z",
+   "note": "Send Feedback opens in the middle of your screen and closes as soon as you send.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Send Feedback closes right away",
+   "items": [
+    "[Mac] The Send Feedback window opens in the middle of the screen you are on.",
+    "The window closes the moment you send. If it can't be sent, it comes back with your note and why."
+   ],
+   "ko": {
+    "title": "피드백을 보내면 창이 바로 닫혀요",
+    "items": [
+     "[맥] 피드백 보내기 창이 지금 보는 화면 가운데에 열려요.",
+     "보내자마자 창이 닫히고 피드백은 뒤에서 가요. 못 보내면 적은 글과 까닭을 들고 창이 다시 나와요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.259.2",
+   "date": "2026-12-22T10:05:04Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
+   "v": "0.5.259.1",
+   "date": "2026-12-22T09:57:15Z",
+   "note": "The launcher learns what you meant",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "The launcher learns what you meant",
+   "items": [
+    "Choose AI, web or dictionary for a word once, and it comes first next time",
+    "Searches for pictures, news, videos or maps put web search first"
+   ],
+   "ko": {
+    "title": "런처가 원하는 걸 배워요",
+    "items": [
+     "어떤 말에서 AI·웹·사전 중 하나를 고르면 다음에 같은 말을 칠 때 그게 맨 위에 와요",
+     "사진·뉴스·영상·지도를 찾는 말이면 웹 검색이 먼저 나와요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.259",
+   "date": "2026-12-22T10:16:38Z",
+   "note": "The calculator converts units and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.259.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.dmg",
+    "Acci-0.5.259.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.259/Acci-0.5.259.zip",
+    "acci-0.5.259-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/acci-0.5.259-win-x64.zip",
+    "Acci-Setup-0.5.259.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.259/Acci-Setup-0.5.259.exe"
+   }
+  },
+  {
+   "v": "0.5.258.4",
+   "date": "2026-12-22T09:47:51Z",
+   "note": "Your bird comes down like it means it",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird comes down like it means it",
+   "items": [
+    "When the launcher closes, your bird dives down quickly",
+    "Drop your bird and it falls, then opens its wings near the ground; grown birds land softly"
+   ],
+   "ko": {
+    "title": "새가 더 새답게 내려와요",
+    "items": [
+     "런처를 닫으면 새가 스스로 빠르게 내려가요",
+     "새를 놓으면 처음엔 떨어지다가 땅 앞에서 날개를 펴요. 다 자랄수록 사뿐히 앉아요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.258.3",
+   "date": "2026-12-22T09:41:27Z",
+   "note": "The calculator converts units",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "The calculator converts units",
+   "items": [
+    "Type 1 inch, 72f, 5 lb to kg or 100 km/h mph and get the answer right away",
+    "Length, weight, area, volume, speed, temperature, data and time"
+   ],
+   "ko": {
+    "title": "계산기가 단위를 바꿔 줘요",
+    "items": [
+     "1인치, 30평, 72f, 5 lb to kg, 1인치는 몇 cm처럼 치면 바로 답이 나와요",
+     "길이·무게·넓이·부피·속도·온도·데이터·시간, 평·근·돈 같은 단위도 돼요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.258.2",
+   "date": "2026-12-22T09:34:56Z",
+   "note": "Your bird moves between screens the way they are arranged",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird follows your screen layout",
+   "items": [
+    "[Mac] Your bird crosses to another screen through the edge where they meet, also for screens stacked up and down"
+   ],
+   "ko": {
+    "title": "새가 모니터 배치대로 오가요",
+    "items": [
+     "[맥] 다른 화면으로 갈 때 두 화면이 맞닿은 변으로 나가 맞은편 같은 자리로 들어와요. 위아래로 놓인 화면도요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.258.1",
+   "date": "2026-12-22T09:22:31Z",
+   "note": "Settings sync keeps changes from every Mac",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Settings sync keeps both changes",
+   "items": [
+    "[Mac] Two Macs changing different parts of a setting no longer overwrite each other",
+    "An AI chat that couldn't be saved now says so"
+   ],
+   "ko": {
+    "title": "설정 싱크가 두 기기의 변경을 다 지켜요",
+    "items": [
+     "[맥] 두 맥에서 같은 설정의 다른 부분을 바꾸면 둘 다 남아요",
+     "AI 대화를 저장하지 못하면 답 아래에 알려요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.258",
+   "date": "2026-12-22T09:45:08Z",
+   "note": "Your bird follows your screen layout and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.258.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.258/Acci-0.5.258.dmg",
+    "Acci-0.5.258.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.258/Acci-0.5.258.zip",
+    "acci-0.5.258-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.258/acci-0.5.258-win-x64.zip",
+    "Acci-Setup-0.5.258.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.258/Acci-Setup-0.5.258.exe"
+   }
+  },
+  {
+   "v": "0.5.257.4",
+   "date": "2026-12-22T08:21:49Z",
+   "note": "AI remembers more of the chat when your question needs it",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "AI remembers the chat when it matters",
+   "items": [
+    "Refer back to something said earlier, or ask for code or analysis, and the AI sees much more of the conversation",
+    "Quick questions stay fast"
+   ],
+   "ko": {
+    "title": "필요할 때 AI가 앞 대화를 더 기억해요",
+    "items": [
+     "'아까 말한 거'처럼 앞 대화를 가리키거나 코드·분석을 부탁하면 AI가 대화를 훨씬 더 많이 봐요",
+     "가벼운 질문은 그대로 빨라요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.257.3",
+   "date": "2026-12-22T08:13:56Z",
+   "note": "The launcher no longer closes on its own when your bird comes over, and the bird no longer flies back and forth.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "The bird no longer closes the launcher",
+   "items": [
+    "[Mac] The launcher no longer closes by itself when your bird lands on it.",
+    "The bird flies to the launcher in one smooth flight, and no longer goes back and forth.",
+    "When the launcher closes, the bird lands right below instead of flying back."
+   ],
+   "ko": {
+    "title": "새가 런처를 닫지 않아요",
+    "items": [
+     "[맥] 새가 런처에 앉을 때 런처가 저절로 닫히지 않아요.",
+     "새가 한 번에 매끄럽게 날아와 런처에 앉고, 이리저리 오가지 않아요.",
+     "런처를 닫으면 새가 원래 자리로 돌아가지 않고 바로 아래에 내려앉아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.257.2",
+   "date": "2026-12-22T08:05:19Z",
+   "note": "Esc in clipboard history goes back to the launcher again",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Esc in clipboard history goes back to the launcher again",
+   "items": [
+    "[Mac] After closing clipboard history opened with its shortcut, the launcher shortcut opens the launcher again, not clipboard history."
+   ],
+   "ko": {
+    "title": "클립보드 기록에서 esc를 누르면 다시 런처로 돌아가요",
+    "items": [
+     "[맥] 단축키로 연 클립보드 기록을 닫은 뒤 런처 단축키를 누르면 클립보드 기록이 아니라 런처가 열려요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.257.1",
+   "date": "2026-12-22T07:59:12Z",
+   "note": "Fixes for extensions, web search, AI answers and file search",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Search and AI answers fixed",
+   "items": [
+    "Web search keeps & + # in what you typed",
+    "[Mac] Korean in AI answers no longer breaks, and an answer cut short says so",
+    "[Windows] File search finds new files and old files with the exact name"
+   ],
+   "ko": {
+    "title": "검색과 AI 답을 고쳤어요",
+    "items": [
+     "웹 검색에서 & + #가 그대로 들어가요",
+     "[맥] AI 답의 한글이 깨지지 않고, 중간에 끊긴 답은 끊겼다고 알려요",
+     "[윈도우] 파일 검색이 새 파일과 이름이 딱 맞는 오래된 파일도 찾아요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.257",
+   "date": "2026-12-22T08:26:29Z",
+   "note": "The bird no longer closes the launcher and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.257.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.dmg",
+    "Acci-0.5.257.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.257/Acci-0.5.257.zip",
+    "acci-0.5.257-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/acci-0.5.257-win-x64.zip",
+    "Acci-Setup-0.5.257.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.257/Acci-Setup-0.5.257.exe"
+   }
+  },
+  {
+   "v": "0.5.256.23",
+   "date": "2026-12-22T07:14:12Z",
+   "note": "CI checks that owner tools stay hidden.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": []
+  },
+  {
+   "v": "0.5.256.22",
+   "date": "2026-12-22T07:08:29Z",
+   "note": "Closing the launcher no longer leaves a faint trace behind.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "No trace left after closing the launcher",
+   "items": [
+    "[Mac] The closed launcher left a faint outline (and sometimes a tooltip) where it was. It now leaves nothing on screen.",
+    "[Windows] A tooltip or menu that was open when the launcher closed now closes with it."
+   ],
+   "ko": {
+    "title": "런처를 닫아도 자국이 남지 않아요",
+    "items": [
+     "[맥] 런처를 닫으면 그 자리에 흐린 테두리(가끔 말풍선)가 남던 것을 고쳤어요.",
+     "[윈도우] 런처를 닫을 때 떠 있던 말풍선·메뉴도 같이 닫혀요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.21",
+   "date": "2026-12-22T07:00:43Z",
+   "note": "When the launcher is far away, your bird no longer flies all the way across your screens to reach it and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "A calmer arrival on the launcher",
+   "items": [
+    "When the launcher opens on another screen or far away, your bird slips off the side of its screen and glides down from just above the launcher, instead of flying all the way across.",
+    "Close the launcher while it is on its way, and it goes straight back to where it was."
+   ],
+   "ko": {
+    "title": "런처로 오는 새가 차분해졌어요",
+    "items": [
+     "런처가 다른 화면이나 멀리서 열리면, 새가 화면을 가로질러 날아오지 않고 제 화면 옆으로 살짝 빠졌다가 런처 바로 위에서 내려앉아요.",
+     "오는 도중에 런처를 닫으면 원래 있던 자리로 바로 돌아가요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.20",
+   "date": "2026-12-22T06:52:44Z",
+   "note": "Developer tools now follow the signed-in developer account.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": [
+    "Developer-only commands show only while signed in with the developer account, in both apps, and nowhere else."
+   ]
+  },
+  {
+   "v": "0.5.256.19",
+   "date": "2026-12-22T06:44:51Z",
+   "note": "If you already use another window manager, Acci leaves its keys alone.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Acci leaves your window manager's keys alone",
+   "items": [
+    "Window Management doesn't take its shortcuts until you allow Accessibility.",
+    "On a fresh install, Window Management starts off if another window manager is already on your computer. Turn it on any time.",
+    "If your window keys overlap with another window manager, a tip shows you where to change them.",
+    "[Windows] Win + arrow keys are left to your snapping tool when it already uses them.",
+    "Turned-off extensions stop listening entirely, including Clipboard History."
+   ],
+   "ko": {
+    "title": "쓰던 창 관리 앱의 키를 건드리지 않아요",
+    "items": [
+     "손쉬운 사용을 허용하기 전에는 창 관리 단축키를 잡지 않아요.",
+     "새로 깔 때 다른 창 관리 앱이 있으면 창 관리는 꺼진 채로 시작해요. 언제든 켤 수 있어요.",
+     "창 관리 키가 다른 창 관리 앱과 겹치면 바꾸는 곳을 팁으로 알려 줘요.",
+     "[윈도우] 스냅 도구가 이미 쓰는 윈도우 키 + 방향키는 그 도구에 맡겨요.",
+     "끈 확장은 클립보드 기록까지 아무것도 듣지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.18",
+   "date": "2026-12-22T06:37:29Z",
+   "note": "Owner accounts may take reserved usernames.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": []
+  },
+  {
+   "v": "0.5.256.17",
+   "date": "2026-12-22T06:28:31Z",
+   "note": "The daily usage signal also says which Nest Island bird is on the device, so usage counts stay accurate.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": [
+    "The daily usage signal now includes your bird's public Nest Island id, so a device and its bird are counted as one person."
+   ]
+  },
+  {
+   "v": "0.5.256.16",
+   "date": "2026-12-22T06:21:13Z",
+   "note": "Search no longer lists stray copies of apps.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Search shows each app once",
+   "items": [
+    "[Mac] An app shows once, from where it's installed. Old copies in other folders (an unzipped download, a backup, an installer disk) and the files inside app bundles no longer fill the results."
+   ],
+   "ko": {
+    "title": "검색에 앱이 한 번만 나와요",
+    "items": [
+     "[맥] 앱은 설치된 곳의 것 한 줄만 나와요. 다른 폴더의 옛 복사본(풀어 둔 다운로드, 백업, 설치 디스크)과 앱 꾸러미 안 파일이 더는 결과를 채우지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.15",
+   "date": "2026-12-22T06:13:37Z",
+   "note": "Clipboard history, the launcher and the feedback window no longer fight over the keyboard.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Clipboard history and the launcher keep the keyboard straight",
+   "items": [
+    "Closing clipboard history (Esc or its shortcut again) gives the keyboard back to the window you were writing in, such as the feedback window.",
+    "Clipboard history opened from a launcher search goes back to that search; opened over an AI chat, it keeps the chat, and a pick goes into the chat's field.",
+    "A picked entry pastes into the window that was in front when the launcher came up.",
+    "[Mac] Picking up or nudging your bird no longer makes it jump for a frame."
+   ],
+   "ko": {
+    "title": "클립보드 기록과 런처가 키보드를 헷갈리지 않아요",
+    "items": [
+     "클립보드 기록을 닫으면(esc나 단축키 한 번 더) 쓰던 창(피드백 창 같은)으로 키보드가 돌아가요.",
+     "런처 검색에서 연 클립보드 기록은 그 검색으로 돌아가고, AI 대화 위에서 열면 대화는 그대로 두고 고른 것이 대화 칸에 들어가요.",
+     "고른 기록은 런처를 열기 전에 앞에 있던 창에 붙여넣어져요.",
+     "[맥] 새를 들거나 살짝 옮길 때 한 프레임 튀던 게 없어졌어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.14",
+   "date": "2026-12-22T06:02:32Z",
+   "note": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "One sign-in, one account",
+   "items": [
+    "Acci and Acci Dev open the same account for the same Apple or Google sign-in: the same bird, profile, friends and settings.",
+    "Switching accounts is clean: signing out clears that account from this device, and the next account brings its own bird.",
+    "Your profile picture shows this account's bird."
+   ],
+   "ko": {
+    "title": "로그인 하나에 계정 하나",
+    "items": [
+     "같은 Apple·Google 로그인이면 Acci와 Acci Dev가 같은 계정이에요. 새·프로필·친구·설정이 같아요.",
+     "계정을 바꿔도 깔끔해요. 로그아웃하면 이 기기에서 그 계정 것이 비워지고, 다음 계정은 자기 새를 데려와요.",
+     "계정 사진에 이 계정의 새가 보여요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.13",
+   "date": "2026-12-22T05:50:23Z",
+   "note": "Feedback page: filters answer at once and no longer repeat cards.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": []
+  },
+  {
+   "v": "0.5.256.12",
+   "date": "2026-12-22T04:51:05Z",
+   "note": "Acci on the egg adoption screen has the new closed beak too.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Acci's new beak on the adoption screen",
+   "items": [
+    "On the egg adoption screen, Acci the magpie now has the same closed beak as every other bird, and still opens it to carry your egg."
+   ],
+   "ko": {
+    "title": "알 분양 화면의 아치도 새 부리예요",
+    "items": [
+     "알 분양 화면에서 안내하는 까치 아치도 다른 새들처럼 다문 새 부리예요. 알을 물 때는 그대로 부리를 벌려요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.11",
+   "date": "2026-12-22T04:29:24Z",
+   "note": "Every bird now has the new closed beak, not only grown-ups.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "New beaks for every bird",
+   "items": [
+    "Stubbies and the guide magpie now have the same closed, tapered beak as young and adult birds. Chicks keep their open yellow mouths.",
+    "Birds on the Nest Island have the new beaks too."
+   ],
+   "ko": {
+    "title": "모든 새에게 새 부리",
+    "items": [
+     "땅딸이와 안내자 까치도 어린 새·성체처럼 입 다문 새 부리가 됐어요. 새끼는 노란 입 그대로예요.",
+     "둥지섬 새들도 새 부리로 보여요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.10",
+   "date": "2026-12-22T04:23:54Z",
+   "note": "Closes the feedback issues a merged PR fixes.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": []
+  },
+  {
+   "v": "0.5.256.9",
+   "date": "2026-12-22T04:12:50Z",
+   "note": "Add friends by searching their username and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Add friends by username",
+   "items": [
+    "Type friends and a username, then press Enter to send a request",
+    "Requests you get are on top: accept or decline them right there",
+    "When someone asks, the empty launcher tells you",
+    "Friend codes, invite links and email search are gone"
+   ],
+   "ko": {
+    "title": "유저네임으로 친구 추가",
+    "items": [
+     "friends 뒤에 유저네임을 치고 Enter를 누르면 친구 요청을 보내요",
+     "받은 요청은 맨 위에 있어요. 바로 수락하거나 거절해요",
+     "누가 친구 요청을 보내면 빈 런처에 알려 줘요",
+     "친구 코드·초대 링크·이메일로 찾기는 없어졌어요"
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.8",
+   "date": "2026-12-22T04:05:07Z",
+   "note": "Send Feedback opens its own window, with up to 10 screenshots you can view, remove and reorder and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Send Feedback opens its own window and 1 more",
+   "items": [
+    "It stays open while you use other apps, and Clipboard History pastes right into it",
+    "Screenshots sit on their own row below your text: click to see larger, × to remove, drag to reorder, up to 10",
+    "If a paste can't be attached, it says why",
+    "With an unfinished draft, choose Continue Draft or New Feedback first",
+    "Getting your first egg offers two choices: without signing in, or signing in first. Pick one with the arrows or the pointer and it says what changes.",
+    "Onboarding keeps going when another app shares your launcher shortcut: keep it for Acci, pick other keys, or change it in that app while onboarding waits.",
+    "A shortcut you turned off in another app no longer shows up as a clash."
+   ],
+   "ko": {
+    "title": "피드백 보내기가 따로 뜨는 창으로 열려요, 로그인 없이도, 로그인하고도 알을 받아요",
+    "items": [
+     "다른 앱을 써도 창이 남아 있고, 클립보드 기록에서 고르면 바로 붙어요",
+     "스크린샷은 글 아래 따로 된 줄에 보여요. 눌러서 크게 보고, ×로 빼고, 끌어서 순서를 바꿔요. 10장까지예요",
+     "붙이지 못하면 왜인지 알려 줘요",
+     "적다 만 피드백이 있으면 이어 쓸지 새로 쓸지 먼저 물어요",
+     "첫 알을 받을 때 로그인 없이 받기와 로그인하고 받기 두 가지가 나와요. 방향키나 마우스로 고르면 무엇이 다른지 알려 줘요.",
+     "런처 단축키를 다른 앱도 쓰면 온보딩이 멈추지 않아요. 그 키를 아치에 쓰거나, 다른 키를 고르거나, 온보딩을 연 채로 그 앱에서 바꿀 수 있어요.",
+     "다른 앱에서 꺼 둔 단축키는 이제 겹침으로 보이지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.7",
+   "date": "2026-12-22T04:03:10Z",
+   "note": "Your bird always lives on Nest Island.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird is always on Nest Island",
+   "items": [
+    "The Show my bird on Nest Island switch is gone, so your bird always lives on the island. You can still choose whether others see its name."
+   ],
+   "ko": {
+    "title": "내 새는 늘 둥지섬에 있어요",
+    "items": [
+     "‘둥지섬에 내 새 보이기’ 스위치를 없앴어요. 내 새는 늘 둥지섬에 살고, 다른 사람에게 이름을 보일지만 고를 수 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.6",
+   "date": "2026-12-22T03:57:24Z",
+   "note": "Rare eggs are easier to find, and the odds drop in order by grade.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "title": "Rare eggs are easier to find",
+   "items": [
+    "Egg odds now drop step by step with each Red List grade: Least Concern 55%, Near Threatened 25%, Vulnerable 12%, Endangered 6%, Critically Endangered 2%.",
+    "Birds in the same grade share its odds equally, so threatened birds hatch far more often than before."
+   ],
+   "ko": {
+    "title": "귀한 알을 더 자주 만나요",
+    "items": [
+     "알 확률이 적색목록 등급마다 차례로 떨어져요: 관심대상 55%, 준위협 25%, 취약 12%, 위기 6%, 위급 2%.",
+     "같은 등급의 새는 그 확률을 똑같이 나눠 가져서, 위기에 놓인 새가 예전보다 훨씬 자주 깨어나요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.4",
+   "date": "2026-12-22T03:49:35Z",
+   "note": "Nest Island's words now float over the island.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Nest Island's words float over the island",
+   "items": [
+    "No more cards: the island name, its stage and how many birds live there float over the scene, numbers large.",
+    "The stage has a gauge toward the next stage. Hover it to see how many more birds it takes.",
+    "What the birds are up to scrolls up from the bottom left like a chat log and fades away at the top.",
+    "Lines that repeated the buttons and the always-on mouse guide are gone."
+   ],
+   "ko": {
+    "title": "둥지섬 글자가 섬 위에 떠요",
+    "items": [
+     "카드 배경이 없어지고 섬 이름, 단계, 새 수가 섬 위에 떠요. 숫자는 크게 보여요.",
+     "단계 옆 게이지로 다음 단계까지 얼마나 남았는지 보여요. 마우스를 올리면 몇 마리 더 모여야 하는지 나와요.",
+     "새들 소식은 왼쪽 아래에서 채팅처럼 아래에서 올라오고 위로 가며 흐려져요.",
+     "버튼과 겹치던 안내 줄과 늘 떠 있던 마우스 안내를 뺐어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.3",
+   "date": "2026-12-22T03:41:55Z",
+   "note": "The feedback page shows what is applied, what needs a decision, and what is not checked yet and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": [
+    "The feedback page shows what is applied, what needs a decision, and what is not checked yet.",
+    "The stats page shows the total number of users, matched by device whether signed in or not."
+   ]
+  },
+  {
+   "v": "0.5.256.2",
+   "date": "2026-12-22T03:33:22Z",
+   "note": "Your bird only grows when you click it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Your bird grows only when you click it",
+   "items": [
+    "A bird that is ready to grow waits for your click. Stroking it with the cursor, dropping it, or caring for it no longer makes it grow by surprise. Grow Up in the launcher still works."
+   ],
+   "ko": {
+    "title": "새는 눌러 줄 때만 자라요",
+    "items": [
+     "자랄 준비가 된 새는 눌러 줄 때까지 기다려요. 커서로 쓰다듬거나 끌어다 놓거나 돌봐 줘도 갑자기 자라지 않아요. 런처의 Grow Up도 그대로 돼요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256.1",
+   "date": "2026-12-22T01:55:37Z",
+   "note": "Sleeping birds on Nest Island show a clear Z.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "title": "Sleeping birds on Nest Island show a clear Z",
+   "items": [
+    "The little \"z\" over sleeping birds on Nest Island looked like an \"I\". It is a Z now."
+   ],
+   "ko": {
+    "title": "둥지섬에서 자는 새 위에 Z가 또렷해졌어요",
+    "items": [
+     "둥지섬에서 자는 새 위로 올라가는 z가 I처럼 보이던 것을 Z 모양으로 고쳤어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.256",
+   "date": "2026-12-22T07:18:38Z",
+   "note": "Add friends by username and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.256.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.256/Acci-0.5.256.dmg",
+    "Acci-0.5.256.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.256/Acci-0.5.256.zip",
+    "acci-0.5.256-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.256/acci-0.5.256-win-x64.zip",
+    "Acci-Setup-0.5.256.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.256/Acci-Setup-0.5.256.exe"
+   }
+  }
+ ]
+}
