@@ -1,6 +1,57 @@
 {
  "versions": [
   {
+   "v": "0.5.265.11",
+   "date": "2026-12-28T06:57:00Z",
+   "note": "The privacy page now covers the web island's weather.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.265.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/acci-dev-0.5.265.11-win-x64.zip",
+    "AcciDev-Setup-0.5.265.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/AcciDev-Setup-0.5.265.11.exe",
+    "AcciDev-0.5.265.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.dmg",
+    "AcciDev-0.5.265.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.zip"
+   },
+   "title": "The privacy page covers the web island's weather",
+   "items": [
+    "If you allow your location on the web island, your rough location is used only to ask for the weather, and it isn't sent to Acci's server."
+   ],
+   "ko": {
+    "title": "개인정보 안내에 웹 둥지섬의 날씨를 적었어요",
+    "items": [
+     "웹 둥지섬에서 위치를 허용하면 대략의 위치로 날씨만 물어보고, Acci 서버에는 보내지 않아요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.265.10",
+   "date": "2026-12-28T06:51:28Z",
+   "note": "Extensions speak both languages without being asked.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {},
+   "title": "Extensions speak both languages",
+   "items": [
+    "The example extensions in the store talk in English when Acci is in English, and in Korean when it is in Korean.",
+    "Extensions you make in the launcher always get both languages."
+   ],
+   "ko": {
+    "title": "확장이 두 언어로 나와요",
+    "items": [
+     "스토어의 예시 확장 넷이 Acci가 한국어면 한국어로, 영어면 영어로 나와요.",
+     "런처에서 만드는 확장은 말하지 않아도 두 언어를 갖춰요."
+    ]
+   }
+  },
+  {
    "v": "0.5.265.9",
    "date": "2026-12-28T05:50:54Z",
    "note": "Typing bird shows one row now, and its commands come in sets",
@@ -1669,47 +1720,6 @@
     "items": [
      "땅딸이와 안내자 까치도 어린 새·성체처럼 입 다문 새 부리가 됐어요. 새끼는 노란 입 그대로예요.",
      "둥지섬 새들도 새 부리로 보여요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.10",
-   "date": "2026-12-22T04:23:54Z",
-   "note": "Closes the feedback issues a merged PR fixes.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
-  },
-  {
-   "v": "0.5.256.9",
-   "date": "2026-12-22T04:12:50Z",
-   "note": "Add friends by searching their username and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Add friends by username",
-   "items": [
-    "Type friends and a username, then press Enter to send a request",
-    "Requests you get are on top: accept or decline them right there",
-    "When someone asks, the empty launcher tells you",
-    "Friend codes, invite links and email search are gone"
-   ],
-   "ko": {
-    "title": "유저네임으로 친구 추가",
-    "items": [
-     "friends 뒤에 유저네임을 치고 Enter를 누르면 친구 요청을 보내요",
-     "받은 요청은 맨 위에 있어요. 바로 수락하거나 거절해요",
-     "누가 친구 요청을 보내면 빈 런처에 알려 줘요",
-     "친구 코드·초대 링크·이메일로 찾기는 없어졌어요"
     ]
    }
   }
