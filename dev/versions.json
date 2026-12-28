@@ -1,6 +1,26 @@
 {
  "versions": [
   {
+   "v": "0.5.266.4",
+   "date": "2026-12-28T08:17:24Z",
+   "note": "The account server can carry a visit between two friends' birds.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.266.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/acci-dev-0.5.266.4-win-x64.zip",
+    "AcciDev-Setup-0.5.266.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/AcciDev-Setup-0.5.266.4.exe",
+    "AcciDev-0.5.266.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.dmg",
+    "AcciDev-0.5.266.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.zip"
+   },
+   "items": [
+    "The server part of visiting a friend's bird, not used by the app yet"
+   ]
+  },
+  {
    "v": "0.5.266.3",
    "date": "2026-12-28T07:56:19Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1715,32 +1735,6 @@
      "런처 검색에서 연 클립보드 기록은 그 검색으로 돌아가고, AI 대화 위에서 열면 대화는 그대로 두고 고른 것이 대화 칸에 들어가요.",
      "고른 기록은 런처를 열기 전에 앞에 있던 창에 붙여넣어져요.",
      "[맥] 새를 들거나 살짝 옮길 때 한 프레임 튀던 게 없어졌어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.14",
-   "date": "2026-12-22T06:02:32Z",
-   "note": "One sign-in is one account in Acci and Acci Dev, and switching accounts is clean.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "One sign-in, one account",
-   "items": [
-    "Acci and Acci Dev open the same account for the same Apple or Google sign-in: the same bird, profile, friends and settings.",
-    "Switching accounts is clean: signing out clears that account from this device, and the next account brings its own bird.",
-    "Your profile picture shows this account's bird."
-   ],
-   "ko": {
-    "title": "로그인 하나에 계정 하나",
-    "items": [
-     "같은 Apple·Google 로그인이면 Acci와 Acci Dev가 같은 계정이에요. 새·프로필·친구·설정이 같아요.",
-     "계정을 바꿔도 깔끔해요. 로그아웃하면 이 기기에서 그 계정 것이 비워지고, 다음 계정은 자기 새를 데려와요.",
-     "계정 사진에 이 계정의 새가 보여요."
     ]
    }
   }
