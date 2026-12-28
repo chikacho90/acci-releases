@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.267.2",
+   "date": "2026-12-28T10:01:14Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.267.1",
    "date": "2026-12-28T09:48:23Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1712,21 +1727,6 @@
      "오는 도중에 런처를 닫으면 원래 있던 자리로 바로 돌아가요."
     ]
    }
-  },
-  {
-   "v": "0.5.256.20",
-   "date": "2026-12-22T06:52:44Z",
-   "note": "Developer tools now follow the signed-in developer account.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Developer-only commands show only while signed in with the developer account, in both apps, and nowhere else."
-   ]
   }
  ]
 }
