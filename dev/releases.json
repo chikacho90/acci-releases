@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.15",
-  "name": "Acci Dev 0.5.267.15",
+  "tag_name": "v0.5.267.16",
+  "name": "Acci Dev 0.5.267.16",
   "draft": false,
   "prerelease": false,
-  "body": "Signing in is safer\n\n- When you finish signing in, your browser comes straight back to the Acci on this computer. What you see and press is the same as before.\n\n<!-- ko -->\n\n로그인이 더 안전해졌어요\n\n- 로그인을 마치면 브라우저가 이 컴퓨터의 Acci로 바로 돌아와요. 보이는 화면과 누르는 것은 전과 같아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.15",
+  "body": "Command names and typing now follow your system language.\n\n- Command, extension and settings names show in your system language, like the rest of Acci. The other language's names still find them.\n- The launcher opens in the same language as the names: Korean typing on a Korean system, English everywhere else. Words typed with the wrong keyboard still find the right thing.\n- Prefer it as it was? Settings › Launcher › Typing › Always English keeps English typing and English names\n\n<!-- ko -->\n\n명령 이름과 입력이 시스템 언어를 따라요\n\n- 명령·확장·설정 이름이 시스템 언어로 보여요. 영어 이름으로 쳐도 그대로 찾아요.\n- 런처도 이름과 같은 언어로 열려서 바로 한국어로 칠 수 있어요.\n- 예전처럼 쓰려면 설정 › 런처 › 입력에서 '항상 영어'를 고르세요\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.16",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.15.dmg",
-    "size": 18633283,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.dmg",
-    "sha256": "4304c4e29f23003e1e60803378b897447acbb787dde6bfb259fd6e72a3cdd92e"
+    "name": "AcciDev-0.5.267.16.zip",
+    "size": 14763149,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.zip",
+    "sha256": "ec7d01156f4990ec62174b58a0511c7110b266220f39387a63cd005bcc069a0d"
    },
    {
-    "name": "AcciDev-0.5.267.15.zip",
-    "size": 14758082,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.zip",
-    "sha256": "96de2f43112b1180bdcea7921c959d556e928662941f90d6d89cbfa20f6377d9"
+    "name": "AcciDev-0.5.267.16.dmg",
+    "size": 18637369,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.dmg",
+    "sha256": "beb2e7c65b3cd255f36fb38ecbb8ec0afeef3eab12a2b3a1021f6e85c5a982ea"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.15",
-  "name": "Acci Dev Windows 0.5.267.15",
+  "tag_name": "win-v0.5.267.16",
+  "name": "Acci Dev Windows 0.5.267.16",
   "draft": false,
   "prerelease": false,
-  "body": "Signing in is safer\n\n- When you finish signing in, your browser comes straight back to the Acci on this computer. What you see and press is the same as before.\n\n<!-- ko -->\n\n로그인이 더 안전해졌어요\n\n- 로그인을 마치면 브라우저가 이 컴퓨터의 Acci로 바로 돌아와요. 보이는 화면과 누르는 것은 전과 같아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.15",
+  "body": "Command names and typing now follow your system language.\n\n- Command, extension and settings names show in your system language, like the rest of Acci. The other language's names still find them.\n- The launcher opens in the same language as the names: Korean typing on a Korean system, English everywhere else. Words typed with the wrong keyboard still find the right thing.\n- Prefer it as it was? Settings › Launcher › Typing › Always English keeps English typing and English names\n\n<!-- ko -->\n\n명령 이름과 입력이 시스템 언어를 따라요\n\n- 명령·확장·설정 이름이 시스템 언어로 보여요. 영어 이름으로 쳐도 그대로 찾아요.\n- 런처도 이름과 같은 언어로 열려서 바로 한국어로 칠 수 있어요.\n- 예전처럼 쓰려면 설정 › 런처 › 입력에서 '항상 영어'를 고르세요\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.16",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.15-win-x64.zip",
-    "size": 104981077,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.15/acci-dev-0.5.267.15-win-x64.zip",
-    "sha256": "3c67853eb2794be6969ad1eca2201ceee4069c67a371783ceed56102c43e54da"
+    "name": "acci-dev-0.5.267.16-win-x64.zip",
+    "size": 104982050,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/acci-dev-0.5.267.16-win-x64.zip",
+    "sha256": "93a0ea1d6c5337571f162b05a51ab585e2c6a4cf1f3585116b3cf90522ac6ab1"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.15.exe",
-    "size": 76404861,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.15/AcciDev-Setup-0.5.267.15.exe",
-    "sha256": "0741c3eb0c96c8e13570c972ffb9d0aadb64ac4e0d9cce6e3351fbda24ffea22"
+    "name": "AcciDev-Setup-0.5.267.16.exe",
+    "size": 76426284,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/AcciDev-Setup-0.5.267.16.exe",
+    "sha256": "8f5ddfc30277cabec9966ca3c85be7feec08a7434ebeb21e424ca30602533d6b"
    }
   ]
  }
