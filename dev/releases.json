@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.19",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.19.zip",
-    "size": 14773419,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.19/AcciDev-0.5.267.19.zip",
-    "sha256": "6e832aef5dfd73c9db150362896e1d6f75e6f588de9271d0fbdfbf2bc929b66b"
-   },
-   {
     "name": "AcciDev-0.5.267.19.dmg",
     "size": 18649509,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.19/AcciDev-0.5.267.19.dmg",
     "sha256": "6303b0990dc7e314f1580a090891628054617862feb055233cf784fee064d77a"
+   },
+   {
+    "name": "AcciDev-0.5.267.19.zip",
+    "size": 14773419,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.19/AcciDev-0.5.267.19.zip",
+    "sha256": "6e832aef5dfd73c9db150362896e1d6f75e6f588de9271d0fbdfbf2bc929b66b"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.18",
-  "name": "Acci Dev Windows 0.5.267.18",
+  "tag_name": "win-v0.5.267.20",
+  "name": "Acci Dev Windows 0.5.267.20",
   "draft": false,
   "prerelease": false,
-  "body": "On Nest Island, every species has its own size now, from the egg on.\n\n- Nest Island: birds stand at their real relative sizes. A sparrow is small, an eagle is big, an ostrich looks over them all, and you can tell the eggs and chicks apart by size too.\n- The difference is softened a little, so the smallest birds are still easy to see and the biggest don't hide the rest.\n- In a nest, big eggs sit at the back and small ones in front. Yours may have changed places in its nest once.\n- Your bird on the desktop keeps the size you picked in Settings.\n\n<!-- ko -->\n\n둥지섬의 새가 알부터 종마다 제 크기예요.\n\n- 둥지섬: 새들이 실제 크기 차이대로 서 있어요. 참새는 작고, 독수리는 크고, 타조는 모두를 내려다봐요. 알과 새끼도 크기로 구별돼요.\n- 차이는 조금 줄여서 보여 줘요. 가장 작은 새도 잘 보이고, 가장 큰 새도 다른 새를 가리지 않아요.\n- 둥지 안에서는 큰 알이 뒤에, 작은 알이 앞에 놓여요. 내 알의 자리가 둥지 안에서 한 번 바뀌었을 수 있어요.\n- 바탕화면의 내 새는 설정에서 고른 크기 그대로예요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.18",
+  "body": "Tips you've already seen stay seen when you sign in on another computer\n\n- Tips you've tried, skipped or hidden are kept with your account. Sign in on a new or freshly set up Mac or PC and they don't start over.\n- Showing hidden tips again works on your other computers too.\n- Tips about one computer, like permissions or a shortcut clash, still show up where they're needed.\n\n<!-- ko -->\n\n이미 본 팁은 다른 컴퓨터에서 로그인해도 다시 나오지 않아요\n\n- 해 봤거나 넘겼거나 숨긴 팁을 계정에 기억해 둬요. 새로 설치한 맥이나 PC에서 로그인해도 처음부터 다시 나오지 않아요.\n- 숨긴 팁 다시 보기를 하면 다른 컴퓨터에서도 다시 나와요.\n- 권한이나 단축키 겹침처럼 그 컴퓨터에만 해당하는 팁은 필요한 곳에서 그대로 나와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.20",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.18-win-x64.zip",
-    "size": 104988880,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.18/acci-dev-0.5.267.18-win-x64.zip",
-    "sha256": "a9f3dd7516fa4d24ea4d2d8e12f616f133721aca9e73785da65d4229437c4a63"
+    "name": "acci-dev-0.5.267.20-win-x64.zip",
+    "size": 104994162,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.20/acci-dev-0.5.267.20-win-x64.zip",
+    "sha256": "043107ea5403f37e8b1ebcfbd9f8d4ba09c067ec40b1e586c671e063e0d14609"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.18.exe",
-    "size": 76427047,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.18/AcciDev-Setup-0.5.267.18.exe",
-    "sha256": "3152af26b6dbf135fc23724fc68cdd01cc38d43b736636d692f573d5a878dbb2"
+    "name": "AcciDev-Setup-0.5.267.20.exe",
+    "size": 76423593,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.20/AcciDev-Setup-0.5.267.20.exe",
+    "sha256": "0a74a0292237194d0c16738a714c50dec12bfa4207f53d7398c6cea92baf5568"
    }
   ]
  }
