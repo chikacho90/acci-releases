@@ -1,6 +1,31 @@
 {
  "versions": [
   {
+   "v": "0.5.267.15",
+   "date": "2026-12-28T13:09:29Z",
+   "note": "Signing in is safer",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.dmg",
+    "AcciDev-0.5.267.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.zip"
+   },
+   "title": "Signing in is safer",
+   "items": [
+    "When you finish signing in, your browser comes straight back to the Acci on this computer. What you see and press is the same as before."
+   ],
+   "ko": {
+    "title": "로그인이 더 안전해졌어요",
+    "items": [
+     "로그인을 마치면 브라우저가 이 컴퓨터의 Acci로 바로 돌아와요. 보이는 화면과 누르는 것은 전과 같아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.14",
    "date": "2026-12-28T12:58:14Z",
    "note": "Keep Acci on the Windows taskbar, one click away and 2 more",
@@ -1790,30 +1815,6 @@
     "win": false
    },
    "files": {}
-  },
-  {
-   "v": "0.5.258.4",
-   "date": "2026-12-22T09:47:51Z",
-   "note": "Your bird comes down like it means it",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Your bird comes down like it means it",
-   "items": [
-    "When the launcher closes, your bird dives down quickly",
-    "Drop your bird and it falls, then opens its wings near the ground; grown birds land softly"
-   ],
-   "ko": {
-    "title": "새가 더 새답게 내려와요",
-    "items": [
-     "런처를 닫으면 새가 스스로 빠르게 내려가요",
-     "새를 놓으면 처음엔 떨어지다가 땅 앞에서 날개를 펴요. 다 자랄수록 사뿐히 앉아요"
-    ]
-   }
   }
  ]
 }
