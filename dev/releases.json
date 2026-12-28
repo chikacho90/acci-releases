@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.266.5",
-  "name": "Acci Dev 0.5.266.5",
+  "tag_name": "v0.5.266.6",
+  "name": "Acci Dev 0.5.266.6",
   "draft": false,
   "prerelease": false,
-  "body": "woo birds shows whose bird each one is, and lists the longest-kept birds first.\n\n- `woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.266.5",
+  "body": "Visit a friend, bird to bird (Windows, Acci Dev only for now)\n\n- Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.\n- When a friend's bird comes to you, yours flies over to greet it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.266.6",
   "assets": [
    {
-    "name": "AcciDev-0.5.266.5.dmg",
-    "size": 18340639,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.dmg",
-    "sha256": "a75b78a0ff4c38c8b3a01a0f1853bf54ef445fbf6251d177afa58bafd3ce3277"
+    "name": "AcciDev-0.5.266.6.zip",
+    "size": 14488163,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.zip",
+    "sha256": "8647c11c8f0e34f7f7545151d42ab8a07c3f00a3bd9e0b456a926747da5d7564"
    },
    {
-    "name": "AcciDev-0.5.266.5.zip",
-    "size": 14488171,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.zip",
-    "sha256": "2dee7da182a4297af63a9a74afc3415ad89b147d9fdb128ea6af8561d6138834"
+    "name": "AcciDev-0.5.266.6.dmg",
+    "size": 18340601,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.dmg",
+    "sha256": "542cf1ea8f9f5965ea6d9bb2a680d2a4db15386ee6a2498114403afce27f00ec"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.266.5",
-  "name": "Acci Dev Windows 0.5.266.5",
+  "tag_name": "win-v0.5.266.6",
+  "name": "Acci Dev Windows 0.5.266.6",
   "draft": false,
   "prerelease": false,
-  "body": "woo birds shows whose bird each one is, and lists the longest-kept birds first.\n\n- `woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.266.5",
+  "body": "Visit a friend, bird to bird (Windows, Acci Dev only for now)\n\n- Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.\n- When a friend's bird comes to you, yours flies over to greet it.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.266.6",
   "assets": [
    {
-    "name": "acci-dev-0.5.266.5-win-x64.zip",
-    "size": 104899867,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/acci-dev-0.5.266.5-win-x64.zip",
-    "sha256": "ea5236035d1c761cbc71516469c7a37fd3395ec97b19ebe273246740d83e6ef8"
+    "name": "acci-dev-0.5.266.6-win-x64.zip",
+    "size": 104936823,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/acci-dev-0.5.266.6-win-x64.zip",
+    "sha256": "225d34c246e5439dfddd1093e3bf49b67fb93ac886a76712b510b83b4eb8c4b9"
    },
    {
-    "name": "AcciDev-Setup-0.5.266.5.exe",
-    "size": 76358009,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/AcciDev-Setup-0.5.266.5.exe",
-    "sha256": "deec828a07676ff74c925bbf8c288e94570f75c03e561a675e070def86d85513"
+    "name": "AcciDev-Setup-0.5.266.6.exe",
+    "size": 76388302,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/AcciDev-Setup-0.5.266.6.exe",
+    "sha256": "7520b3bb1c32687e0d982c86c04ab29f10c92e178ee36f42379e859d04bc7821"
    }
   ]
  }
