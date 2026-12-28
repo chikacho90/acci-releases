@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.265.8",
+   "date": "2026-12-28T05:36:23Z",
+   "note": "Your bird keeps an eye on your AI tasks.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.265.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.8/AcciDev-0.5.265.8.dmg",
+    "AcciDev-0.5.265.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.8/AcciDev-0.5.265.8.zip"
+   },
+   "title": "Your bird keeps an eye on your AI tasks",
+   "items": [
+    "Give Claude Code or Codex something that takes over a minute, and your bird puts a stone in the corner of your screen",
+    "When it's done or needs you, your bird pecks at the stone. Click it to open that conversation",
+    "Off at first: turn it on in Settings › Bird › What It Does"
+   ],
+   "ko": {
+    "title": "새가 AI 작업을 챙겨 줘요",
+    "items": [
+     "Claude Code나 Codex에 1분 넘게 걸리는 일을 맡기면 새가 돌멩이를 하나 물어다 화면 구석에 놓아요",
+     "다 됐거나 답이 필요하면 새가 돌멩이를 콕콕 쪼아요. 누르면 그 대화가 열려요",
+     "처음엔 꺼져 있어요. 설정 › Bird › 새가 하는 일에서 켜요"
+    ]
+   }
+  },
+  {
    "v": "0.5.265.7",
    "date": "2026-12-28T05:25:49Z",
    "note": "The store speaks Korean when Acci does.",
@@ -1685,30 +1714,6 @@
     "title": "내 새는 늘 둥지섬에 있어요",
     "items": [
      "‘둥지섬에 내 새 보이기’ 스위치를 없앴어요. 내 새는 늘 둥지섬에 살고, 다른 사람에게 이름을 보일지만 고를 수 있어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.6",
-   "date": "2026-12-22T03:57:24Z",
-   "note": "Rare eggs are easier to find, and the odds drop in order by grade.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": false
-   },
-   "files": {},
-   "title": "Rare eggs are easier to find",
-   "items": [
-    "Egg odds now drop step by step with each Red List grade: Least Concern 55%, Near Threatened 25%, Vulnerable 12%, Endangered 6%, Critically Endangered 2%.",
-    "Birds in the same grade share its odds equally, so threatened birds hatch far more often than before."
-   ],
-   "ko": {
-    "title": "귀한 알을 더 자주 만나요",
-    "items": [
-     "알 확률이 적색목록 등급마다 차례로 떨어져요: 관심대상 55%, 준위협 25%, 취약 12%, 위기 6%, 위급 2%.",
-     "같은 등급의 새는 그 확률을 똑같이 나눠 가져서, 위기에 놓인 새가 예전보다 훨씬 자주 깨어나요."
     ]
    }
   }
