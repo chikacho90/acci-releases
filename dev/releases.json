@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.14",
-  "name": "Acci Dev 0.5.267.14",
+  "tag_name": "v0.5.267.15",
+  "name": "Acci Dev 0.5.267.15",
   "draft": false,
   "prerelease": false,
-  "body": "Keep Acci on the Windows taskbar, one click away and 2 more\n\n- [Windows] Type `pin` to keep Acci on the taskbar. Windows asks first, and then one click on the icon opens the launcher. Needs a recent Windows 11.\n- [Windows] Type `bluetooth`, `printer` or `wi-fi` and that page of Windows Settings opens. Everyday words work too, like `headphones`, `wallpaper` or `uninstall`.\n- Ask on the first screen and the magpie flies off and comes back with the answer.\n\n<!-- ko -->\n\n작업 표시줄에 Acci 두기, 런처에서 바로 여는 윈도우 설정, 소개 사이트가 새로 시작해요\n\n- [윈도우] ‘고정’을 치면 Acci를 작업 표시줄에 둘 수 있어요. 윈도우가 먼저 물어보고, 그다음부터 아이콘을 누르면 런처가 열려요. 최근 윈도우 11에서 돼요.\n- [윈도우] ‘블루투스’, ‘프린터’, ‘와이파이’를 치면 그 설정이 바로 열려요. ‘이어폰’, ‘배경화면’, ‘프로그램 삭제’처럼 평소 쓰는 말로도 돼요.\n- 첫 화면에서 물어보면 까치가 날아갔다가 답을 물고 돌아와요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.14",
+  "body": "Signing in is safer\n\n- When you finish signing in, your browser comes straight back to the Acci on this computer. What you see and press is the same as before.\n\n<!-- ko -->\n\n로그인이 더 안전해졌어요\n\n- 로그인을 마치면 브라우저가 이 컴퓨터의 Acci로 바로 돌아와요. 보이는 화면과 누르는 것은 전과 같아요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.14.dmg",
-    "size": 18610374,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.dmg",
-    "sha256": "118ffe5378007b70e8bda78082e35e7902a5a526c4831dc5a102e749abe1fcf2"
+    "name": "AcciDev-0.5.267.15.zip",
+    "size": 14758082,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.zip",
+    "sha256": "96de2f43112b1180bdcea7921c959d556e928662941f90d6d89cbfa20f6377d9"
    },
    {
-    "name": "AcciDev-0.5.267.14.zip",
-    "size": 14736227,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.14/AcciDev-0.5.267.14.zip",
-    "sha256": "38e611b5e6467df6d3a47f5a9274e21a0b5643875b44093f898a86e8616edd2f"
+    "name": "AcciDev-0.5.267.15.dmg",
+    "size": 18633283,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.15/AcciDev-0.5.267.15.dmg",
+    "sha256": "4304c4e29f23003e1e60803378b897447acbb787dde6bfb259fd6e72a3cdd92e"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.14",
-  "name": "Acci Dev Windows 0.5.267.14",
+  "tag_name": "win-v0.5.267.15",
+  "name": "Acci Dev Windows 0.5.267.15",
   "draft": false,
   "prerelease": false,
-  "body": "Keep Acci on the Windows taskbar, one click away and 2 more\n\n- [Windows] Type `pin` to keep Acci on the taskbar. Windows asks first, and then one click on the icon opens the launcher. Needs a recent Windows 11.\n- [Windows] Type `bluetooth`, `printer` or `wi-fi` and that page of Windows Settings opens. Everyday words work too, like `headphones`, `wallpaper` or `uninstall`.\n- Ask on the first screen and the magpie flies off and comes back with the answer.\n\n<!-- ko -->\n\n작업 표시줄에 Acci 두기, 런처에서 바로 여는 윈도우 설정, 소개 사이트가 새로 시작해요\n\n- [윈도우] ‘고정’을 치면 Acci를 작업 표시줄에 둘 수 있어요. 윈도우가 먼저 물어보고, 그다음부터 아이콘을 누르면 런처가 열려요. 최근 윈도우 11에서 돼요.\n- [윈도우] ‘블루투스’, ‘프린터’, ‘와이파이’를 치면 그 설정이 바로 열려요. ‘이어폰’, ‘배경화면’, ‘프로그램 삭제’처럼 평소 쓰는 말로도 돼요.\n- 첫 화면에서 물어보면 까치가 날아갔다가 답을 물고 돌아와요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.14",
+  "body": "Signing in is safer\n\n- When you finish signing in, your browser comes straight back to the Acci on this computer. What you see and press is the same as before.\n\n<!-- ko -->\n\n로그인이 더 안전해졌어요\n\n- 로그인을 마치면 브라우저가 이 컴퓨터의 Acci로 바로 돌아와요. 보이는 화면과 누르는 것은 전과 같아요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.15",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.14-win-x64.zip",
-    "size": 104976678,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/acci-dev-0.5.267.14-win-x64.zip",
-    "sha256": "a2b910097b09cab0b309829fa12232c7d49c4a51ef43ac1d53b72660c164a02c"
+    "name": "acci-dev-0.5.267.15-win-x64.zip",
+    "size": 104981077,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.15/acci-dev-0.5.267.15-win-x64.zip",
+    "sha256": "3c67853eb2794be6969ad1eca2201ceee4069c67a371783ceed56102c43e54da"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.14.exe",
-    "size": 76407278,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.14/AcciDev-Setup-0.5.267.14.exe",
-    "sha256": "1436d48a2ff8188c8e0176c01806711d1832f0f66e80c32cda253203907f9bff"
+    "name": "AcciDev-Setup-0.5.267.15.exe",
+    "size": 76404861,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.15/AcciDev-Setup-0.5.267.15.exe",
+    "sha256": "0741c3eb0c96c8e13570c972ffb9d0aadb64ac4e0d9cce6e3351fbda24ffea22"
    }
   ]
  }
