@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.265.4",
-  "name": "Acci Dev 0.5.265.4",
+  "tag_name": "v0.5.265.5",
+  "name": "Acci Dev 0.5.265.5",
   "draft": false,
   "prerelease": false,
-  "body": "The mini-games speak your language.\n\n- Splat Street 3D and Nest Grow now show their words in English, or in Korean when Acci is set to Korean.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.4",
+  "body": "The weather where you are is back on Nest Island.\n\n- Top right, on the line of the island's name: a small picture, the temperature and your city. On a phone it is one short line, so it hides little of the island.\n- On the web island your browser asks for your location first. Say no and the island is as it was, without the weather.\n- On a phone the island now fills the screen under the notch and the home bar, and the words keep clear of them.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.265.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.265.4.dmg",
-    "size": 18166585,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.4/AcciDev-0.5.265.4.dmg",
-    "sha256": "58def78bed68a3dd2532d4bf486e313fbd0c3d765bf11cdbebcf9cc6d5f70e5c"
+    "name": "AcciDev-0.5.265.5.zip",
+    "size": 14294678,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.zip",
+    "sha256": "48f6ad8871b914a08c99e28ea900619e3fd5e955e4ce0e6f7bb6c3e85efa8b2b"
    },
    {
-    "name": "AcciDev-0.5.265.4.zip",
-    "size": 14286746,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.4/AcciDev-0.5.265.4.zip",
-    "sha256": "91309a6549250de762039a781d9d53ebac37b7214b7c4515b2145082bb099a8c"
+    "name": "AcciDev-0.5.265.5.dmg",
+    "size": 18179009,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.dmg",
+    "sha256": "c1f04e0b0a446bf513a05f85572052e880811df81324696edce3157534d6344d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.265.4",
-  "name": "Acci Dev Windows 0.5.265.4",
+  "tag_name": "win-v0.5.265.5",
+  "name": "Acci Dev Windows 0.5.265.5",
   "draft": false,
   "prerelease": false,
-  "body": "The mini-games speak your language.\n\n- Splat Street 3D and Nest Grow now show their words in English, or in Korean when Acci is set to Korean.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.4",
+  "body": "The weather where you are is back on Nest Island.\n\n- Top right, on the line of the island's name: a small picture, the temperature and your city. On a phone it is one short line, so it hides little of the island.\n- On the web island your browser asks for your location first. Say no and the island is as it was, without the weather.\n- On a phone the island now fills the screen under the notch and the home bar, and the words keep clear of them.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.265.5",
   "assets": [
    {
-    "name": "acci-dev-0.5.265.4-win-x64.zip",
-    "size": 104842054,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/acci-dev-0.5.265.4-win-x64.zip",
-    "sha256": "3c65ac51b4089a7ee1c2bb01d04b9ee773075eb2a9112b8beba5002e45942dd1"
+    "name": "acci-dev-0.5.265.5-win-x64.zip",
+    "size": 104849542,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/acci-dev-0.5.265.5-win-x64.zip",
+    "sha256": "395706176b9fd120e59fea0c2da252b01e59aa6afab131dd1426a109000ea753"
    },
    {
-    "name": "AcciDev-Setup-0.5.265.4.exe",
-    "size": 76307070,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/AcciDev-Setup-0.5.265.4.exe",
-    "sha256": "1d76104f2f814bd2c1f2675afc9f239ce14fea29a91f8b9ead836bb1c24b1f01"
+    "name": "AcciDev-Setup-0.5.265.5.exe",
+    "size": 76311736,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/AcciDev-Setup-0.5.265.5.exe",
+    "sha256": "c1137374f34affe975a92dc77c9ab4bb588e5a918b4c71a9afd1720d8873e748"
    }
   ]
  }
