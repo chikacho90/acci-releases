@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.267.11",
+   "date": "2026-12-28T12:13:12Z",
+   "note": "Double-click your bird to open the launcher.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.267.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.dmg",
+    "AcciDev-0.5.267.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.11/AcciDev-0.5.267.11.zip"
+   },
+   "title": "Double-click your bird to open the launcher",
+   "items": [
+    "Double-click your bird and the launcher opens. Three clicks still make it dizzy.",
+    "Right-click your bird: Open Launcher is at the top, with its shortcut next to it"
+   ],
+   "ko": {
+    "title": "새를 두 번 누르면 런처가 열려요",
+    "items": [
+     "새를 빠르게 두 번 누르면 런처가 열려요. 세 번 누르면 여전히 어지러워해요.",
+     "새를 우클릭하면 맨 위에 '런처 열기'가 있고 옆에 단축키가 보여요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.10",
    "date": "2026-12-28T12:00:45Z",
    "note": "The intro site shows asking the way the app does it",
@@ -1771,18 +1798,6 @@
      "AI 대화를 저장하지 못하면 답 아래에 알려요"
     ]
    }
-  },
-  {
-   "v": "0.5.258",
-   "date": "2026-12-22T09:45:08Z",
-   "note": "Your bird follows your screen layout and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {}
   }
  ]
 }
