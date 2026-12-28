@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.265.5",
+   "date": "2026-12-28T04:49:04Z",
+   "note": "The weather where you are is back on Nest Island.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.265.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/acci-dev-0.5.265.5-win-x64.zip",
+    "AcciDev-Setup-0.5.265.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/AcciDev-Setup-0.5.265.5.exe",
+    "AcciDev-0.5.265.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.dmg",
+    "AcciDev-0.5.265.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.zip"
+   },
+   "title": "The weather is back on Nest Island",
+   "items": [
+    "Top right you see the weather where you are: a small picture, the temperature and your city. On a phone it is one short line beside the island's name.",
+    "On the web island, your browser asks for your location first. If you allow it, it also rains or snows there as it does outside your window."
+   ],
+   "ko": {
+    "title": "둥지섬에 날씨가 다시 보여요",
+    "items": [
+     "오른쪽 위에 지금 있는 곳의 날씨가 그림, 기온, 도시로 나와요. 휴대폰에서는 섬 이름 옆 짧은 한 줄이에요.",
+     "웹 둥지섬은 먼저 위치를 써도 되는지 물어요. 허용하면 창밖처럼 섬에도 비나 눈이 와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.265.4",
    "date": "2026-12-28T04:27:45Z",
    "note": "The mini-games speak your language.",
@@ -1677,28 +1706,6 @@
     "The feedback page shows what is applied, what needs a decision, and what is not checked yet.",
     "The stats page shows the total number of users, matched by device whether signed in or not."
    ]
-  },
-  {
-   "v": "0.5.256.2",
-   "date": "2026-12-22T03:33:22Z",
-   "note": "Your bird only grows when you click it.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Your bird grows only when you click it",
-   "items": [
-    "A bird that is ready to grow waits for your click. Stroking it with the cursor, dropping it, or caring for it no longer makes it grow by surprise. Grow Up in the launcher still works."
-   ],
-   "ko": {
-    "title": "새는 눌러 줄 때만 자라요",
-    "items": [
-     "자랄 준비가 된 새는 눌러 줄 때까지 기다려요. 커서로 쓰다듬거나 끌어다 놓거나 돌봐 줘도 갑자기 자라지 않아요. 런처의 Grow Up도 그대로 돼요."
-    ]
-   }
   }
  ]
 }
