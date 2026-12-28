@@ -1,6 +1,24 @@
 {
  "versions": [
   {
+   "v": "0.5.266.3",
+   "date": "2026-12-28T07:56:19Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.266.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.dmg",
+    "AcciDev-0.5.266.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ]
+  },
+  {
    "v": "0.5.266.2",
    "date": "2026-12-28T07:47:28Z",
    "note": "Installing an update closes the launcher right away.",
@@ -1723,19 +1741,6 @@
      "계정 사진에 이 계정의 새가 보여요."
     ]
    }
-  },
-  {
-   "v": "0.5.256.13",
-   "date": "2026-12-22T05:50:23Z",
-   "note": "Feedback page: filters answer at once and no longer repeat cards.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
   }
  ]
 }
