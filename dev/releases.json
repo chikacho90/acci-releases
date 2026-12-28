@@ -8,16 +8,16 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.18.zip",
-    "size": 14769967,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.18/AcciDev-0.5.267.18.zip",
-    "sha256": "11db52d25ff138bf1d0bccdb2c0555ffe4c87b0dfe2129fcf567b41b9c434357"
-   },
-   {
     "name": "AcciDev-0.5.267.18.dmg",
     "size": 18644261,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.18/AcciDev-0.5.267.18.dmg",
     "sha256": "27ee1aadd4baa3df742df898cfdf5e14e2c40f9be082638ce837960a43a4c141"
+   },
+   {
+    "name": "AcciDev-0.5.267.18.zip",
+    "size": 14769967,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.18/AcciDev-0.5.267.18.zip",
+    "sha256": "11db52d25ff138bf1d0bccdb2c0555ffe4c87b0dfe2129fcf567b41b9c434357"
    }
   ]
  },
