@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.19",
-  "name": "Acci Dev 0.5.267.19",
+  "tag_name": "v0.5.267.20",
+  "name": "Acci Dev 0.5.267.20",
   "draft": false,
   "prerelease": false,
-  "body": "Shortcut warnings go by the keys your other apps use now.\n\n- [Mac] If you moved another app off the launcher's keys, Acci no longer warns that they clash.\n- [Mac] With Settings › General open, the warning goes away by itself once you change the key in the other app.\n\n<!-- ko -->\n\n단축키 경고가 다른 앱이 지금 쓰는 키를 기준으로 나와요.\n\n- [맥] 다른 앱의 단축키를 이미 다른 키로 옮겨 뒀다면 런처 단축키와 겹친다고 하지 않아요.\n- [맥] 설정 › 일반을 열어 둔 채 그 앱에서 키를 바꾸면 경고가 저절로 사라져요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.19",
+  "body": "Tips you've already seen stay seen when you sign in on another computer\n\n- Tips you've tried, skipped or hidden are kept with your account. Sign in on a new or freshly set up Mac or PC and they don't start over.\n- Showing hidden tips again works on your other computers too.\n- Tips about one computer, like permissions or a shortcut clash, still show up where they're needed.\n\n<!-- ko -->\n\n이미 본 팁은 다른 컴퓨터에서 로그인해도 다시 나오지 않아요\n\n- 해 봤거나 넘겼거나 숨긴 팁을 계정에 기억해 둬요. 새로 설치한 맥이나 PC에서 로그인해도 처음부터 다시 나오지 않아요.\n- 숨긴 팁 다시 보기를 하면 다른 컴퓨터에서도 다시 나와요.\n- 권한이나 단축키 겹침처럼 그 컴퓨터에만 해당하는 팁은 필요한 곳에서 그대로 나와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.20",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.19.dmg",
-    "size": 18649509,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.19/AcciDev-0.5.267.19.dmg",
-    "sha256": "6303b0990dc7e314f1580a090891628054617862feb055233cf784fee064d77a"
+    "name": "AcciDev-0.5.267.20.zip",
+    "size": 14793116,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.20/AcciDev-0.5.267.20.zip",
+    "sha256": "2cb4058950d2bd4574c75647c1cfd73288460d041595a2764750ed1dc9b2d97a"
    },
    {
-    "name": "AcciDev-0.5.267.19.zip",
-    "size": 14773419,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.19/AcciDev-0.5.267.19.zip",
-    "sha256": "6e832aef5dfd73c9db150362896e1d6f75e6f588de9271d0fbdfbf2bc929b66b"
+    "name": "AcciDev-0.5.267.20.dmg",
+    "size": 18675069,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.20/AcciDev-0.5.267.20.dmg",
+    "sha256": "b71a5e9d991d11281c411d7a0c51f532fa7016a1449c538c22d9b445f89a6706"
    }
   ]
  },
