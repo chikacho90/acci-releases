@@ -243,6 +243,21 @@
    "items": []
   },
   {
+   "v": "0.5.265",
+   "date": "2026-12-28T06:46:12Z",
+   "note": "Your bird keeps an eye on your AI tasks and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.265.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.265/Acci-0.5.265.dmg",
+    "Acci-0.5.265.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.265/Acci-0.5.265.zip"
+   }
+  },
+  {
    "v": "0.5.264.10",
    "date": "2026-12-28T03:03:25Z",
    "note": "The bird's right-click menu is short now: just what you do with your bird.",
@@ -1693,40 +1708,6 @@
      "받은 요청은 맨 위에 있어요. 바로 수락하거나 거절해요",
      "누가 친구 요청을 보내면 빈 런처에 알려 줘요",
      "친구 코드·초대 링크·이메일로 찾기는 없어졌어요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.256.8",
-   "date": "2026-12-22T04:05:07Z",
-   "note": "Send Feedback opens its own window, with up to 10 screenshots you can view, remove and reorder and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Send Feedback opens its own window and 1 more",
-   "items": [
-    "It stays open while you use other apps, and Clipboard History pastes right into it",
-    "Screenshots sit on their own row below your text: click to see larger, × to remove, drag to reorder, up to 10",
-    "If a paste can't be attached, it says why",
-    "With an unfinished draft, choose Continue Draft or New Feedback first",
-    "Getting your first egg offers two choices: without signing in, or signing in first. Pick one with the arrows or the pointer and it says what changes.",
-    "Onboarding keeps going when another app shares your launcher shortcut: keep it for Acci, pick other keys, or change it in that app while onboarding waits.",
-    "A shortcut you turned off in another app no longer shows up as a clash."
-   ],
-   "ko": {
-    "title": "피드백 보내기가 따로 뜨는 창으로 열려요, 로그인 없이도, 로그인하고도 알을 받아요",
-    "items": [
-     "다른 앱을 써도 창이 남아 있고, 클립보드 기록에서 고르면 바로 붙어요",
-     "스크린샷은 글 아래 따로 된 줄에 보여요. 눌러서 크게 보고, ×로 빼고, 끌어서 순서를 바꿔요. 10장까지예요",
-     "붙이지 못하면 왜인지 알려 줘요",
-     "적다 만 피드백이 있으면 이어 쓸지 새로 쓸지 먼저 물어요",
-     "첫 알을 받을 때 로그인 없이 받기와 로그인하고 받기 두 가지가 나와요. 방향키나 마우스로 고르면 무엇이 다른지 알려 줘요.",
-     "런처 단축키를 다른 앱도 쓰면 온보딩이 멈추지 않아요. 그 키를 아치에 쓰거나, 다른 키를 고르거나, 온보딩을 연 채로 그 앱에서 바꿀 수 있어요.",
-     "다른 앱에서 꺼 둔 단축키는 이제 겹침으로 보이지 않아요."
     ]
    }
   }
