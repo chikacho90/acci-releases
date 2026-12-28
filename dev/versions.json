@@ -1,6 +1,27 @@
 {
  "versions": [
   {
+   "v": "0.5.266.6",
+   "date": "2026-12-28T09:21:39Z",
+   "note": "Visit a friend, bird to bird (Windows, Acci Dev only for now)",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.266.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/acci-dev-0.5.266.6-win-x64.zip",
+    "AcciDev-Setup-0.5.266.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/AcciDev-Setup-0.5.266.6.exe",
+    "AcciDev-0.5.266.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.dmg",
+    "AcciDev-0.5.266.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.zip"
+   },
+   "items": [
+    "Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.",
+    "When a friend's bird comes to you, yours flies over to greet it."
+   ]
+  },
+  {
    "v": "0.5.266.5",
    "date": "2026-12-28T08:55:39Z",
    "note": "woo birds shows whose bird each one is, and lists the longest-kept birds first.",
@@ -1707,28 +1728,6 @@
    "items": [
     "The daily usage signal now includes your bird's public Nest Island id, so a device and its bird are counted as one person."
    ]
-  },
-  {
-   "v": "0.5.256.16",
-   "date": "2026-12-22T06:21:13Z",
-   "note": "Search no longer lists stray copies of apps.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Search shows each app once",
-   "items": [
-    "[Mac] An app shows once, from where it's installed. Old copies in other folders (an unzipped download, a backup, an installer disk) and the files inside app bundles no longer fill the results."
-   ],
-   "ko": {
-    "title": "검색에 앱이 한 번만 나와요",
-    "items": [
-     "[맥] 앱은 설치된 곳의 것 한 줄만 나와요. 다른 폴더의 옛 복사본(풀어 둔 다운로드, 백업, 설치 디스크)과 앱 꾸러미 안 파일이 더는 결과를 채우지 않아요."
-    ]
-   }
   }
  ]
 }
