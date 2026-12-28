@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.267.16",
+   "date": "2026-12-28T13:20:35Z",
+   "note": "Command names and typing now follow your system language.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.16-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/acci-dev-0.5.267.16-win-x64.zip",
+    "AcciDev-Setup-0.5.267.16.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.16/AcciDev-Setup-0.5.267.16.exe",
+    "AcciDev-0.5.267.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.dmg",
+    "AcciDev-0.5.267.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.16/AcciDev-0.5.267.16.zip"
+   },
+   "title": "Names and typing follow your system language",
+   "items": [
+    "Command, extension and settings names show in your system language. The other language's names still find them.",
+    "The launcher opens in the same language as the names, so you can type them right away.",
+    "Prefer it as it was? Pick Always English in Settings › Launcher › Typing"
+   ],
+   "ko": {
+    "title": "명령 이름과 입력이 시스템 언어를 따라요",
+    "items": [
+     "명령·확장·설정 이름이 시스템 언어로 보여요. 영어 이름으로 쳐도 그대로 찾아요.",
+     "런처도 이름과 같은 언어로 열려서 바로 한국어로 칠 수 있어요.",
+     "예전처럼 쓰려면 설정 › 런처 › 입력에서 '항상 영어'를 고르세요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.15",
    "date": "2026-12-28T13:09:29Z",
    "note": "Signing in is safer",
@@ -1805,18 +1836,6 @@
      "사진·뉴스·영상·지도를 찾는 말이면 웹 검색이 먼저 나와요"
     ]
    }
-  },
-  {
-   "v": "0.5.259",
-   "date": "2026-12-22T10:16:38Z",
-   "note": "The calculator converts units and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {}
   }
  ]
 }
