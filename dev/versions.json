@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.267.23",
+   "date": "2026-12-29T02:56:58Z",
+   "note": "Type an English name the way it sounds in Korean and the launcher finds it",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.23-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.23/acci-dev-0.5.267.23-win-x64.zip",
+    "AcciDev-Setup-0.5.267.23.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.23/AcciDev-Setup-0.5.267.23.exe",
+    "AcciDev-0.5.267.23.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.23/AcciDev-0.5.267.23.dmg",
+    "AcciDev-0.5.267.23.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.23/AcciDev-0.5.267.23.zip"
+   },
+   "title": "Find English names by typing them in Hangul",
+   "items": [
+    "Type an English app name the way it sounds in Korean (캘린더 → Calendar) and the app comes up on top",
+    "Files with English names are found the same way (포트폴리오 → portfolio.pdf), and so are commands and your extensions' keywords",
+    "Files are also found when you typed on the wrong keyboard, Korean or English"
+   ],
+   "ko": {
+    "title": "영어 이름도 한글로 쳐서 찾아요",
+    "items": [
+     "영어 이름뿐인 앱도 소리 나는 대로 한글로 치면(캘린더 → Calendar) 맨 위에 나와요",
+     "영어 이름으로 저장한 파일(포트폴리오 → portfolio.pdf)과 명령, 직접 만든 확장의 여는 말도 똑같이 찾아요",
+     "한/영을 바꾸지 않고 친 말로도 파일을 찾아요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.22",
    "date": "2026-12-29T02:46:55Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1876,18 +1907,6 @@
      "못 보냈으면 편지가 다시 펴지고 쓰던 글이 그대로 있어요"
     ]
    }
-  },
-  {
-   "v": "0.5.261",
-   "date": "2026-12-22T12:26:59Z",
-   "note": "Your bird delivers your feedback and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {}
   }
  ]
 }
