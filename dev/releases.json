@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.23",
-  "name": "Acci Dev 0.5.267.23",
+  "tag_name": "v0.5.267.24",
+  "name": "Acci Dev 0.5.267.24",
   "draft": false,
   "prerelease": false,
-  "body": "Type an English name the way it sounds in Korean and the launcher finds it\n\n- Apps with only an English name come up when you type them in Hangul: `캘린더` finds Calendar. The app goes on top, above meanings, AI and web rows.\n- Files saved with English names are found the same way: `포트폴리오` finds portfolio.pdf.\n- Commands, system settings and your own extensions' keywords work this way too.\n- Files are also found when you typed on the wrong keyboard, Korean or English.\n\n<!-- ko -->\n\n영어 이름을 소리 나는 대로 한글로 쳐도 런처가 찾아요\n\n- 영어 이름뿐인 앱도 한글로 치면 나와요. `캘린더`를 치면 Calendar가 뜻, AI, 웹 줄보다 위에 와요.\n- 영어 이름으로 저장한 파일도 똑같이 찾아요. `포트폴리오`를 치면 portfolio.pdf가 나와요.\n- 명령, 시스템 설정, 직접 만든 확장의 여는 말도 이렇게 찾아요.\n- 한/영을 바꾸지 않고 친 말로도 파일을 찾아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.23",
+  "body": "Nest Island: follow your bird from right behind it, like a game. F turns it on and off.\n\n- Nest Island: press F (or the Follow my bird button) and the camera moves in behind your bird. ↑ goes ahead, ← → turn it, ↓ turns it round, and the camera comes round with it.\n- Press F again for the free view, where only you turn the camera. Acci remembers which one you used last. I or esc shows the whole island.\n- Leave the keys alone and the camera stops turning while your bird lives its own day. Drag, or press Q and E, to look around: the way you look is the way ahead.\n- Trees between you and your bird turn see-through, and the camera rises over hills and rocks.\n- Your bird steps around the corner of a tree or a stone instead of getting caught on it.\n\n<!-- ko -->\n\n둥지섬: 게임처럼 내 새 바로 뒤에서 따라가며 볼 수 있어요. F로 켜고 꺼요.\n\n- 둥지섬: F(또는 '내 새 따라가기' 버튼)를 누르면 카메라가 내 새 등 뒤로 다가가요. ↑는 앞으로, ← →는 돌기, ↓는 뒤로 돌기이고, 카메라가 새를 따라 같이 돌아요.\n- F를 다시 누르면 카메라를 직접 돌리는 자유시점이에요. 마지막에 쓰던 보기를 기억해요. 섬 전체는 I나 esc로 봐요.\n- 키를 놓으면 새는 원래 하던 대로 지내고 카메라는 더 돌지 않아요. 끌거나 Q와 E로 둘러볼 수 있고, 보고 있는 쪽이 앞이 돼요.\n- 새를 가리는 나무는 비쳐 보이고, 언덕과 바위가 있으면 카메라가 그 위로 올라가요.\n- 새가 나무나 돌 모서리에 걸리지 않고 비켜서 돌아가요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.24",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.23.dmg",
-    "size": 18706683,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.23/AcciDev-0.5.267.23.dmg",
-    "sha256": "0b35a8758dec44b15cf3f5bfe88bf57adfa77fe4028193c0864a1064c081c2af"
+    "name": "AcciDev-0.5.267.24.zip",
+    "size": 14852331,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.zip",
+    "sha256": "8209f330d7854a7b0cd3be9509d7dd3a08b797f879eefb403dda5c4a46cb93d5"
    },
    {
-    "name": "AcciDev-0.5.267.23.zip",
-    "size": 14849393,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.23/AcciDev-0.5.267.23.zip",
-    "sha256": "88c8d6999bae6bba9fc5e8af86e4a670aac7c0b5331e2699c82e5f3ded8a1e5d"
+    "name": "AcciDev-0.5.267.24.dmg",
+    "size": 18709661,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.dmg",
+    "sha256": "8062707493db9f4f56c5f90e7c0d06fb2f9797a0411050a88d753e460b4d0384"
    }
   ]
  },
