@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.268.11",
-  "name": "Acci Dev 0.5.268.11",
+  "tag_name": "v0.5.268.12",
+  "name": "Acci Dev 0.5.268.12",
   "draft": false,
   "prerelease": false,
-  "body": "The updates page on our site says that the Privacy Policy changed and 1 more\n\n- The updates page on our site now has a line about the shorter Privacy Policy.\n- Open it while you are typing in the launcher, pick something, and it goes in where your cursor was. Your words stay.\n- It closes when you pick something or press Esc, and nothing else closes with it.\n- Files go into the launcher as their paths. Pictures go in where the launcher takes one, and are copied otherwise.\n- [Windows] Ctrl+K also copies without pasting, opens a picture, shows a file in File Explorer or deletes an entry.\n\n<!-- ko -->\n\n사이트의 업데이트 내역에도 처리방침이 바뀐 것을 적었어요, 클립보드 기록이 런처와 따로 뜨는 창이 됐어요\n\n- 사이트의 업데이트 내역에 짧아진 개인정보 처리방침 한 줄을 더했어요.\n- 런처에 글을 치다가 열어서 고르면, 커서가 있던 자리에 들어가요. 치던 글은 그대로예요.\n- 고르거나 Esc를 누르면 그 창만 닫혀요.\n- 파일은 런처에 경로로 들어가요. 그림은 런처가 그림을 받는 자리에만 들어가고, 아니면 복사만 돼요.\n- [윈도우] Ctrl+K로 복사만 하기, 이미지 열기, 파일 탐색기에서 보기, 기록에서 삭제도 돼요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.11",
+  "body": "In Acci Dev, type to each other on Nest Island\n\n- Say (Enter) now has a box to type in. What you write stands over your bird, and the last lines are kept above the box. You need to be signed in.\n- It asks once what year you were born. The year is not kept, only an age group. Teenagers and adults who don't know each other don't see each other's words; friends do. Under 14, it stays with faces and set phrases.\n- Swear words, links and contact details can't be sent. If something is offensive, press that line to report it or to put that bird out of sight.\n- Press 0 on the island for practice guests and try it on your own.\n\n<!-- ko -->\n\nAcci Dev의 둥지섬에서 글로 이야기해요\n\n- '말하기'(Enter)에 글자 칸이 생겼어요. 쓴 글은 내 새 위에 말풍선으로 뜨고, 방금 오간 말은 칸 위에 모여 있어요. 로그인한 사람만 쓸 수 있어요.\n- 처음 한 번 태어난 해를 물어요. 해는 저장하지 않고 나이대만 남겨요. 모르는 청소년과 어른은 서로의 글이 안 보이고, 친구끼리는 보여요. 열네 살 아래는 지금처럼 표정과 정해진 말로 이야기해요.\n- 욕, 링크, 연락처는 보낼 수 없어요. 말이 불쾌하면 그 줄을 눌러 신고하거나 그 새를 안 볼 수 있어요.\n- 섬에서 0을 눌러 연습 손님을 부르면 혼자서도 해 볼 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.11.dmg",
-    "size": 20948877,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.11/AcciDev-0.5.268.11.dmg",
-    "sha256": "a0e9cc47cc2051af51a30cc3aa52d1a1152aee972fa050b36ea32c683c725367"
+    "name": "AcciDev-0.5.268.12.zip",
+    "size": 17123280,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.12/AcciDev-0.5.268.12.zip",
+    "sha256": "e34623678199935f00317550a7b0ac2c6d1863bbfc9b0e70fa1d3fae8a3978ab"
    },
    {
-    "name": "AcciDev-0.5.268.11.zip",
-    "size": 17116256,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.11/AcciDev-0.5.268.11.zip",
-    "sha256": "14047ed40687946e52593864065d5757d538bbdebcba1570a91ba87abc687646"
+    "name": "AcciDev-0.5.268.12.dmg",
+    "size": 20959385,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.12/AcciDev-0.5.268.12.dmg",
+    "sha256": "14ebef44d3da2eda68c1ffd08788e6a52896c54d0317a1e7b59921a29ac99090"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.268.11",
-  "name": "Acci Dev Windows 0.5.268.11",
+  "tag_name": "win-v0.5.268.12",
+  "name": "Acci Dev Windows 0.5.268.12",
   "draft": false,
   "prerelease": false,
-  "body": "The updates page on our site says that the Privacy Policy changed and 1 more\n\n- The updates page on our site now has a line about the shorter Privacy Policy.\n- Open it while you are typing in the launcher, pick something, and it goes in where your cursor was. Your words stay.\n- It closes when you pick something or press Esc, and nothing else closes with it.\n- Files go into the launcher as their paths. Pictures go in where the launcher takes one, and are copied otherwise.\n- [Windows] Ctrl+K also copies without pasting, opens a picture, shows a file in File Explorer or deletes an entry.\n\n<!-- ko -->\n\n사이트의 업데이트 내역에도 처리방침이 바뀐 것을 적었어요, 클립보드 기록이 런처와 따로 뜨는 창이 됐어요\n\n- 사이트의 업데이트 내역에 짧아진 개인정보 처리방침 한 줄을 더했어요.\n- 런처에 글을 치다가 열어서 고르면, 커서가 있던 자리에 들어가요. 치던 글은 그대로예요.\n- 고르거나 Esc를 누르면 그 창만 닫혀요.\n- 파일은 런처에 경로로 들어가요. 그림은 런처가 그림을 받는 자리에만 들어가고, 아니면 복사만 돼요.\n- [윈도우] Ctrl+K로 복사만 하기, 이미지 열기, 파일 탐색기에서 보기, 기록에서 삭제도 돼요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.11",
+  "body": "In Acci Dev, type to each other on Nest Island\n\n- Say (Enter) now has a box to type in. What you write stands over your bird, and the last lines are kept above the box. You need to be signed in.\n- It asks once what year you were born. The year is not kept, only an age group. Teenagers and adults who don't know each other don't see each other's words; friends do. Under 14, it stays with faces and set phrases.\n- Swear words, links and contact details can't be sent. If something is offensive, press that line to report it or to put that bird out of sight.\n- Press 0 on the island for practice guests and try it on your own.\n\n<!-- ko -->\n\nAcci Dev의 둥지섬에서 글로 이야기해요\n\n- '말하기'(Enter)에 글자 칸이 생겼어요. 쓴 글은 내 새 위에 말풍선으로 뜨고, 방금 오간 말은 칸 위에 모여 있어요. 로그인한 사람만 쓸 수 있어요.\n- 처음 한 번 태어난 해를 물어요. 해는 저장하지 않고 나이대만 남겨요. 모르는 청소년과 어른은 서로의 글이 안 보이고, 친구끼리는 보여요. 열네 살 아래는 지금처럼 표정과 정해진 말로 이야기해요.\n- 욕, 링크, 연락처는 보낼 수 없어요. 말이 불쾌하면 그 줄을 눌러 신고하거나 그 새를 안 볼 수 있어요.\n- 섬에서 0을 눌러 연습 손님을 부르면 혼자서도 해 볼 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.12",
   "assets": [
    {
-    "name": "acci-dev-0.5.268.11-win-x64.zip",
-    "size": 122360321,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.11/acci-dev-0.5.268.11-win-x64.zip",
-    "sha256": "0a378f18c7c74f6e9f15c0b014305f7293997ca1f5632be9d27713f1e3d41208"
+    "name": "acci-dev-0.5.268.12-win-x64.zip",
+    "size": 122364842,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.12/acci-dev-0.5.268.12-win-x64.zip",
+    "sha256": "27df4a9062500720c049c34f078350473b207ceb66efc49e763fb93e748d3478"
    },
    {
-    "name": "AcciDev-Setup-0.5.268.11.exe",
-    "size": 93193120,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.11/AcciDev-Setup-0.5.268.11.exe",
-    "sha256": "66d42c8b65926ea3827d6c147747832f9ad2b45377a4bdc64382d1962b1ec614"
+    "name": "AcciDev-Setup-0.5.268.12.exe",
+    "size": 93185411,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.12/AcciDev-Setup-0.5.268.12.exe",
+    "sha256": "70cc71d423717a5fc991cb60ff4910ead68b135af90426d59a171dc4fe434b93"
    }
   ]
  }
