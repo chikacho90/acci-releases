@@ -1,6 +1,36 @@
 {
  "versions": [
   {
+   "v": "0.5.268.12",
+   "date": "2026-12-29T18:52:44Z",
+   "note": "In Acci Dev, type to each other on Nest Island",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.268.12.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.12/AcciDev-0.5.268.12.dmg",
+    "AcciDev-0.5.268.12.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.12/AcciDev-0.5.268.12.zip"
+   },
+   "items": [
+    "Say (Enter) now has a box to type in. What you write stands over your bird, and the last lines are kept above the box. You need to be signed in.",
+    "It asks once what year you were born. The year is not kept, only an age group. Teenagers and adults who don't know each other don't see each other's words; friends do. Under 14, it stays with faces and set phrases.",
+    "Swear words, links and contact details can't be sent. If something is offensive, press that line to report it or to put that bird out of sight.",
+    "Press 0 on the island for practice guests and try it on your own."
+   ],
+   "ko": {
+    "title": "Acci Dev의 둥지섬에서 글로 이야기해요",
+    "items": [
+     "'말하기'(Enter)에 글자 칸이 생겼어요. 쓴 글은 내 새 위에 말풍선으로 뜨고, 방금 오간 말은 칸 위에 모여 있어요. 로그인한 사람만 쓸 수 있어요.",
+     "처음 한 번 태어난 해를 물어요. 해는 저장하지 않고 나이대만 남겨요. 모르는 청소년과 어른은 서로의 글이 안 보이고, 친구끼리는 보여요. 열네 살 아래는 지금처럼 표정과 정해진 말로 이야기해요.",
+     "욕, 링크, 연락처는 보낼 수 없어요. 말이 불쾌하면 그 줄을 눌러 신고하거나 그 새를 안 볼 수 있어요.",
+     "섬에서 0을 눌러 연습 손님을 부르면 혼자서도 해 볼 수 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.11",
    "date": "2026-12-29T18:41:15Z",
    "note": "The updates page on our site says that the Privacy Policy changed and 1 more",
@@ -2135,30 +2165,6 @@
      "새를 우클릭하면 먹이 주기·씻기기·놀아 주기·자세히 보기·조작하기·커서 따라오기처럼 새와 하는 것만 나와요.",
      "이름 밑 한 줄로 지금 무엇을 바라는지 알려 줘요.",
      "크기·놀 곳 같은 설정은 '새 설정'에 있고, 아치런은 런처에서 열어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.264.9",
-   "date": "2026-12-28T02:47:15Z",
-   "note": "The intro site says what you need to use your AI",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "The intro site says what you need to use your AI",
-   "items": [
-    "The AI page now says you need Claude Code or Codex installed and signed in on your computer.",
-    "The picture of Nest Island shows only as many birds as live there now."
-   ],
-   "ko": {
-    "title": "소개 사이트가 AI를 쓰려면 무엇이 필요한지 알려 줘요",
-    "items": [
-     "이 컴퓨터에 Claude Code나 Codex가 설치돼 있고 로그인돼 있어야 한다고 적었어요.",
-     "둥지섬 그림에는 지금 섬에 사는 만큼만 새가 보여요."
     ]
    }
   }
