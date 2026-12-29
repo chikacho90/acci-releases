@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.268.11",
+   "date": "2026-12-29T18:41:15Z",
+   "note": "The updates page on our site says that the Privacy Policy changed and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.268.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.11/acci-dev-0.5.268.11-win-x64.zip",
+    "AcciDev-Setup-0.5.268.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.11/AcciDev-Setup-0.5.268.11.exe",
+    "AcciDev-0.5.268.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.11/AcciDev-0.5.268.11.dmg",
+    "AcciDev-0.5.268.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.11/AcciDev-0.5.268.11.zip"
+   },
+   "title": "Clipboard history is a window of its own",
+   "items": [
+    "Open it while typing in the launcher, pick something, and it goes in where your cursor was. Your words stay.",
+    "It closes when you pick something or press Esc, and nothing else closes with it.",
+    "[Windows] Ctrl+K also copies without pasting, opens a picture, shows a file in File Explorer or deletes an entry."
+   ],
+   "ko": {
+    "title": "클립보드 기록이 따로 뜨는 창이 됐어요",
+    "items": [
+     "런처에 글을 치다가 열어서 고르면, 커서가 있던 자리에 들어가요. 치던 글은 그대로예요.",
+     "고르거나 Esc를 누르면 그 창만 닫혀요.",
+     "[윈도우] Ctrl+K로 복사만 하기, 이미지 열기, 파일 탐색기에서 보기, 기록에서 삭제도 돼요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.10",
    "date": "2026-12-29T18:23:41Z",
    "note": "Games you make with AI star your own bird in 3D and 2 more",
@@ -2130,21 +2161,6 @@
      "둥지섬 그림에는 지금 섬에 사는 만큼만 새가 보여요."
     ]
    }
-  },
-  {
-   "v": "0.5.264.8",
-   "date": "2026-12-28T01:49:00Z",
-   "note": "The feedback inbox can take pictures with an answer.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "In the \"Something else, or a question\" box on the feedback page you can paste a copied image, drop one in, or tap Add image, up to 4. Each shows as a small picture with × to take it off, and it goes along with Ask or Do it this way."
-   ]
   }
  ]
 }
