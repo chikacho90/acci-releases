@@ -1,9 +1,9 @@
 {
  "versions": [
   {
-   "v": "0.5.267.44",
-   "date": "2026-12-29T12:30:57Z",
-   "note": "Extensions can ask one thing at a time",
+   "v": "0.5.268.1",
+   "date": "2026-12-29T16:20:00Z",
+   "note": "Stability fixes. Nothing changes for you.",
    "mac": null,
    "win": null,
    "dev": {
@@ -11,6 +11,32 @@
     "win": false
    },
    "files": {
+    "AcciDev-0.5.268.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.1/AcciDev-0.5.268.1.dmg",
+    "AcciDev-0.5.268.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.1/AcciDev-0.5.268.1.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.267.44",
+   "date": "2026-12-29T12:30:57Z",
+   "note": "Extensions can ask one thing at a time",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.44-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.44/acci-dev-0.5.267.44-win-x64.zip",
+    "AcciDev-Setup-0.5.267.44.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.44/AcciDev-Setup-0.5.267.44.exe",
     "AcciDev-0.5.267.44.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.dmg",
     "AcciDev-0.5.267.44.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.zip"
    },
@@ -2037,30 +2063,6 @@
     "title": "화면이 깨어나면 똥이 바로 바닥으로",
     "items": [
      "화면이 깨어나거나 화면 배치가 바뀌면 허공에 남은 똥이 1분을 기다리지 않고 바로 바닥으로 내려와요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.263.7",
-   "date": "2026-12-23T09:20:01Z",
-   "note": "Poops no longer float in mid-air, and the bird leaves the feedback window quickly",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Bird fixes",
-   "items": [
-    "A poop left floating (displays waking from sleep, the Dock moving, or the window it was on moving away) now drops to the floor below it.",
-    "When you close the feedback window without sending, the bird flies straight down to a nearby spot, as quickly as it flew up."
-   ],
-   "ko": {
-    "title": "새 고침",
-    "items": [
-     "디스플레이가 잠들었다 깨거나 Dock·창이 움직여 허공에 뜬 똥이 이제 바로 아래 바닥으로 내려와요.",
-     "피드백 창을 보내지 않고 닫으면 새가 올라탈 때처럼 빠르게 가까운 곳으로 날아 내려앉아요."
     ]
    }
   }
