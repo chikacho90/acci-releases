@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.25",
-  "name": "Acci Dev 0.5.267.25",
+  "tag_name": "v0.5.267.26",
+  "name": "Acci Dev 0.5.267.26",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.25",
+  "body": "Send Feedback is written on a sheet of paper, and feather notes to friends (Acci Dev only for now)\n\n- Send Feedback is a sheet of paper now, with handwriting. Sending, pictures and keys work as before.\n- Acci Dev only for now: write a feather note to a friend and your bird carries it. Their bird brings theirs to the bottom right of your main display. Click it to unfold it, and reply right there.\n- Read notes stay in the launcher: type `feather notes`.\n\n<!-- ko -->\n\n피드백을 종이에 써요, 친구에게 깃털 쪽지 보내기 (아직 Acci Dev만)\n\n- 피드백 보내기가 손글씨로 쓰는 종이가 됐어요. 보내기, 그림, 키는 전과 같아요.\n- 아직 Acci Dev만: 친구에게 깃털 쪽지를 쓰면 내 새가 가져다줘요. 친구의 새는 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고, 그 자리에서 답장할 수 있어요.\n- 읽은 쪽지는 런처에 남아요. `쪽지`를 쳐 보세요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.26",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.25.dmg",
-    "size": 18800489,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.dmg",
-    "sha256": "2e3d0fa5356392d73a9384277bdf9b9b94d0b993b38689eadeff8ba89a19e6c8"
+    "name": "AcciDev-0.5.267.26.zip",
+    "size": 16350146,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.26/AcciDev-0.5.267.26.zip",
+    "sha256": "9d4085156ae9d2f3b69675d1d031c0c3191d6f27dce9fc945713e5f850365372"
    },
    {
-    "name": "AcciDev-0.5.267.25.zip",
-    "size": 14945446,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.zip",
-    "sha256": "f20901516555bc431964f6fac6a02e10f160c8c59cbc8a045778dde22c4cf336"
+    "name": "AcciDev-0.5.267.26.dmg",
+    "size": 20218108,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.26/AcciDev-0.5.267.26.dmg",
+    "sha256": "9329c2db8fa43566b51e4424c68ce2b2006f5d4060365f70ef55b375985dd236"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.26",
-  "name": "Acci Dev Windows 0.5.267.26",
+  "tag_name": "win-v0.5.267.27",
+  "name": "Acci Dev Windows 0.5.267.27",
   "draft": false,
   "prerelease": false,
-  "body": "Send Feedback is written on a sheet of paper, and feather notes to friends (Acci Dev only for now)\n\n- Send Feedback is a sheet of paper now, with handwriting. Sending, pictures and keys work as before.\n- Acci Dev only for now: write a feather note to a friend and your bird carries it. Their bird brings theirs to the bottom right of your main display. Click it to unfold it, and reply right there.\n- Read notes stay in the launcher: type `feather notes`.\n\n<!-- ko -->\n\n피드백을 종이에 써요, 친구에게 깃털 쪽지 보내기 (아직 Acci Dev만)\n\n- 피드백 보내기가 손글씨로 쓰는 종이가 됐어요. 보내기, 그림, 키는 전과 같아요.\n- 아직 Acci Dev만: 친구에게 깃털 쪽지를 쓰면 내 새가 가져다줘요. 친구의 새는 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고, 그 자리에서 답장할 수 있어요.\n- 읽은 쪽지는 런처에 남아요. `쪽지`를 쳐 보세요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.26",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.27",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.26-win-x64.zip",
-    "size": 106364768,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.26/acci-dev-0.5.267.26-win-x64.zip",
-    "sha256": "961cfe18cbd5c69232fc615169eabcb8eaecc3fb1b4853b093aeedd6a61fd787"
+    "name": "acci-dev-0.5.267.27-win-x64.zip",
+    "size": 106364776,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.27/acci-dev-0.5.267.27-win-x64.zip",
+    "sha256": "f01683037952ef7920829a647adc8230c7524875e904660df1d9c328a561e483"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.26.exe",
-    "size": 77235056,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.26/AcciDev-Setup-0.5.267.26.exe",
-    "sha256": "ee8df0e93eafa2d737306376a1007d24462611008a3509aa9458e369b30b5e31"
+    "name": "AcciDev-Setup-0.5.267.27.exe",
+    "size": 77233798,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.27/AcciDev-Setup-0.5.267.27.exe",
+    "sha256": "dce3a105dcd227ca0941c226f7750838a6d7d7439e02544ce0b9b1bcac738781"
    }
   ]
  }
