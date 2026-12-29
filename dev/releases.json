@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.268.4",
-  "name": "Acci Dev 0.5.268.4",
+  "tag_name": "v0.5.268.5",
+  "name": "Acci Dev 0.5.268.5",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.4",
+  "body": "The manual covers typing without switching between Korean and English.\n\n- `manual` now says how words typed on the wrong keyboard turn into what you meant, and where to turn it off.\n\n<!-- ko -->\n\n설명서에 한영을 바꾸지 않고 치는 법이 들어갔어요.\n\n- 다른 자판으로 친 말이 어떻게 바뀌는지, 어디서 끄는지 설명서에 적었어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.5",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.4.dmg",
-    "size": 20772818,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.4/AcciDev-0.5.268.4.dmg",
-    "sha256": "7a5471838d42e05bf5d7fb5b0c56b33497e585ec7aecf90407ab41183d20c5aa"
+    "name": "AcciDev-0.5.268.5.zip",
+    "size": 16911307,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.5/AcciDev-0.5.268.5.zip",
+    "sha256": "b0afbeddbe2d1a5bad17a570d42e1771d4c9ad608eb7abe1b21d626eb302584f"
    },
    {
-    "name": "AcciDev-0.5.268.4.zip",
-    "size": 16910501,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.4/AcciDev-0.5.268.4.zip",
-    "sha256": "2b3dea4b6f3604de3201c9bd7cc1bea4e6da3d16642a956b9bb7a95b28eb8a68"
+    "name": "AcciDev-0.5.268.5.dmg",
+    "size": 20773859,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.5/AcciDev-0.5.268.5.dmg",
+    "sha256": "a2173f0dffa5d0007bcd2dffc7f0a669dd368eec390f5beca379dee52e9c1c1e"
    }
   ]
  },
