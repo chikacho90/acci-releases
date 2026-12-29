@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.33",
-  "name": "Acci Dev 0.5.267.33",
+  "tag_name": "v0.5.267.34",
+  "name": "Acci Dev 0.5.267.34",
   "draft": false,
   "prerelease": false,
-  "body": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more\n\n- Short questions are answered right in the launcher, on a card above the list. Enter copies the answer, and the rows under it open the source or go on in the Claude or ChatGPT app. Esc folds it away.\n- Long work, such as an email or a report, opens in the Claude or ChatGPT app with your words already filled in. You press Send there. With no app, it opens in the browser.\n- The launcher is better at telling what you are after: a word’s meaning, what something is, a word in another language, something to look up on the web, a question, or something on your computer.\n- There is no model to choose any more. Acci asks in the way that answers fastest.\n- The talk that went on in the launcher and its memory are gone. Longer talk goes on in your AI app. What Acci kept before is deleted by itself after 90 days, or at once in Settings › AI.\n- When a line starts with an extension’s keyword, that extension comes first, however long the line is.\n- On a Mac, the line on the launcher's empty field stayed behind the first syllable while it was still being typed. It now makes way with the first key.\n- A word typed on the wrong keyboard stayed as typed when you deleted it and typed it again, or typed over selected text. It now changes every time. Only a word you put back with ⌘Z (Ctrl+Z on Windows) is left alone.\n\n<!-- ko -->\n\n궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 바로 나와요 외 2가지\n\n- 짧은 질문은 런처에서 바로 답해요. 답은 목록 위 카드로 나오고, Enter로 복사해요. 아래 줄에서 출처를 열거나 Claude·ChatGPT 앱에서 더 물을 수 있어요. Esc는 답을 접어요.\n- 메일이나 보고서처럼 긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요. 보내기는 거기서 직접 눌러요. 앱이 없으면 브라우저로 열려요.\n- 무엇을 찾는 말인지 더 잘 알아채요. 낱말 뜻, 개념, 다른 나라 말, 웹에서 볼 것, 질문, 이 컴퓨터에 있는 것을 가려서 맨 위에 보여 줘요.\n- 이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요.\n- 런처 안에서 이어지던 대화와 기억은 뺐어요. 긴 얘기는 쓰던 AI 앱에서 이어 가요. 예전에 남은 얘기와 기억은 90일이 지나면 저절로 지워지고, 설정 › AI에서 바로 지울 수도 있어요.\n- 확장 키워드로 시작한 말은 아무리 길어도 그 확장이 맨 위로 와요.\n- 맥에서 런처에 한글을 치기 시작하면, 첫 글자를 다 쓸 때까지 빈 칸의 홈 메시지가 뒤에 남아 겹쳐 보였어요. 이제 첫 글쇠에서 바로 비켜요.\n- 다른 자판으로 친 말을 지우고 다시 치거나, 골라 둔 글 위에 치면 바뀌지 않던 것을 고쳤어요. 이제 늘 바뀌어요. ⌘Z(윈도우는 Ctrl+Z)로 되돌린 말만 그대로 둬요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.33",
+  "body": "Talk over an extension or a game first, then pick the model that makes it.\n\n- Say what you want to make in your own words. The AI sums up what it will be, and you can go on talking until it is right.\n- Every model of the AIs you turned on is listed under the answer. Pick one with the arrow keys, press Enter, and it is made with that one.\n- The model you picked last is already selected the next time.\n\n<!-- ko -->\n\n확장이나 게임을 만들기 전에 먼저 얘기하고, 만들 모델을 골라요.\n\n- 만들고 싶은 것을 편하게 말하면 AI가 무엇을 만들지 정리해 줘요. 마음에 들 때까지 더 얘기할 수 있어요.\n- 답 아래에 켜 둔 AI의 모델이 모두 나와요. 방향키로 고르고 Enter를 누르면 그 모델로 만들어요.\n- 지난번에 고른 모델이 다음에도 먼저 켜져 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.34",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.33.dmg",
-    "size": 20503226,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.dmg",
-    "sha256": "fda0f0d30a7a382b9823438d59789102a31b50272564db496272f3566db286f3"
+    "name": "AcciDev-0.5.267.34.zip",
+    "size": 16669968,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.zip",
+    "sha256": "c82f30d0c27b88c74a6530c7c3b79d951652174135291c013fae3e09eed5b08d"
    },
    {
-    "name": "AcciDev-0.5.267.33.zip",
-    "size": 16646263,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.zip",
-    "sha256": "7e2735d1915ccf4b143be53878506e0e7a9780971524e39e304fac4b5e43f181"
+    "name": "AcciDev-0.5.267.34.dmg",
+    "size": 20527636,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.dmg",
+    "sha256": "9c9260413d24f41a65cd5e481737517984812a80eaf1258ec79575a9eccf1c9e"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.33",
-  "name": "Acci Dev Windows 0.5.267.33",
+  "tag_name": "win-v0.5.267.34",
+  "name": "Acci Dev Windows 0.5.267.34",
   "draft": false,
   "prerelease": false,
-  "body": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more\n\n- Short questions are answered right in the launcher, on a card above the list. Enter copies the answer, and the rows under it open the source or go on in the Claude or ChatGPT app. Esc folds it away.\n- Long work, such as an email or a report, opens in the Claude or ChatGPT app with your words already filled in. You press Send there. With no app, it opens in the browser.\n- The launcher is better at telling what you are after: a word’s meaning, what something is, a word in another language, something to look up on the web, a question, or something on your computer.\n- There is no model to choose any more. Acci asks in the way that answers fastest.\n- The talk that went on in the launcher and its memory are gone. Longer talk goes on in your AI app. What Acci kept before is deleted by itself after 90 days, or at once in Settings › AI.\n- When a line starts with an extension’s keyword, that extension comes first, however long the line is.\n- On a Mac, the line on the launcher's empty field stayed behind the first syllable while it was still being typed. It now makes way with the first key.\n- A word typed on the wrong keyboard stayed as typed when you deleted it and typed it again, or typed over selected text. It now changes every time. Only a word you put back with ⌘Z (Ctrl+Z on Windows) is left alone.\n\n<!-- ko -->\n\n궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 바로 나와요 외 2가지\n\n- 짧은 질문은 런처에서 바로 답해요. 답은 목록 위 카드로 나오고, Enter로 복사해요. 아래 줄에서 출처를 열거나 Claude·ChatGPT 앱에서 더 물을 수 있어요. Esc는 답을 접어요.\n- 메일이나 보고서처럼 긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요. 보내기는 거기서 직접 눌러요. 앱이 없으면 브라우저로 열려요.\n- 무엇을 찾는 말인지 더 잘 알아채요. 낱말 뜻, 개념, 다른 나라 말, 웹에서 볼 것, 질문, 이 컴퓨터에 있는 것을 가려서 맨 위에 보여 줘요.\n- 이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요.\n- 런처 안에서 이어지던 대화와 기억은 뺐어요. 긴 얘기는 쓰던 AI 앱에서 이어 가요. 예전에 남은 얘기와 기억은 90일이 지나면 저절로 지워지고, 설정 › AI에서 바로 지울 수도 있어요.\n- 확장 키워드로 시작한 말은 아무리 길어도 그 확장이 맨 위로 와요.\n- 맥에서 런처에 한글을 치기 시작하면, 첫 글자를 다 쓸 때까지 빈 칸의 홈 메시지가 뒤에 남아 겹쳐 보였어요. 이제 첫 글쇠에서 바로 비켜요.\n- 다른 자판으로 친 말을 지우고 다시 치거나, 골라 둔 글 위에 치면 바뀌지 않던 것을 고쳤어요. 이제 늘 바뀌어요. ⌘Z(윈도우는 Ctrl+Z)로 되돌린 말만 그대로 둬요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.33",
+  "body": "Talk over an extension or a game first, then pick the model that makes it.\n\n- Say what you want to make in your own words. The AI sums up what it will be, and you can go on talking until it is right.\n- Every model of the AIs you turned on is listed under the answer. Pick one with the arrow keys, press Enter, and it is made with that one.\n- The model you picked last is already selected the next time.\n\n<!-- ko -->\n\n확장이나 게임을 만들기 전에 먼저 얘기하고, 만들 모델을 골라요.\n\n- 만들고 싶은 것을 편하게 말하면 AI가 무엇을 만들지 정리해 줘요. 마음에 들 때까지 더 얘기할 수 있어요.\n- 답 아래에 켜 둔 AI의 모델이 모두 나와요. 방향키로 고르고 Enter를 누르면 그 모델로 만들어요.\n- 지난번에 고른 모델이 다음에도 먼저 켜져 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.34",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.33-win-x64.zip",
-    "size": 106557744,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.33/acci-dev-0.5.267.33-win-x64.zip",
-    "sha256": "b7491ec914c87a3301e1f9a70c2c56cb69c28ccd3185fdbd4124c782199ef7d9"
+    "name": "acci-dev-0.5.267.34-win-x64.zip",
+    "size": 106563836,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.34/acci-dev-0.5.267.34-win-x64.zip",
+    "sha256": "56ea7a390adef3e9f1100660df1f5279fdc7a32b82c68672bbd4de65fde8a996"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.33.exe",
-    "size": 77411377,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.33/AcciDev-Setup-0.5.267.33.exe",
-    "sha256": "b7af9b113a6d40a7b87058bc1a185b6b5f6e09234e63d57cc6534dd89e533e22"
+    "name": "AcciDev-Setup-0.5.267.34.exe",
+    "size": 77420728,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.34/AcciDev-Setup-0.5.267.34.exe",
+    "sha256": "542d272ec36fe6e6a56547b86f3ec9f6328f88fc512bf3da32a9f5d30bc184dc"
    }
   ]
  }
