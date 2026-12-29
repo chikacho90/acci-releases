@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.267.28",
+   "date": "2026-12-29T04:31:19Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.28-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.28/acci-dev-0.5.267.28-win-x64.zip",
+    "AcciDev-Setup-0.5.267.28.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.28/AcciDev-Setup-0.5.267.28.exe"
+   }
+  },
+  {
    "v": "0.5.267.27",
    "date": "2026-12-29T04:10:22Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -12,7 +27,9 @@
    },
    "files": {
     "acci-dev-0.5.267.27-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.27/acci-dev-0.5.267.27-win-x64.zip",
-    "AcciDev-Setup-0.5.267.27.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.27/AcciDev-Setup-0.5.267.27.exe"
+    "AcciDev-Setup-0.5.267.27.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.27/AcciDev-Setup-0.5.267.27.exe",
+    "AcciDev-0.5.267.27.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.27/AcciDev-0.5.267.27.dmg",
+    "AcciDev-0.5.267.27.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.27/AcciDev-0.5.267.27.zip"
    },
    "items": [
     "Small fixes under the hood."
@@ -1908,21 +1925,6 @@
      "쓰다듬을 때 나오는 하트가 더 크고 잘 보여요."
     ]
    }
-  },
-  {
-   "v": "0.5.262.1",
-   "date": "2026-12-23T03:18:11Z",
-   "note": "The feedback page shows options to decide on",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "The owner's feedback page lists options with a recommendation on items that need a decision, and takes other instructions or questions."
-   ]
   }
  ]
 }
