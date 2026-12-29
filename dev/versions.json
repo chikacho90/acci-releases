@@ -1,6 +1,32 @@
 {
  "versions": [
   {
+   "v": "0.5.267.22",
+   "date": "2026-12-29T02:46:55Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.22-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.22/acci-dev-0.5.267.22-win-x64.zip",
+    "AcciDev-Setup-0.5.267.22.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.22/AcciDev-Setup-0.5.267.22.exe",
+    "AcciDev-0.5.267.22.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.22/AcciDev-0.5.267.22.dmg",
+    "AcciDev-0.5.267.22.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.22/AcciDev-0.5.267.22.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.21",
    "date": "2026-12-29T02:26:55Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1862,32 +1888,6 @@
     "win": false
    },
    "files": {}
-  },
-  {
-   "v": "0.5.260.1",
-   "date": "2026-12-22T10:32:33Z",
-   "note": "Shortcut clashes are easier to sort out.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Shortcut clashes are easier to sort out",
-   "items": [
-    "[Mac] The clash window reads another app's shortcut as it is set right now, not its default.",
-    "[Mac] When the keys you move something to also open another app, the clash window says so and has a button to open that app and change it there.",
-    "[Mac] Settings › General updates its clash warning at once after you move a shortcut."
-   ],
-   "ko": {
-    "title": "단축키 겹침을 풀기 쉬워졌어요",
-    "items": [
-     "[맥] 겹침 창이 다른 앱 단축키를 기본값이 아니라 지금 정해 둔 값으로 읽어요.",
-     "[맥] 옮길 키가 다른 앱도 연다면 겹침 창이 알려 주고, 그 앱을 열어 바꿀 수 있는 버튼이 있어요.",
-     "[맥] 단축키를 옮기면 설정 › 일반의 겹침 경고가 바로 바뀌어요."
-    ]
-   }
   }
  ]
 }
