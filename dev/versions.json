@@ -493,7 +493,7 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {},
    "items": [
