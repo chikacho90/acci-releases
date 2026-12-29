@@ -12,7 +12,9 @@
    },
    "files": {
     "acci-dev-0.5.267.24-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/acci-dev-0.5.267.24-win-x64.zip",
-    "AcciDev-Setup-0.5.267.24.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/AcciDev-Setup-0.5.267.24.exe"
+    "AcciDev-Setup-0.5.267.24.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/AcciDev-Setup-0.5.267.24.exe",
+    "AcciDev-0.5.267.24.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.dmg",
+    "AcciDev-0.5.267.24.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.zip"
    },
    "title": "Follow your bird from behind on Nest Island",
    "items": [
