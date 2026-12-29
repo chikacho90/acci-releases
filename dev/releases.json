@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.268.2",
-  "name": "Acci Dev 0.5.268.2",
+  "tag_name": "v0.5.268.3",
+  "name": "Acci Dev 0.5.268.3",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.2",
+  "body": "Extensions can show things to look through\n\n- An extension's list can have filters over it: Tab goes through them, and typing a filter's name works too.\n- The row you are on shows more on the right: its words, a picture, links. ⌘K (Ctrl+K on Windows) has what else you can do with it.\n- When an extension asks for one, paste a picture or a link with ⌘V (Ctrl+V on Windows) right in the launcher.\n- When an extension or game you sent isn't approved, the Store says so on its row, with the reason on its page.\n- Connecting an extension to its service can bring you straight back to Acci, with no code to compare.\n\n<!-- ko -->\n\n확장에서 모인 것을 훑어볼 수 있어요\n\n- 확장의 목록 위에 필터가 생겨요. Tab으로 옮겨 가고, 필터 이름을 쳐도 돼요.\n- 고른 줄의 글과 그림, 링크가 오른쪽에 보여요. 그 줄로 더 할 수 있는 일은 ⌘K(윈도우는 Ctrl+K)에 있어요.\n- 확장이 그림이나 링크를 받을 때는 런처에서 바로 ⌘V(윈도우는 Ctrl+V)로 붙여요.\n- 보낸 확장이나 게임이 승인되지 않으면 스토어의 그 줄에 '거절됨'이 보이고, 들어가면 까닭이 있어요.\n- 확장을 서비스에 연결할 때 브라우저에서 Acci로 바로 돌아올 수 있어요. 번호를 견줄 일이 없어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.2.dmg",
-    "size": 20683806,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.2/AcciDev-0.5.268.2.dmg",
-    "sha256": "450f19bf90dff312fb08bc5dffe428fbf1d292b5756215f41e9d9cc92c36ae5a"
+    "name": "AcciDev-0.5.268.3.zip",
+    "size": 16910511,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.zip",
+    "sha256": "1d3b6b968550caed38b9495a2d03d1c6de13b11c1398bc850e0cb1dd0ab5d9a4"
    },
    {
-    "name": "AcciDev-0.5.268.2.zip",
-    "size": 16829724,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.2/AcciDev-0.5.268.2.zip",
-    "sha256": "c3448173aed8587e47a95ed8b39cb90a31538834f7fefc4432e2b460294be6eb"
+    "name": "AcciDev-0.5.268.3.dmg",
+    "size": 20772837,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.dmg",
+    "sha256": "4fa62874321698b18ca9fadf59b8f49a5df1f5c28c2be228cb2143be7af7793a"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.44",
-  "name": "Acci Dev Windows 0.5.267.44",
+  "tag_name": "win-v0.5.268.1",
+  "name": "Acci Dev Windows 0.5.268.1",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can ask one thing at a time\n\n- An extension can now open steps of its own in the launcher: answer, press Enter for the next one, and Esc goes back with everything still there. ⌘↩ (Ctrl+Enter on Windows) finishes from any step.\n- Examples of what to write take turns in the empty field.\n- An extension that needs an account has a Connect button on its settings page, and can have its own picture as its icon.\n\n<!-- ko -->\n\n확장이 한 가지씩 차례로 물어볼 수 있어요\n\n- 확장이 런처 안에서 단계를 열 수 있어요. 답하고 Enter를 누르면 다음으로 가고, Esc를 누르면 적은 것 그대로 한 단계 돌아가요. 어느 단계에서나 ⌘↩(윈도우는 Ctrl+Enter)로 끝낼 수 있어요.\n- 무엇을 적으면 좋을지 보여 주는 예시가 빈 입력칸에서 번갈아 나와요.\n- 계정이 필요한 확장은 설정의 그 확장 페이지에 연결 버튼이 생기고, 자기 그림을 아이콘으로 쓸 수 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.44",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.1",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.44-win-x64.zip",
-    "size": 122237633,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.44/acci-dev-0.5.267.44-win-x64.zip",
-    "sha256": "a4e31fb7432719708cf5cce76a55611eca729772d3dd978636e94283ae9c31d3"
+    "name": "acci-dev-0.5.268.1-win-x64.zip",
+    "size": 122237715,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.1/acci-dev-0.5.268.1-win-x64.zip",
+    "sha256": "9eea814521ea1287e29447f4a8e80816fc84b756156c74b272f1325840fe8d13"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.44.exe",
-    "size": 93104896,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.44/AcciDev-Setup-0.5.267.44.exe",
-    "sha256": "d2ce45a9e697c2fbd368e28ca4b74ab2e62007acb57773f661eb32fab348cb24"
+    "name": "AcciDev-Setup-0.5.268.1.exe",
+    "size": 93125317,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.1/AcciDev-Setup-0.5.268.1.exe",
+    "sha256": "32be5e32d2aeb32f276317ff8e63166f1aa19bb4057bbb825c30dc8698e9d444"
    }
   ]
  }
