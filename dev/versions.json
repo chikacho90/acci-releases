@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.268.3",
+   "date": "2026-12-29T16:43:34Z",
+   "note": "Extensions can show things to look through",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.268.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.dmg",
+    "AcciDev-0.5.268.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.zip"
+   },
+   "title": "Extensions can show things to look through",
+   "items": [
+    "Filters over an extension's list: Tab goes through them.",
+    "The row you are on shows its words, picture and links on the right.",
+    "Paste a picture or a link into an extension's step.",
+    "The Store tells you when something you sent isn't approved, and why.",
+    "Connecting an extension can bring you straight back to Acci."
+   ],
+   "ko": {
+    "title": "확장에서 모인 것을 훑어볼 수 있어요",
+    "items": [
+     "확장의 목록 위에 필터가 생겨요. Tab으로 옮겨 가요.",
+     "고른 줄의 글과 그림, 링크가 오른쪽에 보여요.",
+     "확장의 단계에 그림이나 링크를 바로 붙여요.",
+     "내가 보낸 확장이나 게임이 거절되면 스토어에서 까닭을 볼 수 있어요.",
+     "확장을 연결하면 브라우저에서 Acci로 바로 돌아와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.2",
    "date": "2026-12-29T16:34:49Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -32,9 +65,11 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
    "files": {
+    "acci-dev-0.5.268.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.1/acci-dev-0.5.268.1-win-x64.zip",
+    "AcciDev-Setup-0.5.268.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.1/AcciDev-Setup-0.5.268.1.exe",
     "AcciDev-0.5.268.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.1/AcciDev-0.5.268.1.dmg",
     "AcciDev-0.5.268.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.1/AcciDev-0.5.268.1.zip"
    },
@@ -2049,23 +2084,6 @@
     "items": [
      "앱이 안 열릴 때도 소개 사이트에서 로그인 없이 알려 줄 수 있어요. 내려받기 버튼 아래에 있어요."
     ]
-   }
-  },
-  {
-   "v": "0.5.264",
-   "date": "2026-12-28T03:28:56Z",
-   "note": "Your bird grows day by day, even while you're away and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.264.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.dmg",
-    "Acci-0.5.264.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.zip",
-    "acci-0.5.264-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/acci-0.5.264-win-x64.zip",
-    "Acci-Setup-0.5.264.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/Acci-Setup-0.5.264.exe"
    }
   }
  ]
