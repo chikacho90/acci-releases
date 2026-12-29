@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "v": "0.5.268.2",
+   "date": "2026-12-29T16:34:49Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.268.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.2/AcciDev-0.5.268.2.dmg",
+    "AcciDev-0.5.268.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.2/AcciDev-0.5.268.2.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.1",
    "date": "2026-12-29T16:20:00Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2042,28 +2066,6 @@
     "Acci-0.5.264.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.264/Acci-0.5.264.zip",
     "acci-0.5.264-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/acci-0.5.264-win-x64.zip",
     "Acci-Setup-0.5.264.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.264/Acci-Setup-0.5.264.exe"
-   }
-  },
-  {
-   "v": "0.5.263.8",
-   "date": "2026-12-24T09:18:11Z",
-   "note": "Poop no longer floats in mid-air after the display wakes",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Poop lands right away after the display wakes",
-   "items": [
-    "When the display wakes or the screen layout changes, poop left in mid-air drops to the floor right away."
-   ],
-   "ko": {
-    "title": "화면이 깨어나면 똥이 바로 바닥으로",
-    "items": [
-     "화면이 깨어나거나 화면 배치가 바뀌면 허공에 남은 똥이 1분을 기다리지 않고 바로 바닥으로 내려와요."
-    ]
    }
   }
  ]
