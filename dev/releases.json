@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.268.6",
-  "name": "Acci Dev 0.5.268.6",
+  "tag_name": "v0.5.268.7",
+  "name": "Acci Dev 0.5.268.7",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.6",
+  "body": "Bird settings say it in one line and 2 more\n\n- The note under My Bird in Settings › Bird is shorter.\n- The privacy policy on our site is short and in plain words now, with the previous version linked at the bottom.\n- Share an extension or a game you made with an invite link: say “share it by link” in the chat that made it, or pick People with the Link in its settings. Only the people who open the link get it.\n- Got an invite link? Paste it in the launcher and press Enter. It shows who sent it and what it uses first.\n- See who has it, take someone out, make a new link or stop sharing, all on the page behind the same link.\n- Extensions can now keep one list for everyone who shares them, such as a shopping list or team votes. Ask for it when you make one.\n\n<!-- ko -->\n\n새 설정의 안내를 한 줄로 줄였어요, 개인정보 처리방침이 한 화면으로 짧아졌어요, 만든 확장을 링크로 나누고 같이 써요\n\n- 설정 › Bird의 내 새 아래 안내가 짧아졌어요.\n- 소개 사이트의 개인정보 처리방침을 쉬운 말로 짧게 다시 썼어요. 이전 글은 맨 아래에서 볼 수 있어요.\n- 만든 확장이나 게임을 초대 링크로 나눠요. 만들기 대화에서 “링크로 올려 줘”라고 말하거나, 확장 설정에서 ‘링크를 받은 사람’을 고르세요. 링크를 연 사람만 받아요.\n- 초대 링크를 받았나요? 런처에 붙여 넣고 Enter를 누르세요. 누가 보냈고 무엇을 쓰는지 먼저 보여 줘요.\n- 누가 받았는지 보고, 내보내고, 새 링크를 만들고, 그만 나누는 일은 같은 링크의 페이지에서 해요.\n- 확장이 같이 쓰는 목록 하나를 가질 수 있어요. 장보기 목록이나 팀 투표처럼요. 만들 때 말하면 돼요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.6.zip",
-    "size": 16911308,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.6/AcciDev-0.5.268.6.zip",
-    "sha256": "60aac9033566fb3da237e61cb2b7f0ad98550a60410a36c07c43e67a4024d179"
+    "name": "AcciDev-0.5.268.7.zip",
+    "size": 16945042,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.7/AcciDev-0.5.268.7.zip",
+    "sha256": "b0661ac05de622a30299067e7283d7a633fea842c658f2e1b61e9664110f3dd6"
    },
    {
-    "name": "AcciDev-0.5.268.6.dmg",
-    "size": 20773866,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.6/AcciDev-0.5.268.6.dmg",
-    "sha256": "86a03dd6c383318a5a14a5298979e9d4e306e79a9a974ef2d96418fdf8d4313a"
+    "name": "AcciDev-0.5.268.7.dmg",
+    "size": 20803756,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.7/AcciDev-0.5.268.7.dmg",
+    "sha256": "55028aedc8bff34cdbcfebc1693517cd2a0e6214454fddcb560852bf6969d856"
    }
   ]
  },
