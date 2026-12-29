@@ -7,12 +7,21 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.268.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.5/acci-dev-0.5.268.5-win-x64.zip",
     "AcciDev-Setup-0.5.268.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.5/AcciDev-Setup-0.5.268.5.exe"
+   },
+   "items": [
+    "`manual` now says how words typed on the wrong keyboard turn into what you meant, and where to turn it off."
+   ],
+   "ko": {
+    "title": "설명서에 한영을 바꾸지 않고 치는 법이 들어갔어요.",
+    "items": [
+     "다른 자판으로 친 말이 어떻게 바뀌는지, 어디서 끄는지 설명서에 적었어요."
+    ]
    }
   },
   {
