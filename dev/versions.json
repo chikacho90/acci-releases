@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "v": "0.5.268.8",
+   "date": "2026-12-29T17:51:54Z",
+   "note": "Photos keep your place to yourself",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "title": "Photos keep your place to yourself",
+   "items": [
+    "A photo you paste or attach no longer carries where and when it was taken.",
+    "[Windows] Photos taken sideways stand up when you send them."
+   ],
+   "ko": {
+    "title": "사진에서 찍은 곳을 지우고 보내요",
+    "items": [
+     "붙이거나 첨부한 사진에서 찍은 곳과 때를 지우고 보내요.",
+     "[윈도우] 옆으로 찍은 사진도 똑바로 서서 가요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.7",
    "date": "2026-12-29T17:33:01Z",
    "note": "Bird settings say it in one line and 2 more",
@@ -2093,21 +2117,6 @@
    },
    "files": {},
    "items": []
-  },
-  {
-   "v": "0.5.264.5",
-   "date": "2026-12-26T11:06:00Z",
-   "note": "Small fixes behind the scenes.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Developer version list says why an old version has no file"
-   ]
   }
  ]
 }
