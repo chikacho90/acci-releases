@@ -1,6 +1,32 @@
 {
  "versions": [
   {
+   "v": "0.5.267.25",
+   "date": "2026-12-29T03:34:22Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.25-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.25/acci-dev-0.5.267.25-win-x64.zip",
+    "AcciDev-Setup-0.5.267.25.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.25/AcciDev-Setup-0.5.267.25.exe",
+    "AcciDev-0.5.267.25.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.dmg",
+    "AcciDev-0.5.267.25.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.24",
    "date": "2026-12-29T03:13:37Z",
    "note": "Nest Island: follow your bird from right behind it, like a game. F turns it on and off.",
@@ -1882,32 +1908,6 @@
      "런처를 열어도 이제 새가 올라타지 않아요. 하던 걸 계속하니까 밥 주기, 놀아 주기, 씻기기도 바로 돼요.",
      "AI 답이 조금 걸리면 날 수 있는 새가 화면 밖으로 날아가서, 답이 나올 때 편지를 물고 런처에 앉아 툭 내려놓아요.",
      "날고 있는 새를 만지면 화면 아래에 머리만 보인 채 멈추던 문제를 고쳤어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.261.2",
-   "date": "2026-12-22T11:52:37Z",
-   "note": "Define shows more than a dictionary",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Define shows more than a dictionary",
-   "items": [
-    "Type define and a word or idea: the dictionary meaning and a Wikipedia overview show together, with your AI one row away.",
-    "The kind you pick, dictionary, Wikipedia or AI, goes first next time.",
-    "A single word typed alone has a row that opens its meaning and overview."
-   ],
-   "ko": {
-    "title": "define이 사전 말고도 보여 줘요",
-    "items": [
-     "define 뒤에 낱말이나 개념을 치면 사전의 뜻과 위키백과 개요가 함께 나오고, AI에게도 바로 물을 수 있어요.",
-     "사전, 위키백과, AI 중 고른 종류가 다음엔 맨 위로 와요.",
-     "낱말 하나만 쳐도 ‘뜻·개요 보기’ 줄로 바로 열 수 있어요."
     ]
    }
   }
