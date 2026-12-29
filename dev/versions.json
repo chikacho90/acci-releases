@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.268.6",
+   "date": "2026-12-29T17:15:30Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.268.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.6/acci-dev-0.5.268.6-win-x64.zip",
+    "AcciDev-Setup-0.5.268.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.6/AcciDev-Setup-0.5.268.6.exe"
+   }
+  },
+  {
    "v": "0.5.268.5",
    "date": "2026-12-29T17:06:31Z",
    "note": "The manual covers typing without switching between Korean and English.",
@@ -12,7 +27,9 @@
    },
    "files": {
     "acci-dev-0.5.268.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.5/acci-dev-0.5.268.5-win-x64.zip",
-    "AcciDev-Setup-0.5.268.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.5/AcciDev-Setup-0.5.268.5.exe"
+    "AcciDev-Setup-0.5.268.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.5/AcciDev-Setup-0.5.268.5.exe",
+    "AcciDev-0.5.268.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.5/AcciDev-0.5.268.5.dmg",
+    "AcciDev-0.5.268.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.5/AcciDev-0.5.268.5.zip"
    },
    "items": [
     "`manual` now says how words typed on the wrong keyboard turn into what you meant, and where to turn it off."
@@ -2062,32 +2079,6 @@
    },
    "files": {},
    "items": []
-  },
-  {
-   "v": "0.5.264.3",
-   "date": "2026-12-26T09:13:32Z",
-   "note": "Usage statistics can be turned off",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Usage statistics can be turned off",
-   "items": [
-    "Once a day Acci sends usage statistics to get better. You can now turn them off in Settings › General, and then nothing is sent.",
-    "Names of the apps you open are sent only if you turn that on.",
-    "The first run says this in one line, with the switch right there."
-   ],
-   "ko": {
-    "title": "사용 통계를 끌 수 있어요",
-    "items": [
-     "Acci는 더 나아지려고 하루에 한 번 사용 통계를 보내요. 이제 설정 › 일반에서 끌 수 있고, 끄면 아무것도 보내지 않아요.",
-     "연 앱 이름은 켠 사람 것만 보내요.",
-     "처음 켤 때 한 줄로 알리고, 그 자리에서 끌 수 있어요."
-    ]
-   }
   }
  ]
 }
