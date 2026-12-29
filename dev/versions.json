@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.267.37",
+   "date": "2026-12-29T09:24:35Z",
+   "note": "[Windows] Korean words show their meaning at once, with no internet.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.37-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/acci-dev-0.5.267.37-win-x64.zip",
+    "AcciDev-Setup-0.5.267.37.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/AcciDev-Setup-0.5.267.37.exe"
+   },
+   "title": "Korean words, answered at once",
+   "items": [
+    "[Windows] Type a Korean word and its meaning shows under the results, with no internet",
+    "[Windows] Each meaning says what it is in English"
+   ],
+   "ko": {
+    "title": "한국어 낱말 뜻이 바로 나와요",
+    "items": [
+     "[윈도우] 한국어 낱말을 치면 결과 아래에 뜻이 나와요. 인터넷이 없어도 돼요",
+     "[윈도우] 뜻마다 영어로 무엇인지도 보여요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.36",
    "date": "2026-12-29T09:00:54Z",
    "note": "Ask the way in your own words.",
@@ -1974,34 +2001,6 @@
     "title": "변경 기록 창이 내 언어로 보여요",
     "items": [
      "변경 기록 창이 업데이트 내역 페이지와 같은 글을 영어나 한국어로 보여 줘요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.262.10",
-   "date": "2026-12-23T05:28:14Z",
-   "note": "The privacy policy says the site counts visits and 1 more",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "The privacy policy says the site counts visits and 1 more",
-   "items": [
-    "The website now counts visits and where they came from, without keeping IP addresses. The privacy policy says so.",
-    "Every press of Space is a wing beat: press again to climb, let go to glide",
-    "Turn in the air with ← and →, and run again right after landing",
-    "↓ drops off a window, and the bird can fly over to your other screens"
-   ],
-   "ko": {
-    "title": "개인정보 처리방침에 사이트 방문 집계를 적었어요, 내 새 조작하기에서 자유롭게 날 수 있어요",
-    "items": [
-     "소개 사이트에 온 수와 어디서 왔는지를 세요. IP 주소는 남기지 않고, 개인정보 처리방침에도 적었어요.",
-     "스페이스를 누를 때마다 날갯짓해요. 연달아 누르면 더 높이 오르고, 떼면 미끄러지듯 내려와요",
-     "공중에서도 ← →로 방향을 바꾸고, 내려앉자마자 다시 달려요",
-     "↓로 창에서 내려오고, 옆이나 위아래 화면으로도 날아가요"
     ]
    }
   }
