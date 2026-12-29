@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.268.9",
-  "name": "Acci Dev 0.5.268.9",
+  "tag_name": "v0.5.268.10",
+  "name": "Acci Dev 0.5.268.10",
   "draft": false,
   "prerelease": false,
-  "body": "The update history now says that the Privacy Policy changed.\n\n- From December 30, the Privacy Policy on our site is one short page.\n\n<!-- ko -->\n\n업데이트 내역에 개인정보 처리방침이 바뀐 것을 적었어요.\n\n- 12월 30일부터 사이트의 개인정보 처리방침이 짧은 한 장이에요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.9",
+  "body": "Games you make with AI star your own bird in 3D and 2 more\n\n- Ask for a game and your bird is in it, in 3D, in a world of Nest Island's blocks and trees with other birds around. Walk, jump, flap, chase and be chased, or just look after a quiet garden.\n- The games play by keyboard, by mouse alone, or by touch, and come with sounds, music, a first screen and a best score from the start.\n- A game made with AI can now be played by up to eight people at once: fly to its gate on Nest Island, call the others over and go in together. You see each other's birds in the game, and it begins for everyone at the same moment.\n- Ask for “a game I can play with friends” when you make one. Before it goes up, the AI tries it with made-up friends and looks at the pictures.\n- Practice guests on the island (key 0) come along too, so you can try it on your own.\n- When your AI puts up a game or an extension, it waits on the launcher's first screen. Press ↓ and Enter to get it and open it.\n- Fixed something other people use? Once you have tried the new version, send it to them from the same place. If it came back from the check, the reason is there too, with words to paste to your AI.\n- New versions of what you got from the Store arrive by themselves. One that wants to use more than before asks first.\n- The gray words an extension writes beside its rows now show in full. Long ones used to disappear.\n\n<!-- ko -->\n\nAI로 만드는 게임에 내 새가 3D로 나와요 외 2가지\n\n- 게임을 만들어 달라고 하면 내 새가 3D로 나오고, 둥지섬의 블록과 나무, 다른 새들이 함께 있는 세상에서 놀아요. 걷고, 뛰고, 날갯짓하고, 쫓고 쫓기는 게임부터 가만히 가꾸는 정원까지 만들 수 있어요.\n- 만든 게임은 키보드로도, 마우스만으로도, 손가락으로도 할 수 있어요. 소리와 음악, 첫 화면과 최고 기록도 처음부터 들어 있어요.\n- AI로 만든 게임을 여덟 명까지 한 판에서 같이 할 수 있어요. 둥지섬에서 그 게임의 입구로 날아가 다른 새를 불러 같이 들어가요. 게임 안에서 서로의 새가 보이고, 모두 같은 때 시작해요.\n- 게임을 만들 때 “친구랑 같이 할 수 있는 게임”이라고 말하면 돼요. 올리기 전에 AI가 꾸며 낸 친구들과 해 보고 그림으로 확인해요.\n- 섬에서 0을 누르면 오는 연습 손님도 같이 들어가서, 혼자서도 해 볼 수 있어요.\n- AI가 게임이나 확장을 올리면 런처 첫 화면에 기다리고 있어요. ↓와 Enter로 받아서 바로 열어요.\n- 다른 사람이 쓰는 것을 고쳤다면, 새 판을 해 본 뒤 그 자리에서 보내요. 확인에서 돌아온 것은 까닭과 AI에게 붙여 넣을 말이 같이 나와요.\n- 스토어에서 받은 것의 새 판은 저절로 와요. 전보다 더 많은 것을 쓰려는 판은 먼저 물어봐요.\n- 확장이 줄 옆에 쓴 설명이 다 보여요. 전에는 긴 설명이 사라졌어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.10",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.9.dmg",
-    "size": 20809725,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.9/AcciDev-0.5.268.9.dmg",
-    "sha256": "ff73f56958a8d0f53fddc7b4bfa95be1b643ac6eee067c2cb260b3c1c715c41b"
+    "name": "AcciDev-0.5.268.10.zip",
+    "size": 17074453,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.10/AcciDev-0.5.268.10.zip",
+    "sha256": "73bb3649420bea9ad0d9c32521d9c49232ad7631861c09b83f60af724457d2f5"
    },
    {
-    "name": "AcciDev-0.5.268.9.zip",
-    "size": 16949166,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.9/AcciDev-0.5.268.9.zip",
-    "sha256": "40b008bac4cf6c24bd1febac6be6d9e3d7b8d33c7ab9bbf9a4bd05d27543b021"
+    "name": "AcciDev-0.5.268.10.dmg",
+    "size": 20914253,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.10/AcciDev-0.5.268.10.dmg",
+    "sha256": "892bc1799a33fde7cd71d9c9e69c0872e3a4762f9fdcb255f10bb493d2c5ef79"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.268.9",
-  "name": "Acci Dev Windows 0.5.268.9",
+  "tag_name": "win-v0.5.268.10",
+  "name": "Acci Dev Windows 0.5.268.10",
   "draft": false,
   "prerelease": false,
-  "body": "The update history now says that the Privacy Policy changed.\n\n- From December 30, the Privacy Policy on our site is one short page.\n\n<!-- ko -->\n\n업데이트 내역에 개인정보 처리방침이 바뀐 것을 적었어요.\n\n- 12월 30일부터 사이트의 개인정보 처리방침이 짧은 한 장이에요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.9",
+  "body": "Games you make with AI star your own bird in 3D and 2 more\n\n- Ask for a game and your bird is in it, in 3D, in a world of Nest Island's blocks and trees with other birds around. Walk, jump, flap, chase and be chased, or just look after a quiet garden.\n- The games play by keyboard, by mouse alone, or by touch, and come with sounds, music, a first screen and a best score from the start.\n- A game made with AI can now be played by up to eight people at once: fly to its gate on Nest Island, call the others over and go in together. You see each other's birds in the game, and it begins for everyone at the same moment.\n- Ask for “a game I can play with friends” when you make one. Before it goes up, the AI tries it with made-up friends and looks at the pictures.\n- Practice guests on the island (key 0) come along too, so you can try it on your own.\n- When your AI puts up a game or an extension, it waits on the launcher's first screen. Press ↓ and Enter to get it and open it.\n- Fixed something other people use? Once you have tried the new version, send it to them from the same place. If it came back from the check, the reason is there too, with words to paste to your AI.\n- New versions of what you got from the Store arrive by themselves. One that wants to use more than before asks first.\n- The gray words an extension writes beside its rows now show in full. Long ones used to disappear.\n\n<!-- ko -->\n\nAI로 만드는 게임에 내 새가 3D로 나와요 외 2가지\n\n- 게임을 만들어 달라고 하면 내 새가 3D로 나오고, 둥지섬의 블록과 나무, 다른 새들이 함께 있는 세상에서 놀아요. 걷고, 뛰고, 날갯짓하고, 쫓고 쫓기는 게임부터 가만히 가꾸는 정원까지 만들 수 있어요.\n- 만든 게임은 키보드로도, 마우스만으로도, 손가락으로도 할 수 있어요. 소리와 음악, 첫 화면과 최고 기록도 처음부터 들어 있어요.\n- AI로 만든 게임을 여덟 명까지 한 판에서 같이 할 수 있어요. 둥지섬에서 그 게임의 입구로 날아가 다른 새를 불러 같이 들어가요. 게임 안에서 서로의 새가 보이고, 모두 같은 때 시작해요.\n- 게임을 만들 때 “친구랑 같이 할 수 있는 게임”이라고 말하면 돼요. 올리기 전에 AI가 꾸며 낸 친구들과 해 보고 그림으로 확인해요.\n- 섬에서 0을 누르면 오는 연습 손님도 같이 들어가서, 혼자서도 해 볼 수 있어요.\n- AI가 게임이나 확장을 올리면 런처 첫 화면에 기다리고 있어요. ↓와 Enter로 받아서 바로 열어요.\n- 다른 사람이 쓰는 것을 고쳤다면, 새 판을 해 본 뒤 그 자리에서 보내요. 확인에서 돌아온 것은 까닭과 AI에게 붙여 넣을 말이 같이 나와요.\n- 스토어에서 받은 것의 새 판은 저절로 와요. 전보다 더 많은 것을 쓰려는 판은 먼저 물어봐요.\n- 확장이 줄 옆에 쓴 설명이 다 보여요. 전에는 긴 설명이 사라졌어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.268.9-win-x64.zip",
-    "size": 122277074,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.9/acci-dev-0.5.268.9-win-x64.zip",
-    "sha256": "583ebad49209cce038789b3159f8cb92574f35372ce2b64f58d6dc1321f546fc"
+    "name": "acci-dev-0.5.268.10-win-x64.zip",
+    "size": 122349226,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.10/acci-dev-0.5.268.10-win-x64.zip",
+    "sha256": "fa5197780aedc810abcc0b17ca94d5de4564cecdd1b4b60b4b66f808a3c7e838"
    },
    {
-    "name": "AcciDev-Setup-0.5.268.9.exe",
-    "size": 93103151,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.9/AcciDev-Setup-0.5.268.9.exe",
-    "sha256": "6690ee4a94b093bf271026329669be10442451821e231c018887279eef9a78ca"
+    "name": "AcciDev-Setup-0.5.268.10.exe",
+    "size": 93171242,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.10/AcciDev-Setup-0.5.268.10.exe",
+    "sha256": "71e6065089fb926a945003d53859f53dc20cee8260130a823cc1d3fc3a9ee30f"
    }
   ]
  }
