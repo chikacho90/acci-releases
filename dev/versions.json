@@ -1,6 +1,31 @@
 {
  "versions": [
   {
+   "v": "0.5.267.30",
+   "date": "2026-12-29T05:08:30Z",
+   "note": "Rows in your extensions do what they say",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.30.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.dmg",
+    "AcciDev-0.5.267.30.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.zip"
+   },
+   "title": "Rows in your extensions do what they say",
+   "items": [
+    "In extensions, a row that should do something, like adding a place or saving your account, now does it. Some rows only copied their own title."
+   ],
+   "ko": {
+    "title": "확장의 줄이 적힌 대로 움직여요",
+    "items": [
+     "확장에서 가게 추가나 계좌 저장처럼 무언가를 하는 줄이 이제 그 일을 해요. 어떤 줄은 제목만 복사하고 끝났어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.29",
    "date": "2026-12-29T04:58:24Z",
    "note": "In Acci Dev, words typed on the wrong keyboard turn into what you meant and 1 more",
@@ -1907,32 +1932,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.262.3",
-   "date": "2026-12-23T03:41:45Z",
-   "note": "Read whole articles in the launcher: `define` now opens them right there.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Read whole articles in the launcher",
-   "items": [
-    "Type define and a word, then press Enter on Wikipedia, the dictionary or NamuWiki to read all of it without leaving the launcher.",
-    "Your connected AI can summarize the word too, when you press Enter on its row.",
-    "Esc returns to the same row. ⌘↩ (Ctrl+Enter on Windows) opens the browser."
-   ],
-   "ko": {
-    "title": "런처 안에서 문서 전체를 읽어요",
-    "items": [
-     "define 뒤에 낱말을 치고 위키백과·사전·나무위키 줄에서 Enter하면 런처 안에서 전체 내용을 읽어요.",
-     "연결한 AI의 요약도 그 줄에서 Enter하면 볼 수 있어요.",
-     "Esc는 보던 줄로 돌아가고, ⌘↩(윈도우는 Ctrl+Enter)는 브라우저로 열어요."
-    ]
-   }
   }
  ]
 }
