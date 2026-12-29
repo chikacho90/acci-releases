@@ -1,6 +1,34 @@
 {
  "versions": [
   {
+   "v": "0.5.267.32",
+   "date": "2026-12-29T07:20:19Z",
+   "note": "In Acci Dev, games open from islands around Nest Island",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.32.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.32/AcciDev-0.5.267.32.dmg",
+    "AcciDev-0.5.267.32.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.32/AcciDev-0.5.267.32.zip"
+   },
+   "items": [
+    "Nest Island has four small islands around it, joined by bridges. Walk or fly your bird onto the golden pad, or click a sign, to go into that game; press G for the list. The clouds close, the island turns into the game, and leaving brings you back to the pad.",
+    "Games you open from the launcher open in the Nest Island window too, so there is no separate game window. The launcher's mini-games still play in the launcher.",
+    "A game someone else made is fetched the first time you go in. You see its size first and how far it has come while it downloads, and you can wait on the island. Nothing is removed unless you remove it."
+   ],
+   "ko": {
+    "title": "Acci Dev에서 둥지섬 둘레의 섬으로 게임에 들어가요",
+    "items": [
+     "둥지섬 둘레에 다리로 이어진 작은 섬이 넷 생겼어요. 내 새를 금빛 발판에 세우거나 간판을 누르면 그 게임으로 들어가고, G를 누르면 목록이 나와요. 구름이 닫히고 섬이 게임으로 바뀌고, 나오면 다시 그 발판이에요.",
+     "런처에서 여는 게임도 둥지섬 창에서 열려서 게임 창이 따로 뜨지 않아요. 런처 미니게임은 런처에서도 그대로 해요.",
+     "다른 사람이 만든 게임은 처음 들어갈 때 받아요. 크기를 먼저 보여 주고, 받는 동안 얼마나 왔는지 보이고, 섬에서 기다려도 돼요. 직접 지우기 전에는 지워지지 않아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.31",
    "date": "2026-12-29T05:14:57Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -1919,21 +1947,6 @@
   {
    "v": "0.5.262.6",
    "date": "2026-12-23T04:54:00Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.262.5",
-   "date": "2026-12-23T04:42:57Z",
    "note": "Stability fixes. Nothing changes for you.",
    "mac": null,
    "win": null,
