@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.36",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.36.zip",
-    "size": 16726989,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.36/AcciDev-0.5.267.36.zip",
-    "sha256": "ef95b794a1a253cec86de9df2403a569fd69eec3ccf88382fd442b0537454234"
-   },
-   {
     "name": "AcciDev-0.5.267.36.dmg",
     "size": 20577970,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.36/AcciDev-0.5.267.36.dmg",
     "sha256": "192ecf78fc5ce317fa7702be8366d08dc18d2ee58d54a11a821a98e5a8fd3f6c"
+   },
+   {
+    "name": "AcciDev-0.5.267.36.zip",
+    "size": 16726989,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.36/AcciDev-0.5.267.36.zip",
+    "sha256": "ef95b794a1a253cec86de9df2403a569fd69eec3ccf88382fd442b0537454234"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.35",
-  "name": "Acci Dev Windows 0.5.267.35",
+  "tag_name": "win-v0.5.267.36",
+  "name": "Acci Dev Windows 0.5.267.36",
   "draft": false,
   "prerelease": false,
-  "body": "In Acci Dev, birds fly to the game islands\n\n- The bridges between Nest Island and the game islands are gone: birds fly over.\n- A chick that can't fly yet, or a bird that never will, rides the wind across. Walk out toward the island from the shore, by the pinwheels, or pick it in the list (G).\n\n<!-- ko -->\n\nAcci Dev에서 게임 섬까지 날아가요\n\n- 둥지섬과 게임 섬 사이의 다리를 없앴어요. 새는 날아서 가요.\n- 아직 못 나는 아기 새와 원래 못 나는 새는 바람을 타고 건너가요. 섬 끝 바람개비 쪽에서 그 섬 방향으로 걸어 나가거나, 목록(G)에서 고르면 돼요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.35",
+  "body": "Ask the way in your own words.\n\n- [Mac] Type “how long from Seoul to Busan by car” and press Enter. A map opens with both ends filled in.\n- Directions outside Korea open in Google Maps with both ends filled in.\n\n<!-- ko -->\n\n가는 길을 말로 물어봐요.\n\n- [맥] “서울에서 강릉까지 차로 얼마나 걸려”를 치고 Enter를 누르면 두 곳이 채워진 지도가 열려요.\n- 나라 밖의 길은 두 곳이 채워진 Google 지도로 열려요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.36",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.35-win-x64.zip",
-    "size": 106565219,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/acci-dev-0.5.267.35-win-x64.zip",
-    "sha256": "5b8e0a41c5b5d035cc3e7954e68d22a87e77d55a171c157a4973c4b04bfa289d"
+    "name": "acci-dev-0.5.267.36-win-x64.zip",
+    "size": 106584571,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.36/acci-dev-0.5.267.36-win-x64.zip",
+    "sha256": "03b13e77d43c213ba1a70bd75367cf81443e65fafdeb9cb8fcc01a73f3e6bffb"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.35.exe",
-    "size": 77404831,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/AcciDev-Setup-0.5.267.35.exe",
-    "sha256": "6f4e891246aca06ac80097323d302ddc9cb629b19e6ad58aea77964a80e4f995"
+    "name": "AcciDev-Setup-0.5.267.36.exe",
+    "size": 77432954,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.36/AcciDev-Setup-0.5.267.36.exe",
+    "sha256": "259177163b6950d070a7ffbd1d34972e08bea76b4b7fb914206ee8c9c9e9dcb0"
    }
   ]
  }
