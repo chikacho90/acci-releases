@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.27",
-  "name": "Acci Dev 0.5.267.27",
+  "tag_name": "v0.5.267.28",
+  "name": "Acci Dev 0.5.267.28",
   "draft": false,
   "prerelease": false,
   "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.27",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.28",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.27.dmg",
-    "size": 20218137,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.27/AcciDev-0.5.267.27.dmg",
-    "sha256": "2f52e8227f21319e03db1e95006df5fcdae010409734927ef88c77213d638735"
+    "name": "AcciDev-0.5.267.28.zip",
+    "size": 16350677,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.28/AcciDev-0.5.267.28.zip",
+    "sha256": "02ca3562d8f88d872a50ddbc6b7990f391e236d200bfb020f92cc8ffb22138cd"
    },
    {
-    "name": "AcciDev-0.5.267.27.zip",
-    "size": 16350164,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.27/AcciDev-0.5.267.27.zip",
-    "sha256": "3cab3533877ec11ac7737806291669f74582fd35d792e268e695ad1ff2df96ec"
+    "name": "AcciDev-0.5.267.28.dmg",
+    "size": 20217044,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.28/AcciDev-0.5.267.28.dmg",
+    "sha256": "3bd4e3d0f0dfb23f614391df200509551f37a5717de242ab31ef7119fc2316d5"
    }
   ]
  },
