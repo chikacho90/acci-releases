@@ -7,7 +7,7 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
