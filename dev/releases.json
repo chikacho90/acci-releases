@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.39",
-  "name": "Acci Dev 0.5.267.39",
+  "tag_name": "v0.5.267.40",
+  "name": "Acci Dev 0.5.267.40",
   "draft": false,
   "prerelease": false,
-  "body": "Every Acci game is in the store's Games\n\n- Store's Games now shows every Acci game, not only First Flight: Splat Street 3D, Nest Grow and Acci Run are there too, each with its picture, what it is and its ranking.\n- They are in two groups by where you play. The ones played in the launcher need no download and start right away with Enter or a click. The ones that open in a window of their own come under them. Esc takes you back from a game in the launcher to its place in the store.\n- [Mac] One click on a game starts it, in Store and in Minigames. It took a double click before.\n- [Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci.\n- The Minigames list stays as it was.\n\n<!-- ko -->\n\n스토어의 게임 칸에서 Acci의 게임을 모두 볼 수 있어요\n\n- 스토어의 게임 칸에 첫 날갯짓 말고도 뿌직 거리 3D, 쑥쑥 둥지, 아치런이 나와요. 게임마다 그림과 설명, 랭킹이 같이 보여요.\n- 어디서 하는지에 따라 두 묶음으로 나눠 보여 줘요. 런처에서 하는 게임은 받을 것 없이 Enter나 클릭으로 바로 시작하고, 창이 따로 열리는 게임은 그 아래에 나와요. 런처에서 하던 게임에서 Esc를 누르면 스토어의 그 자리로 돌아와요.\n- [맥] 스토어와 미니게임 목록에서 게임을 한 번만 눌러도 시작돼요. 전에는 두 번 눌러야 했어요.\n- [맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요.\n- 미니게임 목록은 그대로 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.39",
+  "body": "Nest Island has as many clouds as the sky outside\n\n- The clouds over Nest Island follow the real sky over the city shown at the top right: hardly any on a clear day, a sky full of them when it's overcast. They come and go while the island is open, and the extra ones stay behind it, so your birds are still easy to see.\n\n<!-- ko -->\n\n둥지섬의 구름이 실제 하늘만큼 떠요\n\n- 둥지섬의 구름 양이 오른쪽 위에 보이는 도시의 실제 하늘을 따라가요. 맑은 날엔 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌고, 늘어난 구름은 섬 뒤쪽에 떠서 새들은 그대로 잘 보여요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.40",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.39.dmg",
-    "size": 20587746,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.dmg",
-    "sha256": "bf331a75d40c6c9f5d258b4df665348b2bd5e64aa88ecc641807d84e6d3238c1"
+    "name": "AcciDev-0.5.267.40.zip",
+    "size": 16736036,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.zip",
+    "sha256": "d86b97b09efe34ce5239ac45d2d81df0657b818f5b949110a9ef2599cec4beda"
    },
    {
-    "name": "AcciDev-0.5.267.39.zip",
-    "size": 16735290,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.zip",
-    "sha256": "a6fe69df8161ab6d4ebbc31e751aef741f51bee4364db09cdadeff5c905aca09"
+    "name": "AcciDev-0.5.267.40.dmg",
+    "size": 20588750,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.dmg",
+    "sha256": "c977e40f8691987d948f478bc02dca304f5579c3289d8aaf4ae953808956495c"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.39",
-  "name": "Acci Dev Windows 0.5.267.39",
+  "tag_name": "win-v0.5.267.40",
+  "name": "Acci Dev Windows 0.5.267.40",
   "draft": false,
   "prerelease": false,
-  "body": "Every Acci game is in the store's Games\n\n- Store's Games now shows every Acci game, not only First Flight: Splat Street 3D, Nest Grow and Acci Run are there too, each with its picture, what it is and its ranking.\n- They are in two groups by where you play. The ones played in the launcher need no download and start right away with Enter or a click. The ones that open in a window of their own come under them. Esc takes you back from a game in the launcher to its place in the store.\n- [Mac] One click on a game starts it, in Store and in Minigames. It took a double click before.\n- [Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci.\n- The Minigames list stays as it was.\n\n<!-- ko -->\n\n스토어의 게임 칸에서 Acci의 게임을 모두 볼 수 있어요\n\n- 스토어의 게임 칸에 첫 날갯짓 말고도 뿌직 거리 3D, 쑥쑥 둥지, 아치런이 나와요. 게임마다 그림과 설명, 랭킹이 같이 보여요.\n- 어디서 하는지에 따라 두 묶음으로 나눠 보여 줘요. 런처에서 하는 게임은 받을 것 없이 Enter나 클릭으로 바로 시작하고, 창이 따로 열리는 게임은 그 아래에 나와요. 런처에서 하던 게임에서 Esc를 누르면 스토어의 그 자리로 돌아와요.\n- [맥] 스토어와 미니게임 목록에서 게임을 한 번만 눌러도 시작돼요. 전에는 두 번 눌러야 했어요.\n- [맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요.\n- 미니게임 목록은 그대로 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.39",
+  "body": "Nest Island has as many clouds as the sky outside\n\n- The clouds over Nest Island follow the real sky over the city shown at the top right: hardly any on a clear day, a sky full of them when it's overcast. They come and go while the island is open, and the extra ones stay behind it, so your birds are still easy to see.\n\n<!-- ko -->\n\n둥지섬의 구름이 실제 하늘만큼 떠요\n\n- 둥지섬의 구름 양이 오른쪽 위에 보이는 도시의 실제 하늘을 따라가요. 맑은 날엔 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌고, 늘어난 구름은 섬 뒤쪽에 떠서 새들은 그대로 잘 보여요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.40",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.39-win-x64.zip",
-    "size": 122205916,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.39/acci-dev-0.5.267.39-win-x64.zip",
-    "sha256": "675dc25fe003c1060c4a5836b90b387cc328c578198a89898cf1039b846d7694"
+    "name": "acci-dev-0.5.267.40-win-x64.zip",
+    "size": 122206683,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.40/acci-dev-0.5.267.40-win-x64.zip",
+    "sha256": "5e82156140cb67f9b19921154694be250cd08eb8d5a8aadc48173b7253bb0cc0"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.39.exe",
-    "size": 93083804,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.39/AcciDev-Setup-0.5.267.39.exe",
-    "sha256": "5386213bf86abc6252488222b250cfa8bba99c26cfad600677543b4f58695dd5"
+    "name": "AcciDev-Setup-0.5.267.40.exe",
+    "size": 93070051,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.40/AcciDev-Setup-0.5.267.40.exe",
+    "sha256": "60b1c0fd2c24d71c0c9c16bc8644b15828fc41ec6c078880a3bbc70de343b36c"
    }
   ]
  }
