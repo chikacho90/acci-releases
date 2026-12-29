@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.37",
-  "name": "Acci Dev 0.5.267.37",
+  "tag_name": "v0.5.267.38",
+  "name": "Acci Dev 0.5.267.38",
   "draft": false,
   "prerelease": false,
-  "body": "[Windows] Korean words show their meaning at once, with no internet.\n\n- [Windows] Type a Korean word and its meaning shows under the results. Add 뜻 (meaning) or type define before it for the whole card on top.\n- [Windows] Each meaning says what it is in English, and “사과 영어로” (apple in English) answers right away.\n- [Windows] It is a dictionary of 350,000 words inside the app, from the National Institute of Korean Language (CC BY-SA 2.0 KR). The download is about 15 MB larger for it.\n\n<!-- ko -->\n\n[윈도우] 한국어 낱말 뜻이 인터넷 없이 바로 나와요.\n\n- [윈도우] 한국어 낱말을 치면 결과 아래에 뜻이 나와요. “고즈넉하다 뜻”처럼 치면 뜻 카드가 맨 위에 나와요.\n- [윈도우] 뜻마다 영어로 무엇인지도 보이고, “사과 영어로”는 바로 답해요.\n- [윈도우] 국립국어원 사전 35만 낱말이 앱에 들어 있어요(CC BY-SA 2.0 KR). 그만큼 내려받는 크기가 15MB쯤 커졌어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.37",
+  "body": "In Acci Dev, meet other people's birds on Nest Island\n\n- Birds whose people are on Nest Island right now fly about as their people steer them. A green dot by the name says so.\n- Six faces (keys 1 to 6) and twelve things to say (Enter, or the Say button).\n- Call others over at a game's isle, go in together, and see each other's scores when you are back.\n- Press 0 on the island for three practice guests, to try it on your own.\n\n<!-- ko -->\n\nAcci Dev에서 둥지섬에 온 다른 사람의 새를 만나요\n\n- 지금 둥지섬에 와 있는 사람의 새가 그 사람이 움직이는 대로 날아다녀요. 이름 옆 초록 점이 표시예요.\n- 표정 여섯(숫자 1~6)과 정해진 말 열둘(Enter나 말하기 단추)을 주고받아요.\n- 게임 섬에서 다른 새를 불러 같이 들어가고, 나오면 서로의 점수를 봐요.\n- 섬에서 0을 누르면 연습 손님 셋이 와서 혼자서도 해 볼 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.38",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.37.dmg",
-    "size": 20578122,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.dmg",
-    "sha256": "8c01973f8f7145df2941da36de134552ed55d84d8f8f35f5428b827c057e4a21"
+    "name": "AcciDev-0.5.267.38.zip",
+    "size": 16748292,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.38/AcciDev-0.5.267.38.zip",
+    "sha256": "f6838c8e8f841a20f5c0cd2adf1b25c9e1d399efb86167cf97bcc914ef68153f"
    },
    {
-    "name": "AcciDev-0.5.267.37.zip",
-    "size": 16727146,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.zip",
-    "sha256": "d394cea954a589bd05be3f8d0af8de4f758fd545d52fe7d310fb341ab7426bec"
+    "name": "AcciDev-0.5.267.38.dmg",
+    "size": 20594955,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.38/AcciDev-0.5.267.38.dmg",
+    "sha256": "29c7b4537e9bf888e7933f7974d9d0da4ada4c1ba03a67831be40c161061db50"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.37",
-  "name": "Acci Dev Windows 0.5.267.37",
+  "tag_name": "win-v0.5.267.38",
+  "name": "Acci Dev Windows 0.5.267.38",
   "draft": false,
   "prerelease": false,
-  "body": "[Windows] Korean words show their meaning at once, with no internet.\n\n- [Windows] Type a Korean word and its meaning shows under the results. Add 뜻 (meaning) or type define before it for the whole card on top.\n- [Windows] Each meaning says what it is in English, and “사과 영어로” (apple in English) answers right away.\n- [Windows] It is a dictionary of 350,000 words inside the app, from the National Institute of Korean Language (CC BY-SA 2.0 KR). The download is about 15 MB larger for it.\n\n<!-- ko -->\n\n[윈도우] 한국어 낱말 뜻이 인터넷 없이 바로 나와요.\n\n- [윈도우] 한국어 낱말을 치면 결과 아래에 뜻이 나와요. “고즈넉하다 뜻”처럼 치면 뜻 카드가 맨 위에 나와요.\n- [윈도우] 뜻마다 영어로 무엇인지도 보이고, “사과 영어로”는 바로 답해요.\n- [윈도우] 국립국어원 사전 35만 낱말이 앱에 들어 있어요(CC BY-SA 2.0 KR). 그만큼 내려받는 크기가 15MB쯤 커졌어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.37",
+  "body": "In Acci Dev, meet other people's birds on Nest Island\n\n- Birds whose people are on Nest Island right now fly about as their people steer them. A green dot by the name says so.\n- Six faces (keys 1 to 6) and twelve things to say (Enter, or the Say button).\n- Call others over at a game's isle, go in together, and see each other's scores when you are back.\n- Press 0 on the island for three practice guests, to try it on your own.\n\n<!-- ko -->\n\nAcci Dev에서 둥지섬에 온 다른 사람의 새를 만나요\n\n- 지금 둥지섬에 와 있는 사람의 새가 그 사람이 움직이는 대로 날아다녀요. 이름 옆 초록 점이 표시예요.\n- 표정 여섯(숫자 1~6)과 정해진 말 열둘(Enter나 말하기 단추)을 주고받아요.\n- 게임 섬에서 다른 새를 불러 같이 들어가고, 나오면 서로의 점수를 봐요.\n- 섬에서 0을 누르면 연습 손님 셋이 와서 혼자서도 해 볼 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.38",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.37-win-x64.zip",
-    "size": 122191216,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/acci-dev-0.5.267.37-win-x64.zip",
-    "sha256": "5d967c502b10910231eccd8cdf5244a4f01f13b0e2bb0b9d2b522a06b4c0a1b8"
+    "name": "acci-dev-0.5.267.38-win-x64.zip",
+    "size": 122205186,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.38/acci-dev-0.5.267.38-win-x64.zip",
+    "sha256": "674e240ff808087f37596d65f8a9e620d404ea289173793a9b105322882ca105"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.37.exe",
-    "size": 93051119,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/AcciDev-Setup-0.5.267.37.exe",
-    "sha256": "6fff4566b04ecb3ce5a4a588fa6de8838f03f2b9c2ca7bffdede8fd609dd2cba"
+    "name": "AcciDev-Setup-0.5.267.38.exe",
+    "size": 93053990,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.38/AcciDev-Setup-0.5.267.38.exe",
+    "sha256": "ba90689b24905a50d2f3f91e96eed34dfb0c35af23996ce6b04ebe17b9ccc656"
    }
   ]
  }
