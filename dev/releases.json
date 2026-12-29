@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.40",
-  "name": "Acci Dev 0.5.267.40",
+  "tag_name": "v0.5.267.41",
+  "name": "Acci Dev 0.5.267.41",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island has as many clouds as the sky outside\n\n- The clouds over Nest Island follow the real sky over the city shown at the top right: hardly any on a clear day, a sky full of them when it's overcast. They come and go while the island is open, and the extra ones stay behind it, so your birds are still easy to see.\n\n<!-- ko -->\n\n둥지섬의 구름이 실제 하늘만큼 떠요\n\n- 둥지섬의 구름 양이 오른쪽 위에 보이는 도시의 실제 하늘을 따라가요. 맑은 날엔 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌고, 늘어난 구름은 섬 뒤쪽에 떠서 새들은 그대로 잘 보여요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.40",
+  "body": "Enter right after typing takes the whole line in extensions\n\n- In an extension's list, pressing Enter right after the last letter could pick the row for the shorter words before it. Enter now waits a moment for the rows for everything you typed.\n- After an extension does something, its list shows the change right away instead of up to 30 seconds later.\n- [Windows] Extensions send the content type they ask for.\n\n<!-- ko -->\n\n확장에서 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요\n\n- 확장 목록에서 마지막 글자를 치자마자 Enter를 누르면 그 앞까지만 친 줄이 골라질 수 있었어요. 이제 다 친 말의 줄이 올 때까지 잠깐 기다렸다가 골라요.\n- 확장이 일을 마치면 목록이 바로 바뀌어요. 전에는 30초까지 옛 줄이 보일 수 있었어요.\n- [윈도우] 확장이 정한 콘텐츠 형식 그대로 보내요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.41",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.40.dmg",
-    "size": 20588750,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.dmg",
-    "sha256": "c977e40f8691987d948f478bc02dca304f5579c3289d8aaf4ae953808956495c"
+    "name": "AcciDev-0.5.267.41.zip",
+    "size": 16744793,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.zip",
+    "sha256": "d7657adaec1c5a925fb77d543ef038ec8d90067963a94660e3a92c183c8372c9"
    },
    {
-    "name": "AcciDev-0.5.267.40.zip",
-    "size": 16736036,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.zip",
-    "sha256": "d86b97b09efe34ce5239ac45d2d81df0657b818f5b949110a9ef2599cec4beda"
+    "name": "AcciDev-0.5.267.41.dmg",
+    "size": 20594535,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.dmg",
+    "sha256": "71bfe7794ee0c57162703305c533c2c0b82f719f02c98d8865a77d9fd512a35f"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.40",
-  "name": "Acci Dev Windows 0.5.267.40",
+  "tag_name": "win-v0.5.267.41",
+  "name": "Acci Dev Windows 0.5.267.41",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island has as many clouds as the sky outside\n\n- The clouds over Nest Island follow the real sky over the city shown at the top right: hardly any on a clear day, a sky full of them when it's overcast. They come and go while the island is open, and the extra ones stay behind it, so your birds are still easy to see.\n\n<!-- ko -->\n\n둥지섬의 구름이 실제 하늘만큼 떠요\n\n- 둥지섬의 구름 양이 오른쪽 위에 보이는 도시의 실제 하늘을 따라가요. 맑은 날엔 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌고, 늘어난 구름은 섬 뒤쪽에 떠서 새들은 그대로 잘 보여요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.40",
+  "body": "Enter right after typing takes the whole line in extensions\n\n- In an extension's list, pressing Enter right after the last letter could pick the row for the shorter words before it. Enter now waits a moment for the rows for everything you typed.\n- After an extension does something, its list shows the change right away instead of up to 30 seconds later.\n- [Windows] Extensions send the content type they ask for.\n\n<!-- ko -->\n\n확장에서 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요\n\n- 확장 목록에서 마지막 글자를 치자마자 Enter를 누르면 그 앞까지만 친 줄이 골라질 수 있었어요. 이제 다 친 말의 줄이 올 때까지 잠깐 기다렸다가 골라요.\n- 확장이 일을 마치면 목록이 바로 바뀌어요. 전에는 30초까지 옛 줄이 보일 수 있었어요.\n- [윈도우] 확장이 정한 콘텐츠 형식 그대로 보내요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.41",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.40-win-x64.zip",
-    "size": 122206683,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.40/acci-dev-0.5.267.40-win-x64.zip",
-    "sha256": "5e82156140cb67f9b19921154694be250cd08eb8d5a8aadc48173b7253bb0cc0"
+    "name": "acci-dev-0.5.267.41-win-x64.zip",
+    "size": 122207903,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.41/acci-dev-0.5.267.41-win-x64.zip",
+    "sha256": "1f9c63d833703b0245bf29a8504c22f4a47395a561da5d9b9bbcda1462415dbc"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.40.exe",
-    "size": 93070051,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.40/AcciDev-Setup-0.5.267.40.exe",
-    "sha256": "60b1c0fd2c24d71c0c9c16bc8644b15828fc41ec6c078880a3bbc70de343b36c"
+    "name": "AcciDev-Setup-0.5.267.41.exe",
+    "size": 93071091,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.41/AcciDev-Setup-0.5.267.41.exe",
+    "sha256": "1497cafbadce0965e06ccd81bbf510ebc9e75d8e22d52b335c95512ec2d2decf"
    }
   ]
  }
