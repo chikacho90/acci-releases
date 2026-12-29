@@ -7,12 +7,14 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.267.37-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/acci-dev-0.5.267.37-win-x64.zip",
-    "AcciDev-Setup-0.5.267.37.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/AcciDev-Setup-0.5.267.37.exe"
+    "AcciDev-Setup-0.5.267.37.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.37/AcciDev-Setup-0.5.267.37.exe",
+    "AcciDev-0.5.267.37.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.dmg",
+    "AcciDev-0.5.267.37.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.zip"
    },
    "title": "Korean words, answered at once",
    "items": [
