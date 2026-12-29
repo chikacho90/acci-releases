@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.32",
-  "name": "Acci Dev 0.5.267.32",
+  "tag_name": "v0.5.267.33",
+  "name": "Acci Dev 0.5.267.33",
   "draft": false,
   "prerelease": false,
-  "body": "In Acci Dev, games open from islands around Nest Island\n\n- Nest Island has four small islands around it, joined by bridges. Walk or fly your bird onto the golden pad, or click a sign, to go into that game; press G for the list. The clouds close, the island turns into the game, and leaving brings you back to the pad.\n- Games you open from the launcher open in the Nest Island window too, so there is no separate game window. The launcher's mini-games still play in the launcher.\n- A game someone else made is fetched the first time you go in. You see its size first and how far it has come while it downloads, and you can wait on the island. Nothing is removed unless you remove it.\n\n<!-- ko -->\n\nAcci Dev에서 둥지섬 둘레의 섬으로 게임에 들어가요\n\n- 둥지섬 둘레에 다리로 이어진 작은 섬이 넷 생겼어요. 내 새를 금빛 발판에 세우거나 간판을 누르면 그 게임으로 들어가고, G를 누르면 목록이 나와요. 구름이 닫히고 섬이 게임으로 바뀌고, 나오면 다시 그 발판이에요.\n- 런처에서 여는 게임도 둥지섬 창에서 열려서 게임 창이 따로 뜨지 않아요. 런처 미니게임은 런처에서도 그대로 해요.\n- 다른 사람이 만든 게임은 처음 들어갈 때 받아요. 크기를 먼저 보여 주고, 받는 동안 얼마나 왔는지 보이고, 섬에서 기다려도 돼요. 직접 지우기 전에는 지워지지 않아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.32",
+  "body": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more\n\n- Short questions are answered right in the launcher, on a card above the list. Enter copies the answer, and the rows under it open the source or go on in the Claude or ChatGPT app. Esc folds it away.\n- Long work, such as an email or a report, opens in the Claude or ChatGPT app with your words already filled in. You press Send there. With no app, it opens in the browser.\n- The launcher is better at telling what you are after: a word’s meaning, what something is, a word in another language, something to look up on the web, a question, or something on your computer.\n- There is no model to choose any more. Acci asks in the way that answers fastest.\n- The talk that went on in the launcher and its memory are gone. Longer talk goes on in your AI app. What Acci kept before is deleted by itself after 90 days, or at once in Settings › AI.\n- When a line starts with an extension’s keyword, that extension comes first, however long the line is.\n- On a Mac, the line on the launcher's empty field stayed behind the first syllable while it was still being typed. It now makes way with the first key.\n- A word typed on the wrong keyboard stayed as typed when you deleted it and typed it again, or typed over selected text. It now changes every time. Only a word you put back with ⌘Z (Ctrl+Z on Windows) is left alone.\n\n<!-- ko -->\n\n궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 바로 나와요 외 2가지\n\n- 짧은 질문은 런처에서 바로 답해요. 답은 목록 위 카드로 나오고, Enter로 복사해요. 아래 줄에서 출처를 열거나 Claude·ChatGPT 앱에서 더 물을 수 있어요. Esc는 답을 접어요.\n- 메일이나 보고서처럼 긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요. 보내기는 거기서 직접 눌러요. 앱이 없으면 브라우저로 열려요.\n- 무엇을 찾는 말인지 더 잘 알아채요. 낱말 뜻, 개념, 다른 나라 말, 웹에서 볼 것, 질문, 이 컴퓨터에 있는 것을 가려서 맨 위에 보여 줘요.\n- 이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요.\n- 런처 안에서 이어지던 대화와 기억은 뺐어요. 긴 얘기는 쓰던 AI 앱에서 이어 가요. 예전에 남은 얘기와 기억은 90일이 지나면 저절로 지워지고, 설정 › AI에서 바로 지울 수도 있어요.\n- 확장 키워드로 시작한 말은 아무리 길어도 그 확장이 맨 위로 와요.\n- 맥에서 런처에 한글을 치기 시작하면, 첫 글자를 다 쓸 때까지 빈 칸의 홈 메시지가 뒤에 남아 겹쳐 보였어요. 이제 첫 글쇠에서 바로 비켜요.\n- 다른 자판으로 친 말을 지우고 다시 치거나, 골라 둔 글 위에 치면 바뀌지 않던 것을 고쳤어요. 이제 늘 바뀌어요. ⌘Z(윈도우는 Ctrl+Z)로 되돌린 말만 그대로 둬요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.33",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.32.dmg",
-    "size": 20557452,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.32/AcciDev-0.5.267.32.dmg",
-    "sha256": "1e0509fa1ae5101e7d3a9ab64fd008f611e1a95b630c7d26389915feefb78a6f"
+    "name": "AcciDev-0.5.267.33.zip",
+    "size": 16646263,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.zip",
+    "sha256": "7e2735d1915ccf4b143be53878506e0e7a9780971524e39e304fac4b5e43f181"
    },
    {
-    "name": "AcciDev-0.5.267.32.zip",
-    "size": 16703930,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.32/AcciDev-0.5.267.32.zip",
-    "sha256": "feb033ec6e29574cc49bf8f2d4b63b9f93fc90921cd4c3b907a34a99f86c13ed"
+    "name": "AcciDev-0.5.267.33.dmg",
+    "size": 20503226,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.dmg",
+    "sha256": "fda0f0d30a7a382b9823438d59789102a31b50272564db496272f3566db286f3"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.32",
-  "name": "Acci Dev Windows 0.5.267.32",
+  "tag_name": "win-v0.5.267.33",
+  "name": "Acci Dev Windows 0.5.267.33",
   "draft": false,
   "prerelease": false,
-  "body": "In Acci Dev, games open from islands around Nest Island\n\n- Nest Island has four small islands around it, joined by bridges. Walk or fly your bird onto the golden pad, or click a sign, to go into that game; press G for the list. The clouds close, the island turns into the game, and leaving brings you back to the pad.\n- Games you open from the launcher open in the Nest Island window too, so there is no separate game window. The launcher's mini-games still play in the launcher.\n- A game someone else made is fetched the first time you go in. You see its size first and how far it has come while it downloads, and you can wait on the island. Nothing is removed unless you remove it.\n\n<!-- ko -->\n\nAcci Dev에서 둥지섬 둘레의 섬으로 게임에 들어가요\n\n- 둥지섬 둘레에 다리로 이어진 작은 섬이 넷 생겼어요. 내 새를 금빛 발판에 세우거나 간판을 누르면 그 게임으로 들어가고, G를 누르면 목록이 나와요. 구름이 닫히고 섬이 게임으로 바뀌고, 나오면 다시 그 발판이에요.\n- 런처에서 여는 게임도 둥지섬 창에서 열려서 게임 창이 따로 뜨지 않아요. 런처 미니게임은 런처에서도 그대로 해요.\n- 다른 사람이 만든 게임은 처음 들어갈 때 받아요. 크기를 먼저 보여 주고, 받는 동안 얼마나 왔는지 보이고, 섬에서 기다려도 돼요. 직접 지우기 전에는 지워지지 않아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.32",
+  "body": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more\n\n- Short questions are answered right in the launcher, on a card above the list. Enter copies the answer, and the rows under it open the source or go on in the Claude or ChatGPT app. Esc folds it away.\n- Long work, such as an email or a report, opens in the Claude or ChatGPT app with your words already filled in. You press Send there. With no app, it opens in the browser.\n- The launcher is better at telling what you are after: a word’s meaning, what something is, a word in another language, something to look up on the web, a question, or something on your computer.\n- There is no model to choose any more. Acci asks in the way that answers fastest.\n- The talk that went on in the launcher and its memory are gone. Longer talk goes on in your AI app. What Acci kept before is deleted by itself after 90 days, or at once in Settings › AI.\n- When a line starts with an extension’s keyword, that extension comes first, however long the line is.\n- On a Mac, the line on the launcher's empty field stayed behind the first syllable while it was still being typed. It now makes way with the first key.\n- A word typed on the wrong keyboard stayed as typed when you deleted it and typed it again, or typed over selected text. It now changes every time. Only a word you put back with ⌘Z (Ctrl+Z on Windows) is left alone.\n\n<!-- ko -->\n\n궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 바로 나와요 외 2가지\n\n- 짧은 질문은 런처에서 바로 답해요. 답은 목록 위 카드로 나오고, Enter로 복사해요. 아래 줄에서 출처를 열거나 Claude·ChatGPT 앱에서 더 물을 수 있어요. Esc는 답을 접어요.\n- 메일이나 보고서처럼 긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요. 보내기는 거기서 직접 눌러요. 앱이 없으면 브라우저로 열려요.\n- 무엇을 찾는 말인지 더 잘 알아채요. 낱말 뜻, 개념, 다른 나라 말, 웹에서 볼 것, 질문, 이 컴퓨터에 있는 것을 가려서 맨 위에 보여 줘요.\n- 이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요.\n- 런처 안에서 이어지던 대화와 기억은 뺐어요. 긴 얘기는 쓰던 AI 앱에서 이어 가요. 예전에 남은 얘기와 기억은 90일이 지나면 저절로 지워지고, 설정 › AI에서 바로 지울 수도 있어요.\n- 확장 키워드로 시작한 말은 아무리 길어도 그 확장이 맨 위로 와요.\n- 맥에서 런처에 한글을 치기 시작하면, 첫 글자를 다 쓸 때까지 빈 칸의 홈 메시지가 뒤에 남아 겹쳐 보였어요. 이제 첫 글쇠에서 바로 비켜요.\n- 다른 자판으로 친 말을 지우고 다시 치거나, 골라 둔 글 위에 치면 바뀌지 않던 것을 고쳤어요. 이제 늘 바뀌어요. ⌘Z(윈도우는 Ctrl+Z)로 되돌린 말만 그대로 둬요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.33",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.32-win-x64.zip",
-    "size": 106573302,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.32/acci-dev-0.5.267.32-win-x64.zip",
-    "sha256": "afda0c970987875c1ce3b3256f28fcd6d1dc6408519ccefc34224690c0b77548"
+    "name": "acci-dev-0.5.267.33-win-x64.zip",
+    "size": 106557744,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.33/acci-dev-0.5.267.33-win-x64.zip",
+    "sha256": "b7491ec914c87a3301e1f9a70c2c56cb69c28ccd3185fdbd4124c782199ef7d9"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.32.exe",
-    "size": 77397392,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.32/AcciDev-Setup-0.5.267.32.exe",
-    "sha256": "85fe76190ab2935884b2ebdb9e0b70c4b8368fedce1458ffd05e0168b9dc4d48"
+    "name": "AcciDev-Setup-0.5.267.33.exe",
+    "size": 77411377,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.33/AcciDev-Setup-0.5.267.33.exe",
+    "sha256": "b7af9b113a6d40a7b87058bc1a185b6b5f6e09234e63d57cc6534dd89e533e22"
    }
   ]
  }
