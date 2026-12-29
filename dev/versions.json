@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.267.41",
+   "date": "2026-12-29T10:17:53Z",
+   "note": "Enter right after typing takes the whole line in extensions",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.41-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.41/acci-dev-0.5.267.41-win-x64.zip",
+    "AcciDev-Setup-0.5.267.41.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.41/AcciDev-Setup-0.5.267.41.exe",
+    "AcciDev-0.5.267.41.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.dmg",
+    "AcciDev-0.5.267.41.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.zip"
+   },
+   "title": "Enter right after typing works in extensions",
+   "items": [
+    "Pressing Enter right after the last letter takes the whole line you typed.",
+    "After an extension does something, its list shows the change right away."
+   ],
+   "ko": {
+    "title": "확장에서 치자마자 Enter를 눌러도 돼요",
+    "items": [
+     "마지막 글자를 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요.",
+     "확장이 일을 마치면 목록이 바로 바뀌어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.40",
    "date": "2026-12-29T10:07:36Z",
    "note": "Nest Island has as many clouds as the sky outside",
@@ -2011,18 +2040,6 @@
      "얘기하다가 “엔빵 고쳐줘”, “그거 스토어에 올려줘”라고 하면 바로 그 확장으로 넘어가요."
     ]
    }
-  },
-  {
-   "v": "0.5.263",
-   "date": "2026-12-26T04:24:35Z",
-   "note": "A playground for your bird in Control My Bird and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {}
   }
  ]
 }
