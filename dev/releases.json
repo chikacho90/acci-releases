@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.43",
-  "name": "Acci Dev 0.5.267.43",
+  "tag_name": "v0.5.267.44",
+  "name": "Acci Dev 0.5.267.44",
   "draft": false,
   "prerelease": false,
-  "body": "Make friends on Nest Island, and keep out of sight anyone you would rather not meet and 1 more\n\n- Press someone's bird on Nest Island and a card opens: ask to be friends, go over to it, or watch it. They are the same friends as in the launcher\n- A friend's bird has a heart on its name and is always on the island, and a line on top tells you when a friend comes\n- The new Friends button (P) has requests, your friends, and everyone who is here now\n- Hide a bird and you two no longer see each other. Report one whose name or behavior is bad. The other person is not told\n- Press the ground and your bird goes there\n- Type “how long from Seoul to Gangneung by car” and the time from now, when you arrive and the toll show on top. Subway, walking and cycling work too.\n- Type an address in Korea, in Korean, and it comes back in English with its postal code. Press Enter to copy.\n\n<!-- ko -->\n\n둥지섬에서 친구를 맺고, 만나고 싶지 않은 새는 안 볼 수 있어요, 가는 데 얼마나 걸리는지 런처에서 바로 봐요\n\n- 둥지섬에서 다른 사람의 새를 누르면 카드가 열려요. 친구를 맺거나, 곁으로 가거나, 지켜볼 수 있어요. 런처에 있는 그 친구예요\n- 친구의 새는 이름에 하트가 붙고 늘 섬에 있어요. 친구가 오면 위에 알려 드려요\n- 새 '친구' 버튼(P)에 친구 요청, 내 친구, 지금 여기 있는 새가 모여 있어요\n- '안 보기'를 하면 서로 안 보여요. 이름이나 행동이 나쁜 새는 신고할 수 있어요. 상대에게는 알리지 않아요\n- 땅을 누르면 내 새가 그리로 가요\n- “서울에서 강릉까지 차로 얼마나 걸려”를 치면 지금 출발해서 걸리는 시간과 도착 시각, 통행료가 맨 위에 나와요. 지하철, 걷기, 자전거도 돼요.\n- 주소 뒤에 “영어로”나 “우편번호”를 붙여 치면 영어 주소와 우편번호가 나와요. Enter를 누르면 복사해요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.43",
+  "body": "Extensions can ask one thing at a time\n\n- An extension can now open steps of its own in the launcher: answer, press Enter for the next one, and Esc goes back with everything still there. ⌘↩ (Ctrl+Enter on Windows) finishes from any step.\n- Examples of what to write take turns in the empty field.\n- An extension that needs an account has a Connect button on its settings page, and can have its own picture as its icon.\n\n<!-- ko -->\n\n확장이 한 가지씩 차례로 물어볼 수 있어요\n\n- 확장이 런처 안에서 단계를 열 수 있어요. 답하고 Enter를 누르면 다음으로 가고, Esc를 누르면 적은 것 그대로 한 단계 돌아가요. 어느 단계에서나 ⌘↩(윈도우는 Ctrl+Enter)로 끝낼 수 있어요.\n- 무엇을 적으면 좋을지 보여 주는 예시가 빈 입력칸에서 번갈아 나와요.\n- 계정이 필요한 확장은 설정의 그 확장 페이지에 연결 버튼이 생기고, 자기 그림을 아이콘으로 쓸 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.44",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.43.dmg",
-    "size": 20607581,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.43/AcciDev-0.5.267.43.dmg",
-    "sha256": "cc0f774faabbc814efb75861ccd92ad9f7db8f42a225025ceedc8f855091e685"
+    "name": "AcciDev-0.5.267.44.zip",
+    "size": 16829652,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.zip",
+    "sha256": "579d57ed92b530862bd2b689462b8ff7c2cdbcf710eed9abc24f5bbab28cfb2e"
    },
    {
-    "name": "AcciDev-0.5.267.43.zip",
-    "size": 16759703,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.43/AcciDev-0.5.267.43.zip",
-    "sha256": "8a4f26c79776fce2afd3ab11d7d104fdbe59c2167658e5d2f0c9a08a62bacd7c"
+    "name": "AcciDev-0.5.267.44.dmg",
+    "size": 20683819,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.dmg",
+    "sha256": "b93096b32cef71c696d4de7628baeb94b665dc345fd006b0247b794cf81c9a22"
    }
   ]
  },
