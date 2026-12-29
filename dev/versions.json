@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.267.39",
+   "date": "2026-12-29T09:55:54Z",
+   "note": "Every Acci game is in the store's Games",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.39-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.39/acci-dev-0.5.267.39-win-x64.zip",
+    "AcciDev-Setup-0.5.267.39.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.39/AcciDev-Setup-0.5.267.39.exe",
+    "AcciDev-0.5.267.39.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.dmg",
+    "AcciDev-0.5.267.39.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.zip"
+   },
+   "title": "Every Acci game is in the store",
+   "items": [
+    "Store's Games now has Splat Street 3D, Nest Grow and Acci Run next to First Flight, each with its picture, what it is and its ranking.",
+    "The games you play in the launcher start right away with Enter or a click. The ones with a window of their own come under them.",
+    "[Mac] One click on a game starts it.",
+    "[Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci."
+   ],
+   "ko": {
+    "title": "스토어에서 Acci의 게임을 모두 볼 수 있어요",
+    "items": [
+     "스토어의 게임 칸에 첫 날갯짓과 함께 뿌직 거리 3D, 쑥쑥 둥지, 아치런이 나와요. 게임마다 그림과 설명, 랭킹이 보여요.",
+     "런처에서 하는 게임은 Enter나 클릭으로 바로 시작해요. 창이 따로 열리는 게임은 그 아래에 나와요.",
+     "[맥] 게임을 한 번만 눌러도 시작돼요.",
+     "[맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.38",
    "date": "2026-12-29T09:44:55Z",
    "note": "In Acci Dev, meet other people's birds on Nest Island",
@@ -1987,32 +2020,6 @@
      "섬이 몇 단계인지, 새가 모두 몇 마리인지, 그중 알이 몇 개인지 한눈에 보여요.",
      "내 새·다른 새·섬 전체 버튼이 아래 가운데로 옮겨졌어요.",
      "흰 구름이 뒤로 지나가도 글자가 잘 읽혀요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.262.12",
-   "date": "2026-12-23T05:58:37Z",
-   "note": "The launcher works out what you mean",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "The launcher works out what you mean",
-   "items": [
-    "Type anything the way you'd say it: questions go to your AI, look-ups to the web, and “make me something that…” starts a new extension.",
-    "Read wrong? Tab reads the same words another way, and your pick is remembered.",
-    "Name an extension you made and say what to change, and you land in its chat with those words said."
-   ],
-   "ko": {
-    "title": "아무 말이나 쳐도 알아들어요",
-    "items": [
-     "말하듯 치면 돼요. 질문은 AI에게, 찾을 거리는 웹으로, “…하는 거 만들어줘”는 새 확장 만들기로 가요.",
-     "다르게 읽혔으면 Tab을 눌러요. 같은 말을 다른 뜻으로 읽고, 고른 건 다음에도 기억해요.",
-     "내가 만든 확장 이름을 부르며 고칠 걸 말하면, 그 대화가 열리고 말이 바로 전해져요."
     ]
    }
   }
