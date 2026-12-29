@@ -10,7 +10,10 @@
     "mac": true,
     "win": false
    },
-   "files": {},
+   "files": {
+    "AcciDev-0.5.267.44.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.dmg",
+    "AcciDev-0.5.267.44.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.44/AcciDev-0.5.267.44.zip"
+   },
    "title": "Extensions can ask one thing at a time",
    "items": [
     "An extension can open steps of its own: Enter goes on, Esc goes back with everything still there.",
