@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.267.34",
+   "date": "2026-12-29T08:06:07Z",
+   "note": "Talk over an extension or a game first, then pick the model that makes it.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.34-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.34/acci-dev-0.5.267.34-win-x64.zip",
+    "AcciDev-Setup-0.5.267.34.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.34/AcciDev-Setup-0.5.267.34.exe",
+    "AcciDev-0.5.267.34.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.dmg",
+    "AcciDev-0.5.267.34.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.zip"
+   },
+   "title": "Pick the model that makes your extension",
+   "items": [
+    "Say what you want to make, and talk it over until it is right",
+    "Every model of the AIs you turned on is listed under the answer. Pick one with the arrow keys and press Enter"
+   ],
+   "ko": {
+    "title": "확장을 만들 모델을 골라요",
+    "items": [
+     "만들고 싶은 것을 말하고, 마음에 들 때까지 얘기해요",
+     "답 아래에 켜 둔 AI의 모델이 모두 나와요. 방향키로 고르고 Enter를 누르면 그 모델로 만들어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.33",
    "date": "2026-12-29T07:47:00Z",
    "note": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more",
@@ -1954,32 +1983,6 @@
    },
    "files": {},
    "items": []
-  },
-  {
-   "v": "0.5.262.7",
-   "date": "2026-12-23T05:01:01Z",
-   "note": "Extensions from the Store are safer to install",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Extensions from the Store are safer",
-   "items": [
-    "A new version that asks for more permissions or sites is checked again before you get it",
-    "An extension taken out of the Store turns off by itself, and Acci tells you",
-    "Publish to Store asks who gets your extension before sending it"
-   ],
-   "ko": {
-    "title": "스토어 확장을 더 안심하고 받아요",
-    "items": [
-     "더 많은 권한이나 사이트를 요구하는 새 버전은 다시 확인을 거친 뒤에 나와요",
-     "스토어에서 내려간 확장은 저절로 꺼지고, Acci가 알려 줘요",
-     "'스토어에 올리기'는 보내기 전에 누가 받을지 먼저 물어봐요"
-    ]
-   }
   }
  ]
 }
