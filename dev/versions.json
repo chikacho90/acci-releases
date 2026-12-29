@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.267.35",
+   "date": "2026-12-29T08:18:28Z",
+   "note": "In Acci Dev, birds fly to the game islands",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.35-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/acci-dev-0.5.267.35-win-x64.zip",
+    "AcciDev-Setup-0.5.267.35.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/AcciDev-Setup-0.5.267.35.exe"
+   }
+  },
+  {
    "v": "0.5.267.34",
    "date": "2026-12-29T08:06:07Z",
    "note": "Talk over an extension or a game first, then pick the model that makes it.",
@@ -1970,19 +1985,6 @@
      "위쪽 큰 숫자가 이제 알까지 더한 총 새 수예요. 그중 부화를 기다리는 알이 몇 개인지는 옆에 따로 보여요."
     ]
    }
-  },
-  {
-   "v": "0.5.262.8",
-   "date": "2026-12-23T05:12:09Z",
-   "note": "The intro site is ready for the open beta and counts which links visitors come from.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
   }
  ]
 }
