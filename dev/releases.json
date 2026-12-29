@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.41",
-  "name": "Acci Dev 0.5.267.41",
+  "tag_name": "v0.5.267.42",
+  "name": "Acci Dev 0.5.267.42",
   "draft": false,
   "prerelease": false,
-  "body": "Enter right after typing takes the whole line in extensions\n\n- In an extension's list, pressing Enter right after the last letter could pick the row for the shorter words before it. Enter now waits a moment for the rows for everything you typed.\n- After an extension does something, its list shows the change right away instead of up to 30 seconds later.\n- [Windows] Extensions send the content type they ask for.\n\n<!-- ko -->\n\n확장에서 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요\n\n- 확장 목록에서 마지막 글자를 치자마자 Enter를 누르면 그 앞까지만 친 줄이 골라질 수 있었어요. 이제 다 친 말의 줄이 올 때까지 잠깐 기다렸다가 골라요.\n- 확장이 일을 마치면 목록이 바로 바뀌어요. 전에는 30초까지 옛 줄이 보일 수 있었어요.\n- [윈도우] 확장이 정한 콘텐츠 형식 그대로 보내요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.41",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.42",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.41.dmg",
-    "size": 20594535,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.dmg",
-    "sha256": "71bfe7794ee0c57162703305c533c2c0b82f719f02c98d8865a77d9fd512a35f"
+    "name": "AcciDev-0.5.267.42.zip",
+    "size": 16744798,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.42/AcciDev-0.5.267.42.zip",
+    "sha256": "31b3de6999c7ef5d4b83344dfbe19a08b93523e42971981823b52e17a8c19abd"
    },
    {
-    "name": "AcciDev-0.5.267.41.zip",
-    "size": 16744793,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.zip",
-    "sha256": "d7657adaec1c5a925fb77d543ef038ec8d90067963a94660e3a92c183c8372c9"
+    "name": "AcciDev-0.5.267.42.dmg",
+    "size": 20594572,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.42/AcciDev-0.5.267.42.dmg",
+    "sha256": "42a93447afd6b7129eb3bdeba14bab700e5d1439639ce9f2307f9a0e9b551709"
    }
   ]
  },
