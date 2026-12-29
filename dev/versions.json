@@ -42,16 +42,17 @@
     "AcciDev-0.5.267.41.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.dmg",
     "AcciDev-0.5.267.41.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.41/AcciDev-0.5.267.41.zip"
    },
-   "title": "Enter right after typing works in extensions",
    "items": [
-    "Pressing Enter right after the last letter takes the whole line you typed.",
-    "After an extension does something, its list shows the change right away."
+    "In an extension's list, pressing Enter right after the last letter could pick the row for the shorter words before it. Enter now waits a moment for the rows for everything you typed.",
+    "After an extension does something, its list shows the change right away instead of up to 30 seconds later.",
+    "[Windows] Extensions send the content type they ask for."
    ],
    "ko": {
-    "title": "확장에서 치자마자 Enter를 눌러도 돼요",
+    "title": "확장에서 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요",
     "items": [
-     "마지막 글자를 치자마자 Enter를 눌러도 친 말이 끝까지 들어가요.",
-     "확장이 일을 마치면 목록이 바로 바뀌어요."
+     "확장 목록에서 마지막 글자를 치자마자 Enter를 누르면 그 앞까지만 친 줄이 골라질 수 있었어요. 이제 다 친 말의 줄이 올 때까지 잠깐 기다렸다가 골라요.",
+     "확장이 일을 마치면 목록이 바로 바뀌어요. 전에는 30초까지 옛 줄이 보일 수 있었어요.",
+     "[윈도우] 확장이 정한 콘텐츠 형식 그대로 보내요."
     ]
    }
   },
@@ -71,14 +72,13 @@
     "AcciDev-0.5.267.40.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.dmg",
     "AcciDev-0.5.267.40.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.40/AcciDev-0.5.267.40.zip"
    },
-   "title": "Nest Island has as many clouds as the sky outside",
    "items": [
-    "Hardly any clouds on a clear day, a sky full of them when it's overcast. They come and go while the island is open."
+    "The clouds over Nest Island follow the real sky over the city shown at the top right: hardly any on a clear day, a sky full of them when it's overcast. They come and go while the island is open, and the extra ones stay behind it, so your birds are still easy to see."
    ],
    "ko": {
     "title": "둥지섬의 구름이 실제 하늘만큼 떠요",
     "items": [
-     "맑은 날엔 구름이 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌어요."
+     "둥지섬의 구름 양이 오른쪽 위에 보이는 도시의 실제 하늘을 따라가요. 맑은 날엔 거의 없고, 흐린 날엔 하늘 가득 떠요. 섬을 열어 둔 동안에도 바뀌고, 늘어난 구름은 섬 뒤쪽에 떠서 새들은 그대로 잘 보여요."
     ]
    }
   },
@@ -98,20 +98,21 @@
     "AcciDev-0.5.267.39.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.dmg",
     "AcciDev-0.5.267.39.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.39/AcciDev-0.5.267.39.zip"
    },
-   "title": "Every Acci game is in the store",
    "items": [
-    "Store's Games now has Splat Street 3D, Nest Grow and Acci Run next to First Flight, each with its picture, what it is and its ranking.",
-    "The games you play in the launcher start right away with Enter or a click. The ones with a window of their own come under them.",
-    "[Mac] One click on a game starts it.",
-    "[Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci."
+    "Store's Games now shows every Acci game, not only First Flight: Splat Street 3D, Nest Grow and Acci Run are there too, each with its picture, what it is and its ranking.",
+    "They are in two groups by where you play. The ones played in the launcher need no download and start right away with Enter or a click. The ones that open in a window of their own come under them. Esc takes you back from a game in the launcher to its place in the store.",
+    "[Mac] One click on a game starts it, in Store and in Minigames. It took a double click before.",
+    "[Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci.",
+    "The Minigames list stays as it was."
    ],
    "ko": {
-    "title": "스토어에서 Acci의 게임을 모두 볼 수 있어요",
+    "title": "스토어의 게임 칸에서 Acci의 게임을 모두 볼 수 있어요",
     "items": [
-     "스토어의 게임 칸에 첫 날갯짓과 함께 뿌직 거리 3D, 쑥쑥 둥지, 아치런이 나와요. 게임마다 그림과 설명, 랭킹이 보여요.",
-     "런처에서 하는 게임은 Enter나 클릭으로 바로 시작해요. 창이 따로 열리는 게임은 그 아래에 나와요.",
-     "[맥] 게임을 한 번만 눌러도 시작돼요.",
-     "[맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요."
+     "스토어의 게임 칸에 첫 날갯짓 말고도 뿌직 거리 3D, 쑥쑥 둥지, 아치런이 나와요. 게임마다 그림과 설명, 랭킹이 같이 보여요.",
+     "어디서 하는지에 따라 두 묶음으로 나눠 보여 줘요. 런처에서 하는 게임은 받을 것 없이 Enter나 클릭으로 바로 시작하고, 창이 따로 열리는 게임은 그 아래에 나와요. 런처에서 하던 게임에서 Esc를 누르면 스토어의 그 자리로 돌아와요.",
+     "[맥] 스토어와 미니게임 목록에서 게임을 한 번만 눌러도 시작돼요. 전에는 두 번 눌러야 했어요.",
+     "[맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요.",
+     "미니게임 목록은 그대로 있어요."
     ]
    }
   },
@@ -163,16 +164,17 @@
     "AcciDev-0.5.267.37.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.dmg",
     "AcciDev-0.5.267.37.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.37/AcciDev-0.5.267.37.zip"
    },
-   "title": "Korean words, answered at once",
    "items": [
-    "[Windows] Type a Korean word and its meaning shows under the results, with no internet",
-    "[Windows] Each meaning says what it is in English"
+    "[Windows] Type a Korean word and its meaning shows under the results. Add 뜻 (meaning) or type define before it for the whole card on top.",
+    "[Windows] Each meaning says what it is in English, and “사과 영어로” (apple in English) answers right away.",
+    "[Windows] It is a dictionary of 350,000 words inside the app, from the National Institute of Korean Language (CC BY-SA 2.0 KR). The download is about 15 MB larger for it."
    ],
    "ko": {
-    "title": "한국어 낱말 뜻이 바로 나와요",
+    "title": "[윈도우] 한국어 낱말 뜻이 인터넷 없이 바로 나와요.",
     "items": [
-     "[윈도우] 한국어 낱말을 치면 결과 아래에 뜻이 나와요. 인터넷이 없어도 돼요",
-     "[윈도우] 뜻마다 영어로 무엇인지도 보여요"
+     "[윈도우] 한국어 낱말을 치면 결과 아래에 뜻이 나와요. “고즈넉하다 뜻”처럼 치면 뜻 카드가 맨 위에 나와요.",
+     "[윈도우] 뜻마다 영어로 무엇인지도 보이고, “사과 영어로”는 바로 답해요.",
+     "[윈도우] 국립국어원 사전 35만 낱말이 앱에 들어 있어요(CC BY-SA 2.0 KR). 그만큼 내려받는 크기가 15MB쯤 커졌어요."
     ]
    }
   },
@@ -248,16 +250,17 @@
     "AcciDev-0.5.267.34.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.dmg",
     "AcciDev-0.5.267.34.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.34/AcciDev-0.5.267.34.zip"
    },
-   "title": "Pick the model that makes your extension",
    "items": [
-    "Say what you want to make, and talk it over until it is right",
-    "Every model of the AIs you turned on is listed under the answer. Pick one with the arrow keys and press Enter"
+    "Say what you want to make in your own words. The AI sums up what it will be, and you can go on talking until it is right.",
+    "Every model of the AIs you turned on is listed under the answer. Pick one with the arrow keys, press Enter, and it is made with that one.",
+    "The model you picked last is already selected the next time."
    ],
    "ko": {
-    "title": "확장을 만들 모델을 골라요",
+    "title": "확장이나 게임을 만들기 전에 먼저 얘기하고, 만들 모델을 골라요.",
     "items": [
-     "만들고 싶은 것을 말하고, 마음에 들 때까지 얘기해요",
-     "답 아래에 켜 둔 AI의 모델이 모두 나와요. 방향키로 고르고 Enter를 누르면 그 모델로 만들어요"
+     "만들고 싶은 것을 편하게 말하면 AI가 무엇을 만들지 정리해 줘요. 마음에 들 때까지 더 얘기할 수 있어요.",
+     "답 아래에 켜 둔 AI의 모델이 모두 나와요. 방향키로 고르고 Enter를 누르면 그 모델로 만들어요.",
+     "지난번에 고른 모델이 다음에도 먼저 켜져 있어요."
     ]
    }
   },
@@ -277,22 +280,27 @@
     "AcciDev-0.5.267.33.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.dmg",
     "AcciDev-0.5.267.33.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.zip"
    },
-   "title": "Short answers, right in the list and 1 more",
    "items": [
-    "Type a question and press Enter. A short answer comes at the top of the list, and Enter copies it",
-    "Long work opens in the Claude or ChatGPT app with your words filled in",
-    "No model to choose any more: Acci asks in the way that answers fastest",
-    "The launcher’s own talk and memory are gone. What was kept goes after 90 days, or at once in Settings › AI",
-    "[Mac] The line on the empty launcher field no longer shows behind the first Hangul letter you type"
+    "Short questions are answered right in the launcher, on a card above the list. Enter copies the answer, and the rows under it open the source or go on in the Claude or ChatGPT app. Esc folds it away.",
+    "Long work, such as an email or a report, opens in the Claude or ChatGPT app with your words already filled in. You press Send there. With no app, it opens in the browser.",
+    "The launcher is better at telling what you are after: a word’s meaning, what something is, a word in another language, something to look up on the web, a question, or something on your computer.",
+    "There is no model to choose any more. Acci asks in the way that answers fastest.",
+    "The talk that went on in the launcher and its memory are gone. Longer talk goes on in your AI app. What Acci kept before is deleted by itself after 90 days, or at once in Settings › AI.",
+    "When a line starts with an extension’s keyword, that extension comes first, however long the line is.",
+    "On a Mac, the line on the launcher's empty field stayed behind the first syllable while it was still being typed. It now makes way with the first key.",
+    "A word typed on the wrong keyboard stayed as typed when you deleted it and typed it again, or typed over selected text. It now changes every time. Only a word you put back with ⌘Z (Ctrl+Z on Windows) is left alone."
    ],
    "ko": {
-    "title": "짧은 답이 목록에 바로 나와요, 첫 글자가 홈 메시지와 겹치지 않아요",
+    "title": "궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 바로 나와요 외 2가지",
     "items": [
-     "궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 나와요. Enter로 복사해요",
-     "긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요",
-     "이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요",
-     "런처 안의 대화와 기억은 뺐어요. 남은 것은 90일 뒤 저절로, 설정 › AI에서는 바로 지워져요",
-     "[맥] 런처에 한글을 칠 때 첫 글자 뒤에 홈 메시지가 겹쳐 보이던 것을 고쳤어요"
+     "짧은 질문은 런처에서 바로 답해요. 답은 목록 위 카드로 나오고, Enter로 복사해요. 아래 줄에서 출처를 열거나 Claude·ChatGPT 앱에서 더 물을 수 있어요. Esc는 답을 접어요.",
+     "메일이나 보고서처럼 긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요. 보내기는 거기서 직접 눌러요. 앱이 없으면 브라우저로 열려요.",
+     "무엇을 찾는 말인지 더 잘 알아채요. 낱말 뜻, 개념, 다른 나라 말, 웹에서 볼 것, 질문, 이 컴퓨터에 있는 것을 가려서 맨 위에 보여 줘요.",
+     "이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요.",
+     "런처 안에서 이어지던 대화와 기억은 뺐어요. 긴 얘기는 쓰던 AI 앱에서 이어 가요. 예전에 남은 얘기와 기억은 90일이 지나면 저절로 지워지고, 설정 › AI에서 바로 지울 수도 있어요.",
+     "확장 키워드로 시작한 말은 아무리 길어도 그 확장이 맨 위로 와요.",
+     "맥에서 런처에 한글을 치기 시작하면, 첫 글자를 다 쓸 때까지 빈 칸의 홈 메시지가 뒤에 남아 겹쳐 보였어요. 이제 첫 글쇠에서 바로 비켜요.",
+     "다른 자판으로 친 말을 지우고 다시 치거나, 골라 둔 글 위에 치면 바뀌지 않던 것을 고쳤어요. 이제 늘 바뀌어요. ⌘Z(윈도우는 Ctrl+Z)로 되돌린 말만 그대로 둬요."
     ]
    }
   },
@@ -368,7 +376,6 @@
     "AcciDev-0.5.267.30.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.dmg",
     "AcciDev-0.5.267.30.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.zip"
    },
-   "title": "Rows in your extensions do what they say",
    "items": [
     "In extensions, a row that should do something, like adding a place or saving your account, now does it. Some rows only copied their own title."
    ],
@@ -395,14 +402,19 @@
     "AcciDev-0.5.267.29.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.dmg",
     "AcciDev-0.5.267.29.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.zip"
    },
-   "title": "Small typos still find the app",
    "items": [
-    "An app, a command or a setting is found even when its name is a letter off: safrai finds Safari."
+    "With both a Korean and an English keyboard on, the launcher changes words typed on the wrong one as you type: gkdl becomes 하이, ㅗㅑ becomes hi, and \"aifh anjf wha goqhfRk\" becomes \"ai로 뭘 좀 해볼까\". It works in the search and when you ask an AI.",
+    "It only changes a word when it is clearly the other language. ⌘Z (Ctrl+Z on Windows), or \"Keep gkdl\" in the bottom bar, puts it back, and that word is left alone from then on.",
+    "Everything happens on your computer. Turn it off in Settings › Launcher › Typing.",
+    "An app, a command or a setting is found even when its name is a letter off: safrai finds Safari. It works on either keyboard, and only when nothing fits what you typed better."
    ],
    "ko": {
-    "title": "한 글자쯤 틀려도 앱을 찾아요",
+    "title": "Acci Dev에서 다른 자판으로 친 말이 뜻한 말로 바뀌어요, 한 글자쯤 틀려도 앱을 찾아요",
     "items": [
-     "앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요."
+     "한국어와 영어 자판을 둘 다 쓰면, 런처에 다른 자판으로 친 말이 치는 중에 바뀌어요. gkdl은 하이, ㅗㅑ는 hi, \"aifh anjf wha goqhfRk\"는 \"ai로 뭘 좀 해볼까\"가 돼요. 검색과 AI에게 묻는 칸에서 돼요.",
+     "다른 언어로 친 게 뚜렷할 때만 바꿔요. ⌘Z(윈도우는 Ctrl+Z)나 아래 바의 \"gkdl 그대로\"를 누르면 돌아오고, 그 말은 그 뒤로 안 바꿔요.",
+     "모두 컴퓨터 안에서만 해요. 설정 › 런처 › 입력에서 끌 수 있어요.",
+     "앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요. 어느 자판으로 쳐도 되고, 친 말에 더 잘 맞는 게 없을 때만 나와요."
     ]
    }
   },
@@ -474,14 +486,46 @@
     "AcciDev-0.5.267.26.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.26/AcciDev-0.5.267.26.dmg",
     "AcciDev-0.5.267.26.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.26/AcciDev-0.5.267.26.zip"
    },
-   "title": "Send Feedback is a sheet of paper",
    "items": [
-    "Write your feedback on paper, in handwriting. Sending, pictures and keys work as before"
+    "Send Feedback is a sheet of paper now, with handwriting. Sending, pictures and keys work as before.",
+    "Acci Dev only for now: write a feather note to a friend and your bird carries it. Their bird brings theirs to the bottom right of your main display. Click it to unfold it, and reply right there.",
+    "Read notes stay in the launcher: type `feather notes`."
    ],
    "ko": {
-    "title": "피드백을 종이에 써요",
+    "title": "피드백을 종이에 써요, 친구에게 깃털 쪽지 보내기 (아직 Acci Dev만)",
     "items": [
-     "피드백 보내기가 손글씨로 쓰는 종이가 됐어요. 보내기, 그림, 키는 전과 같아요"
+     "피드백 보내기가 손글씨로 쓰는 종이가 됐어요. 보내기, 그림, 키는 전과 같아요.",
+     "아직 Acci Dev만: 친구에게 깃털 쪽지를 쓰면 내 새가 가져다줘요. 친구의 새는 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고, 그 자리에서 답장할 수 있어요.",
+     "읽은 쪽지는 런처에 남아요. `쪽지`를 쳐 보세요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.267.25.2",
+   "date": "2026-12-29T11:12:43Z",
+   "note": "Type without switching between Korean and English, and two fixes on Mac",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {},
+   "items": [
+    "With both a Korean and an English keyboard, words typed on the wrong one turn into what you meant, right in the launcher: gkdl becomes 하이, ㅗㅑ becomes hi. ⌘Z (Ctrl+Z on Windows) puts them back. Turn it off in Settings › Launcher › Typing.",
+    "An app, a command or a setting is found even when its name is a letter off: safrai finds Safari.",
+    "[Mac] Opening Splat Street 3D or Nest Grow no longer quits Acci.",
+    "[Mac] The line on the launcher's empty field no longer shows behind the first Hangul letter you type.",
+    "Everything else is as in 0.5.267.25."
+   ],
+   "ko": {
+    "title": "한영을 바꾸지 않고 쳐도 뜻한 말로 바뀌고, 맥에서 두 가지를 고쳤어요",
+    "items": [
+     "한국어와 영어 자판을 둘 다 쓰면, 다른 자판으로 친 말이 런처에서 바로 뜻한 말로 바뀌어요. gkdl은 하이, ㅗㅑ는 hi가 돼요. ⌘Z(윈도우는 Ctrl+Z)를 누르면 돌아오고, 설정 › 런처 › 입력에서 끌 수 있어요.",
+     "앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요.",
+     "[맥] 뿌직 거리 3D나 쑥쑥 둥지를 열면 Acci가 꺼지던 문제를 고쳤어요.",
+     "[맥] 런처에 한글을 칠 때 첫 글자 뒤에 홈 메시지가 겹쳐 보이던 것을 고쳤어요.",
+     "나머지는 0.5.267.25와 같아요."
     ]
    }
   },
@@ -2020,32 +2064,6 @@
     "title": "하루 익명 숫자에 게임을 연 횟수도 세요",
     "items": [
      "하루 한 번 보내는 익명 신호에 어떤 게임을 몇 번 열었는지도 보내요. 누가 만든 게임은 이름 없이 '만든 게임'으로만 세요. 점수, 플레이 시간, 화면 내용은 보내지 않아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.263.3",
-   "date": "2026-12-23T06:33:32Z",
-   "note": "Control My Bird has a playground: put out trees, crates, mushrooms, pinwheels and rings, and play on them",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {},
-   "title": "A playground for your bird in Control My Bird",
-   "items": [
-    "Press P while you control a bird that can fly, and put out trees, crates, mushrooms, pinwheels and rings",
-    "Perch, push, stack, bounce, ride the wind, and try little missions",
-    "While you control it, the bird can stand on top of any window you can see"
-   ],
-   "ko": {
-    "title": "내 새 조작하기에 놀이터가 생겼어요",
-    "items": [
-     "날 수 있는 새를 조작하다가 P를 누르면 나무, 상자, 버섯, 바람개비, 고리를 놓을 수 있어요",
-     "올라앉고, 밀고, 쌓고, 튀고, 바람을 타면서 작은 미션도 해 보세요",
-     "조작하는 동안에는 보이는 창 어디에나 올라설 수 있어요"
     ]
    }
   }
