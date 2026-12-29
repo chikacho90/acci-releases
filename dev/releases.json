@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.8",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.8.zip",
-    "size": 16948997,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.8/AcciDev-0.5.268.8.zip",
-    "sha256": "0e80fb17abf552b40d072f6bebbc54bf6ef4f25344fcc84fc0e927015b881bde"
-   },
-   {
     "name": "AcciDev-0.5.268.8.dmg",
     "size": 20809571,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.8/AcciDev-0.5.268.8.dmg",
     "sha256": "e63da53aa6890fd30f2a121a52f8679020713c8cf0c24c800ff9730778d34f47"
+   },
+   {
+    "name": "AcciDev-0.5.268.8.zip",
+    "size": 16948997,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.8/AcciDev-0.5.268.8.zip",
+    "sha256": "0e80fb17abf552b40d072f6bebbc54bf6ef4f25344fcc84fc0e927015b881bde"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.268.7",
-  "name": "Acci Dev Windows 0.5.268.7",
+  "tag_name": "win-v0.5.268.8",
+  "name": "Acci Dev Windows 0.5.268.8",
   "draft": false,
   "prerelease": false,
-  "body": "Bird settings say it in one line and 2 more\n\n- The note under My Bird in Settings › Bird is shorter.\n- The privacy policy on our site is short and in plain words now, with the previous version linked at the bottom.\n- Share an extension or a game you made with an invite link: say “share it by link” in the chat that made it, or pick People with the Link in its settings. Only the people who open the link get it.\n- Got an invite link? Paste it in the launcher and press Enter. It shows who sent it and what it uses first.\n- See who has it, take someone out, make a new link or stop sharing, all on the page behind the same link.\n- Extensions can now keep one list for everyone who shares them, such as a shopping list or team votes. Ask for it when you make one.\n\n<!-- ko -->\n\n새 설정의 안내를 한 줄로 줄였어요, 개인정보 처리방침이 한 화면으로 짧아졌어요, 만든 확장을 링크로 나누고 같이 써요\n\n- 설정 › Bird의 내 새 아래 안내가 짧아졌어요.\n- 소개 사이트의 개인정보 처리방침을 쉬운 말로 짧게 다시 썼어요. 이전 글은 맨 아래에서 볼 수 있어요.\n- 만든 확장이나 게임을 초대 링크로 나눠요. 만들기 대화에서 “링크로 올려 줘”라고 말하거나, 확장 설정에서 ‘링크를 받은 사람’을 고르세요. 링크를 연 사람만 받아요.\n- 초대 링크를 받았나요? 런처에 붙여 넣고 Enter를 누르세요. 누가 보냈고 무엇을 쓰는지 먼저 보여 줘요.\n- 누가 받았는지 보고, 내보내고, 새 링크를 만들고, 그만 나누는 일은 같은 링크의 페이지에서 해요.\n- 확장이 같이 쓰는 목록 하나를 가질 수 있어요. 장보기 목록이나 팀 투표처럼요. 만들 때 말하면 돼요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.7",
+  "body": "Photos keep your place to yourself\n\n- A photo you paste or attach no longer carries where and when it was taken.\n- [Windows] Photos taken sideways stand up when you send them.\n\n<!-- ko -->\n\n사진에서 찍은 곳을 지우고 보내요\n\n- 붙이거나 첨부한 사진에서 찍은 곳과 때를 지우고 보내요.\n- [윈도우] 옆으로 찍은 사진도 똑바로 서서 가요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.8",
   "assets": [
    {
-    "name": "acci-dev-0.5.268.7-win-x64.zip",
-    "size": 122275795,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.7/acci-dev-0.5.268.7-win-x64.zip",
-    "sha256": "3b7808ed2b741c0600cf9657240595b39e1a926cf0906ab1e2d7939534b7014f"
+    "name": "acci-dev-0.5.268.8-win-x64.zip",
+    "size": 122276920,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.8/acci-dev-0.5.268.8-win-x64.zip",
+    "sha256": "23e44e48213838ba533089831505070ee927efa3573fa7fc9a3ecc107af5ab4f"
    },
    {
-    "name": "AcciDev-Setup-0.5.268.7.exe",
-    "size": 93123158,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.7/AcciDev-Setup-0.5.268.7.exe",
-    "sha256": "a51fde1e3126966c59c8f9a915702add13fd4868559a4c18e3bb515bd23765f8"
+    "name": "AcciDev-Setup-0.5.268.8.exe",
+    "size": 93109794,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.8/AcciDev-Setup-0.5.268.8.exe",
+    "sha256": "b39e575c89168ca77c2ef31a3ee844eb5b9793fffea7ba72459d5ad43300ebff"
    }
   ]
  }
