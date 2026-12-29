@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267.30",
-  "name": "Acci Dev 0.5.267.30",
+  "tag_name": "v0.5.267.31",
+  "name": "Acci Dev 0.5.267.31",
   "draft": false,
   "prerelease": false,
-  "body": "Rows in your extensions do what they say\n\n- In extensions, a row that should do something, like adding a place or saving your account, now does it. Some rows only copied their own title.\n\n<!-- ko -->\n\n확장의 줄이 적힌 대로 움직여요\n\n- 확장에서 가게 추가나 계좌 저장처럼 무언가를 하는 줄이 이제 그 일을 해요. 어떤 줄은 제목만 복사하고 끝났어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.30",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.31",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.30.dmg",
-    "size": 20477862,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.dmg",
-    "sha256": "bd6edea89f112eb39b33ee72897ce95242ef5690277077fc860cfc60a5ba5b2b"
+    "name": "AcciDev-0.5.267.31.zip",
+    "size": 16618422,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.31/AcciDev-0.5.267.31.zip",
+    "sha256": "f7ab9ee4d39aa4fbc570659f9a2cbd3819bbb2d3550ae4a86c1a6f8cf6cadaa3"
    },
    {
-    "name": "AcciDev-0.5.267.30.zip",
-    "size": 16618426,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.zip",
-    "sha256": "14cfd17261f4a7c56b222abf506feda3fbdc9881ccc60ac64bfd4e93f4abaed7"
+    "name": "AcciDev-0.5.267.31.dmg",
+    "size": 20477839,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.31/AcciDev-0.5.267.31.dmg",
+    "sha256": "168ab0e0a995cc15417efe57843da984f3c331783013f848ba497cd2a7f5881b"
    }
   ]
  },
