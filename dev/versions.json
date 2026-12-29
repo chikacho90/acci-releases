@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.267.24",
+   "date": "2026-12-29T03:13:37Z",
+   "note": "Nest Island: follow your bird from right behind it, like a game. F turns it on and off.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.24-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/acci-dev-0.5.267.24-win-x64.zip",
+    "AcciDev-Setup-0.5.267.24.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/AcciDev-Setup-0.5.267.24.exe"
+   },
+   "title": "Follow your bird from behind on Nest Island",
+   "items": [
+    "Press F on Nest Island and the camera follows right behind your bird, turning the way it goes, like a game.",
+    "Press F again for the free view. Acci remembers which one you used last."
+   ],
+   "ko": {
+    "title": "둥지섬에서 내 새를 뒤에서 따라가며 봐요",
+    "items": [
+     "둥지섬에서 F를 누르면 카메라가 내 새 바로 뒤에서, 새가 가는 쪽으로 같이 돌아요. 게임처럼요.",
+     "F를 다시 누르면 자유시점이에요. 마지막에 쓰던 보기를 기억해요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.23",
    "date": "2026-12-29T02:56:58Z",
    "note": "Type an English name the way it sounds in Korean and the launcher finds it",
@@ -1879,32 +1906,6 @@
      "define 뒤에 낱말이나 개념을 치면 사전의 뜻과 위키백과 개요가 함께 나오고, AI에게도 바로 물을 수 있어요.",
      "사전, 위키백과, AI 중 고른 종류가 다음엔 맨 위로 와요.",
      "낱말 하나만 쳐도 ‘뜻·개요 보기’ 줄로 바로 열 수 있어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.261.1",
-   "date": "2026-12-22T11:12:22Z",
-   "note": "Your bird takes your feedback and flies off with it.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Your bird delivers your feedback",
-   "items": [
-    "A bird that can fly sits on the Send Feedback window and peeks at what you write",
-    "When you send, the window folds into a letter, and the bird bows and flies off with it",
-    "If it couldn't be sent, the letter unfolds again with your words still there"
-   ],
-   "ko": {
-    "title": "새가 피드백을 전해 줘요",
-    "items": [
-     "날 수 있는 새가 피드백 창에 올라앉아 뭐라고 쓰는지 기웃거려요",
-     "보내면 창이 편지로 접히고, 새가 꾸벅 인사하고 가지고 날아가요",
-     "못 보냈으면 편지가 다시 펴지고 쓰던 글이 그대로 있어요"
     ]
    }
   }
