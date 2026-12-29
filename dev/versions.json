@@ -1,6 +1,29 @@
 {
  "versions": [
   {
+   "v": "0.5.267.36",
+   "date": "2026-12-29T09:00:54Z",
+   "note": "Ask the way in your own words.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "items": [
+    "[Mac] Type “how long from Seoul to Busan by car” and press Enter. A map opens with both ends filled in.",
+    "Directions outside Korea open in Google Maps with both ends filled in."
+   ],
+   "ko": {
+    "title": "가는 길을 말로 물어봐요.",
+    "items": [
+     "[맥] “서울에서 강릉까지 차로 얼마나 걸려”를 치고 Enter를 누르면 두 곳이 채워진 지도가 열려요.",
+     "나라 밖의 길은 두 곳이 채워진 Google 지도로 열려요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.35",
    "date": "2026-12-29T08:18:28Z",
    "note": "In Acci Dev, birds fly to the game islands",
@@ -1974,28 +1997,6 @@
      "스페이스를 누를 때마다 날갯짓해요. 연달아 누르면 더 높이 오르고, 떼면 미끄러지듯 내려와요",
      "공중에서도 ← →로 방향을 바꾸고, 내려앉자마자 다시 달려요",
      "↓로 창에서 내려오고, 옆이나 위아래 화면으로도 날아가요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.262.9",
-   "date": "2026-12-23T05:20:41Z",
-   "note": "Nest Island shows how many birds live there in one big number",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "Nest Island counts everyone in one number",
-   "items": [
-    "The big number at the top now includes eggs, with the eggs waiting to hatch noted next to it."
-   ],
-   "ko": {
-    "title": "둥지섬에 사는 새가 모두 몇 마리인지 한눈에 보여요",
-    "items": [
-     "위쪽 큰 숫자가 이제 알까지 더한 총 새 수예요. 그중 부화를 기다리는 알이 몇 개인지는 옆에 따로 보여요."
     ]
    }
   }
