@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.268.3",
-  "name": "Acci Dev 0.5.268.3",
+  "tag_name": "v0.5.268.4",
+  "name": "Acci Dev 0.5.268.4",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions can show things to look through\n\n- An extension's list can have filters over it: Tab goes through them, and typing a filter's name works too.\n- The row you are on shows more on the right: its words, a picture, links. ⌘K (Ctrl+K on Windows) has what else you can do with it.\n- When an extension asks for one, paste a picture or a link with ⌘V (Ctrl+V on Windows) right in the launcher.\n- When an extension or game you sent isn't approved, the Store says so on its row, with the reason on its page.\n- Connecting an extension to its service can bring you straight back to Acci, with no code to compare.\n\n<!-- ko -->\n\n확장에서 모인 것을 훑어볼 수 있어요\n\n- 확장의 목록 위에 필터가 생겨요. Tab으로 옮겨 가고, 필터 이름을 쳐도 돼요.\n- 고른 줄의 글과 그림, 링크가 오른쪽에 보여요. 그 줄로 더 할 수 있는 일은 ⌘K(윈도우는 Ctrl+K)에 있어요.\n- 확장이 그림이나 링크를 받을 때는 런처에서 바로 ⌘V(윈도우는 Ctrl+V)로 붙여요.\n- 보낸 확장이나 게임이 승인되지 않으면 스토어의 그 줄에 '거절됨'이 보이고, 들어가면 까닭이 있어요.\n- 확장을 서비스에 연결할 때 브라우저에서 Acci로 바로 돌아올 수 있어요. 번호를 견줄 일이 없어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.3",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.268.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.268.3.dmg",
-    "size": 20772837,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.dmg",
-    "sha256": "4fa62874321698b18ca9fadf59b8f49a5df1f5c28c2be228cb2143be7af7793a"
+    "name": "AcciDev-0.5.268.4.zip",
+    "size": 16910501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.4/AcciDev-0.5.268.4.zip",
+    "sha256": "2b3dea4b6f3604de3201c9bd7cc1bea4e6da3d16642a956b9bb7a95b28eb8a68"
    },
    {
-    "name": "AcciDev-0.5.268.3.zip",
-    "size": 16910511,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.3/AcciDev-0.5.268.3.zip",
-    "sha256": "1d3b6b968550caed38b9495a2d03d1c6de13b11c1398bc850e0cb1dd0ab5d9a4"
+    "name": "AcciDev-0.5.268.4.dmg",
+    "size": 20772818,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.4/AcciDev-0.5.268.4.dmg",
+    "sha256": "7a5471838d42e05bf5d7fb5b0c56b33497e585ec7aecf90407ab41183d20c5aa"
    }
   ]
  },
