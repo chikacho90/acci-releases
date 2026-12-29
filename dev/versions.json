@@ -7,12 +7,25 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.267.35-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/acci-dev-0.5.267.35-win-x64.zip",
-    "AcciDev-Setup-0.5.267.35.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/AcciDev-Setup-0.5.267.35.exe"
+    "AcciDev-Setup-0.5.267.35.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.35/AcciDev-Setup-0.5.267.35.exe",
+    "AcciDev-0.5.267.35.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.35/AcciDev-0.5.267.35.dmg",
+    "AcciDev-0.5.267.35.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.35/AcciDev-0.5.267.35.zip"
+   },
+   "items": [
+    "The bridges between Nest Island and the game islands are gone: birds fly over.",
+    "A chick that can't fly yet, or a bird that never will, rides the wind across. Walk out toward the island from the shore, by the pinwheels, or pick it in the list (G)."
+   ],
+   "ko": {
+    "title": "Acci Dev에서 게임 섬까지 날아가요",
+    "items": [
+     "둥지섬과 게임 섬 사이의 다리를 없앴어요. 새는 날아서 가요.",
+     "아직 못 나는 아기 새와 원래 못 나는 새는 바람을 타고 건너가요. 섬 끝 바람개비 쪽에서 그 섬 방향으로 걸어 나가거나, 목록(G)에서 고르면 돼요."
+    ]
    }
   },
   {
