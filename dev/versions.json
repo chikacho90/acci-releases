@@ -536,14 +536,19 @@
     "AcciDev-0.5.267.29.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.dmg",
     "AcciDev-0.5.267.29.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.zip"
    },
-   "title": "Small typos still find the app",
    "items": [
-    "An app, a command or a setting is found even when its name is a letter off: safrai finds Safari."
+    "With both a Korean and an English keyboard on, the launcher changes words typed on the wrong one as you type: gkdl becomes 하이, ㅗㅑ becomes hi, and \"aifh anjf wha goqhfRk\" becomes \"ai로 뭘 좀 해볼까\". It works in the search and when you ask an AI.",
+    "It only changes a word when it is clearly the other language. ⌘Z (Ctrl+Z on Windows), or \"Keep gkdl\" in the bottom bar, puts it back, and that word is left alone from then on.",
+    "Everything happens on your computer. Turn it off in Settings › Launcher › Typing.",
+    "An app, a command or a setting is found even when its name is a letter off: safrai finds Safari. It works on either keyboard, and only when nothing fits what you typed better."
    ],
    "ko": {
-    "title": "한 글자쯤 틀려도 앱을 찾아요",
+    "title": "Acci Dev에서 다른 자판으로 친 말이 뜻한 말로 바뀌어요, 한 글자쯤 틀려도 앱을 찾아요",
     "items": [
-     "앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요."
+     "한국어와 영어 자판을 둘 다 쓰면, 런처에 다른 자판으로 친 말이 치는 중에 바뀌어요. gkdl은 하이, ㅗㅑ는 hi, \"aifh anjf wha goqhfRk\"는 \"ai로 뭘 좀 해볼까\"가 돼요. 검색과 AI에게 묻는 칸에서 돼요.",
+     "다른 언어로 친 게 뚜렷할 때만 바꿔요. ⌘Z(윈도우는 Ctrl+Z)나 아래 바의 \"gkdl 그대로\"를 누르면 돌아오고, 그 말은 그 뒤로 안 바꿔요.",
+     "모두 컴퓨터 안에서만 해요. 설정 › 런처 › 입력에서 끌 수 있어요.",
+     "앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요. 어느 자판으로 쳐도 되고, 친 말에 더 잘 맞는 게 없을 때만 나와요."
     ]
    }
   },
