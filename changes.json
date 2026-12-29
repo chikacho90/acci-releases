@@ -8,7 +8,7 @@
     "Follow your bird from behind on Nest Island",
     "Find English names by typing them in Hangul",
     "Move your bird around Nest Island",
-    "Plus 54 smaller improvements and bug fixes."
+    "Plus 30 smaller improvements and bug fixes."
    ],
    "ko": {
     "title": "둥지섬에서 내 새를 뒤에서 따라가며 봐요 외 2가지",
@@ -16,7 +16,7 @@
      "둥지섬에서 내 새를 뒤에서 따라가며 봐요",
      "영어 이름도 한글로 쳐서 찾아요",
      "둥지섬에서 내 새를 직접 움직여요",
-     "그 밖에 작은 개선과 버그 수정 54가지가 들어 있어요."
+     "그 밖에 작은 개선과 버그 수정 30가지가 들어 있어요."
     ]
    }
   },
@@ -2791,12 +2791,12 @@
    "date": "2026-12-11",
    "title": "Fixed the website address in Settings › About",
    "items": [
-    "It now shows acci.woo.moi."
+    "It now opens this site."
    ],
    "ko": {
     "title": "설정 › 정보의 웹사이트 주소를 바로잡았어요",
     "items": [
-     "이제 acci.woo.moi 로 나와요."
+     "이제 이 사이트가 열려요."
     ]
    }
   },
