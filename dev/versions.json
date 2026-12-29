@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.268.7",
+   "date": "2026-12-29T17:33:01Z",
+   "note": "Bird settings say it in one line and 2 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.268.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.7/AcciDev-0.5.268.7.dmg",
+    "AcciDev-0.5.268.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.7/AcciDev-0.5.268.7.zip"
+   },
+   "title": "Share what you made by link",
+   "items": [
+    "Say “share it by link” in the chat that made your extension or game, and send the invite link. Only the people who open it get it",
+    "Got an invite link? Paste it in the launcher and press Enter",
+    "Extensions can keep one list for everyone who shares them, such as a shopping list or team votes"
+   ],
+   "ko": {
+    "title": "만든 확장을 링크로 나눠요",
+    "items": [
+     "확장이나 게임을 만든 대화에서 “링크로 올려 줘”라고 말하고 초대 링크를 보내세요. 링크를 연 사람만 받아요",
+     "초대 링크를 받았으면 런처에 붙여 넣고 Enter를 누르세요",
+     "확장이 같이 쓰는 목록 하나를 가질 수 있어요. 장보기 목록이나 팀 투표처럼요"
+    ]
+   }
+  },
+  {
    "v": "0.5.268.6",
    "date": "2026-12-29T17:15:30Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2077,19 +2106,6 @@
    "items": [
     "Developer version list says why an old version has no file"
    ]
-  },
-  {
-   "v": "0.5.264.4",
-   "date": "2026-12-26T11:00:07Z",
-   "note": "Server only: nothing changes in the app.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
   }
  ]
 }
