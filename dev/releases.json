@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.24",
-  "name": "Acci Dev 0.5.267.24",
+  "tag_name": "v0.5.267.25",
+  "name": "Acci Dev 0.5.267.25",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island: follow your bird from right behind it, like a game. F turns it on and off.\n\n- Nest Island: press F (or the Follow my bird button) and the camera moves in behind your bird. ↑ goes ahead, ← → turn it, ↓ turns it round, and the camera comes round with it.\n- Press F again for the free view, where only you turn the camera. Acci remembers which one you used last. I or esc shows the whole island.\n- Leave the keys alone and the camera stops turning while your bird lives its own day. Drag, or press Q and E, to look around: the way you look is the way ahead.\n- Trees between you and your bird turn see-through, and the camera rises over hills and rocks.\n- Your bird steps around the corner of a tree or a stone instead of getting caught on it.\n\n<!-- ko -->\n\n둥지섬: 게임처럼 내 새 바로 뒤에서 따라가며 볼 수 있어요. F로 켜고 꺼요.\n\n- 둥지섬: F(또는 '내 새 따라가기' 버튼)를 누르면 카메라가 내 새 등 뒤로 다가가요. ↑는 앞으로, ← →는 돌기, ↓는 뒤로 돌기이고, 카메라가 새를 따라 같이 돌아요.\n- F를 다시 누르면 카메라를 직접 돌리는 자유시점이에요. 마지막에 쓰던 보기를 기억해요. 섬 전체는 I나 esc로 봐요.\n- 키를 놓으면 새는 원래 하던 대로 지내고 카메라는 더 돌지 않아요. 끌거나 Q와 E로 둘러볼 수 있고, 보고 있는 쪽이 앞이 돼요.\n- 새를 가리는 나무는 비쳐 보이고, 언덕과 바위가 있으면 카메라가 그 위로 올라가요.\n- 새가 나무나 돌 모서리에 걸리지 않고 비켜서 돌아가요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.24",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.25",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.24.dmg",
-    "size": 18709661,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.dmg",
-    "sha256": "8062707493db9f4f56c5f90e7c0d06fb2f9797a0411050a88d753e460b4d0384"
+    "name": "AcciDev-0.5.267.25.zip",
+    "size": 14945446,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.zip",
+    "sha256": "f20901516555bc431964f6fac6a02e10f160c8c59cbc8a045778dde22c4cf336"
    },
    {
-    "name": "AcciDev-0.5.267.24.zip",
-    "size": 14852331,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.24/AcciDev-0.5.267.24.zip",
-    "sha256": "8209f330d7854a7b0cd3be9509d7dd3a08b797f879eefb403dda5c4a46cb93d5"
+    "name": "AcciDev-0.5.267.25.dmg",
+    "size": 18800489,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.25/AcciDev-0.5.267.25.dmg",
+    "sha256": "2e3d0fa5356392d73a9384277bdf9b9b94d0b993b38689eadeff8ba89a19e6c8"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.24",
-  "name": "Acci Dev Windows 0.5.267.24",
+  "tag_name": "win-v0.5.267.25",
+  "name": "Acci Dev Windows 0.5.267.25",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island: follow your bird from right behind it, like a game. F turns it on and off.\n\n- Nest Island: press F (or the Follow my bird button) and the camera moves in behind your bird. ↑ goes ahead, ← → turn it, ↓ turns it round, and the camera comes round with it.\n- Press F again for the free view, where only you turn the camera. Acci remembers which one you used last. I or esc shows the whole island.\n- Leave the keys alone and the camera stops turning while your bird lives its own day. Drag, or press Q and E, to look around: the way you look is the way ahead.\n- Trees between you and your bird turn see-through, and the camera rises over hills and rocks.\n- Your bird steps around the corner of a tree or a stone instead of getting caught on it.\n\n<!-- ko -->\n\n둥지섬: 게임처럼 내 새 바로 뒤에서 따라가며 볼 수 있어요. F로 켜고 꺼요.\n\n- 둥지섬: F(또는 '내 새 따라가기' 버튼)를 누르면 카메라가 내 새 등 뒤로 다가가요. ↑는 앞으로, ← →는 돌기, ↓는 뒤로 돌기이고, 카메라가 새를 따라 같이 돌아요.\n- F를 다시 누르면 카메라를 직접 돌리는 자유시점이에요. 마지막에 쓰던 보기를 기억해요. 섬 전체는 I나 esc로 봐요.\n- 키를 놓으면 새는 원래 하던 대로 지내고 카메라는 더 돌지 않아요. 끌거나 Q와 E로 둘러볼 수 있고, 보고 있는 쪽이 앞이 돼요.\n- 새를 가리는 나무는 비쳐 보이고, 언덕과 바위가 있으면 카메라가 그 위로 올라가요.\n- 새가 나무나 돌 모서리에 걸리지 않고 비켜서 돌아가요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.24",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.25",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.24-win-x64.zip",
-    "size": 105019189,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/acci-dev-0.5.267.24-win-x64.zip",
-    "sha256": "35b66cca6d4298489fec558777a0b445d152f8fb7ea1fd59e853a4dce758abf9"
+    "name": "acci-dev-0.5.267.25-win-x64.zip",
+    "size": 105044294,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.25/acci-dev-0.5.267.25-win-x64.zip",
+    "sha256": "88ab26d1d668492405eb0f04bf556551ce6f8dbd5450dc2f4f05d591fe9cb219"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.24.exe",
-    "size": 76439477,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.24/AcciDev-Setup-0.5.267.24.exe",
-    "sha256": "68549bf65183e6714f5240c9fe88a5f7552a65e934330a31b4bef269ab9a3b56"
+    "name": "AcciDev-Setup-0.5.267.25.exe",
+    "size": 76471399,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.25/AcciDev-Setup-0.5.267.25.exe",
+    "sha256": "308dc08f5575310300b917b0d7b808302465c2ad1caa0fb7c2991d38db07fe93"
    }
   ]
  }
