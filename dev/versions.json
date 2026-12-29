@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.268.9",
+   "date": "2026-12-29T18:01:12Z",
+   "note": "The update history now says that the Privacy Policy changed.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.268.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.9/acci-dev-0.5.268.9-win-x64.zip",
+    "AcciDev-Setup-0.5.268.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.9/AcciDev-Setup-0.5.268.9.exe",
+    "AcciDev-0.5.268.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.9/AcciDev-0.5.268.9.dmg",
+    "AcciDev-0.5.268.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.268.9/AcciDev-0.5.268.9.zip"
+   },
+   "title": "The Privacy Policy is shorter",
+   "items": [
+    "From December 30, the Privacy Policy on our site is one short page. The earlier text is linked at the bottom."
+   ],
+   "ko": {
+    "title": "개인정보 처리방침이 짧아졌어요",
+    "items": [
+     "12월 30일부터 사이트의 개인정보 처리방침을 짧은 한 장으로 바꿨어요. 이전 글은 맨 아래에서 볼 수 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.268.8",
    "date": "2026-12-29T17:51:54Z",
    "note": "Photos keep your place to yourself",
@@ -2109,19 +2136,6 @@
      "사이트의 개인정보 안내에서 둥지섬 설명을 실제와 맞췄어요. 내 새는 늘 모두의 새와 함께 나오고, 새 이름은 설정 › Bird에서 숨길 수 있어요."
     ]
    }
-  },
-  {
-   "v": "0.5.264.6",
-   "date": "2026-12-26T16:55:11Z",
-   "note": "Server only: nothing changes in the app.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
   }
  ]
 }
