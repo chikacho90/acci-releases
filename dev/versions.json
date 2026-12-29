@@ -1298,7 +1298,9 @@
    },
    "files": {
     "Acci-0.5.267.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.267/Acci-0.5.267.dmg",
-    "Acci-0.5.267.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.267/Acci-0.5.267.zip"
+    "Acci-0.5.267.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.267/Acci-0.5.267.zip",
+    "acci-0.5.267-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/acci-0.5.267-win-x64.zip",
+    "Acci-Setup-0.5.267.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/Acci-Setup-0.5.267.exe"
    }
   },
   {
