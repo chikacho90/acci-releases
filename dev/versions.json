@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.267.33",
+   "date": "2026-12-29T07:47:00Z",
+   "note": "Type a question, press Enter, and a short answer comes at the top of the list and 2 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.33.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.dmg",
+    "AcciDev-0.5.267.33.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.33/AcciDev-0.5.267.33.zip"
+   },
+   "title": "Short answers, right in the list and 1 more",
+   "items": [
+    "Type a question and press Enter. A short answer comes at the top of the list, and Enter copies it",
+    "Long work opens in the Claude or ChatGPT app with your words filled in",
+    "No model to choose any more: Acci asks in the way that answers fastest",
+    "The launcher’s own talk and memory are gone. What was kept goes after 90 days, or at once in Settings › AI",
+    "[Mac] The line on the empty launcher field no longer shows behind the first Hangul letter you type"
+   ],
+   "ko": {
+    "title": "짧은 답이 목록에 바로 나와요, 첫 글자가 홈 메시지와 겹치지 않아요",
+    "items": [
+     "궁금한 걸 치고 Enter를 누르면 짧은 답이 목록 맨 위에 나와요. Enter로 복사해요",
+     "긴 일은 친 말이 채워진 채로 Claude나 ChatGPT 앱에서 열려요",
+     "이제 모델을 고르지 않아요. 늘 가장 빨리 답하는 설정으로 물어요",
+     "런처 안의 대화와 기억은 뺐어요. 남은 것은 90일 뒤 저절로, 설정 › AI에서는 바로 지워져요",
+     "[맥] 런처에 한글을 칠 때 첫 글자 뒤에 홈 메시지가 겹쳐 보이던 것을 고쳤어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.267.32",
    "date": "2026-12-29T07:20:19Z",
    "note": "In Acci Dev, games open from islands around Nest Island",
@@ -1945,21 +1978,6 @@
      "'스토어에 올리기'는 보내기 전에 누가 받을지 먼저 물어봐요"
     ]
    }
-  },
-  {
-   "v": "0.5.262.6",
-   "date": "2026-12-23T04:54:00Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
