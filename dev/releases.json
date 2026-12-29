@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.267.28",
-  "name": "Acci Dev 0.5.267.28",
+  "tag_name": "v0.5.267.29",
+  "name": "Acci Dev 0.5.267.29",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.28",
+  "body": "In Acci Dev, words typed on the wrong keyboard turn into what you meant and 1 more\n\n- With both a Korean and an English keyboard on, the launcher changes words typed on the wrong one as you type: gkdl becomes 하이, ㅗㅑ becomes hi, and \"aifh anjf wha goqhfRk\" becomes \"ai로 뭘 좀 해볼까\". It works in the search and when you ask an AI.\n- It only changes a word when it is clearly the other language. ⌘Z (Ctrl+Z on Windows), or \"Keep gkdl\" in the bottom bar, puts it back, and that word is left alone from then on.\n- Everything happens on your computer. Turn it off in Settings › Launcher › Typing.\n- An app, a command or a setting is found even when its name is a letter off: safrai finds Safari. It works on either keyboard, and only when nothing fits what you typed better.\n\n<!-- ko -->\n\nAcci Dev에서 다른 자판으로 친 말이 뜻한 말로 바뀌어요, 한 글자쯤 틀려도 앱을 찾아요\n\n- 한국어와 영어 자판을 둘 다 쓰면, 런처에 다른 자판으로 친 말이 치는 중에 바뀌어요. gkdl은 하이, ㅗㅑ는 hi, \"aifh anjf wha goqhfRk\"는 \"ai로 뭘 좀 해볼까\"가 돼요. 검색과 AI에게 묻는 칸에서 돼요.\n- 다른 언어로 친 게 뚜렷할 때만 바꿔요. ⌘Z(윈도우는 Ctrl+Z)나 아래 바의 \"gkdl 그대로\"를 누르면 돌아오고, 그 말은 그 뒤로 안 바꿔요.\n- 모두 컴퓨터 안에서만 해요. 설정 › 런처 › 입력에서 끌 수 있어요.\n- 앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요. 어느 자판으로 쳐도 되고, 친 말에 더 잘 맞는 게 없을 때만 나와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.267.29",
   "assets": [
    {
-    "name": "AcciDev-0.5.267.28.dmg",
-    "size": 20217044,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.28/AcciDev-0.5.267.28.dmg",
-    "sha256": "3bd4e3d0f0dfb23f614391df200509551f37a5717de242ab31ef7119fc2316d5"
+    "name": "AcciDev-0.5.267.29.zip",
+    "size": 16609825,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.zip",
+    "sha256": "8192cbf80ae030710962c7718f7015a45dfb1a60add0c22302dd6cca9d6dc14e"
    },
    {
-    "name": "AcciDev-0.5.267.28.zip",
-    "size": 16350677,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.28/AcciDev-0.5.267.28.zip",
-    "sha256": "02ca3562d8f88d872a50ddbc6b7990f391e236d200bfb020f92cc8ffb22138cd"
+    "name": "AcciDev-0.5.267.29.dmg",
+    "size": 20465863,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.29/AcciDev-0.5.267.29.dmg",
+    "sha256": "ad8ab919dccd59c908710ecbde7b718c0ca47c4e3d01c8bc03c326b02f671751"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.267.28",
-  "name": "Acci Dev Windows 0.5.267.28",
+  "tag_name": "win-v0.5.267.29",
+  "name": "Acci Dev Windows 0.5.267.29",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.28",
+  "body": "In Acci Dev, words typed on the wrong keyboard turn into what you meant and 1 more\n\n- With both a Korean and an English keyboard on, the launcher changes words typed on the wrong one as you type: gkdl becomes 하이, ㅗㅑ becomes hi, and \"aifh anjf wha goqhfRk\" becomes \"ai로 뭘 좀 해볼까\". It works in the search and when you ask an AI.\n- It only changes a word when it is clearly the other language. ⌘Z (Ctrl+Z on Windows), or \"Keep gkdl\" in the bottom bar, puts it back, and that word is left alone from then on.\n- Everything happens on your computer. Turn it off in Settings › Launcher › Typing.\n- An app, a command or a setting is found even when its name is a letter off: safrai finds Safari. It works on either keyboard, and only when nothing fits what you typed better.\n\n<!-- ko -->\n\nAcci Dev에서 다른 자판으로 친 말이 뜻한 말로 바뀌어요, 한 글자쯤 틀려도 앱을 찾아요\n\n- 한국어와 영어 자판을 둘 다 쓰면, 런처에 다른 자판으로 친 말이 치는 중에 바뀌어요. gkdl은 하이, ㅗㅑ는 hi, \"aifh anjf wha goqhfRk\"는 \"ai로 뭘 좀 해볼까\"가 돼요. 검색과 AI에게 묻는 칸에서 돼요.\n- 다른 언어로 친 게 뚜렷할 때만 바꿔요. ⌘Z(윈도우는 Ctrl+Z)나 아래 바의 \"gkdl 그대로\"를 누르면 돌아오고, 그 말은 그 뒤로 안 바꿔요.\n- 모두 컴퓨터 안에서만 해요. 설정 › 런처 › 입력에서 끌 수 있어요.\n- 앱, 명령, 설정 이름을 한 글자쯤 틀리게 쳐도 찾아요. safrai는 Safari를 찾아요. 어느 자판으로 쳐도 되고, 친 말에 더 잘 맞는 게 없을 때만 나와요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.267.29",
   "assets": [
    {
-    "name": "acci-dev-0.5.267.28-win-x64.zip",
-    "size": 106365293,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.28/acci-dev-0.5.267.28-win-x64.zip",
-    "sha256": "f213dc7a3b90d9a61cc25db7f2b36785cce81bbb650372371ad003892a2cc171"
+    "name": "acci-dev-0.5.267.29-win-x64.zip",
+    "size": 106546129,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.29/acci-dev-0.5.267.29-win-x64.zip",
+    "sha256": "b4c91dd2c9a2b5ae47cff486d1be8ba722f5677c49313267f30f21af66523fe9"
    },
    {
-    "name": "AcciDev-Setup-0.5.267.28.exe",
-    "size": 77241098,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.28/AcciDev-Setup-0.5.267.28.exe",
-    "sha256": "0ab9add52566f2b26540928d4b224fcec553683b49729cf45b0973d2db12ff9a"
+    "name": "AcciDev-Setup-0.5.267.29.exe",
+    "size": 77393291,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.29/AcciDev-Setup-0.5.267.29.exe",
+    "sha256": "83d7c1eecaace15ac147962390deab31ddf2d868187b6809d7f4c8a0ad898bf7"
    }
   ]
  }
