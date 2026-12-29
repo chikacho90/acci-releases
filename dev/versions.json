@@ -1,6 +1,36 @@
 {
  "versions": [
   {
+   "v": "0.5.267.38",
+   "date": "2026-12-29T09:44:55Z",
+   "note": "In Acci Dev, meet other people's birds on Nest Island",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.267.38.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.38/AcciDev-0.5.267.38.dmg",
+    "AcciDev-0.5.267.38.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.38/AcciDev-0.5.267.38.zip"
+   },
+   "items": [
+    "Birds whose people are on Nest Island right now fly about as their people steer them. A green dot by the name says so.",
+    "Six faces (keys 1 to 6) and twelve things to say (Enter, or the Say button).",
+    "Call others over at a game's isle, go in together, and see each other's scores when you are back.",
+    "Press 0 on the island for three practice guests, to try it on your own."
+   ],
+   "ko": {
+    "title": "Acci Dev에서 둥지섬에 온 다른 사람의 새를 만나요",
+    "items": [
+     "지금 둥지섬에 와 있는 사람의 새가 그 사람이 움직이는 대로 날아다녀요. 이름 옆 초록 점이 표시예요.",
+     "표정 여섯(숫자 1~6)과 정해진 말 열둘(Enter나 말하기 단추)을 주고받아요.",
+     "게임 섬에서 다른 새를 불러 같이 들어가고, 나오면 서로의 점수를 봐요.",
+     "섬에서 0을 누르면 연습 손님 셋이 와서 혼자서도 해 볼 수 있어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.37",
    "date": "2026-12-29T09:24:35Z",
    "note": "[Windows] Korean words show their meaning at once, with no internet.",
@@ -1981,28 +2011,6 @@
      "말하듯 치면 돼요. 질문은 AI에게, 찾을 거리는 웹으로, “…하는 거 만들어줘”는 새 확장 만들기로 가요.",
      "다르게 읽혔으면 Tab을 눌러요. 같은 말을 다른 뜻으로 읽고, 고른 건 다음에도 기억해요.",
      "내가 만든 확장 이름을 부르며 고칠 걸 말하면, 그 대화가 열리고 말이 바로 전해져요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.262.11",
-   "date": "2026-12-23T05:47:47Z",
-   "note": "The changelog window reads in your language.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "The changelog window reads in your language",
-   "items": [
-    "The Changelog window shows the same words as the updates page, in English or Korean"
-   ],
-   "ko": {
-    "title": "변경 기록 창이 내 언어로 보여요",
-    "items": [
-     "변경 기록 창이 업데이트 내역 페이지와 같은 글을 영어나 한국어로 보여 줘요"
     ]
    }
   }
