@@ -8,9 +8,14 @@
    "win": null,
    "dev": {
     "mac": true,
-    "win": false
+    "win": true
    },
-   "files": {},
+   "files": {
+    "acci-dev-0.5.267.36-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.36/acci-dev-0.5.267.36-win-x64.zip",
+    "AcciDev-Setup-0.5.267.36.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.36/AcciDev-Setup-0.5.267.36.exe",
+    "AcciDev-0.5.267.36.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.36/AcciDev-0.5.267.36.dmg",
+    "AcciDev-0.5.267.36.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.36/AcciDev-0.5.267.36.zip"
+   },
    "items": [
     "[Mac] Type “how long from Seoul to Busan by car” and press Enter. A map opens with both ends filled in.",
     "Directions outside Korea open in Google Maps with both ends filled in."
