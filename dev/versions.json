@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "v": "0.5.267.44",
+   "date": "2026-12-29T12:30:57Z",
+   "note": "Extensions can ask one thing at a time",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "title": "Extensions can ask one thing at a time",
+   "items": [
+    "An extension can open steps of its own: Enter goes on, Esc goes back with everything still there.",
+    "An extension that needs an account has a Connect button on its settings page."
+   ],
+   "ko": {
+    "title": "확장이 한 가지씩 차례로 물어볼 수 있어요",
+    "items": [
+     "확장이 단계를 열 수 있어요. Enter로 다음, Esc로 적은 것 그대로 뒤로 가요.",
+     "계정이 필요한 확장은 설정의 그 확장 페이지에 연결 버튼이 생겨요."
+    ]
+   }
+  },
+  {
    "v": "0.5.267.43",
    "date": "2026-12-29T11:24:33Z",
    "note": "Make friends on Nest Island, and keep out of sight anyone you would rather not meet and 1 more",
@@ -2043,21 +2067,6 @@
      "막대가 다음 레벨까지 필요한 마리 수만큼 칸으로 나뉘고, 옆에 12 / 20 마리처럼 나와요."
     ]
    }
-  },
-  {
-   "v": "0.5.263.5",
-   "date": "2026-12-23T07:01:54Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
