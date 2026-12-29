@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.267.31",
+   "date": "2026-12-29T05:14:57Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.267.31-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.31/acci-dev-0.5.267.31-win-x64.zip",
+    "AcciDev-Setup-0.5.267.31.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.31/AcciDev-Setup-0.5.267.31.exe"
+   }
+  },
+  {
    "v": "0.5.267.30",
    "date": "2026-12-29T05:08:30Z",
    "note": "Rows in your extensions do what they say",
@@ -11,6 +26,8 @@
     "win": true
    },
    "files": {
+    "acci-dev-0.5.267.30-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.30/acci-dev-0.5.267.30-win-x64.zip",
+    "AcciDev-Setup-0.5.267.30.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.30/AcciDev-Setup-0.5.267.30.exe",
     "AcciDev-0.5.267.30.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.dmg",
     "AcciDev-0.5.267.30.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.30/AcciDev-0.5.267.30.zip"
    },
@@ -1906,21 +1923,6 @@
   {
    "v": "0.5.262.5",
    "date": "2026-12-23T04:42:57Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": [
-    "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.262.4",
-   "date": "2026-12-23T04:32:43Z",
    "note": "Stability fixes. Nothing changes for you.",
    "mac": null,
    "win": null,
