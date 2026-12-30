@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.13",
+   "date": "2026-12-30T10:12:39Z",
+   "note": "Extensions show all of a post's pictures",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.13-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/acci-dev-0.5.269.13-win-x64.zip",
+    "AcciDev-Setup-0.5.269.13.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/AcciDev-Setup-0.5.269.13.exe"
+   },
+   "title": "Extensions show all of a post's pictures",
+   "items": [
+    "Several pictures stand side by side on the right of the list.",
+    "A tall picture shows whole, without being cut off at the bottom."
+   ],
+   "ko": {
+    "title": "확장에서 그림이 모두 보여요",
+    "items": [
+     "그림이 여러 장이면 목록 오른쪽에 나란히 보여요.",
+     "세로로 긴 그림도 아래가 잘리지 않고 한눈에 들어와요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.12",
    "date": "2026-12-30T09:57:02Z",
    "note": "Names behind the trees on Nest Island are easy to read",
@@ -2169,23 +2196,6 @@
      "열린 런처에서 커서가 사라지면 저절로 돌아와요",
      "런처에 글을 치는 중에 온 알림은 런처를 닫으면 떠요"
     ]
-   }
-  },
-  {
-   "v": "0.5.266",
-   "date": "2026-12-28T09:37:59Z",
-   "note": "Extensions speak both languages and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.266.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.266/Acci-0.5.266.dmg",
-    "Acci-0.5.266.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.266/Acci-0.5.266.zip",
-    "acci-0.5.266-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.266/acci-0.5.266-win-x64.zip",
-    "Acci-Setup-0.5.266.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.266/Acci-Setup-0.5.266.exe"
    }
   }
  ]
