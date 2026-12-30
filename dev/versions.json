@@ -1,6 +1,27 @@
 {
  "versions": [
   {
+   "v": "0.5.269.4",
+   "date": "2026-12-30T06:20:34Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {},
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.3",
    "date": "2026-12-30T05:43:19Z",
    "note": "What you type and the hint in the field no longer overlap.",
@@ -2152,35 +2173,6 @@
     "title": "미니게임도 앱 말로",
     "items": [
      "뿌직 거리 3D와 쑥쑥 둥지의 글이 앱 언어를 따라요. 영어가 기본이고, Acci가 한국어면 한국어로 나와요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.3",
-   "date": "2026-12-28T04:21:32Z",
-   "note": "The usage statistics section is gone from Settings",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/acci-dev-0.5.265.3-win-x64.zip",
-    "AcciDev-Setup-0.5.265.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.3/AcciDev-Setup-0.5.265.3.exe",
-    "AcciDev-0.5.265.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.dmg",
-    "AcciDev-0.5.265.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.3/AcciDev-0.5.265.3.zip"
-   },
-   "title": "A shorter Settings page and first run",
-   "items": [
-    "The usage statistics section is gone from Settings and the first run. If you turned statistics off, they stay off.",
-    "Usage statistics no longer include the names of apps you open, and none are sent from Europe. The privacy notice on our site is updated to match."
-   ],
-   "ko": {
-    "title": "설정과 첫 실행 화면이 짧아졌어요",
-    "items": [
-     "설정과 첫 실행 화면에서 사용 통계 칸을 뺐어요. 이미 끈 분은 그대로 꺼져 있어요.",
-     "사용 통계에 연 앱 이름을 더는 넣지 않고, 유럽에서는 통계를 보내지 않아요. 사이트의 개인정보 처리방침도 여기에 맞췄어요."
     ]
    }
   }
