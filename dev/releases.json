@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.17",
-  "name": "Acci Dev 0.5.269.17",
+  "tag_name": "v0.5.269.18",
+  "name": "Acci Dev 0.5.269.18",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird glides on the desktop too, just as it does on the Nest Island\n\n- Control My Bird: one press of Space is one beat of the wings. Hold Space and your bird spreads its wings and glides, coming down slowly. Let go and it drops.\n- Hold Space during a fall and the fall turns into speed.\n- Shift makes it run and fly 1.6 times as fast, and it lifts its head and wings just before it lands.\n- A bird gliding into the side of the screen turns round and flies back.\n- [Windows] A flying bird holds its wings straight out and beats them up and down, where it used to hold them half open.\n- The bird on the desktop and the bird on the Nest Island now fly by the same rules.\n\n<!-- ko -->\n\n바탕화면에서도 내 새가 둥지섬에서처럼 활공해요\n\n- 내 새 조작하기: 스페이스를 한 번 누르면 한 번 펄럭이고, 누르고 있으면 날개를 쭉 펴고 천천히 내려오며 활공해요. 떼면 떨어져요.\n- 떨어지다가 스페이스를 누르고 있으면 그 힘으로 앞으로 빠르게 나아가요.\n- Shift를 누르면 1.6배 빠르게 달리고 날아요. 내려앉기 바로 전에는 고개와 날개를 들어요.\n- 활공하다 화면 끝에 닿으면 돌아서서 되돌아와요.\n- [윈도우] 나는 새가 날개를 반만 펴던 것에서, 쭉 펴고 위아래로 펄럭이게 됐어요.\n- 이제 바탕화면의 새와 둥지섬의 새가 같은 규칙으로 날아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.17",
+  "body": "Friends no longer suggests people\n\n- `friends` shows only your requests, friends and sent requests. People you may know and friends in common are gone for now, from the launcher and from Settings › Account.\n- You make friends as before: search for a username and send a request.\n\n<!-- ko -->\n\n친구 추천을 지금은 뺐어요\n\n- `친구`에는 받은 요청, 친구, 보낸 요청만 보여요. ‘알 수도 있는 사람’과 같이 아는 친구 수는 런처와 설정 › 계정에서 지금은 빠졌어요.\n- 친구 맺기는 전과 같아요. 유저네임을 검색해 요청을 보내면 돼요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.18",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.17.dmg",
-    "size": 21281553,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.17/AcciDev-0.5.269.17.dmg",
-    "sha256": "f5966e486c0cf03d8181ef1f89f995e120e1dde980514b57506b8113ab5c4c75"
+    "name": "AcciDev-0.5.269.18.zip",
+    "size": 17442229,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.18/AcciDev-0.5.269.18.zip",
+    "sha256": "3542f5ac950133124e09fd5a7ad53506e8948c708ec2a44a4a2e232bb620aa08"
    },
    {
-    "name": "AcciDev-0.5.269.17.zip",
-    "size": 17441845,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.17/AcciDev-0.5.269.17.zip",
-    "sha256": "6bfdffd215398fe2e20c17dac462d73886b9f2802507478e1e70d82dec51b169"
+    "name": "AcciDev-0.5.269.18.dmg",
+    "size": 21281729,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.18/AcciDev-0.5.269.18.dmg",
+    "sha256": "bfd8edb3b433296875b0025b8a9d3b630e55a1292fd2859ec6844da3a249b588"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.17",
-  "name": "Acci Dev Windows 0.5.269.17",
+  "tag_name": "win-v0.5.269.18",
+  "name": "Acci Dev Windows 0.5.269.18",
   "draft": false,
   "prerelease": false,
-  "body": "Your bird glides on the desktop too, just as it does on the Nest Island\n\n- Control My Bird: one press of Space is one beat of the wings. Hold Space and your bird spreads its wings and glides, coming down slowly. Let go and it drops.\n- Hold Space during a fall and the fall turns into speed.\n- Shift makes it run and fly 1.6 times as fast, and it lifts its head and wings just before it lands.\n- A bird gliding into the side of the screen turns round and flies back.\n- [Windows] A flying bird holds its wings straight out and beats them up and down, where it used to hold them half open.\n- The bird on the desktop and the bird on the Nest Island now fly by the same rules.\n\n<!-- ko -->\n\n바탕화면에서도 내 새가 둥지섬에서처럼 활공해요\n\n- 내 새 조작하기: 스페이스를 한 번 누르면 한 번 펄럭이고, 누르고 있으면 날개를 쭉 펴고 천천히 내려오며 활공해요. 떼면 떨어져요.\n- 떨어지다가 스페이스를 누르고 있으면 그 힘으로 앞으로 빠르게 나아가요.\n- Shift를 누르면 1.6배 빠르게 달리고 날아요. 내려앉기 바로 전에는 고개와 날개를 들어요.\n- 활공하다 화면 끝에 닿으면 돌아서서 되돌아와요.\n- [윈도우] 나는 새가 날개를 반만 펴던 것에서, 쭉 펴고 위아래로 펄럭이게 됐어요.\n- 이제 바탕화면의 새와 둥지섬의 새가 같은 규칙으로 날아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.17",
+  "body": "Friends no longer suggests people\n\n- `friends` shows only your requests, friends and sent requests. People you may know and friends in common are gone for now, from the launcher and from Settings › Account.\n- You make friends as before: search for a username and send a request.\n\n<!-- ko -->\n\n친구 추천을 지금은 뺐어요\n\n- `친구`에는 받은 요청, 친구, 보낸 요청만 보여요. ‘알 수도 있는 사람’과 같이 아는 친구 수는 런처와 설정 › 계정에서 지금은 빠졌어요.\n- 친구 맺기는 전과 같아요. 유저네임을 검색해 요청을 보내면 돼요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.18",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.17-win-x64.zip",
-    "size": 122588994,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.17/acci-dev-0.5.269.17-win-x64.zip",
-    "sha256": "c6d2c707b5b2303007c2efb6d0918f1596c6563d2e50b122aa84b6b98f39a4ef"
+    "name": "acci-dev-0.5.269.18-win-x64.zip",
+    "size": 122589277,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.18/acci-dev-0.5.269.18-win-x64.zip",
+    "sha256": "346749f478b1f7653ee8f5641d2b6f6c8c2d5a95e7f5cae06b6e507ad736090c"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.17.exe",
-    "size": 93420215,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.17/AcciDev-Setup-0.5.269.17.exe",
-    "sha256": "9cb35d3cf2efbd8846368455069917ad677839307c943259ed1ac123f3355e51"
+    "name": "AcciDev-Setup-0.5.269.18.exe",
+    "size": 93408501,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.18/AcciDev-Setup-0.5.269.18.exe",
+    "sha256": "da1f4da9c2736a086ae0b4f9334118d4ef98b77b2b0bb5828d37e947876fb81e"
    }
   ]
  }
