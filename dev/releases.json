@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.6",
-  "name": "Acci Dev 0.5.269.6",
+  "tag_name": "v0.5.269.7",
+  "name": "Acci Dev 0.5.269.7",
   "draft": false,
   "prerelease": false,
-  "body": "Settings › About says Beta.\n\n- The label beside About in Settings, and the version on that page, now say Beta instead of Alpha.\n\n<!-- ko -->\n\n설정 › 정보에 Beta라고 보여요.\n\n- 설정의 ‘정보’ 옆 딱지와 그 페이지의 버전이 이제 Alpha가 아니라 Beta예요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.6",
+  "body": "A deleted extension is gone right away, Names on Nest Island are easier to read\n\n- [Mac] Deleting an extension in Settings takes it off the list at once. It was removed before too, but the window still showed it.\n- Type an extension's keyword and its rows have Delete in their actions (⌘K, Ctrl+K on Windows).\n- Two copies of the same extension go together, and if one can't be deleted, Acci says why.\n- [Windows] Removing an extension in the Store moves its folder to the Recycle Bin, so you can still get it back.\n- On Nest Island, a bird's name tag moves aside instead of covering a game's sign, other words or another name.\n- The names of birds in the news lines at the bottom of Nest Island are easy to read on a bright sky too.\n\n<!-- ko -->\n\n확장을 지우면 바로 사라져요, 둥지섬 이름표와 소식 글이 더 잘 보여요\n\n- [맥] 설정에서 확장을 지우면 목록에서 바로 없어져요. 전에도 지워지기는 했는데 창에는 그대로 보였어요.\n- 확장의 키워드를 치면 나오는 줄에서도 동작 메뉴(⌘K, 윈도우는 Ctrl+K)로 지울 수 있어요.\n- 같은 확장이 두 벌 있으면 함께 지워지고, 지우지 못하면 까닭을 알려 줘요.\n- [윈도우] 스토어에서 확장을 지우면 폴더가 휴지통으로 가서, 다시 꺼낼 수 있어요.\n- 둥지섬에서 새 이름표가 게임 팻말이나 다른 글, 다른 이름표를 덮지 않고 옆으로 비켜요.\n- 둥지섬 아래 소식 글의 새 이름이 밝은 하늘에서도 또렷하게 보여요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.7",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.6.dmg",
-    "size": 21160677,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.6/AcciDev-0.5.269.6.dmg",
-    "sha256": "d2b5102b6949d71561129707aaecd10edc6525b7acf7c1107c786c6d61b4d981"
+    "name": "AcciDev-0.5.269.7.zip",
+    "size": 17342887,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.zip",
+    "sha256": "d19f5d4d800d85451cdf0cf3ea2dd94fc97d9ce9480e1ca60c878d76f78bdb14"
    },
    {
-    "name": "AcciDev-0.5.269.6.zip",
-    "size": 17326929,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.6/AcciDev-0.5.269.6.zip",
-    "sha256": "de06ca118de4e06b9d52c110c8b5e565fbd1019e6f062ec265060bede46ff8b8"
+    "name": "AcciDev-0.5.269.7.dmg",
+    "size": 21174912,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.dmg",
+    "sha256": "894c6150c8d81f04ff741b5bae5810545a115b41dab02280a7cc354b7733a38b"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.6",
-  "name": "Acci Dev Windows 0.5.269.6",
+  "tag_name": "win-v0.5.269.7",
+  "name": "Acci Dev Windows 0.5.269.7",
   "draft": false,
   "prerelease": false,
-  "body": "Settings › About says Beta.\n\n- The label beside About in Settings, and the version on that page, now say Beta instead of Alpha.\n\n<!-- ko -->\n\n설정 › 정보에 Beta라고 보여요.\n\n- 설정의 ‘정보’ 옆 딱지와 그 페이지의 버전이 이제 Alpha가 아니라 Beta예요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.6",
+  "body": "A deleted extension is gone right away, Names on Nest Island are easier to read\n\n- [Mac] Deleting an extension in Settings takes it off the list at once. It was removed before too, but the window still showed it.\n- Type an extension's keyword and its rows have Delete in their actions (⌘K, Ctrl+K on Windows).\n- Two copies of the same extension go together, and if one can't be deleted, Acci says why.\n- [Windows] Removing an extension in the Store moves its folder to the Recycle Bin, so you can still get it back.\n- On Nest Island, a bird's name tag moves aside instead of covering a game's sign, other words or another name.\n- The names of birds in the news lines at the bottom of Nest Island are easy to read on a bright sky too.\n\n<!-- ko -->\n\n확장을 지우면 바로 사라져요, 둥지섬 이름표와 소식 글이 더 잘 보여요\n\n- [맥] 설정에서 확장을 지우면 목록에서 바로 없어져요. 전에도 지워지기는 했는데 창에는 그대로 보였어요.\n- 확장의 키워드를 치면 나오는 줄에서도 동작 메뉴(⌘K, 윈도우는 Ctrl+K)로 지울 수 있어요.\n- 같은 확장이 두 벌 있으면 함께 지워지고, 지우지 못하면 까닭을 알려 줘요.\n- [윈도우] 스토어에서 확장을 지우면 폴더가 휴지통으로 가서, 다시 꺼낼 수 있어요.\n- 둥지섬에서 새 이름표가 게임 팻말이나 다른 글, 다른 이름표를 덮지 않고 옆으로 비켜요.\n- 둥지섬 아래 소식 글의 새 이름이 밝은 하늘에서도 또렷하게 보여요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.7",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.6-win-x64.zip",
-    "size": 122558216,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.6/acci-dev-0.5.269.6-win-x64.zip",
-    "sha256": "88d1540715fea76ad04fe361073cc8c2ae31c0300b40dbe482cdad08f4d03227"
+    "name": "acci-dev-0.5.269.7-win-x64.zip",
+    "size": 122560696,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.7/acci-dev-0.5.269.7-win-x64.zip",
+    "sha256": "157d7e0d24267a87564c67a5e1761018659feb9c4b1f08aac5afb71752e0fc30"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.6.exe",
-    "size": 93365401,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.6/AcciDev-Setup-0.5.269.6.exe",
-    "sha256": "12ff33daafd6e7e1df27fb93ce39d86b486a7ed9ca457966626d087cb50b15be"
+    "name": "AcciDev-Setup-0.5.269.7.exe",
+    "size": 93378137,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.7/AcciDev-Setup-0.5.269.7.exe",
+    "sha256": "730682c4032706ef9f2e76e5750a8581919557cf132628439d792ec9b64e999d"
    }
   ]
  }
