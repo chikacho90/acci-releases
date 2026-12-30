@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.269.1",
-  "name": "Acci Dev 0.5.269.1",
+  "tag_name": "v0.5.269.2",
+  "name": "Acci Dev 0.5.269.2",
   "draft": false,
   "prerelease": false,
-  "body": "Searching a list an extension shows also finds words inside each item.\n\n- On a list from an extension, typing also finds words in the text of an item, not only in its title.\n\n<!-- ko -->\n\n확장이 보여 주는 목록에서 내용에 있는 말로도 찾아요.\n\n- 확장이 보여 주는 목록에서 제목뿐 아니라 내용에 있는 말로도 찾아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.1",
+  "body": "Nest Island: a camera that changes with each press, and follow any bird\n\n- Press F, or the Camera button, and the view changes each time: from behind, through its eyes, from above, free.\n- Follow another bird with R, or from its card. The line below says which one you are on, and one button brings you back to yours.\n- In Acci Dev, Be friends stands right beside a bird's name, and in the Friends list. Once either of you accepts, it says you are friends now.\n\n<!-- ko -->\n\n둥지섬 카메라가 누를 때마다 바뀌고, 다른 새도 따라가요\n\n- F나 카메라 단추를 누를 때마다 보는 방법이 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.\n- R을 누르거나 새 카드에서 다른 새를 따라갈 수 있어요. 누구를 따라가는지 아래에 보이고, 단추 하나로 내 새에게 돌아와요.\n- Acci Dev에서는 새 이름 바로 옆과 친구 목록에 '친구 맺기' 단추가 있어요. 한쪽이 받으면 이제 서로 친구라고 알려 줘요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.2",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.1.zip",
-    "size": 17123242,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.1/AcciDev-0.5.269.1.zip",
-    "sha256": "1af3e5802b8fbee922e655ed58e1e51ab587c3dc66b6976d9964553481caf16b"
+    "name": "AcciDev-0.5.269.2.zip",
+    "size": 17126986,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.2/AcciDev-0.5.269.2.zip",
+    "sha256": "503fe8a9de3dedfcb761145355169da6980307f3b04ca6f699bc91bda50e9218"
    },
    {
-    "name": "AcciDev-0.5.269.1.dmg",
-    "size": 20958407,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.1/AcciDev-0.5.269.1.dmg",
-    "sha256": "3e2a1e91018af9211777d08bfde16ebbc64a41b110f9b0d0ef7461561e7d2598"
+    "name": "AcciDev-0.5.269.2.dmg",
+    "size": 20963857,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.2/AcciDev-0.5.269.2.dmg",
+    "sha256": "5a9bd287b38923965fe4aeba262b7e9b25c5aca41986c253633d1221e384c378"
    }
   ]
  },
