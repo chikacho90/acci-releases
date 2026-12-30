@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.9",
-  "name": "Acci Dev 0.5.269.9",
+  "tag_name": "v0.5.269.11",
+  "name": "Acci Dev 0.5.269.11",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions and games from the Store now update by themselves, also the ones your own AI makes.\n\n- New versions of what you got from the Store arrive without a press. Acci waits until you are done with an extension or a game before it changes it, and what it keeps, its sign-in and its hotkeys stay.\n- If a new version of an extension doesn't start, Acci keeps the one that works. If your AI made it, you get the words to send back to it.\n- A version that asks for more permissions or sites still waits for you. If you put its row away, type `extensions` in the launcher: it is at the top.\n- The settings page of an extension says when it updates by itself.\n\n<!-- ko -->\n\n스토어에서 받은 확장과 게임이 이제 저절로 업데이트돼요. 내 AI가 만든 것도요.\n\n- 스토어에서 받은 것은 새 버전이 나오면 누르지 않아도 바뀌어요. 쓰는 중이면 다 쓸 때까지 기다렸다 바꾸고, 저장한 것과 로그인, 단축키는 그대로예요.\n- 확장의 새 버전이 켜지지 않으면 잘 되던 버전을 계속 써요. 내 AI가 만든 확장이면 AI에게 보낼 말도 같이 줘요.\n- 권한이나 사이트를 더 쓰는 버전은 여전히 직접 눌러야 받아요. 그 줄을 치웠다면 런처에서 `extensions`를 치세요. 맨 위에 있어요.\n- 확장의 설정 페이지에 저절로 업데이트되는지 적혀 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.9",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.11",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.9.dmg",
-    "size": 21209019,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.dmg",
-    "sha256": "53db793b44bf48fda6e4b6ac82add280446f069d7ae22ecf149568e4decfdd61"
+    "name": "AcciDev-0.5.269.11.zip",
+    "size": 17402584,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.zip",
+    "sha256": "3dae02fdfd12203d6c142cce9bc61e77537c8ea4f563e111a609608707ebbe80"
    },
    {
-    "name": "AcciDev-0.5.269.9.zip",
-    "size": 17375305,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.zip",
-    "sha256": "5d9b9fb5fe3ca575124d8564500afabc544405658a133c6c511d6638514ea3cf"
+    "name": "AcciDev-0.5.269.11.dmg",
+    "size": 21246477,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.dmg",
+    "sha256": "e28182efe5e638b8799c8de2fa7717ba3c7e32a8fa70780b1a85387c4f4c7503"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.10",
-  "name": "Acci Dev Windows 0.5.269.10",
+  "tag_name": "win-v0.5.269.11",
+  "name": "Acci Dev Windows 0.5.269.11",
   "draft": false,
   "prerelease": false,
   "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.10",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.11",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.10-win-x64.zip",
-    "size": 122575410,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/acci-dev-0.5.269.10-win-x64.zip",
-    "sha256": "edc9e7bca541275c01c0cb52d454f8dc0c37fba132f494848f05b2ca314b099d"
+    "name": "acci-dev-0.5.269.11-win-x64.zip",
+    "size": 122575709,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.11/acci-dev-0.5.269.11-win-x64.zip",
+    "sha256": "4abe7c2ecd101071672460e00cd8da94d0a96886a47dd6e96dee785f1277fd5b"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.10.exe",
-    "size": 93382132,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/AcciDev-Setup-0.5.269.10.exe",
-    "sha256": "d399e407303d5df3fafea3b1a5052539d217a6c6355746706eca9441e17d8fb6"
+    "name": "AcciDev-Setup-0.5.269.11.exe",
+    "size": 93394276,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.11/AcciDev-Setup-0.5.269.11.exe",
+    "sha256": "c95764500f3e776af795354f57bf1d1572b9cd727ce45d434d519678a42e272c"
    }
   ]
  }
