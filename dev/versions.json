@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.12",
+   "date": "2026-12-30T09:57:02Z",
+   "note": "Names behind the trees on Nest Island are easy to read",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.12-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/acci-dev-0.5.269.12-win-x64.zip",
+    "AcciDev-Setup-0.5.269.12.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/AcciDev-Setup-0.5.269.12.exe"
+   },
+   "title": "Names behind the trees on Nest Island are easy to read",
+   "items": [
+    "On Nest Island, the name of a bird behind leaves or a rock is as easy to read as the others.",
+    "The news lines at the bottom of Nest Island stay clear until they go, instead of lingering faintly."
+   ],
+   "ko": {
+    "title": "둥지섬 나무 뒤 새 이름도 잘 읽혀요",
+    "items": [
+     "둥지섬에서 나뭇잎이나 바위 뒤에 있는 새의 이름도 다른 새처럼 또렷하게 읽혀요.",
+     "둥지섬 아래 소식 글이 흐리게 남아 있지 않고, 또렷하게 있다가 금방 사라져요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.11",
    "date": "2026-12-30T09:42:32Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2157,33 +2184,6 @@
     "Acci-0.5.266.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.266/Acci-0.5.266.zip",
     "acci-0.5.266-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.266/acci-0.5.266-win-x64.zip",
     "Acci-Setup-0.5.266.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.266/Acci-Setup-0.5.266.exe"
-   }
-  },
-  {
-   "v": "0.5.265.11",
-   "date": "2026-12-28T06:57:00Z",
-   "note": "The privacy page now covers the web island's weather.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.11-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/acci-dev-0.5.265.11-win-x64.zip",
-    "AcciDev-Setup-0.5.265.11.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.11/AcciDev-Setup-0.5.265.11.exe",
-    "AcciDev-0.5.265.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.dmg",
-    "AcciDev-0.5.265.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.11/AcciDev-0.5.265.11.zip"
-   },
-   "title": "The privacy page covers the web island's weather",
-   "items": [
-    "If you allow your location on the web island, your rough location is used only to ask for the weather, and it isn't sent to Acci's server."
-   ],
-   "ko": {
-    "title": "개인정보 안내에 웹 둥지섬의 날씨를 적었어요",
-    "items": [
-     "웹 둥지섬에서 위치를 허용하면 대략의 위치로 날씨만 물어보고, Acci 서버에는 보내지 않아요."
-    ]
    }
   }
  ]
