@@ -7,12 +7,23 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.269.14-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/acci-dev-0.5.269.14-win-x64.zip",
-    "AcciDev-Setup-0.5.269.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/AcciDev-Setup-0.5.269.14.exe"
+    "AcciDev-Setup-0.5.269.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/AcciDev-Setup-0.5.269.14.exe",
+    "AcciDev-0.5.269.14.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.14/AcciDev-0.5.269.14.dmg",
+    "AcciDev-0.5.269.14.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.14/AcciDev-0.5.269.14.zip"
+   },
+   "items": [
+    "Developer only: while Acci is signed in with the developer account, Release to Acci and rolling back start right away, however long ago the sign-in was."
+   ],
+   "ko": {
+    "title": "개발자 전용: Acci로 배포할 때 다시 로그인하지 않아요.",
+    "items": [
+     "개발자 전용: 개발자 계정으로 로그인돼 있으면, 로그인한 지 오래됐어도 Acci로 배포와 되돌리기를 바로 시작해요."
+    ]
    }
   },
   {
