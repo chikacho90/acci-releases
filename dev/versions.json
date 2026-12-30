@@ -1,6 +1,31 @@
 {
  "versions": [
   {
+   "v": "0.5.269.19",
+   "date": "2026-12-30T13:19:23Z",
+   "note": "Acci's own mini-games are put away for now, and Nest Island is about meeting and flying together",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.269.19.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.19/AcciDev-0.5.269.19.dmg",
+    "AcciDev-0.5.269.19.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.19/AcciDev-0.5.269.19.zip"
+   },
+   "title": "Acci's own mini-games are put away for now",
+   "items": [
+    "Splat Street 3D, Nest Grow, Acci Run and First Flight no longer show anywhere in Acci. Your best scores are kept, and games that people make will show up in the store"
+   ],
+   "ko": {
+    "title": "Acci가 만든 미니게임은 당분간 넣어 둬요",
+    "items": [
+     "뿌직 거리 3D, 쑥쑥 둥지, 아치런, 첫 날갯짓이 Acci 어디에도 더는 안 보여요. 최고 점수는 그대로 남아 있고, 유저가 만든 게임이 스토어에 나올 거예요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.18",
    "date": "2026-12-30T13:09:07Z",
    "note": "Friends no longer suggests people",
@@ -2201,27 +2226,6 @@
    },
    "items": [
     "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.266.6",
-   "date": "2026-12-28T09:21:39Z",
-   "note": "Visit a friend, bird to bird (Windows, Acci Dev only for now)",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/acci-dev-0.5.266.6-win-x64.zip",
-    "AcciDev-Setup-0.5.266.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.6/AcciDev-Setup-0.5.266.6.exe",
-    "AcciDev-0.5.266.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.dmg",
-    "AcciDev-0.5.266.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.6/AcciDev-0.5.266.6.zip"
-   },
-   "items": [
-    "Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.",
-    "When a friend's bird comes to you, yours flies over to greet it."
    ]
   }
  ]
