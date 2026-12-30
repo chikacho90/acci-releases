@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.269.11",
-  "name": "Acci Dev 0.5.269.11",
+  "tag_name": "v0.5.269.12",
+  "name": "Acci Dev 0.5.269.12",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.11",
+  "body": "Names behind the trees on Nest Island are easy to read\n\n- On Nest Island, the name of a bird behind leaves or a rock is as easy to read as the others.\n- The news lines at the bottom of Nest Island stay clear until they go, instead of lingering faintly.\n\n<!-- ko -->\n\n둥지섬 나무 뒤 새 이름도 잘 읽혀요\n\n- 둥지섬에서 나뭇잎이나 바위 뒤에 있는 새의 이름도 다른 새처럼 또렷하게 읽혀요.\n- 둥지섬 아래 소식 글이 흐리게 남아 있지 않고, 또렷하게 있다가 금방 사라져요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.11.dmg",
-    "size": 21246477,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.dmg",
-    "sha256": "e28182efe5e638b8799c8de2fa7717ba3c7e32a8fa70780b1a85387c4f4c7503"
+    "name": "AcciDev-0.5.269.12.zip",
+    "size": 17402758,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.12/AcciDev-0.5.269.12.zip",
+    "sha256": "971e981f80ab4f2ce3d4ac965747df9978993501a30634a19144cfcba54e889d"
    },
    {
-    "name": "AcciDev-0.5.269.11.zip",
-    "size": 17402584,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.zip",
-    "sha256": "3dae02fdfd12203d6c142cce9bc61e77537c8ea4f563e111a609608707ebbe80"
+    "name": "AcciDev-0.5.269.12.dmg",
+    "size": 21246586,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.12/AcciDev-0.5.269.12.dmg",
+    "sha256": "76c13f5eb1a94d28f01eaed5d14ffe6ac5d0cee4573bac8c6719adb443a1d89d"
    }
   ]
  },
