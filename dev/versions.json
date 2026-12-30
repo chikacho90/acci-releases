@@ -1,6 +1,47 @@
 {
  "versions": [
   {
+   "v": "0.5.269.2",
+   "date": "2026-12-30T02:36:15Z",
+   "note": "Nest Island: a camera that changes with each press, and follow any bird",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/acci-dev-0.5.269.2-win-x64.zip",
+    "AcciDev-Setup-0.5.269.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/AcciDev-Setup-0.5.269.2.exe"
+   },
+   "title": "Nest Island: change the camera, follow any bird",
+   "items": [
+    "Press F on Nest Island and the camera changes each time: from behind, through its eyes, from above, free.",
+    "Follow another bird with R. One button brings you back to yours.",
+    "In Acci Dev, Be friends stands right beside a bird's name."
+   ],
+   "ko": {
+    "title": "둥지섬: 카메라 바꾸기와 다른 새 따라가기",
+    "items": [
+     "둥지섬에서 F를 누를 때마다 카메라가 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.",
+     "R로 다른 새를 따라가요. 단추 하나로 내 새에게 돌아와요.",
+     "Acci Dev에서는 새 이름 바로 옆에 '친구 맺기'가 있어요."
+    ]
+   }
+  },
+  {
+   "v": "0.5.269.1",
+   "date": "2026-12-30T02:28:57Z",
+   "note": "Searching a list an extension shows also finds words inside each item.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {}
+  },
+  {
    "v": "0.5.268.12",
    "date": "2026-12-29T18:52:44Z",
    "note": "In Acci Dev, type to each other on Nest Island",
@@ -2129,36 +2170,6 @@
      "새 게임 둘: 뿌직 거리 3D, 쑥쑥 둥지",
      "아치런도 여기로 옮겨서 Bird 명령이 짧아졌어요"
     ]
-   }
-  },
-  {
-   "v": "0.5.265.1",
-   "date": "2026-12-28T03:45:15Z",
-   "note": "Server only: nothing changes in the app.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "items": []
-  },
-  {
-   "v": "0.5.265",
-   "date": "2026-12-28T06:46:12Z",
-   "note": "Your bird keeps an eye on your AI tasks and 2 more",
-   "mac": "out",
-   "win": "out",
-   "dev": {
-    "mac": false,
-    "win": false
-   },
-   "files": {
-    "Acci-0.5.265.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.265/Acci-0.5.265.dmg",
-    "Acci-0.5.265.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.265/Acci-0.5.265.zip",
-    "acci-0.5.265-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.265/acci-0.5.265-win-x64.zip",
-    "Acci-Setup-0.5.265.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.265/Acci-Setup-0.5.265.exe"
    }
   }
  ]
