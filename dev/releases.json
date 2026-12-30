@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.15",
-  "name": "Acci Dev 0.5.269.15",
+  "tag_name": "v0.5.269.16",
+  "name": "Acci Dev 0.5.269.16",
   "draft": false,
   "prerelease": false,
-  "body": "Developer only: Release to Acci offers a build that can really go out and 1 more\n\n- Developer only: Release to Acci now offers the newest build that has both the Mac and Windows apps. A build with only one of them used to be offered and then didn't go out.\n- [Mac] Pressing ⌘Q in the Nest Island could quit Acci too, launcher and bird. Now only the Nest Island closes and your bird flies home.\n- [Mac] In Acci's own windows, such as Settings, ⌘Q closes that window. To quit Acci, use Quit Acci in the menu bar icon or in the launcher.\n\n<!-- ko -->\n\n개발자 전용: Acci로 배포에 진짜로 나갈 수 있는 빌드만 떠요, 둥지섬에서 ⌘Q를 누르면 둥지섬만 닫혀요\n\n- 개발자 전용: Acci로 배포에 이제 맥과 윈도우 앱이 둘 다 있는 가장 새 빌드가 떠요. 전에는 하나만 있는 빌드가 떠서 눌러도 나가지 않을 때가 있었어요.\n- [맥] 둥지섬에서 ⌘Q를 누르면 런처와 새까지 꺼질 때가 있었어요. 이제 둥지섬만 닫히고 새는 바탕화면으로 돌아와요.\n- [맥] 설정처럼 Acci 안의 창에서 ⌘Q를 누르면 그 창만 닫혀요. Acci를 끄려면 메뉴 막대 아이콘이나 런처에서 종료를 골라요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.15",
+  "body": "Feather notes to friends, on Mac and Windows and 1 more\n\n- Write a feather note to a friend and your bird carries it to their desktop, on Mac and Windows. Type `feather notes`.\n- When a friend writes, their bird flies in, leaves the note at the bottom right of your main display and goes. Click it to unfold it; once read, it is gone from the desktop.\n- Each note you sent says whether it has arrived. If a friend's Acci is too old to get notes, you see that before you write.\n- Someone without Acci sees three steps: get Acci, sign in, and paste the link in the launcher.\n- After getting an extension that asks one thing at a time, the page says what to type to open it.\n\n<!-- ko -->\n\n맥과 윈도우에서 친구에게 깃털 쪽지를 보내요, 초대 링크를 처음 연 사람도 쉽게 받아요\n\n- 친구에게 깃털 쪽지를 쓰면 내 새가 친구 바탕화면에 가져다줘요. 맥과 윈도우 어디서나 돼요. `쪽지`라고 쳐 보세요.\n- 친구가 쓰면 친구의 새가 날아와 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고, 읽은 쪽지는 바탕화면에서 사라져요.\n- 보낸 쪽지마다 도착했는지 보여요. 친구의 Acci가 아직 쪽지를 못 받는 버전이면 쓰기 전에 알려 줘요.\n- Acci가 없는 사람에게는 받기, 로그인, 런처에 링크 붙여 넣기 세 가지가 보여요.\n- 한 단계씩 묻는 확장을 받으면, 런처에 무엇을 치면 되는지도 알려 줘요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.16",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.15.dmg",
-    "size": 21265311,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.dmg",
-    "sha256": "2cc376eba0cf62f31dadf3af95d644d2cf370721c23746bc2d5fe2de72ba571f"
+    "name": "AcciDev-0.5.269.16.zip",
+    "size": 17432110,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.16/AcciDev-0.5.269.16.zip",
+    "sha256": "f0bebf406ca47224ad3bfd94f1b5a6ba8e8834bba0390d9423f3742cad02ac27"
    },
    {
-    "name": "AcciDev-0.5.269.15.zip",
-    "size": 17421332,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.zip",
-    "sha256": "649dc15f68d9446f2a45955ace25031daa87e1ad0ec35fe3f43218537f03214c"
+    "name": "AcciDev-0.5.269.16.dmg",
+    "size": 21278236,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.16/AcciDev-0.5.269.16.dmg",
+    "sha256": "01d6f117abe9586186a15f6c167620605eeb866dd4cebe3c6c0a4acd7b412ae4"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.15",
-  "name": "Acci Dev Windows 0.5.269.15",
+  "tag_name": "win-v0.5.269.16",
+  "name": "Acci Dev Windows 0.5.269.16",
   "draft": false,
   "prerelease": false,
-  "body": "Developer only: Release to Acci offers a build that can really go out and 1 more\n\n- Developer only: Release to Acci now offers the newest build that has both the Mac and Windows apps. A build with only one of them used to be offered and then didn't go out.\n- [Mac] Pressing ⌘Q in the Nest Island could quit Acci too, launcher and bird. Now only the Nest Island closes and your bird flies home.\n- [Mac] In Acci's own windows, such as Settings, ⌘Q closes that window. To quit Acci, use Quit Acci in the menu bar icon or in the launcher.\n\n<!-- ko -->\n\n개발자 전용: Acci로 배포에 진짜로 나갈 수 있는 빌드만 떠요, 둥지섬에서 ⌘Q를 누르면 둥지섬만 닫혀요\n\n- 개발자 전용: Acci로 배포에 이제 맥과 윈도우 앱이 둘 다 있는 가장 새 빌드가 떠요. 전에는 하나만 있는 빌드가 떠서 눌러도 나가지 않을 때가 있었어요.\n- [맥] 둥지섬에서 ⌘Q를 누르면 런처와 새까지 꺼질 때가 있었어요. 이제 둥지섬만 닫히고 새는 바탕화면으로 돌아와요.\n- [맥] 설정처럼 Acci 안의 창에서 ⌘Q를 누르면 그 창만 닫혀요. Acci를 끄려면 메뉴 막대 아이콘이나 런처에서 종료를 골라요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.15",
+  "body": "Feather notes to friends, on Mac and Windows and 1 more\n\n- Write a feather note to a friend and your bird carries it to their desktop, on Mac and Windows. Type `feather notes`.\n- When a friend writes, their bird flies in, leaves the note at the bottom right of your main display and goes. Click it to unfold it; once read, it is gone from the desktop.\n- Each note you sent says whether it has arrived. If a friend's Acci is too old to get notes, you see that before you write.\n- Someone without Acci sees three steps: get Acci, sign in, and paste the link in the launcher.\n- After getting an extension that asks one thing at a time, the page says what to type to open it.\n\n<!-- ko -->\n\n맥과 윈도우에서 친구에게 깃털 쪽지를 보내요, 초대 링크를 처음 연 사람도 쉽게 받아요\n\n- 친구에게 깃털 쪽지를 쓰면 내 새가 친구 바탕화면에 가져다줘요. 맥과 윈도우 어디서나 돼요. `쪽지`라고 쳐 보세요.\n- 친구가 쓰면 친구의 새가 날아와 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고, 읽은 쪽지는 바탕화면에서 사라져요.\n- 보낸 쪽지마다 도착했는지 보여요. 친구의 Acci가 아직 쪽지를 못 받는 버전이면 쓰기 전에 알려 줘요.\n- Acci가 없는 사람에게는 받기, 로그인, 런처에 링크 붙여 넣기 세 가지가 보여요.\n- 한 단계씩 묻는 확장을 받으면, 런처에 무엇을 치면 되는지도 알려 줘요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.16",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.15-win-x64.zip",
-    "size": 122577838,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/acci-dev-0.5.269.15-win-x64.zip",
-    "sha256": "a958bf83dd146c5f335a7a0c916e4d66b88895681c6cca5d05f521768b0631c5"
+    "name": "acci-dev-0.5.269.16-win-x64.zip",
+    "size": 122584594,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.16/acci-dev-0.5.269.16-win-x64.zip",
+    "sha256": "fb58c05b0bf8a854ca85626c6d429f10e0b046a2cf916cdcba496cb6c5615f1b"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.15.exe",
-    "size": 93380456,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/AcciDev-Setup-0.5.269.15.exe",
-    "sha256": "c98f7b36a18adae5df088e1e4ad25440801f8cf3397ff452af96b8c4901b1b43"
+    "name": "AcciDev-Setup-0.5.269.16.exe",
+    "size": 93404002,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.16/AcciDev-Setup-0.5.269.16.exe",
+    "sha256": "a3bdeef4db8c969a08f5be66f6a70eb49037f052a41fbd26a5d3dfb2a1c9cca4"
    }
   ]
  }
