@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.269.13",
-  "name": "Acci Dev Windows 0.5.269.13",
+  "tag_name": "win-v0.5.269.14",
+  "name": "Acci Dev Windows 0.5.269.14",
   "draft": false,
   "prerelease": false,
-  "body": "Extensions show all of a post's pictures\n\n- When a row in an extension has several pictures, they stand side by side on the right of the list.\n- A tall picture shows whole there, without being cut off at the bottom.\n- For makers: `detail` takes `images`, up to 10 pictures.\n\n<!-- ko -->\n\n확장에서 그림이 모두 보여요\n\n- 확장의 줄에 그림이 여러 장이면 목록 오른쪽에 나란히 보여요.\n- 세로로 긴 그림도 아래가 잘리지 않고 한눈에 들어와요.\n- 확장을 만드는 분은 `detail`의 `images`에 그림을 10장까지 넣을 수 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.13",
+  "body": "Developer only: Release to Acci no longer asks for another sign-in.\n\n- Developer only: while Acci is signed in with the developer account, Release to Acci and rolling back start right away, however long ago the sign-in was.\n\n<!-- ko -->\n\n개발자 전용: Acci로 배포할 때 다시 로그인하지 않아요.\n\n- 개발자 전용: 개발자 계정으로 로그인돼 있으면, 로그인한 지 오래됐어도 Acci로 배포와 되돌리기를 바로 시작해요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.14",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.13-win-x64.zip",
+    "name": "acci-dev-0.5.269.14-win-x64.zip",
     "size": 122577196,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/acci-dev-0.5.269.13-win-x64.zip",
-    "sha256": "db3233a20b74667f939f1d8baed316c8b10dfced887e600b4d228ae369b24a2d"
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/acci-dev-0.5.269.14-win-x64.zip",
+    "sha256": "2f5b44b7b539775447cc996d63efa8f64bd1eca85eebf94cd914fb6a9fe05234"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.13.exe",
-    "size": 93400171,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/AcciDev-Setup-0.5.269.13.exe",
-    "sha256": "63aa80668462f6709f2d1ae68e849ed589879eba28c4b868613aa97ceef2aa64"
+    "name": "AcciDev-Setup-0.5.269.14.exe",
+    "size": 93389799,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/AcciDev-Setup-0.5.269.14.exe",
+    "sha256": "7fbcde47a2e9532f5c560e3b8b9955177ef0c60985f4712d83e7232b3c3ef093"
    }
   ]
  }
