@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.268.12",
-  "name": "Acci Dev Windows 0.5.268.12",
+  "tag_name": "win-v0.5.269.2",
+  "name": "Acci Dev Windows 0.5.269.2",
   "draft": false,
   "prerelease": false,
-  "body": "In Acci Dev, type to each other on Nest Island\n\n- Say (Enter) now has a box to type in. What you write stands over your bird, and the last lines are kept above the box. You need to be signed in.\n- It asks once what year you were born. The year is not kept, only an age group. Teenagers and adults who don't know each other don't see each other's words; friends do. Under 14, it stays with faces and set phrases.\n- Swear words, links and contact details can't be sent. If something is offensive, press that line to report it or to put that bird out of sight.\n- Press 0 on the island for practice guests and try it on your own.\n\n<!-- ko -->\n\nAcci Dev의 둥지섬에서 글로 이야기해요\n\n- '말하기'(Enter)에 글자 칸이 생겼어요. 쓴 글은 내 새 위에 말풍선으로 뜨고, 방금 오간 말은 칸 위에 모여 있어요. 로그인한 사람만 쓸 수 있어요.\n- 처음 한 번 태어난 해를 물어요. 해는 저장하지 않고 나이대만 남겨요. 모르는 청소년과 어른은 서로의 글이 안 보이고, 친구끼리는 보여요. 열네 살 아래는 지금처럼 표정과 정해진 말로 이야기해요.\n- 욕, 링크, 연락처는 보낼 수 없어요. 말이 불쾌하면 그 줄을 눌러 신고하거나 그 새를 안 볼 수 있어요.\n- 섬에서 0을 눌러 연습 손님을 부르면 혼자서도 해 볼 수 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.268.12",
+  "body": "Nest Island: a camera that changes with each press, and follow any bird\n\n- Press F, or the Camera button, and the view changes each time: from behind, through its eyes, from above, free.\n- Follow another bird with R, or from its card. The line below says which one you are on, and one button brings you back to yours.\n- In Acci Dev, Be friends stands right beside a bird's name, and in the Friends list. Once either of you accepts, it says you are friends now.\n\n<!-- ko -->\n\n둥지섬 카메라가 누를 때마다 바뀌고, 다른 새도 따라가요\n\n- F나 카메라 단추를 누를 때마다 보는 방법이 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.\n- R을 누르거나 새 카드에서 다른 새를 따라갈 수 있어요. 누구를 따라가는지 아래에 보이고, 단추 하나로 내 새에게 돌아와요.\n- Acci Dev에서는 새 이름 바로 옆과 친구 목록에 '친구 맺기' 단추가 있어요. 한쪽이 받으면 이제 서로 친구라고 알려 줘요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.2",
   "assets": [
    {
-    "name": "acci-dev-0.5.268.12-win-x64.zip",
-    "size": 122364842,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.12/acci-dev-0.5.268.12-win-x64.zip",
-    "sha256": "27df4a9062500720c049c34f078350473b207ceb66efc49e763fb93e748d3478"
+    "name": "acci-dev-0.5.269.2-win-x64.zip",
+    "size": 122368733,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/acci-dev-0.5.269.2-win-x64.zip",
+    "sha256": "25818e655b4a4b6502a14bcf7602676f2f00240569aae346170e410bb073c4dd"
    },
    {
-    "name": "AcciDev-Setup-0.5.268.12.exe",
-    "size": 93185411,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.268.12/AcciDev-Setup-0.5.268.12.exe",
-    "sha256": "70cc71d423717a5fc991cb60ff4910ead68b135af90426d59a171dc4fe434b93"
+    "name": "AcciDev-Setup-0.5.269.2.exe",
+    "size": 93190047,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/AcciDev-Setup-0.5.269.2.exe",
+    "sha256": "992029e8be99801a7de6db308c7ffbc172653f6d0cff92ef5dd1802730950308"
    }
   ]
  }
