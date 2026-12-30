@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.8",
+   "date": "2026-12-30T08:33:14Z",
+   "note": "Acci has a new address: acci.app, Invite links start with acci.app",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.8/acci-dev-0.5.269.8-win-x64.zip",
+    "AcciDev-Setup-0.5.269.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.8/AcciDev-Setup-0.5.269.8.exe"
+   },
+   "title": "Acci has a new address: acci.app and 1 more",
+   "items": [
+    "The website, the downloads and the updates page are at acci.app now. Links to the old address still work.",
+    "Invite links for extensions and games are shorter now"
+   ],
+   "ko": {
+    "title": "Acci의 새 주소는 acci.app이에요, 초대 링크가 acci.app으로 시작해요",
+    "items": [
+     "소개 사이트와 내려받기, 업데이트 내역이 이제 acci.app에 있어요. 옛 주소로 들어와도 그대로 이어져요.",
+     "확장과 게임의 초대 링크가 더 짧아졌어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.7",
    "date": "2026-12-30T08:26:16Z",
    "note": "A deleted extension is gone right away, Names on Nest Island are easier to read",
@@ -11,6 +38,8 @@
     "win": true
    },
    "files": {
+    "acci-dev-0.5.269.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.7/acci-dev-0.5.269.7-win-x64.zip",
+    "AcciDev-Setup-0.5.269.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.7/AcciDev-Setup-0.5.269.7.exe",
     "AcciDev-0.5.269.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.dmg",
     "AcciDev-0.5.269.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.zip"
    },
@@ -2170,35 +2199,6 @@
      "Claude Code나 Codex에 1분 넘게 걸리는 일을 맡기면 새가 돌멩이를 하나 물어다 화면 구석에 놓아요",
      "다 됐거나 답이 필요하면 새가 돌멩이를 콕콕 쪼아요. 누르면 그 대화가 열려요",
      "처음엔 꺼져 있어요. 설정 › Bird › 새가 하는 일에서 켜요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.7",
-   "date": "2026-12-28T05:25:49Z",
-   "note": "The store speaks Korean when Acci does.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.7/acci-dev-0.5.265.7-win-x64.zip",
-    "AcciDev-Setup-0.5.265.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.7/AcciDev-Setup-0.5.265.7.exe",
-    "AcciDev-0.5.265.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.7/AcciDev-0.5.265.7.dmg",
-    "AcciDev-0.5.265.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.7/AcciDev-0.5.265.7.zip"
-   },
-   "title": "The store speaks your language",
-   "items": [
-    "With Acci in Korean, extensions in the store describe themselves and their commands in Korean, before and after you install them.",
-    "Extensions made in the launcher are written in both English and Korean."
-   ],
-   "ko": {
-    "title": "스토어 설명이 한국어로 나와요",
-    "items": [
-     "Acci가 한국어면 스토어의 확장 설명과 명령 뜻도 한국어로 나와요. 이름은 영어 그대로이고, 한국어로 쳐도 찾아져요.",
-     "런처에서 만드는 확장은 이제 한국어와 영어를 함께 담아요."
     ]
    }
   }
