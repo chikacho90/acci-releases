@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "v": "0.5.269.11",
+   "date": "2026-12-30T09:42:32Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.269.11.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.dmg",
+    "AcciDev-0.5.269.11.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.11/AcciDev-0.5.269.11.zip"
+   },
+   "items": [
+    "Small fixes under the hood."
+   ],
+   "ko": {
+    "title": "안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.",
+    "items": [
+     "보이지 않는 곳을 조금 고쳤어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.10",
    "date": "2026-12-30T09:18:04Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2157,30 +2181,6 @@
     "title": "개인정보 안내에 웹 둥지섬의 날씨를 적었어요",
     "items": [
      "웹 둥지섬에서 위치를 허용하면 대략의 위치로 날씨만 물어보고, Acci 서버에는 보내지 않아요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.10",
-   "date": "2026-12-28T06:51:28Z",
-   "note": "Extensions speak both languages without being asked.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": false,
-    "win": true
-   },
-   "files": {},
-   "title": "Extensions speak both languages",
-   "items": [
-    "The example extensions in the store talk in English when Acci is in English, and in Korean when it is in Korean.",
-    "Extensions you make in the launcher always get both languages."
-   ],
-   "ko": {
-    "title": "확장이 두 언어로 나와요",
-    "items": [
-     "스토어의 예시 확장 넷이 Acci가 한국어면 한국어로, 영어면 영어로 나와요.",
-     "런처에서 만드는 확장은 말하지 않아도 두 언어를 갖춰요."
     ]
    }
   }
