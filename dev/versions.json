@@ -12,7 +12,9 @@
    },
    "files": {
     "acci-dev-0.5.269.15-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/acci-dev-0.5.269.15-win-x64.zip",
-    "AcciDev-Setup-0.5.269.15.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/AcciDev-Setup-0.5.269.15.exe"
+    "AcciDev-Setup-0.5.269.15.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/AcciDev-Setup-0.5.269.15.exe",
+    "AcciDev-0.5.269.15.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.dmg",
+    "AcciDev-0.5.269.15.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.zip"
    },
    "title": "⌘Q closes only the Nest Island",
    "items": [
