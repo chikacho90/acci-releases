@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.269.5",
+   "date": "2026-12-30T07:17:40Z",
+   "note": "Nest Island: your bird and the camera move only when you move them and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.5/acci-dev-0.5.269.5-win-x64.zip",
+    "AcciDev-Setup-0.5.269.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.5/AcciDev-Setup-0.5.269.5.exe"
+   },
+   "title": "Nest Island: only you move your bird and the camera and 1 more",
+   "items": [
+    "W A S D move your bird, the arrow keys turn the camera, C changes it: from behind, through its eyes, free.",
+    "One press of Space is one wing beat. Hold it to glide. Shift goes faster.",
+    "Fall below the island and the wind lifts you back up.",
+    "Nest Grow and Splat Street 3D are drawn at your window's own size, so they stay crisp on Nest Island and in full screen.",
+    "Nest Grow fills the whole window, with no empty bands, and nothing covers its words."
+   ],
+   "ko": {
+    "title": "둥지섬: 새도 카메라도 내가 움직일 때만, 큰 창에서도 또렷한 미니게임",
+    "items": [
+     "W A S D로 새를, 방향키로 카메라를 움직여요. C를 누르면 뒤에서, 새의 눈으로, 자유시점으로 바뀌어요.",
+     "스페이스 한 번에 한 번 펄럭이고, 누르고 있으면 미끄러져요. Shift는 더 빨리예요.",
+     "섬 아래로 떨어지면 바람이 위로 올려 줘요.",
+     "쑥쑥 둥지와 뿌직 거리 3D를 창 크기 그대로 그려요. 둥지섬에서 크게 열어도, 전체 화면에서도 또렷해요.",
+     "쑥쑥 둥지가 창을 꽉 채워요. 위아래 빈 띠도, 글을 가리는 것도 없어요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.4",
    "date": "2026-12-30T06:20:34Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2151,33 +2184,6 @@
     "items": [
      "오른쪽 위에 지금 있는 곳의 날씨가 그림, 기온, 도시로 나와요. 휴대폰에서는 섬 이름 옆 짧은 한 줄이에요.",
      "웹 둥지섬은 먼저 위치를 써도 되는지 물어요. 허용하면 창밖처럼 섬에도 비나 눈이 와요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.4",
-   "date": "2026-12-28T04:27:45Z",
-   "note": "The mini-games speak your language.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/acci-dev-0.5.265.4-win-x64.zip",
-    "AcciDev-Setup-0.5.265.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.4/AcciDev-Setup-0.5.265.4.exe",
-    "AcciDev-0.5.265.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.4/AcciDev-0.5.265.4.dmg",
-    "AcciDev-0.5.265.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.4/AcciDev-0.5.265.4.zip"
-   },
-   "title": "Mini-games in your language",
-   "items": [
-    "Splat Street 3D and Nest Grow now show their words in English, or in Korean when Acci is in Korean"
-   ],
-   "ko": {
-    "title": "미니게임도 앱 말로",
-    "items": [
-     "뿌직 거리 3D와 쑥쑥 둥지의 글이 앱 언어를 따라요. 영어가 기본이고, Acci가 한국어면 한국어로 나와요"
     ]
    }
   }
