@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.15",
+   "date": "2026-12-30T12:05:08Z",
+   "note": "Developer only: Release to Acci offers a build that can really go out and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.15-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/acci-dev-0.5.269.15-win-x64.zip",
+    "AcciDev-Setup-0.5.269.15.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.15/AcciDev-Setup-0.5.269.15.exe"
+   },
+   "title": "⌘Q closes only the Nest Island",
+   "items": [
+    "[Mac] ⌘Q in the Nest Island no longer quits the launcher and your bird with it",
+    "[Mac] In Settings and Acci's other windows, ⌘Q closes that window"
+   ],
+   "ko": {
+    "title": "⌘Q는 둥지섬만 닫아요",
+    "items": [
+     "[맥] 둥지섬에서 ⌘Q를 눌러도 런처와 새는 그대로 있어요",
+     "[맥] 설정 같은 Acci 안의 창에서는 ⌘Q가 그 창만 닫아요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.14",
    "date": "2026-12-30T10:23:43Z",
    "note": "Developer only: Release to Acci no longer asks for another sign-in.",
@@ -2163,35 +2190,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.266.2",
-   "date": "2026-12-28T07:47:28Z",
-   "note": "Installing an update closes the launcher right away.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.2/acci-dev-0.5.266.2-win-x64.zip",
-    "AcciDev-Setup-0.5.266.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.2/AcciDev-Setup-0.5.266.2.exe",
-    "AcciDev-0.5.266.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.2/AcciDev-0.5.266.2.dmg",
-    "AcciDev-0.5.266.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.2/AcciDev-0.5.266.2.zip"
-   },
-   "title": "Updates no longer keep the launcher open",
-   "items": [
-    "Press Enter on an update and the launcher closes while Acci downloads and restarts, so you can keep working.",
-    "[Mac] Crash reports send only what a fix needs, with no user names in file paths."
-   ],
-   "ko": {
-    "title": "업데이트할 때 런처가 바로 닫혀요",
-    "items": [
-     "업데이트에서 엔터를 누르면 런처가 바로 닫히고, 아치가 내려받아 다시 켜지는 동안 하던 일을 계속할 수 있어요.",
-     "[맥] 멈춤 보고에는 고치는 데 필요한 것만 담겨요. 파일 경로의 사용자 이름은 빠져요."
-    ]
-   }
   }
  ]
 }
