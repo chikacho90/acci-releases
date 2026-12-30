@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.269.11",
-  "name": "Acci Dev Windows 0.5.269.11",
+  "tag_name": "win-v0.5.269.12",
+  "name": "Acci Dev Windows 0.5.269.12",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.11",
+  "body": "Names behind the trees on Nest Island are easy to read\n\n- On Nest Island, the name of a bird behind leaves or a rock is as easy to read as the others.\n- The news lines at the bottom of Nest Island stay clear until they go, instead of lingering faintly.\n\n<!-- ko -->\n\n둥지섬 나무 뒤 새 이름도 잘 읽혀요\n\n- 둥지섬에서 나뭇잎이나 바위 뒤에 있는 새의 이름도 다른 새처럼 또렷하게 읽혀요.\n- 둥지섬 아래 소식 글이 흐리게 남아 있지 않고, 또렷하게 있다가 금방 사라져요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.12",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.11-win-x64.zip",
-    "size": 122575709,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.11/acci-dev-0.5.269.11-win-x64.zip",
-    "sha256": "4abe7c2ecd101071672460e00cd8da94d0a96886a47dd6e96dee785f1277fd5b"
+    "name": "acci-dev-0.5.269.12-win-x64.zip",
+    "size": 122575892,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/acci-dev-0.5.269.12-win-x64.zip",
+    "sha256": "77dc225c93825011ca8ef534c2889de8d3cd2f09c3fb6ce5970f385c146f4cff"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.11.exe",
-    "size": 93394276,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.11/AcciDev-Setup-0.5.269.11.exe",
-    "sha256": "c95764500f3e776af795354f57bf1d1572b9cd727ce45d434d519678a42e272c"
+    "name": "AcciDev-Setup-0.5.269.12.exe",
+    "size": 93385020,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/AcciDev-Setup-0.5.269.12.exe",
+    "sha256": "6b808acf69559a5d35383a5483c393cbea38c059f68821bf63bae923df7f520f"
    }
   ]
  }
