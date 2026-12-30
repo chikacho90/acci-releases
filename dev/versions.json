@@ -1,6 +1,37 @@
 {
  "versions": [
   {
+   "v": "0.5.269.17",
+   "date": "2026-12-30T12:57:44Z",
+   "note": "Your bird glides on the desktop too, just as it does on the Nest Island",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.17-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.17/acci-dev-0.5.269.17-win-x64.zip",
+    "AcciDev-Setup-0.5.269.17.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.17/AcciDev-Setup-0.5.269.17.exe",
+    "AcciDev-0.5.269.17.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.17/AcciDev-0.5.269.17.dmg",
+    "AcciDev-0.5.269.17.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.17/AcciDev-0.5.269.17.zip"
+   },
+   "title": "Hold Space to glide on the desktop too",
+   "items": [
+    "In Control My Bird, one press of Space is one beat of the wings. Hold it and your bird spreads its wings and glides.",
+    "Shift makes it run and fly faster, and it lifts its head and wings before it lands.",
+    "The desktop and the Nest Island now share the same way of flying."
+   ],
+   "ko": {
+    "title": "바탕화면에서도 스페이스를 누르고 있으면 활공해요",
+    "items": [
+     "내 새 조작하기에서 스페이스를 한 번 누르면 한 번 펄럭이고, 누르고 있으면 날개를 펴고 활공해요.",
+     "Shift를 누르면 더 빠르게 달리고 날고, 내려앉기 전에는 고개와 날개를 들어요.",
+     "이제 바탕화면과 둥지섬에서 똑같이 날아요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.16",
    "date": "2026-12-30T12:47:25Z",
    "note": "Feather notes to friends, on Mac and Windows and 1 more",
@@ -2184,26 +2215,6 @@
    },
    "items": [
     "`woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first."
-   ]
-  },
-  {
-   "v": "0.5.266.4",
-   "date": "2026-12-28T08:17:24Z",
-   "note": "The account server can carry a visit between two friends' birds.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.4-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/acci-dev-0.5.266.4-win-x64.zip",
-    "AcciDev-Setup-0.5.266.4.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.4/AcciDev-Setup-0.5.266.4.exe",
-    "AcciDev-0.5.266.4.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.dmg",
-    "AcciDev-0.5.266.4.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.4/AcciDev-0.5.266.4.zip"
-   },
-   "items": [
-    "The server part of visiting a friend's bird, not used by the app yet"
    ]
   }
  ]
