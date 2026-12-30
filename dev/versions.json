@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.269.10",
+   "date": "2026-12-30T09:18:04Z",
+   "note": "Stability fixes. Nothing changes for you.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.10-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/acci-dev-0.5.269.10-win-x64.zip",
+    "AcciDev-Setup-0.5.269.10.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/AcciDev-Setup-0.5.269.10.exe"
+   }
+  },
+  {
    "v": "0.5.269.9",
    "date": "2026-12-30T08:59:22Z",
    "note": "Extensions and games from the Store now update by themselves, also the ones your own AI makes.",
@@ -2166,39 +2181,6 @@
     "items": [
      "스토어의 예시 확장 넷이 Acci가 한국어면 한국어로, 영어면 영어로 나와요.",
      "런처에서 만드는 확장은 말하지 않아도 두 언어를 갖춰요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.9",
-   "date": "2026-12-28T05:50:54Z",
-   "note": "Typing bird shows one row now, and its commands come in sets",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.9-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.9/acci-dev-0.5.265.9-win-x64.zip",
-    "AcciDev-Setup-0.5.265.9.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.9/AcciDev-Setup-0.5.265.9.exe",
-    "AcciDev-0.5.265.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.9/AcciDev-0.5.265.9.dmg",
-    "AcciDev-0.5.265.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.9/AcciDev-0.5.265.9.zip"
-   },
-   "title": "Bird commands in sets",
-   "items": [
-    "Type bird and there is one Bird row. Press Enter or space for everything your bird can do, in four short groups",
-    "Bird commands are named in sets, like Bird Screen: All and Bird Size: Small, and each says in a few words what it does",
-    "Typing a command still finds it straight away, without the colon too: bird screen all. Old names like roam all keep working",
-    "Type bird screen or bird size to see the whole set, with the one in use marked"
-   ],
-   "ko": {
-    "title": "새 명령을 세트로 정리했어요",
-    "items": [
-     "bird를 치면 Bird 한 줄만 나와요. Enter나 스페이스를 누르면 새로 할 수 있는 일이 네 묶음으로 짧게 나와요",
-     "새 명령 이름을 Bird Screen: All, Bird Size: Small처럼 세트로 맞추고, 옆에 무엇을 하는지 짧게 적었어요",
-     "명령 이름을 치면 지금처럼 바로 나와요. 콜론 없이 bird screen all이라고 쳐도 되고, roam all 같은 옛 이름으로도 찾아요",
-     "bird screen이나 bird size를 치면 그 세트가 모두 나오고, 지금 쓰는 것에 표시가 있어요"
     ]
    }
   }
