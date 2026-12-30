@@ -347,6 +347,21 @@
    }
   },
   {
+   "v": "0.5.268",
+   "date": "2026-12-30T01:28:40Z",
+   "note": "Share what you made by link and 2 more",
+   "mac": "out",
+   "win": "out",
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.268.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.268/Acci-0.5.268.dmg",
+    "Acci-0.5.268.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.268/Acci-0.5.268.zip"
+   }
+  },
+  {
    "v": "0.5.267.44",
    "date": "2026-12-29T12:30:57Z",
    "note": "Extensions can ask one thing at a time",
@@ -2142,32 +2157,6 @@
     "Acci-0.5.265.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.265/Acci-0.5.265.zip",
     "acci-0.5.265-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.265/acci-0.5.265-win-x64.zip",
     "Acci-Setup-0.5.265.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.265/Acci-Setup-0.5.265.exe"
-   }
-  },
-  {
-   "v": "0.5.264.10",
-   "date": "2026-12-28T03:03:25Z",
-   "note": "The bird's right-click menu is short now: just what you do with your bird.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {},
-   "title": "A shorter menu for your bird",
-   "items": [
-    "Right-click your bird and you see only what you do with it: feed, wash, play, a closer look, controlling it and following the cursor.",
-    "One line under its name tells you what it wants right now.",
-    "Size, where it plays and the other settings are under Bird Settings, and Acci Run opens from the launcher."
-   ],
-   "ko": {
-    "title": "새 우클릭 메뉴가 짧아졌어요",
-    "items": [
-     "새를 우클릭하면 먹이 주기·씻기기·놀아 주기·자세히 보기·조작하기·커서 따라오기처럼 새와 하는 것만 나와요.",
-     "이름 밑 한 줄로 지금 무엇을 바라는지 알려 줘요.",
-     "크기·놀 곳 같은 설정은 '새 설정'에 있고, 아치런은 런처에서 열어요."
-    ]
    }
   }
  ]
