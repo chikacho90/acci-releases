@@ -1,6 +1,21 @@
 {
  "versions": [
   {
+   "v": "0.5.269.14",
+   "date": "2026-12-30T10:23:43Z",
+   "note": "Developer only: Release to Acci no longer asks for another sign-in.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.14-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/acci-dev-0.5.269.14-win-x64.zip",
+    "AcciDev-Setup-0.5.269.14.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.14/AcciDev-Setup-0.5.269.14.exe"
+   }
+  },
+  {
    "v": "0.5.269.13",
    "date": "2026-12-30T10:12:39Z",
    "note": "Extensions show all of a post's pictures",
@@ -2164,37 +2179,6 @@
     "items": [
      "업데이트에서 엔터를 누르면 런처가 바로 닫히고, 아치가 내려받아 다시 켜지는 동안 하던 일을 계속할 수 있어요.",
      "[맥] 멈춤 보고에는 고치는 데 필요한 것만 담겨요. 파일 경로의 사용자 이름은 빠져요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.266.1",
-   "date": "2026-12-28T07:24:26Z",
-   "note": "The launcher can't get stuck over a message any more.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.1/acci-dev-0.5.266.1-win-x64.zip",
-    "AcciDev-Setup-0.5.266.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.1/AcciDev-Setup-0.5.266.1.exe",
-    "AcciDev-0.5.266.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.1/AcciDev-0.5.266.1.dmg",
-    "AcciDev-0.5.266.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.1/AcciDev-0.5.266.1.zip"
-   },
-   "title": "The launcher never gets stuck",
-   "items": [
-    "[Mac] With a message from Acci on the screen, the launcher now opens with its cursor and closes with Esc or a click elsewhere, and the message's buttons always work",
-    "If the cursor ever goes missing in the open launcher, it comes back by itself",
-    "A message that comes while you type in the launcher waits until you close it"
-   ],
-   "ko": {
-    "title": "런처가 갇히지 않아요",
-    "items": [
-     "[맥] Acci 알림 창이 떠 있어도 런처에 바로 커서가 나오고, esc나 다른 곳 클릭으로 닫히고, 알림 버튼도 늘 눌려요",
-     "열린 런처에서 커서가 사라지면 저절로 돌아와요",
-     "런처에 글을 치는 중에 온 알림은 런처를 닫으면 떠요"
     ]
    }
   }
