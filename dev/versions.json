@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.3",
+   "date": "2026-12-30T05:43:19Z",
+   "note": "What you type and the hint in the field no longer overlap.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.269.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.dmg",
+    "AcciDev-0.5.269.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.zip"
+   },
+   "title": "Korean typing and the hint no longer overlap",
+   "items": [
+    "[Mac] In an extension, words typed in Korean no longer stay under the hint of the next step",
+    "[Mac] A click on a row takes the last Korean letter along"
+   ],
+   "ko": {
+    "title": "친 글과 안내 문구가 겹치지 않아요",
+    "items": [
+     "[맥] 확장 안에서 한글로 친 말이 다음 단계의 안내 문구와 겹쳐 남지 않아요",
+     "[맥] 줄을 마우스로 눌러도 한글 마지막 글자까지 들어가요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.2",
    "date": "2026-12-30T02:36:15Z",
    "note": "Nest Island: a camera that changes with each press, and follow any bird",
@@ -2152,37 +2179,6 @@
     "items": [
      "설정과 첫 실행 화면에서 사용 통계 칸을 뺐어요. 이미 끈 분은 그대로 꺼져 있어요.",
      "사용 통계에 연 앱 이름을 더는 넣지 않고, 유럽에서는 통계를 보내지 않아요. 사이트의 개인정보 처리방침도 여기에 맞췄어요."
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.2",
-   "date": "2026-12-28T03:51:18Z",
-   "note": "Mini-games now have their own place in the launcher, with two new games.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/acci-dev-0.5.265.2-win-x64.zip",
-    "AcciDev-Setup-0.5.265.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.2/AcciDev-Setup-0.5.265.2.exe",
-    "AcciDev-0.5.265.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.dmg",
-    "AcciDev-0.5.265.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.2/AcciDev-0.5.265.2.zip"
-   },
-   "title": "Minigames: Splat Street 3D and Nest Grow",
-   "items": [
-    "Type minigame to see the mini-games, play one with Enter, and see its ranking beside the list",
-    "Two new games: Splat Street 3D and Nest Grow",
-    "Acci Run lives here now, so the Bird commands are shorter"
-   ],
-   "ko": {
-    "title": "미니게임: 뿌직 거리 3D와 쑥쑥 둥지",
-    "items": [
-     "minigame을 치면 미니게임 목록이 나와요. Enter로 하고, 목록 옆에서 랭킹을 봐요",
-     "새 게임 둘: 뿌직 거리 3D, 쑥쑥 둥지",
-     "아치런도 여기로 옮겨서 Bird 명령이 짧아졌어요"
     ]
    }
   }
