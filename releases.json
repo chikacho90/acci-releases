@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.267",
-  "name": "Acci 0.5.267",
+  "tag_name": "v0.5.268",
+  "name": "Acci 0.5.268",
   "draft": false,
   "prerelease": false,
-  "body": "Type without switching between Korean and English and 2 more\n\n- Type without switching between Korean and English\n- Follow your bird from behind on Nest Island\n- Find English names by typing them in Hangul\n- Plus 34 smaller improvements and bug fixes.\n\n<!-- ko -->\n\n한영을 바꾸지 않고 쳐도 뜻한 말로 바뀌어요 외 2가지\n\n- 한영을 바꾸지 않고 쳐도 뜻한 말로 바뀌어요\n- 둥지섬에서 내 새를 뒤에서 따라가며 봐요\n- 영어 이름도 한글로 쳐서 찾아요\n- 그 밖에 작은 개선과 버그 수정 34가지가 들어 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.267",
+  "body": "Share what you made by link and 2 more\n\n- Share what you made by link\n- Clipboard history is a window of its own\n- Games you make with AI star your own bird in 3D\n- Plus 39 smaller improvements and bug fixes.\n\n<!-- ko -->\n\n만든 확장을 링크로 나눠요 외 2가지\n\n- 만든 확장을 링크로 나눠요\n- 클립보드 기록이 따로 뜨는 창이 됐어요\n- AI로 만드는 게임에 내 새가 3D로 나와요\n- 그 밖에 작은 개선과 버그 수정 39가지가 들어 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/v0.5.268",
   "assets": [
    {
-    "name": "Acci-0.5.267.dmg",
-    "size": 19016699,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.267/Acci-0.5.267.dmg",
-    "sha256": "7dffcd32ea1050d39f0a38139f236de56aef475f86318a9059c501383155f1e9"
+    "name": "Acci-0.5.268.zip",
+    "size": 17089722,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.268/Acci-0.5.268.zip",
+    "sha256": "735ef599d2ed881236b6171056722374303e1a256dfad9213ff7f96c8627813b"
    },
    {
-    "name": "Acci-0.5.267.zip",
-    "size": 15178254,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.267/Acci-0.5.267.zip",
-    "sha256": "a1be0d2ee22cfbcafdc90261462726b2e5654d1676bbd283cda1d8eb8f530322"
+    "name": "Acci-0.5.268.dmg",
+    "size": 20896663,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.268/Acci-0.5.268.dmg",
+    "sha256": "c65adf91600b1281cc2388dbc3fe63766fc5a76be03601904f8643de40d76635"
    }
   ],
   "pulled": [
@@ -25,24 +25,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.267",
-  "name": "Windows 0.5.267",
+  "tag_name": "win-v0.5.268",
+  "name": "Windows 0.5.268",
   "draft": false,
   "prerelease": false,
-  "body": "Type without switching between Korean and English and 2 more\n\n- Type without switching between Korean and English\n- Follow your bird from behind on Nest Island\n- Find English names by typing them in Hangul\n- Plus 34 smaller improvements and bug fixes.\n\n<!-- ko -->\n\n한영을 바꾸지 않고 쳐도 뜻한 말로 바뀌어요 외 2가지\n\n- 한영을 바꾸지 않고 쳐도 뜻한 말로 바뀌어요\n- 둥지섬에서 내 새를 뒤에서 따라가며 봐요\n- 영어 이름도 한글로 쳐서 찾아요\n- 그 밖에 작은 개선과 버그 수정 34가지가 들어 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.267",
+  "body": "Share what you made by link and 2 more\n\n- Share what you made by link\n- Clipboard history is a window of its own\n- Games you make with AI star your own bird in 3D\n- Plus 39 smaller improvements and bug fixes.\n\n<!-- ko -->\n\n만든 확장을 링크로 나눠요 외 2가지\n\n- 만든 확장을 링크로 나눠요\n- 클립보드 기록이 따로 뜨는 창이 됐어요\n- AI로 만드는 게임에 내 새가 3D로 나와요\n- 그 밖에 작은 개선과 버그 수정 39가지가 들어 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/win-v0.5.268",
   "assets": [
    {
-    "name": "acci-0.5.267-win-x64.zip",
-    "size": 105210358,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/acci-0.5.267-win-x64.zip",
-    "sha256": "9874985482fc2e9caa0079a8ff111ea8de32245f718dd603541df61896ed86d1"
+    "name": "acci-0.5.268-win-x64.zip",
+    "size": 122349956,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.268/acci-0.5.268-win-x64.zip",
+    "sha256": "6a701109725004a5869bfb4db2220594298a8e04c28fddb9baffbd97cd432729"
    },
    {
-    "name": "Acci-Setup-0.5.267.exe",
-    "size": 76554108,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/Acci-Setup-0.5.267.exe",
-    "sha256": "db03384ac524c059b3368264b47655690e0026fc8a6d555dd97be73acec15b2b"
+    "name": "Acci-Setup-0.5.268.exe",
+    "size": 93137048,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.268/Acci-Setup-0.5.268.exe",
+    "sha256": "d14b30a5017cfe998a5688192c8ef2b71d6ca4924cbf684cfeb843e1b72bbfb4"
    }
   ],
   "pulled": [
