@@ -1,6 +1,41 @@
 {
  "versions": [
   {
+   "v": "0.5.269.7",
+   "date": "2026-12-30T08:26:16Z",
+   "note": "A deleted extension is gone right away, Names on Nest Island are easier to read",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.269.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.dmg",
+    "AcciDev-0.5.269.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.7/AcciDev-0.5.269.7.zip"
+   },
+   "title": "A deleted extension is gone right away and 1 more",
+   "items": [
+    "[Mac] Deleting an extension in Settings takes it off the list at once",
+    "An extension's own rows have Delete in their actions, too",
+    "If an extension can't be deleted, Acci says why",
+    "[Windows] Extensions removed in the Store go to the Recycle Bin",
+    "On Nest Island, a bird's name tag moves aside instead of covering a game's sign, other words or another name.",
+    "The names of birds in the news lines at the bottom of Nest Island are easy to read on a bright sky too."
+   ],
+   "ko": {
+    "title": "확장을 지우면 바로 사라져요, 둥지섬 이름표와 소식 글이 더 잘 보여요",
+    "items": [
+     "[맥] 설정에서 확장을 지우면 목록에서 바로 없어져요",
+     "확장이 낸 줄에서도 동작 메뉴로 지울 수 있어요",
+     "지우지 못하면 까닭을 알려 줘요",
+     "[윈도우] 스토어에서 지운 확장은 휴지통으로 가요",
+     "둥지섬에서 새 이름표가 게임 팻말이나 다른 글, 다른 이름표를 덮지 않고 옆으로 비켜요.",
+     "둥지섬 아래 소식 글의 새 이름이 밝은 하늘에서도 또렷하게 보여요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.6",
    "date": "2026-12-30T07:41:14Z",
    "note": "Settings › About says Beta.",
@@ -2166,26 +2201,6 @@
      "런처에서 만드는 확장은 이제 한국어와 영어를 함께 담아요."
     ]
    }
-  },
-  {
-   "v": "0.5.265.6",
-   "date": "2026-12-28T04:59:06Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.6-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.6/acci-dev-0.5.265.6-win-x64.zip",
-    "AcciDev-Setup-0.5.265.6.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.6/AcciDev-Setup-0.5.265.6.exe",
-    "AcciDev-0.5.265.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.6/AcciDev-0.5.265.6.dmg",
-    "AcciDev-0.5.265.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.6/AcciDev-0.5.265.6.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
