@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.20",
-  "name": "Acci Dev 0.5.269.20",
+  "tag_name": "v0.5.269.21",
+  "name": "Acci Dev 0.5.269.21",
   "draft": false,
   "prerelease": false,
-  "body": "Closing the Nest Island no longer makes Acci quit.\n\n- [Mac] Acci could stop with an error the moment the Nest Island or the games window closed, taking the launcher and your bird with it. It now stays running however you close them.\n\n<!-- ko -->\n\n둥지섬을 닫을 때 Acci가 꺼지던 오류를 고쳤어요.\n\n- [맥] 둥지섬이나 게임 창이 닫히는 순간 Acci가 오류로 멈추면서 런처와 새까지 꺼질 때가 있었어요. 이제 어떻게 닫아도 Acci는 그대로 켜져 있어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.20",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.21",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.20.dmg",
-    "size": 21294418,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.20/AcciDev-0.5.269.20.dmg",
-    "sha256": "7dcb0d377fdb9f5deda32081468ee0166d09a0e3b8f4de1e3670264f589a86a1"
+    "name": "AcciDev-0.5.269.21.zip",
+    "size": 17451309,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.21/AcciDev-0.5.269.21.zip",
+    "sha256": "aede8fc59916371979245c0c39db0d932bcbefb7f5a48c5f4d5f785c6f657711"
    },
    {
-    "name": "AcciDev-0.5.269.20.zip",
-    "size": 17451301,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.20/AcciDev-0.5.269.20.zip",
-    "sha256": "ffca4e16eeab5f00bed2e62c3dc056fd786f06e5e4220125a15e0218d7d5c10b"
+    "name": "AcciDev-0.5.269.21.dmg",
+    "size": 21294443,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.21/AcciDev-0.5.269.21.dmg",
+    "sha256": "2705ce3a7ca67195f47735c69ea592dc5d8ff68af363ebcb2a78a4dfc8106ae1"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.19",
-  "name": "Acci Dev Windows 0.5.269.19",
+  "tag_name": "win-v0.5.269.21",
+  "name": "Acci Dev Windows 0.5.269.21",
   "draft": false,
   "prerelease": false,
-  "body": "Acci's own mini-games are put away for now, and Nest Island is about meeting and flying together\n\n- Splat Street 3D, Nest Grow, Acci Run and First Flight no longer show in the launcher, the store, Settings or on Nest Island. Your best scores are kept. Games that people make will show up in the store.\n\n<!-- ko -->\n\nAcci가 만든 미니게임은 당분간 넣어 두고, 둥지섬은 모여서 이야기하고 날아 보는 곳이 돼요\n\n- 뿌직 거리 3D, 쑥쑥 둥지, 아치런, 첫 날갯짓이 런처, 스토어, 설정, 둥지섬에 더는 안 보여요. 최고 점수는 그대로 남아 있어요. 유저가 만든 게임이 스토어에 나올 거예요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.19",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.21",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.19-win-x64.zip",
-    "size": 122592301,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.19/acci-dev-0.5.269.19-win-x64.zip",
-    "sha256": "e92bfd95c77a02fae2424d34b78df4b503a91b80ffd78f2ed1186a3f827c2c95"
+    "name": "acci-dev-0.5.269.21-win-x64.zip",
+    "size": 122592365,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.21/acci-dev-0.5.269.21-win-x64.zip",
+    "sha256": "9998e12baa119860a7fb1e58168c0a98032238c5fa71115ed15231549ce7a440"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.19.exe",
-    "size": 93408666,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.19/AcciDev-Setup-0.5.269.19.exe",
-    "sha256": "c3c33bb0fa8263be709e9162dca167305ae7e61d14c4bc5eb0f6246008706c40"
+    "name": "AcciDev-Setup-0.5.269.21.exe",
+    "size": 93414108,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.21/AcciDev-Setup-0.5.269.21.exe",
+    "sha256": "f3f67615a6109b62ce5452e9ba836ba8a37424d811f80d9d42b4a0490580a523"
    }
   ]
  }
