@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.269.8",
-  "name": "Acci Dev 0.5.269.8",
+  "tag_name": "v0.5.269.9",
+  "name": "Acci Dev 0.5.269.9",
   "draft": false,
   "prerelease": false,
-  "body": "Acci has a new address: acci.app, Invite links start with acci.app\n\n- The website, the downloads and the updates page are at acci.app now. Links to the old address still work.\n- Invite links for extensions and games now start with acci.app, so they are shorter to send.\n\n<!-- ko -->\n\nAcci의 새 주소는 acci.app이에요, 초대 링크가 acci.app으로 시작해요\n\n- 소개 사이트와 내려받기, 업데이트 내역이 이제 acci.app에 있어요. 옛 주소로 들어와도 그대로 이어져요.\n- 확장과 게임의 초대 링크가 이제 acci.app으로 시작해서 더 짧아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.8",
+  "body": "Extensions and games from the Store now update by themselves, also the ones your own AI makes.\n\n- New versions of what you got from the Store arrive without a press. Acci waits until you are done with an extension or a game before it changes it, and what it keeps, its sign-in and its hotkeys stay.\n- If a new version of an extension doesn't start, Acci keeps the one that works. If your AI made it, you get the words to send back to it.\n- A version that asks for more permissions or sites still waits for you. If you put its row away, type `extensions` in the launcher: it is at the top.\n- The settings page of an extension says when it updates by itself.\n\n<!-- ko -->\n\n스토어에서 받은 확장과 게임이 이제 저절로 업데이트돼요. 내 AI가 만든 것도요.\n\n- 스토어에서 받은 것은 새 버전이 나오면 누르지 않아도 바뀌어요. 쓰는 중이면 다 쓸 때까지 기다렸다 바꾸고, 저장한 것과 로그인, 단축키는 그대로예요.\n- 확장의 새 버전이 켜지지 않으면 잘 되던 버전을 계속 써요. 내 AI가 만든 확장이면 AI에게 보낼 말도 같이 줘요.\n- 권한이나 사이트를 더 쓰는 버전은 여전히 직접 눌러야 받아요. 그 줄을 치웠다면 런처에서 `extensions`를 치세요. 맨 위에 있어요.\n- 확장의 설정 페이지에 저절로 업데이트되는지 적혀 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.9",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.8.dmg",
-    "size": 21175016,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.8/AcciDev-0.5.269.8.dmg",
-    "sha256": "a39dcf33af38628a9b7def4e29456672e15558be9946da4127165626a6bb5e76"
+    "name": "AcciDev-0.5.269.9.zip",
+    "size": 17375305,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.zip",
+    "sha256": "5d9b9fb5fe3ca575124d8564500afabc544405658a133c6c511d6638514ea3cf"
    },
    {
-    "name": "AcciDev-0.5.269.8.zip",
-    "size": 17343125,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.8/AcciDev-0.5.269.8.zip",
-    "sha256": "186a5f45659dc8758445844c0ee661e0e744840e77800b5cf2b6320b4ed94ef4"
+    "name": "AcciDev-0.5.269.9.dmg",
+    "size": 21209019,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.dmg",
+    "sha256": "53db793b44bf48fda6e4b6ac82add280446f069d7ae22ecf149568e4decfdd61"
    }
   ]
  },
