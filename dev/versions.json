@@ -1,6 +1,35 @@
 {
  "versions": [
   {
+   "v": "0.5.269.9",
+   "date": "2026-12-30T08:59:22Z",
+   "note": "Extensions and games from the Store now update by themselves, also the ones your own AI makes.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.269.9.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.dmg",
+    "AcciDev-0.5.269.9.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.9/AcciDev-0.5.269.9.zip"
+   },
+   "title": "Extensions update by themselves",
+   "items": [
+    "Extensions and games from the Store, also the ones your AI makes, get new versions without a press, once you are done using them",
+    "What they keep, their sign-in and hotkeys stay, and an extension that doesn't start in its new version keeps the one that works",
+    "A version that asks for more permissions or sites still waits for your press"
+   ],
+   "ko": {
+    "title": "확장이 저절로 업데이트돼요",
+    "items": [
+     "스토어에서 받은 확장과 게임은 내 AI가 만든 것까지, 다 쓰고 나면 새 버전으로 저절로 바뀌어요",
+     "저장한 것과 로그인, 단축키는 그대로이고, 확장의 새 버전이 켜지지 않으면 잘 되던 버전을 계속 써요",
+     "권한이나 사이트를 더 쓰는 버전은 여전히 직접 눌러야 받아요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.8",
    "date": "2026-12-30T08:33:14Z",
    "note": "Acci has a new address: acci.app, Invite links start with acci.app",
@@ -2170,37 +2199,6 @@
      "새 명령 이름을 Bird Screen: All, Bird Size: Small처럼 세트로 맞추고, 옆에 무엇을 하는지 짧게 적었어요",
      "명령 이름을 치면 지금처럼 바로 나와요. 콜론 없이 bird screen all이라고 쳐도 되고, roam all 같은 옛 이름으로도 찾아요",
      "bird screen이나 bird size를 치면 그 세트가 모두 나오고, 지금 쓰는 것에 표시가 있어요"
-    ]
-   }
-  },
-  {
-   "v": "0.5.265.8",
-   "date": "2026-12-28T05:36:23Z",
-   "note": "Your bird keeps an eye on your AI tasks.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.8-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.8/acci-dev-0.5.265.8-win-x64.zip",
-    "AcciDev-Setup-0.5.265.8.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.8/AcciDev-Setup-0.5.265.8.exe",
-    "AcciDev-0.5.265.8.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.8/AcciDev-0.5.265.8.dmg",
-    "AcciDev-0.5.265.8.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.8/AcciDev-0.5.265.8.zip"
-   },
-   "title": "Your bird keeps an eye on your AI tasks",
-   "items": [
-    "Give Claude Code or Codex something that takes over a minute, and your bird puts a stone in the corner of your screen",
-    "When it's done or needs you, your bird pecks at the stone. Click it to open that conversation",
-    "Off at first: turn it on in Settings › Bird › What It Does"
-   ],
-   "ko": {
-    "title": "새가 AI 작업을 챙겨 줘요",
-    "items": [
-     "Claude Code나 Codex에 1분 넘게 걸리는 일을 맡기면 새가 돌멩이를 하나 물어다 화면 구석에 놓아요",
-     "다 됐거나 답이 필요하면 새가 돌멩이를 콕콕 쪼아요. 누르면 그 대화가 열려요",
-     "처음엔 꺼져 있어요. 설정 › Bird › 새가 하는 일에서 켜요"
     ]
    }
   }
