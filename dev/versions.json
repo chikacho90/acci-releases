@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.269.16",
+   "date": "2026-12-30T12:47:25Z",
+   "note": "Feather notes to friends, on Mac and Windows and 1 more",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.16-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.16/acci-dev-0.5.269.16-win-x64.zip",
+    "AcciDev-Setup-0.5.269.16.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.16/AcciDev-Setup-0.5.269.16.exe",
+    "AcciDev-0.5.269.16.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.16/AcciDev-0.5.269.16.dmg",
+    "AcciDev-0.5.269.16.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.16/AcciDev-0.5.269.16.zip"
+   },
+   "title": "Send a friend a feather note and 1 more",
+   "items": [
+    "Write a short note to a friend and your bird carries it to their desktop. Mac and Windows both work.",
+    "When a friend writes, their bird flies in, leaves the note at the bottom right of your main display and goes. Click the note to unfold it and reply right there.",
+    "Each note you sent says whether it has arrived. If a friend's Acci is too old to get notes, you see that before you write.",
+    "Someone without Acci sees three steps: get it, sign in, paste the link"
+   ],
+   "ko": {
+    "title": "친구에게 깃털 쪽지 보내기, 초대 링크를 처음 연 사람도 쉽게 받아요",
+    "items": [
+     "친구에게 짧은 쪽지를 쓰면 내 새가 친구 바탕화면에 가져다줘요. 맥과 윈도우 어디서나 돼요.",
+     "친구가 쓰면 친구의 새가 날아와 주 모니터 오른쪽 아래에 쪽지를 놓고 가요. 누르면 펼쳐지고 그 자리에서 답장할 수 있어요.",
+     "보낸 쪽지마다 도착했는지 보여요. 친구의 Acci가 아직 쪽지를 못 받는 버전이면 쓰기 전에 알려 줘요.",
+     "Acci가 없어도 받기까지 할 일 세 가지가 보여요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.15",
    "date": "2026-12-30T12:05:08Z",
    "note": "Developer only: Release to Acci offers a build that can really go out and 1 more",
@@ -2171,26 +2204,6 @@
    },
    "items": [
     "The server part of visiting a friend's bird, not used by the app yet"
-   ]
-  },
-  {
-   "v": "0.5.266.3",
-   "date": "2026-12-28T07:56:19Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.3/acci-dev-0.5.266.3-win-x64.zip",
-    "AcciDev-Setup-0.5.266.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.3/AcciDev-Setup-0.5.266.3.exe",
-    "AcciDev-0.5.266.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.dmg",
-    "AcciDev-0.5.266.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.3/AcciDev-0.5.266.3.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
    ]
   }
  ]
