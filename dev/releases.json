@@ -1,45 +1,45 @@
 [
  {
-  "tag_name": "v0.5.269.2",
-  "name": "Acci Dev 0.5.269.2",
+  "tag_name": "v0.5.269.3",
+  "name": "Acci Dev 0.5.269.3",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island: a camera that changes with each press, and follow any bird\n\n- Press F, or the Camera button, and the view changes each time: from behind, through its eyes, from above, free.\n- Follow another bird with R, or from its card. The line below says which one you are on, and one button brings you back to yours.\n- In Acci Dev, Be friends stands right beside a bird's name, and in the Friends list. Once either of you accepts, it says you are friends now.\n\n<!-- ko -->\n\n둥지섬 카메라가 누를 때마다 바뀌고, 다른 새도 따라가요\n\n- F나 카메라 단추를 누를 때마다 보는 방법이 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.\n- R을 누르거나 새 카드에서 다른 새를 따라갈 수 있어요. 누구를 따라가는지 아래에 보이고, 단추 하나로 내 새에게 돌아와요.\n- Acci Dev에서는 새 이름 바로 옆과 친구 목록에 '친구 맺기' 단추가 있어요. 한쪽이 받으면 이제 서로 친구라고 알려 줘요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.2",
+  "body": "What you type and the hint in the field no longer overlap.\n\n- [Mac] In an extension, words typed in Korean no longer stay under the hint of the next step, and what you type shows in the list right away, the letter still being put together too.\n- [Mac] A click on a row or a button takes the last Korean letter along.\n\n<!-- ko -->\n\n친 글과 칸의 안내 문구가 더는 겹치지 않아요.\n\n- [맥] 확장 안에서 한글로 친 말이 다음 단계의 안내 문구와 겹쳐 남지 않아요. 치는 말은 조합 중인 글자까지 바로 목록에 보여요.\n- [맥] 줄이나 버튼을 마우스로 눌러도 한글 마지막 글자까지 들어가요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.3",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.2.dmg",
-    "size": 20963857,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.2/AcciDev-0.5.269.2.dmg",
-    "sha256": "5a9bd287b38923965fe4aeba262b7e9b25c5aca41986c253633d1221e384c378"
+    "name": "AcciDev-0.5.269.3.zip",
+    "size": 17135430,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.zip",
+    "sha256": "de7cfbec25dd99d2462a61a4b37a2d713f92127beaece34852ca9617f9873a60"
    },
    {
-    "name": "AcciDev-0.5.269.2.zip",
-    "size": 17126986,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.2/AcciDev-0.5.269.2.zip",
-    "sha256": "503fe8a9de3dedfcb761145355169da6980307f3b04ca6f699bc91bda50e9218"
+    "name": "AcciDev-0.5.269.3.dmg",
+    "size": 20970483,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.dmg",
+    "sha256": "573cc4b13d28f0e814b22c4ecf684850a038b16dffb6da9ec1fbb9c398f9535b"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.2",
-  "name": "Acci Dev Windows 0.5.269.2",
+  "tag_name": "win-v0.5.269.3",
+  "name": "Acci Dev Windows 0.5.269.3",
   "draft": false,
   "prerelease": false,
-  "body": "Nest Island: a camera that changes with each press, and follow any bird\n\n- Press F, or the Camera button, and the view changes each time: from behind, through its eyes, from above, free.\n- Follow another bird with R, or from its card. The line below says which one you are on, and one button brings you back to yours.\n- In Acci Dev, Be friends stands right beside a bird's name, and in the Friends list. Once either of you accepts, it says you are friends now.\n\n<!-- ko -->\n\n둥지섬 카메라가 누를 때마다 바뀌고, 다른 새도 따라가요\n\n- F나 카메라 단추를 누를 때마다 보는 방법이 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.\n- R을 누르거나 새 카드에서 다른 새를 따라갈 수 있어요. 누구를 따라가는지 아래에 보이고, 단추 하나로 내 새에게 돌아와요.\n- Acci Dev에서는 새 이름 바로 옆과 친구 목록에 '친구 맺기' 단추가 있어요. 한쪽이 받으면 이제 서로 친구라고 알려 줘요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.2",
+  "body": "What you type and the hint in the field no longer overlap.\n\n- [Mac] In an extension, words typed in Korean no longer stay under the hint of the next step, and what you type shows in the list right away, the letter still being put together too.\n- [Mac] A click on a row or a button takes the last Korean letter along.\n\n<!-- ko -->\n\n친 글과 칸의 안내 문구가 더는 겹치지 않아요.\n\n- [맥] 확장 안에서 한글로 친 말이 다음 단계의 안내 문구와 겹쳐 남지 않아요. 치는 말은 조합 중인 글자까지 바로 목록에 보여요.\n- [맥] 줄이나 버튼을 마우스로 눌러도 한글 마지막 글자까지 들어가요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.3",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.2-win-x64.zip",
-    "size": 122368733,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/acci-dev-0.5.269.2-win-x64.zip",
-    "sha256": "25818e655b4a4b6502a14bcf7602676f2f00240569aae346170e410bb073c4dd"
+    "name": "acci-dev-0.5.269.3-win-x64.zip",
+    "size": 122368914,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.3/acci-dev-0.5.269.3-win-x64.zip",
+    "sha256": "cb70adf7669053bec04191c00fbf127fa2b380d2cf1cf78ec2d7a0d02540cc9f"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.2.exe",
-    "size": 93190047,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/AcciDev-Setup-0.5.269.2.exe",
-    "sha256": "992029e8be99801a7de6db308c7ffbc172653f6d0cff92ef5dd1802730950308"
+    "name": "AcciDev-Setup-0.5.269.3.exe",
+    "size": 93194183,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.3/AcciDev-Setup-0.5.269.3.exe",
+    "sha256": "5478ca8cc1e271ed5e968603e12c944aeb17c2911804c9a4a7cbbba3931b0d98"
    }
   ]
  }
