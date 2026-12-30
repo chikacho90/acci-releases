@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.269.8",
-  "name": "Acci Dev Windows 0.5.269.8",
+  "tag_name": "win-v0.5.269.10",
+  "name": "Acci Dev Windows 0.5.269.10",
   "draft": false,
   "prerelease": false,
-  "body": "Acci has a new address: acci.app, Invite links start with acci.app\n\n- The website, the downloads and the updates page are at acci.app now. Links to the old address still work.\n- Invite links for extensions and games now start with acci.app, so they are shorter to send.\n\n<!-- ko -->\n\nAcci의 새 주소는 acci.app이에요, 초대 링크가 acci.app으로 시작해요\n\n- 소개 사이트와 내려받기, 업데이트 내역이 이제 acci.app에 있어요. 옛 주소로 들어와도 그대로 이어져요.\n- 확장과 게임의 초대 링크가 이제 acci.app으로 시작해서 더 짧아요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.8",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.10",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.8-win-x64.zip",
-    "size": 122560983,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.8/acci-dev-0.5.269.8-win-x64.zip",
-    "sha256": "4ced4fbce7582c9e865bcca75ecef59f23f484d99328a13e7e82c5de07f39320"
+    "name": "acci-dev-0.5.269.10-win-x64.zip",
+    "size": 122575410,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/acci-dev-0.5.269.10-win-x64.zip",
+    "sha256": "edc9e7bca541275c01c0cb52d454f8dc0c37fba132f494848f05b2ca314b099d"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.8.exe",
-    "size": 93367187,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.8/AcciDev-Setup-0.5.269.8.exe",
-    "sha256": "52c4a3cf9212e026dd6476ef94fad649f80d172bb2e77f6c7e7c213f36649980"
+    "name": "AcciDev-Setup-0.5.269.10.exe",
+    "size": 93382132,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.10/AcciDev-Setup-0.5.269.10.exe",
+    "sha256": "d399e407303d5df3fafea3b1a5052539d217a6c6355746706eca9441e17d8fb6"
    }
   ]
  }
