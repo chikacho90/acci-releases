@@ -1,6 +1,31 @@
 {
  "versions": [
   {
+   "v": "0.5.269.6",
+   "date": "2026-12-30T07:41:14Z",
+   "note": "Settings › About says Beta.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.269.6.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.6/AcciDev-0.5.269.6.dmg",
+    "AcciDev-0.5.269.6.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.6/AcciDev-0.5.269.6.zip"
+   },
+   "title": "Settings › About says Beta",
+   "items": [
+    "The label beside About in Settings, and the version on that page, now say Beta instead of Alpha."
+   ],
+   "ko": {
+    "title": "설정 › 정보에 Beta라고 보여요",
+    "items": [
+     "설정의 ‘정보’ 옆 딱지와 그 페이지의 버전이 이제 Alpha가 아니라 Beta예요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.5",
    "date": "2026-12-30T07:17:40Z",
    "note": "Nest Island: your bird and the camera move only when you move them and 1 more",
@@ -2159,35 +2184,6 @@
    "items": [
     "Small fixes under the hood."
    ]
-  },
-  {
-   "v": "0.5.265.5",
-   "date": "2026-12-28T04:49:04Z",
-   "note": "The weather where you are is back on Nest Island.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.265.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/acci-dev-0.5.265.5-win-x64.zip",
-    "AcciDev-Setup-0.5.265.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.265.5/AcciDev-Setup-0.5.265.5.exe",
-    "AcciDev-0.5.265.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.dmg",
-    "AcciDev-0.5.265.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.265.5/AcciDev-0.5.265.5.zip"
-   },
-   "title": "The weather is back on Nest Island",
-   "items": [
-    "Top right you see the weather where you are: a small picture, the temperature and your city. On a phone it is one short line beside the island's name.",
-    "On the web island, your browser asks for your location first. If you allow it, it also rains or snows there as it does outside your window."
-   ],
-   "ko": {
-    "title": "둥지섬에 날씨가 다시 보여요",
-    "items": [
-     "오른쪽 위에 지금 있는 곳의 날씨가 그림, 기온, 도시로 나와요. 휴대폰에서는 섬 이름 옆 짧은 한 줄이에요.",
-     "웹 둥지섬은 먼저 위치를 써도 되는지 물어요. 허용하면 창밖처럼 섬에도 비나 눈이 와요."
-    ]
-   }
   }
  ]
 }
