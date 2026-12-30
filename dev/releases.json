@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.269.14",
-  "name": "Acci Dev 0.5.269.14",
+  "tag_name": "v0.5.269.15",
+  "name": "Acci Dev 0.5.269.15",
   "draft": false,
   "prerelease": false,
-  "body": "Developer only: Release to Acci no longer asks for another sign-in.\n\n- Developer only: while Acci is signed in with the developer account, Release to Acci and rolling back start right away, however long ago the sign-in was.\n\n<!-- ko -->\n\n개발자 전용: Acci로 배포할 때 다시 로그인하지 않아요.\n\n- 개발자 전용: 개발자 계정으로 로그인돼 있으면, 로그인한 지 오래됐어도 Acci로 배포와 되돌리기를 바로 시작해요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.14",
+  "body": "Developer only: Release to Acci offers a build that can really go out and 1 more\n\n- Developer only: Release to Acci now offers the newest build that has both the Mac and Windows apps. A build with only one of them used to be offered and then didn't go out.\n- [Mac] Pressing ⌘Q in the Nest Island could quit Acci too, launcher and bird. Now only the Nest Island closes and your bird flies home.\n- [Mac] In Acci's own windows, such as Settings, ⌘Q closes that window. To quit Acci, use Quit Acci in the menu bar icon or in the launcher.\n\n<!-- ko -->\n\n개발자 전용: Acci로 배포에 진짜로 나갈 수 있는 빌드만 떠요, 둥지섬에서 ⌘Q를 누르면 둥지섬만 닫혀요\n\n- 개발자 전용: Acci로 배포에 이제 맥과 윈도우 앱이 둘 다 있는 가장 새 빌드가 떠요. 전에는 하나만 있는 빌드가 떠서 눌러도 나가지 않을 때가 있었어요.\n- [맥] 둥지섬에서 ⌘Q를 누르면 런처와 새까지 꺼질 때가 있었어요. 이제 둥지섬만 닫히고 새는 바탕화면으로 돌아와요.\n- [맥] 설정처럼 Acci 안의 창에서 ⌘Q를 누르면 그 창만 닫혀요. Acci를 끄려면 메뉴 막대 아이콘이나 런처에서 종료를 골라요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.15",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.14.dmg",
-    "size": 21258306,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.14/AcciDev-0.5.269.14.dmg",
-    "sha256": "baf0dd1021d5dbf2c01f404ae4da9bea459649210e6382ee77f3acc1a657ff20"
+    "name": "AcciDev-0.5.269.15.zip",
+    "size": 17421332,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.zip",
+    "sha256": "649dc15f68d9446f2a45955ace25031daa87e1ad0ec35fe3f43218537f03214c"
    },
    {
-    "name": "AcciDev-0.5.269.14.zip",
-    "size": 17415541,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.14/AcciDev-0.5.269.14.zip",
-    "sha256": "24817907d99ed4df437136cb752889458be5b240e942874f645636a53d7690b0"
+    "name": "AcciDev-0.5.269.15.dmg",
+    "size": 21265311,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.15/AcciDev-0.5.269.15.dmg",
+    "sha256": "2cc376eba0cf62f31dadf3af95d644d2cf370721c23746bc2d5fe2de72ba571f"
    }
   ]
  },
