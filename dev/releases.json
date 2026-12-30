@@ -8,38 +8,38 @@
   "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.12",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.12.zip",
-    "size": 17402758,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.12/AcciDev-0.5.269.12.zip",
-    "sha256": "971e981f80ab4f2ce3d4ac965747df9978993501a30634a19144cfcba54e889d"
-   },
-   {
     "name": "AcciDev-0.5.269.12.dmg",
     "size": 21246586,
     "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.12/AcciDev-0.5.269.12.dmg",
     "sha256": "76c13f5eb1a94d28f01eaed5d14ffe6ac5d0cee4573bac8c6719adb443a1d89d"
+   },
+   {
+    "name": "AcciDev-0.5.269.12.zip",
+    "size": 17402758,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.12/AcciDev-0.5.269.12.zip",
+    "sha256": "971e981f80ab4f2ce3d4ac965747df9978993501a30634a19144cfcba54e889d"
    }
   ]
  },
  {
-  "tag_name": "win-v0.5.269.12",
-  "name": "Acci Dev Windows 0.5.269.12",
+  "tag_name": "win-v0.5.269.13",
+  "name": "Acci Dev Windows 0.5.269.13",
   "draft": false,
   "prerelease": false,
-  "body": "Names behind the trees on Nest Island are easy to read\n\n- On Nest Island, the name of a bird behind leaves or a rock is as easy to read as the others.\n- The news lines at the bottom of Nest Island stay clear until they go, instead of lingering faintly.\n\n<!-- ko -->\n\n둥지섬 나무 뒤 새 이름도 잘 읽혀요\n\n- 둥지섬에서 나뭇잎이나 바위 뒤에 있는 새의 이름도 다른 새처럼 또렷하게 읽혀요.\n- 둥지섬 아래 소식 글이 흐리게 남아 있지 않고, 또렷하게 있다가 금방 사라져요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.12",
+  "body": "Extensions show all of a post's pictures\n\n- When a row in an extension has several pictures, they stand side by side on the right of the list.\n- A tall picture shows whole there, without being cut off at the bottom.\n- For makers: `detail` takes `images`, up to 10 pictures.\n\n<!-- ko -->\n\n확장에서 그림이 모두 보여요\n\n- 확장의 줄에 그림이 여러 장이면 목록 오른쪽에 나란히 보여요.\n- 세로로 긴 그림도 아래가 잘리지 않고 한눈에 들어와요.\n- 확장을 만드는 분은 `detail`의 `images`에 그림을 10장까지 넣을 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.13",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.12-win-x64.zip",
-    "size": 122575892,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/acci-dev-0.5.269.12-win-x64.zip",
-    "sha256": "77dc225c93825011ca8ef534c2889de8d3cd2f09c3fb6ce5970f385c146f4cff"
+    "name": "acci-dev-0.5.269.13-win-x64.zip",
+    "size": 122577196,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/acci-dev-0.5.269.13-win-x64.zip",
+    "sha256": "db3233a20b74667f939f1d8baed316c8b10dfced887e600b4d228ae369b24a2d"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.12.exe",
-    "size": 93385020,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.12/AcciDev-Setup-0.5.269.12.exe",
-    "sha256": "6b808acf69559a5d35383a5483c393cbea38c059f68821bf63bae923df7f520f"
+    "name": "AcciDev-Setup-0.5.269.13.exe",
+    "size": 93400171,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.13/AcciDev-Setup-0.5.269.13.exe",
+    "sha256": "63aa80668462f6709f2d1ae68e849ed589879eba28c4b868613aa97ceef2aa64"
    }
   ]
  }
