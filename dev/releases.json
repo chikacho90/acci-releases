@@ -1,23 +1,23 @@
 [
  {
-  "tag_name": "v0.5.269.3",
-  "name": "Acci Dev 0.5.269.3",
+  "tag_name": "v0.5.269.4",
+  "name": "Acci Dev 0.5.269.4",
   "draft": false,
   "prerelease": false,
-  "body": "What you type and the hint in the field no longer overlap.\n\n- [Mac] In an extension, words typed in Korean no longer stay under the hint of the next step, and what you type shows in the list right away, the letter still being put together too.\n- [Mac] A click on a row or a button takes the last Korean letter along.\n\n<!-- ko -->\n\n친 글과 칸의 안내 문구가 더는 겹치지 않아요.\n\n- [맥] 확장 안에서 한글로 친 말이 다음 단계의 안내 문구와 겹쳐 남지 않아요. 치는 말은 조합 중인 글자까지 바로 목록에 보여요.\n- [맥] 줄이나 버튼을 마우스로 눌러도 한글 마지막 글자까지 들어가요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.3",
+  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-v0.5.269.4",
   "assets": [
    {
-    "name": "AcciDev-0.5.269.3.dmg",
-    "size": 20970483,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.dmg",
-    "sha256": "573cc4b13d28f0e814b22c4ecf684850a038b16dffb6da9ec1fbb9c398f9535b"
+    "name": "AcciDev-0.5.269.4.zip",
+    "size": 17135430,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.4/AcciDev-0.5.269.4.zip",
+    "sha256": "7326ccc8db38cba8f3435d23070d8fa62676ac8b927f476527098d25338122fa"
    },
    {
-    "name": "AcciDev-0.5.269.3.zip",
-    "size": 17135430,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.3/AcciDev-0.5.269.3.zip",
-    "sha256": "de7cfbec25dd99d2462a61a4b37a2d713f92127beaece34852ca9617f9873a60"
+    "name": "AcciDev-0.5.269.4.dmg",
+    "size": 20970459,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.4/AcciDev-0.5.269.4.dmg",
+    "sha256": "2a0245bde48fd6020c180c25f6257a5b6f41160daa979a16e4eacef1bcbdee07"
    }
   ]
  },
