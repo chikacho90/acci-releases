@@ -1,6 +1,31 @@
 {
  "versions": [
   {
+   "v": "0.5.269.20",
+   "date": "2026-12-30T13:57:32Z",
+   "note": "Closing the Nest Island no longer makes Acci quit.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": false
+   },
+   "files": {
+    "AcciDev-0.5.269.20.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.20/AcciDev-0.5.269.20.dmg",
+    "AcciDev-0.5.269.20.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.20/AcciDev-0.5.269.20.zip"
+   },
+   "title": "Closing the Nest Island no longer makes Acci quit",
+   "items": [
+    "[Mac] The launcher and your bird stay when you close the Nest Island or the games window"
+   ],
+   "ko": {
+    "title": "둥지섬을 닫아도 Acci가 꺼지지 않아요",
+    "items": [
+     "[맥] 둥지섬이나 게임 창을 닫아도 런처와 새는 그대로 있어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.19",
    "date": "2026-12-30T13:19:23Z",
    "note": "Acci's own mini-games are put away for now, and Nest Island is about meeting and flying together",
@@ -2209,26 +2234,6 @@
     "acci-0.5.267-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/acci-0.5.267-win-x64.zip",
     "Acci-Setup-0.5.267.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.267/Acci-Setup-0.5.267.exe"
    }
-  },
-  {
-   "v": "0.5.266.7",
-   "date": "2026-12-28T09:32:24Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.7-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.7/acci-dev-0.5.266.7-win-x64.zip",
-    "AcciDev-Setup-0.5.266.7.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.7/AcciDev-Setup-0.5.266.7.exe",
-    "AcciDev-0.5.266.7.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.7/AcciDev-0.5.266.7.dmg",
-    "AcciDev-0.5.266.7.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.7/AcciDev-0.5.266.7.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
   }
  ]
 }
