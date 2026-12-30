@@ -7,12 +7,26 @@
    "mac": null,
    "win": null,
    "dev": {
-    "mac": false,
+    "mac": true,
     "win": true
    },
    "files": {
     "acci-dev-0.5.269.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/acci-dev-0.5.269.2-win-x64.zip",
     "AcciDev-Setup-0.5.269.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.2/AcciDev-Setup-0.5.269.2.exe"
+   },
+   "title": "Nest Island: change the camera, follow any bird",
+   "items": [
+    "Press F on Nest Island and the camera changes each time: from behind, through its eyes, from above, free.",
+    "Follow another bird with R. One button brings you back to yours.",
+    "In Acci Dev, Be friends stands right beside a bird's name."
+   ],
+   "ko": {
+    "title": "둥지섬: 카메라 바꾸기와 다른 새 따라가기",
+    "items": [
+     "둥지섬에서 F를 누를 때마다 카메라가 바뀌어요: 뒤에서, 새의 눈으로, 위에서, 자유시점.",
+     "R로 다른 새를 따라가요. 단추 하나로 내 새에게 돌아와요.",
+     "Acci Dev에서는 새 이름 바로 옆에 '친구 맺기'가 있어요."
+    ]
    }
   },
   {
@@ -25,7 +39,10 @@
     "mac": true,
     "win": true
    },
-   "files": {},
+   "files": {
+    "AcciDev-0.5.269.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.1/AcciDev-0.5.269.1.dmg",
+    "AcciDev-0.5.269.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.1/AcciDev-0.5.269.1.zip"
+   },
    "items": [
     "On a list from an extension, typing also finds words in the text of an item, not only in its title."
    ],
