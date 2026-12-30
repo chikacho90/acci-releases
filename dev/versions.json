@@ -1,6 +1,33 @@
 {
  "versions": [
   {
+   "v": "0.5.269.18",
+   "date": "2026-12-30T13:09:07Z",
+   "note": "Friends no longer suggests people",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.18-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.18/acci-dev-0.5.269.18-win-x64.zip",
+    "AcciDev-Setup-0.5.269.18.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.18/AcciDev-Setup-0.5.269.18.exe",
+    "AcciDev-0.5.269.18.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.18/AcciDev-0.5.269.18.dmg",
+    "AcciDev-0.5.269.18.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.269.18/AcciDev-0.5.269.18.zip"
+   },
+   "title": "Friends no longer suggests people",
+   "items": [
+    "Only your requests, friends and sent requests are listed, without people you may know or friends in common"
+   ],
+   "ko": {
+    "title": "친구 추천을 지금은 뺐어요",
+    "items": [
+     "받은 요청, 친구, 보낸 요청만 보이고, 알 수도 있는 사람과 같이 아는 친구 수는 나오지 않아요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.17",
    "date": "2026-12-30T12:57:44Z",
    "note": "Your bird glides on the desktop too, just as it does on the Nest Island",
@@ -2195,26 +2222,6 @@
    "items": [
     "Pick a friend whose bird is out and yours flies over: you each keep your own desktop and see the same two birds on it, live.",
     "When a friend's bird comes to you, yours flies over to greet it."
-   ]
-  },
-  {
-   "v": "0.5.266.5",
-   "date": "2026-12-28T08:55:39Z",
-   "note": "woo birds shows whose bird each one is, and lists the longest-kept birds first.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.266.5-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/acci-dev-0.5.266.5-win-x64.zip",
-    "AcciDev-Setup-0.5.266.5.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.266.5/AcciDev-Setup-0.5.266.5.exe",
-    "AcciDev-0.5.266.5.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.dmg",
-    "AcciDev-0.5.266.5.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.266.5/AcciDev-0.5.266.5.zip"
-   },
-   "items": [
-    "`woo birds` (developer accounts only) now shows the day count and the owner's username on the right of each row, and sorts birds by how long they have been with their owner, oldest first."
    ]
   }
  ]
