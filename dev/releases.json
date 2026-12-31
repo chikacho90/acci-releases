@@ -22,24 +22,24 @@
   ]
  },
  {
-  "tag_name": "win-v0.5.269.21",
-  "name": "Acci Dev Windows 0.5.269.21",
+  "tag_name": "win-v0.5.269.22",
+  "name": "Acci Dev Windows 0.5.269.22",
   "draft": false,
   "prerelease": false,
-  "body": "Stability fixes. Nothing changes for you.\n\n- Small fixes under the hood.\n\n<!-- ko -->\n\n안정성을 다듬었어요. 쓰는 데 달라지는 건 없어요.\n\n- 보이지 않는 곳을 조금 고쳤어요.\n",
-  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.21",
+  "body": "Nest Island is a place to meet: the people there now, friends, and talking\n\n- The birds of everyone who has Nest Island open now move as their people move them.\n- Make friends with a bird you meet. Your bird can follow a friend's.\n- Talk with faces and set phrases, or type when you are signed in (by age group). Hide or report anyone from their bird's card.\n- A small island with a stone bird floats beside the main one, and your bird can land on it.\n\n<!-- ko -->\n\n둥지섬이 만나는 곳이 돼요: 지금 와 있는 사람들, 친구, 이야기\n\n- 지금 둥지섬을 열어 둔 사람들의 새가 움직이는 대로 보여요.\n- 만난 새와 친구를 맺어요. 내 새가 친구의 새를 따라다닐 수 있어요.\n- 표정과 정해진 말로 이야기하고, 로그인하면 나이대에 맞게 글로도 이야기해요. 그 새의 카드에서 안 보기와 신고를 할 수 있어요.\n- 본섬 옆에 새 동상이 있는 작은 섬이 떠 있고, 내 새가 그 위에 앉을 수 있어요.\n",
+  "html_url": "https://github.com/chikacho90/acci-releases/releases/tag/dev-win-v0.5.269.22",
   "assets": [
    {
-    "name": "acci-dev-0.5.269.21-win-x64.zip",
-    "size": 122592365,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.21/acci-dev-0.5.269.21-win-x64.zip",
-    "sha256": "9998e12baa119860a7fb1e58168c0a98032238c5fa71115ed15231549ce7a440"
+    "name": "acci-dev-0.5.269.22-win-x64.zip",
+    "size": 122593115,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.22/acci-dev-0.5.269.22-win-x64.zip",
+    "sha256": "52ceed6a1a8a23535ce2da061ade9f204d78470c030f410f522e4f6f44b72188"
    },
    {
-    "name": "AcciDev-Setup-0.5.269.21.exe",
-    "size": 93414108,
-    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.21/AcciDev-Setup-0.5.269.21.exe",
-    "sha256": "f3f67615a6109b62ce5452e9ba836ba8a37424d811f80d9d42b4a0490580a523"
+    "name": "AcciDev-Setup-0.5.269.22.exe",
+    "size": 93417378,
+    "browser_download_url": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.22/AcciDev-Setup-0.5.269.22.exe",
+    "sha256": "0b2b94d92454f6833e68abc39589f954e0134dec8640a9e511d80ac58beece22"
    }
   ]
  }
