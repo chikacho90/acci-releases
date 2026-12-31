@@ -1,6 +1,39 @@
 {
  "versions": [
   {
+   "v": "0.5.269.22",
+   "date": "2026-12-31T03:19:20Z",
+   "note": "Nest Island is a place to meet: the people there now, friends, and talking",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": true
+   },
+   "files": {
+    "acci-dev-0.5.269.22-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.22/acci-dev-0.5.269.22-win-x64.zip",
+    "AcciDev-Setup-0.5.269.22.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.269.22/AcciDev-Setup-0.5.269.22.exe"
+   },
+   "title": "Meet other people on Nest Island",
+   "items": [
+    "Open Nest Island and see the birds of everyone who is there now, moving as their people move them",
+    "Make friends with a bird you meet, and your bird can follow theirs",
+    "Talk with faces and set phrases. Signed in, you can type too, by age group",
+    "Hide or report anyone from their bird's card",
+    "A small island with a stone bird floats beside the main one, and your bird can land on it"
+   ],
+   "ko": {
+    "title": "둥지섬에서 다른 사람을 만나요",
+    "items": [
+     "둥지섬을 열면 지금 와 있는 사람들의 새가 움직이는 대로 보여요",
+     "만난 새와 친구를 맺고, 내 새가 친구의 새를 따라다닐 수 있어요",
+     "표정과 정해진 말로 이야기해요. 로그인하면 나이대에 맞게 글로도 이야기해요",
+     "보고 싶지 않은 새는 그 새의 카드에서 안 보기나 신고를 해요",
+     "본섬 옆에 새 동상이 있는 작은 섬이 떠 있고, 내 새가 그 위에 앉을 수 있어요"
+    ]
+   }
+  },
+  {
    "v": "0.5.269.21",
    "date": "2026-12-30T14:22:22Z",
    "note": "Stability fixes. Nothing changes for you.",
@@ -2219,26 +2252,6 @@
     "AcciDev-Setup-0.5.267.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.2/AcciDev-Setup-0.5.267.2.exe",
     "AcciDev-0.5.267.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.2/AcciDev-0.5.267.2.dmg",
     "AcciDev-0.5.267.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.2/AcciDev-0.5.267.2.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
-   ]
-  },
-  {
-   "v": "0.5.267.1",
-   "date": "2026-12-28T09:48:23Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.267.1-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.1/acci-dev-0.5.267.1-win-x64.zip",
-    "AcciDev-Setup-0.5.267.1.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.1/AcciDev-Setup-0.5.267.1.exe",
-    "AcciDev-0.5.267.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.1/AcciDev-0.5.267.1.dmg",
-    "AcciDev-0.5.267.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.1/AcciDev-0.5.267.1.zip"
    },
    "items": [
     "Small fixes under the hood."
