@@ -1,6 +1,30 @@
 {
  "versions": [
   {
+   "v": "0.5.270.1",
+   "date": "2027-01-01T09:22:07Z",
+   "note": "The Acci website is ready for search engines.",
+   "mac": null,
+   "win": null,
+   "dev": {
+    "mac": true,
+    "win": true
+   },
+   "files": {
+    "AcciDev-0.5.270.1.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.270.1/AcciDev-0.5.270.1.dmg",
+    "AcciDev-0.5.270.1.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.270.1/AcciDev-0.5.270.1.zip"
+   },
+   "items": [
+    "The website now tells search engines which pages it has, in English and Korean."
+   ],
+   "ko": {
+    "title": "Acci 웹사이트가 검색에 나올 준비를 마쳤어요.",
+    "items": [
+     "웹사이트에 어떤 쪽이 있는지 영어와 한국어로 검색 엔진에 알려 줘요."
+    ]
+   }
+  },
+  {
    "v": "0.5.269.22",
    "date": "2026-12-31T03:19:20Z",
    "note": "Nest Island is a place to meet: the people there now, friends, and talking",
@@ -2235,26 +2259,6 @@
      "새나 알을 우클릭하고 '둥지섬 가기'를 고르면 돼요. 런처를 먼저 열지 않아도 돼요."
     ]
    }
-  },
-  {
-   "v": "0.5.267.3",
-   "date": "2026-12-28T10:10:06Z",
-   "note": "The About window and the manual say what Acci does",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.267.3-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.3/acci-dev-0.5.267.3-win-x64.zip",
-    "AcciDev-Setup-0.5.267.3.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.3/AcciDev-Setup-0.5.267.3.exe",
-    "AcciDev-0.5.267.3.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.3/AcciDev-0.5.267.3.dmg",
-    "AcciDev-0.5.267.3.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.3/AcciDev-0.5.267.3.zip"
-   },
-   "items": [
-    "About Acci and the manual now open with the same line: ask, and a bird brings it back."
-   ]
   }
  ]
 }
