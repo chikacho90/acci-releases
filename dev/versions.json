@@ -624,6 +624,21 @@
    }
   },
   {
+   "v": "0.5.269",
+   "date": "2027-01-01T04:59:25Z",
+   "note": "Meet other people on Nest Island and 2 more",
+   "mac": "out",
+   "win": null,
+   "dev": {
+    "mac": false,
+    "win": false
+   },
+   "files": {
+    "Acci-0.5.269.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.269/Acci-0.5.269.dmg",
+    "Acci-0.5.269.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.269/Acci-0.5.269.zip"
+   }
+  },
+  {
    "v": "0.5.268.12",
    "date": "2026-12-29T18:52:44Z",
    "note": "In Acci Dev, type to each other on Nest Island",
@@ -2237,26 +2252,6 @@
    },
    "items": [
     "About Acci and the manual now open with the same line: ask, and a bird brings it back."
-   ]
-  },
-  {
-   "v": "0.5.267.2",
-   "date": "2026-12-28T10:01:14Z",
-   "note": "Stability fixes. Nothing changes for you.",
-   "mac": null,
-   "win": null,
-   "dev": {
-    "mac": true,
-    "win": true
-   },
-   "files": {
-    "acci-dev-0.5.267.2-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.2/acci-dev-0.5.267.2-win-x64.zip",
-    "AcciDev-Setup-0.5.267.2.exe": "https://github.com/chikacho90/acci-releases/releases/download/dev-win-v0.5.267.2/AcciDev-Setup-0.5.267.2.exe",
-    "AcciDev-0.5.267.2.dmg": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.2/AcciDev-0.5.267.2.dmg",
-    "AcciDev-0.5.267.2.zip": "https://github.com/chikacho90/acci-releases/releases/download/dev-v0.5.267.2/AcciDev-0.5.267.2.zip"
-   },
-   "items": [
-    "Small fixes under the hood."
    ]
   }
  ]
