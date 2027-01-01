@@ -628,7 +628,7 @@
    "date": "2027-01-01T04:59:25Z",
    "note": "Meet other people on Nest Island and 2 more",
    "mac": "out",
-   "win": null,
+   "win": "out",
    "dev": {
     "mac": false,
     "win": false
