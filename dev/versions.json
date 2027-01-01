@@ -634,6 +634,8 @@
     "win": false
    },
    "files": {
+    "acci-0.5.269-win-x64.zip": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.269/acci-0.5.269-win-x64.zip",
+    "Acci-Setup-0.5.269.exe": "https://github.com/chikacho90/acci-releases/releases/download/win-v0.5.269/Acci-Setup-0.5.269.exe",
     "Acci-0.5.269.dmg": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.269/Acci-0.5.269.dmg",
     "Acci-0.5.269.zip": "https://github.com/chikacho90/acci-releases/releases/download/v0.5.269/Acci-0.5.269.zip"
    }
